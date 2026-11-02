@@ -7,6 +7,7 @@ The current `thesis/main.tex` template compiles to `thesis/build/main.pdf`
 
 ## Completed
 
+- Added root-level `assets/` with a `.gitkeep` placeholder.
 - Consolidated the title page, dedication, introduction, chapters, and conclusion
   into `thesis/main.tex`; removed their separate top-level `.tex` files and unused
   `metadata.tex`. Added `main.pdf` to `.gitignore` and stopped tracking the PDF.

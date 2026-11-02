@@ -5,6 +5,7 @@ A workspace for research code, an agent-editable LaTeX manuscript, and persisten
 ```text
 .
 ├── AGENTS.md          # Instructions for coding agents
+├── assets/            # Project assets
 ├── src/               # Research implementation
 ├── tests/             # Implementation checks
 ├── scripts/           # Repeatable commands and figure generation
