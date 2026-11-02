@@ -1,0 +1,35 @@
+% Native TikZ layout with individual SVG icons; details are in the chapter text.
+\begingroup
+\input{figures/retrieval-style}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[every node/.style={text=rInk}]
+\node[rlabel] at (-2,2.1) {01 / DAI FILE ALLE RAPPRESENTAZIONI};
+\node[rbox] (source) at (0,0) {\rCard{3.2cm}{2.4cm}{library}{Librerie audio}{One-shot, loop, frasi, texture}};
+\node[rbox] (prepare) at (4.7,0) {\rCard{3.2cm}{2.4cm}{files}{Preparazione}{Verifica, segmenta, analizza}};
+\node[rbox] (analysis) at (9.4,0) {\rCard{3.2cm}{2.4cm}{analysis}{Estrazione}{Misure, tag e vettori}};
+\draw[rflow] (source.east) -- (prepare.west);
+\draw[rflow] (prepare.east) -- (analysis.west);
+
+\node[rgroup,minimum width=14cm,minimum height=6.5cm] (features) at (4.7,-6.5) {};
+\node[rlabel] at (-1.95,-3.65) {02 / L'IMPRONTA MULTIMODALE DI OGNI CAMPIONE};
+\node[rbox] at (-0.3,-5.25) {\rCard{2.6cm}{2.25cm}{clock}{File e durata}{Formato, Hz, bit, canali}};
+\node[rbox] at (3.05,-5.25) {\rCard{2.6cm}{2.25cm}{waveform}{Timbro}{MFCC e spettro}};
+\node[rbox] at (6.4,-5.25) {\rCard{2.6cm}{2.25cm}{rhythm}{Ritmo}{BPM, onset, inviluppo}};
+\node[rbox] at (9.75,-5.25) {\rCard{2.6cm}{2.25cm}{pitch}{Altezza}{F0, chroma, tonalità}};
+\node[rbox] at (-0.3,-8.05) {\rCard{2.6cm}{2.25cm}{dynamics}{Dinamica}{RMS, picchi, loudness}};
+\node[rbox] at (3.05,-8.05) {\rCard{2.6cm}{2.25cm}{stereo}{Spazio stereo}{L/R, mid/side}};
+\node[rbox] at (6.4,-8.05) {\rCard{2.6cm}{2.25cm}{labels}{Semantica}{Strumento, mood, texture}};
+\node[rbox] at (9.75,-8.05) {\rCard{2.6cm}{2.25cm}{embedding}{Embedding}{Spazio audio-testo}};
+\draw[rflow] (analysis.south) -- (9.4,-2.35) -| (features.north);
+
+\node[rgroup,minimum width=14cm,minimum height=4.25cm] (storage) at (4.7,-12.75) {};
+\node[rlabel] at (-1.95,-11.0) {03 / TRE LIVELLI, UN SOLO IDENTIFICATORE};
+\node[rbox] at (0,-12.75) {\rCard{3.2cm}{2.2cm}{files}{Audio originali}{File e segmenti}};
+\node[rbox] at (4.7,-12.75) {\rCard{3.2cm}{2.2cm}{checklist}{Catalogo}{Metadati, misure, tag}};
+\node[rbox] at (9.4,-12.75) {\rCard{3.2cm}{2.2cm}{index}{Indici di ricerca}{Vettoriale + lessicale}};
+\node[rnote] at (4.7,-14.45) {\texttt{sample\_id}\quad + intervallo\quad + provenienza\quad + confidenza};
+\draw[rflow] (features.south) -- (storage.north);
+\node[rnote] at (4.7,-15.45) {Architettura proposta / proprietà non applicabili conservate come mancanti};
+\end{tikzpicture}%
+}
+\endgroup

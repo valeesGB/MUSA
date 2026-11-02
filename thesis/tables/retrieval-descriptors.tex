@@ -1,0 +1,24 @@
+% Extended descriptor definitions, kept out of the visual overview.
+\begingroup
+\setstretch{1}\fontsize{10.5}{12.5}\selectfont
+\renewcommand{\arraystretch}{1.15}
+\noindent\begin{tabular}{@{}p{2.8cm}p{10.6cm}@{}}
+\textbf{Famiglia} & \textbf{Campi candidati}\\[5pt]
+File e durata & Formato/codec, durata, frequenza di campionamento, profondità
+in bit se applicabile, canali, intervallo del segmento.\\[5pt]
+Timbro & MFCC e delta; centroide, banda, roll-off, contrasto e flatness
+spettrali; zero-crossing rate.\\[5pt]
+Ritmo & BPM e beat, onsets e densità, periodicità; inviluppo ADSR dove
+applicabile e durata della coda.\\[5pt]
+Altezza & Frequenza fondamentale e confidenza di voicing, chroma,
+tonalità/modo stimati; componente armonica/percussiva.\\[5pt]
+Dinamica & RMS, picco, crest factor, loudness integrata e variazioni
+di energia; silenzio e clipping.\\[5pt]
+Stereo & Correlazione tra canali, bilanciamento L/R, energia mid/side;
+non applicabile al segnale mono.\\[5pt]
+Semantica & Strumento/sorgente, ruolo, genere, mood, texture, tecnica
+ed effetti, con provenienza di tag e descrizioni.\\[5pt]
+Embedding & Vettore audio e testo in uno spazio condiviso; modello e
+checkpoint compatibili. CLAP rimane un candidato da valutare.
+\end{tabular}\par
+\endgroup

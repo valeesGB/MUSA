@@ -1,0 +1,74 @@
+% !TeX root = ../main.tex
+\chapter{Proposta di recupero multimodale}
+\label{chap:multimodal-retrieval}
+\begingroup
+\setstretch{1.05}
+\fontsize{12}{14}\selectfont
+\setlength{\emergencystretch}{1em}
+\renewcommand{\figurename}{Figura}
+
+Le Figure~\ref{fig:retrieval-library} e~\ref{fig:retrieval-query}
+dettagliano la preparazione della libreria e il percorso dalla richiesta
+ai campioni selezionati. Si tratta di una proposta progettuale:
+estrattori, modello, pesi e soglie restano da scegliere e validare.
+
+\textbf{Caratteristiche del suono.}
+Lo schema raccoglie le principali famiglie di proprietà pertinenti al
+progetto. MFCC, chroma, statistiche spettrali, RMS e stime di tempo e beat
+sono descrittori candidati documentati in
+librosa~\cite{librosaFeatures,librosaBeat}.
+Gli embedding richiedono uno spazio audio-testo condiviso: CLAP è un
+modello candidato~\cite{laionClap}, non una scelta confermata.
+Termini percettivi come ``scuro'' e ``asciutto'' non coincidono con
+una singola misura. BPM e tonalità possono essere indefiniti:
+confidenze e valori mancanti fanno parte del catalogo.
+
+\textbf{Struttura della libreria.}
+Un identificatore stabile collega gli originali, gli eventuali segmenti,
+i metadati, i descrittori e gli indici. Si restituiscono file o intervalli
+del file padre. Per le proprietà variabili nel tempo si memorizzano
+statistiche esplicite oppure serie per frame; le copie per gli encoder
+non sostituiscono le misure sul segnale originale.
+
+\textbf{Strategia di retrieval.}
+La richiesta distingue vincoli obbligatori e preferenze. Il catalogo
+individua gli ID ammissibili; i rami vettoriale e lessicale generano
+candidati. Il riordinamento combina similarità semantica, eventuale
+riferimento audio, tag e compatibilità acustica, dopo calibrazione dei
+punteggi o fusione dei ranghi. Le modalità assenti vengono escluse.
+Un punteggio alto non compensa la violazione di un vincolo obbligatorio.
+La selezione finale viene deduplicata e diversificata prima di essere
+inviata al motore di composizione.
+
+\clearpage
+\section*{Dettagli a supporto degli schemi}
+\setstretch{1.05}\fontsize{11}{13}\selectfont
+\input{tables/retrieval-descriptors}
+
+\medskip
+\noindent\textbf{Catalogo e tracciabilità.}
+Ogni record collega \texttt{sample\_id}, file padre, URI originale,
+checksum, segmento, pack di provenienza e licenza. Si conservano unità,
+confidenze, valori mancanti, versione e parametri degli estrattori.
+In ingestione si verificano duplicati, silenzi e clipping; dinamica e
+stereo si misurano prima delle trasformazioni che li alterano.
+
+\medskip
+\noindent\textbf{Esempio di query.}
+``Loop di batteria scuro e asciutto, 118--122 BPM, stereo, al massimo
+8 secondi'': tipo, sorgente, BPM, canali e durata diventano vincoli;
+``scuro'' e ``asciutto'' restano preferenze semantiche.
+Il modello linguistico struttura la richiesta senza inventare misure.
+I metadati mancanti richiedono una politica esplicita.
+
+\medskip
+\noindent\textbf{Ricerca e selezione.}
+L'audio di riferimento usa gli stessi encoder e preparazione della
+libreria. Con indici approssimati si usano filtri supportati oppure
+sovracampionamento e verifica finale. I candidati vengono uniti e
+deduplicati; i punteggi sono calibrati oppure fusi per rango.
+Pesi, soglie, numero di candidati e top-$k$ richiedono valutazione.
+L'output conserva ID, URI, intervallo, punteggio e confidenze; in assenza
+di risultati idonei, l'allentamento dei vincoli va concordato.
+\clearpage
+\endgroup

@@ -3,45 +3,56 @@
 \setlength{\emergencystretch}{1em}
 \renewcommand{\figurename}{Figura}
 \renewcommand{\theHfigure}{abstract.\arabic{figure}}
-\chapter*{Abstract}
-\addcontentsline{toc}{chapter}{Abstract}
-\fontsize{12}{14}\selectfont
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{MUSA}
+\thispagestyle{plain}
+\vspace*{12pt}
 \setstretch{1.1}
-Il progetto propone lo sviluppo di un sistema intelligente
-per la produzione musicale assistita da modelli linguistici,
-basato sull'integrazione di un motore di
-\textit{Multimodal Retrieval-Augmented Generation (RAG)}
-con una Digital Audio Workstation (DAW).
+\fontsize{12}{14}\selectfont
+{\raggedright\fontsize{20}{24}\selectfont\bfseries
+MUSA:\par}
+{\raggedright\fontsize{11}{14}\selectfont\itshape
+Multimodal Understanding and Sound Arrangement\par}
+\vspace{5pt}
+{\raggedright\fontsize{16}{19}\selectfont\bfseries
+Agente per la composizione musicale\\con RAG multimodale audio-testo\\e controllo della DAW tramite MCP\par}
+\vspace{16pt}
+\fontsize{12}{14}\selectfont
+Il progetto propone un agente per la composizione musicale basato
+su modelli linguistici, recupero multimodale di campioni audio e
+controllo di una Digital Audio Workstation (DAW). L'architettura integra
+un modulo di \textit{Retrieval-Augmented Generation} (RAG), un motore
+di composizione e un'interfaccia Model Context Protocol (MCP) verso
+REAPER. Il contenuto musicale deriva da campioni recuperati dalla
+libreria e organizzati in una struttura temporale modificabile.
 
-Il nucleo innovativo del sistema è rappresentato da
-un'architettura di \textit{multimodal retrieval} capace
-di indicizzare, analizzare e recuperare campioni audio
-da librerie musicali eterogenee, combinando
-\textit{audio embeddings}, caratteristiche acustiche
-e descrizioni semantiche. Attraverso interrogazioni
-in linguaggio naturale, il sistema identifica e seleziona
-i suoni più pertinenti rispetto alle caratteristiche
-timbriche, ritmiche e stilistiche richieste dall'utente.
+La preparazione della libreria prevede una fase di indicizzazione
+\textit{offline}. File e segmenti sono associati a identificatori
+che collegano metadati tecnici, descrittori acustici, annotazioni
+semantiche ed embedding audio. Le rappresentazioni descrivono
+proprietà timbriche, ritmiche, tonali, dinamiche e spaziali;
+confidenze e valori mancanti ne esplicitano la disponibilità.
+Gli originali vengono conservati separatamente dalle copie di analisi.
 
-I campioni recuperati vengono successivamente organizzati
-da un motore di composizione musicale e inseriti
-automaticamente nella timeline di REAPER attraverso
-un'interfaccia basata su Model Context Protocol (MCP).
-A differenza dei tradizionali approcci di generazione
-audio end-to-end, il sistema produce composizioni
-strutturate, scomponibili e completamente modificabili,
-preservando i campioni originali e consentendo
-un'interazione iterativa tra utente e agente intelligente.
+Durante l'interazione, la richiesta testuale ed eventualmente un
+riferimento audio vengono tradotti in una query con vincoli obbligatori
+e preferenze. Il recupero combina filtri sul catalogo, similarità
+vettoriale in uno spazio audio-testo condiviso e ricerca lessicale
+su tag e descrizioni. I candidati sono deduplicati e riordinati
+secondo pertinenza semantica, compatibilità musicale e diversità,
+nel rispetto dei vincoli della richiesta.
 
-L'obiettivo è realizzare un ambiente di produzione
-musicale \textit{AI-native}, in cui il recupero
-multimodale delle informazioni costituisce il collegamento
-tra intenzione creativa, conoscenza del contenuto audio
-e composizione musicale automatizzata.
+Il motore di composizione riceve i campioni selezionati con
+identificatori, intervalli temporali e metadati e ne definisce
+l'organizzazione musicale. L'interfaccia MCP consente di trasferire
+la composizione nella timeline di REAPER come tracce e clip editabili.
+Il ciclo di ascolto e revisione aggiorna la richiesta dell'utente.
+Modelli, strategie di fusione e parametri di selezione rimangono
+scelte progettuali da validare sperimentalmente.
 
-La Figura~\ref{fig:pipeline} riassume l'architettura proposta,
-dalla preparazione delle librerie audio alla revisione iterativa
-della composizione nella DAW.
+La Figura~\ref{fig:pipeline} riassume il flusso complessivo,
+dalle librerie audio alla composizione modificabile nella DAW.
 
 \clearpage
 \begin{figure}[p]
@@ -54,6 +65,64 @@ della composizione nella DAW.
   tramite MCP. Il percorso tratteggiato rappresenta il ciclo di ascolto
   e revisione dell'utente.}
   \label{fig:pipeline}
+\end{figure}
+\clearpage
+\section*{Indicizzazione e recupero multimodale}
+\setstretch{1.1}\fontsize{12}{14}\selectfont
+
+Il recupero multimodale collega la richiesta creativa ai campioni
+presenti nella libreria, combinando contenuto audio, descrittori
+misurabili e informazioni testuali. Le rappresentazioni sono costruite
+durante l'indicizzazione e consultate al momento della ricerca.
+
+\medskip
+\noindent\textbf{La libreria e le rappresentazioni del suono.}
+I file originali, organizzati in one-shot, loop, frasi e texture,
+vengono verificati e, quando necessario, suddivisi in segmenti.
+Ogni campione è associato a un identificatore stabile che collega
+audio, intervalli temporali, provenienza e metadati. L'analisi produce
+descrittori di timbro, ritmo, altezza, dinamica e spazio stereo,
+affiancati da tag semantici e vettori di embedding.
+Il catalogo conserva misure e annotazioni, mentre gli indici supportano
+la ricerca vettoriale e lessicale (Figura~\ref{fig:retrieval-library}).
+Confidenze e valori mancanti distinguono le proprietà disponibili
+da quelle non applicabili o non determinate.
+
+\medskip
+\noindent\textbf{Dalla richiesta alla selezione dei campioni.}
+La richiesta in linguaggio naturale, eventualmente accompagnata
+da un esempio audio, viene separata in vincoli obbligatori e preferenze.
+Il catalogo filtra i campioni ammissibili in base a proprietà come
+BPM, durata e numero di canali. La ricerca prosegue su rami
+complementari: similarità testo-audio in uno spazio condiviso,
+similarità con l'eventuale riferimento audio e corrispondenza con
+tag e descrizioni (Figura~\ref{fig:retrieval-query}).
+I candidati vengono uniti, deduplicati e riordinati in base a
+pertinenza, compatibilità musicale e diversità, mantenendo validi
+i vincoli obbligatori.
+
+La selezione restituisce al motore di composizione i campioni
+originali con i relativi intervalli, punteggi e metadati.
+Modelli, descrittori, pesi e soglie costituiscono scelte progettuali
+da definire e validare sperimentalmente.
+
+\clearpage
+\begin{figure}[p]
+  \centering\setstretch{1}
+  \input{figures/retrieval-library}
+  \caption{Proposta di indicizzazione multimodale: ingressi, famiglie
+  di descrittori e struttura logica della libreria. I campi sono candidati;
+  applicabilità, estrattori e parametri devono essere verificati.}
+  \label{fig:retrieval-library}
+\end{figure}
+\clearpage
+\begin{figure}[p]
+  \centering\setstretch{1}
+  \input{figures/retrieval-query}
+  \caption{Proposta di retrieval ibrido: dalla richiesta ai candidati
+  filtrati, alla fusione dei punteggi e alla selezione per la composizione.
+  Il riferimento audio è opzionale.}
+  \label{fig:retrieval-query}
 \end{figure}
 \clearpage
 \endgroup

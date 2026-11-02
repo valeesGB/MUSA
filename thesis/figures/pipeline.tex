@@ -22,18 +22,19 @@
     text width=3.4cm,minimum height=2.8cm,align=center,inner sep=9pt},
   flow/.style={->,>=stealth,line width=1.1pt,draw=pipelineInk!65},
   phase/.style={anchor=west,font=\sffamily\bfseries\fontsize{11}{14}\selectfont},
-  feedback/.style={flow,dashed,draw=pipelineOrange}
+  feedback/.style={flow,dashed,draw=pipelineOrange},
+  focus/.style={draw=pipelineOrange,line width=1.8pt,fill=pipelineOrange!7}
 ]
 \node[phase,text=pipelineTeal] at (-1.95,2.1) {01 / PREPARAZIONE DELLE LIBRERIE};
 \node[stage] (library) at (0,0) {\pipelineCard{library}{Librerie audio}{Campioni musicali\\da fonti eterogenee}};
-\node[stage] (analysis) at (4.8,0) {\pipelineCard{analysis}{Analisi multimodale}{Embeddings audio, caratteristiche\\acustiche e descrizioni semantiche}};
-\node[stage] (index) at (9.6,0) {\pipelineCard{index}{Indice multimodale}{Campioni associati\\alle rappresentazioni}};
+\node[stage,focus] (analysis) at (4.8,0) {\pipelineCard{analysis}{Analisi multimodale}{Embeddings audio, caratteristiche\\acustiche e descrizioni semantiche}};
+\node[stage,focus] (index) at (9.6,0) {\pipelineCard{index}{Indice multimodale}{Campioni associati\\alle rappresentazioni}};
 \draw[flow] (library.east) -- (analysis.west);
 \draw[flow] (analysis.east) -- (index.west);
 
 \node[phase,text=pipelineBlue] at (-1.95,-2.2) {02 / RICHIESTA E RECUPERO};
 \node[stage,fill=pipelineBlue!4,draw=pipelineBlue!25] (prompt) at (0,-4.3) {\pipelineCard{prompt}{Intenzione dell'utente}{Richiesta in\\linguaggio naturale}};
-\node[stage,fill=pipelineBlue!4,draw=pipelineBlue!25] (retrieval) at (4.8,-4.3) {\pipelineCard{retrieval}{Recupero multimodale}{RAG: ricerca dei campioni\\per timbro, ritmo e stile}};
+\node[stage,focus] (retrieval) at (4.8,-4.3) {\pipelineCard{retrieval}{Recupero multimodale}{RAG: ricerca dei campioni\\per timbro, ritmo e stile}};
 \node[stage,fill=pipelineBlue!4,draw=pipelineBlue!25] (composition) at (9.6,-4.3) {\pipelineCard{composition}{Composizione}{Organizzazione dei campioni\\in una struttura musicale}};
 \draw[flow] (prompt.east) -- (retrieval.west);
 \draw[flow] (retrieval.east) -- (composition.west);

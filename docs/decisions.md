@@ -1,5 +1,50 @@
 # Decision log
 
+## 2026-11-02 — Project name
+
+- Decision: use MUSA, expanded as “Multimodal Understanding and Sound
+  Arrangement”, with the subtitle “Agente per la produzione musicale assistita
+  usando RAG multimodale”.
+- Reason: the user approved this acronym after requesting a musical name.
+
+## 2026-11-02 — Two sections within the abstract
+
+- Decision: add a descriptive title and separate the general introduction and
+  pipeline from the indexing/retrieval explanation and its two diagrams.
+- Reason: the user requested this structure and asked to remove explicit
+  references to what the thesis focuses on. Remove the amber-border legend
+  and corresponding caption wording; retain the visual color emphasis.
+- Consequence: the abstract spans five pages; update its standalone export.
+
+## 2026-11-02 — Expand the abstract with retrieval diagrams
+
+- Decision: place the general pipeline and both detailed retrieval diagrams in
+  the abstract; keep their explanations and descriptor table in the chapter.
+- Reason: the user explicitly lifted the two-page limit and requested the
+  diagrams inside the abstract. This supersedes that limit in earlier entries.
+- Consequence: the abstract now spans four pages, with one figure per page
+  after the opening prose. Figure definitions are not duplicated in the chapter.
+
+## 2026-11-02 — Visual emphasis and retrieval diagrams
+
+- Decision: use amber borders to mark the thesis focus (analysis, index and
+  retrieval) in the abstract. Replace text-heavy detail diagrams with icon
+  tiles and parallel retrieval branches; keep specifications in the chapter.
+- Reason: the user requested clearer, more engaging visual diagrams and an
+  explicit indication of what the thesis develops.
+- Consequence: use shared native TikZ styling and individual SVG icons; retain
+  the two-page abstract and refresh its standalone export after figure edits.
+
+## 2026-11-02 — Detailed retrieval proposal
+
+- Decision: add a separate retrieval chapter with an indexing diagram and a
+  query/retrieval diagram, reusing individual SVG icons and native TikZ layout.
+- Reason: the user requested sound characteristics, library composition and
+  retrieval details; the abstract must remain within two pages.
+- Status: proposed hybrid design, not implemented or evaluated. CLAP, numerical
+  descriptors, lexical retrieval and fusion settings are candidates. See
+  `docs/literature/multimodal-retrieval.md` for sources and open choices.
+
 ## 2026-11-02 — Two-page abstract and pipeline
 
 - Decision: keep the abstract text on one page with local 12 pt type and 1.1

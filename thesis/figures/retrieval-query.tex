@@ -1,0 +1,32 @@
+% Native TikZ layout with explicit parallel retrieval branches.
+\begingroup
+\input{figures/retrieval-style}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[every node/.style={text=rInk}]
+\node[rlabel,text=rBlue] at (-2,2.05) {01 / ESPRIMERE L'INTENZIONE};
+\node[rbox] (text) at (0,0) {\rCard{3.2cm}{2.2cm}{prompt}{Richiesta testuale}{Timbro, ruolo, stile}};
+\node[rnote] at (4.7,0) {+};
+\node[rbox] (audio) at (9.4,0) {\rCard{3.2cm}{2.2cm}{waveform}{Esempio audio}{Riferimento opzionale}};
+\node[rbox,draw=rBlue!40,fill=rBlue!4] (query) at (4.7,-3.4) {\rWide{checklist}{Query strutturata}{Vincoli: BPM, durata, canali\quad /\quad Preferenze: timbro e mood}};
+\draw[rflow] (text.south) -- (0,-1.9) -| (query.north west);
+\draw[rflow,dashed] (audio.south) -- (9.4,-1.9) -| (query.north east);
+\node[rbox,draw=rAmber!40,fill=rAmber!5] (filter) at (4.7,-6.05) {\rWide{filter}{Filtro del catalogo}{Restano solo gli ID ammissibili}};
+\draw[rflow] (query.south) -- (filter.north);
+
+\node[rgroup,fill=rBlue!3,draw=rBlue!20,minimum width=14cm,minimum height=3.65cm] (branches) at (4.7,-9.6) {};
+\node[rlabel,text=rBlue] at (-1.95,-8.2) {02 / CERCARE IN PARALLELO};
+\node[rbox] (semantic) at (0,-9.8) {\rCard{3.2cm}{2.2cm}{embedding}{Testo $\to$ audio}{Encoder condiviso + coseno}};
+\node[rbox] (similar) at (4.7,-9.8) {\rCard{3.2cm}{2.2cm}{retrieval}{Audio $\to$ audio}{Similarità al riferimento}};
+\node[rbox] (lexical) at (9.4,-9.8) {\rCard{3.2cm}{2.2cm}{labels}{Tag e descrizioni}{Ricerca lessicale / BM25}};
+\draw[rflow] (filter.south) -- (branches.north);
+
+\node[rbox,draw=rPurple!40,fill=rPurple!4] (rank) at (4.7,-13.2) {\rWide{ranking}{Unire e riordinare}{Fusione dei punteggi\quad /\quad Compatibilità\quad /\quad Diversità}};
+\draw[rflow] (semantic.south) -- (0,-11.8) -| (rank.north west);
+\draw[rflow] (similar.south) -- (rank.north);
+\draw[rflow] (lexical.south) -- (9.4,-11.8) -| (rank.north east);
+\node[rbox,fill=rTeal!4,draw=rTeal!45] (result) at (4.7,-16.1) {\rWide{composition}{Top-$k$ per la composizione}{Campioni originali + intervalli + punteggi + metadati}};
+\draw[rflow] (rank.south) -- (result.north);
+\node[rnote] at (4.7,-17.65) {Architettura proposta / i vincoli obbligatori restano validi dopo il riordinamento};
+\end{tikzpicture}%
+}
+\endgroup

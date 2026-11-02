@@ -1,0 +1,31 @@
+% Shared visual language for the two retrieval diagrams. Local to caller group.
+\definecolor{rInk}{HTML}{172A43}
+\definecolor{rTeal}{HTML}{176E74}
+\definecolor{rBlue}{HTML}{435F9D}
+\definecolor{rAmber}{HTML}{AC582B}
+\definecolor{rPurple}{HTML}{77569C}
+\setstretch{1}
+\newcommand{\rCard}[5]{%
+  \begin{minipage}[c][#2][c]{#1}
+    \centering\setstretch{1}\sffamily
+    \includegraphics[height=0.72cm]{build/figures/icons/#3.pdf}\par\vspace{4pt}
+    {\fontsize{11}{12.5}\selectfont\bfseries #4\par}\vspace{3pt}
+    {\fontsize{9}{11}\selectfont #5\par}
+  \end{minipage}}
+\newcommand{\rWide}[3]{%
+  \begin{minipage}[c][1.2cm][c]{8.1cm}
+    \setstretch{1}\sffamily
+    \begin{minipage}{1cm}\centering
+      \includegraphics[height=0.78cm]{build/figures/icons/#1.pdf}
+    \end{minipage}\hfill
+    \begin{minipage}{6.8cm}\centering
+      {\fontsize{12}{14}\selectfont\bfseries #2\par}\vspace{4pt}
+      {\fontsize{9.5}{11.5}\selectfont #3\par}
+    \end{minipage}
+  \end{minipage}}
+\tikzset{
+  rbox/.style={draw=rTeal!25,fill=white,rounded corners=8pt,inner sep=7pt},
+  rflow/.style={->,>=stealth,line width=1.15pt,draw=rInk!60},
+  rlabel/.style={anchor=west,text=rTeal,font=\sffamily\bfseries\fontsize{10}{12}\selectfont},
+  rnote/.style={text=rInk!70,font=\sffamily\fontsize{9}{11}\selectfont},
+  rgroup/.style={draw=rTeal!20,fill=rTeal!3,rounded corners=12pt}}
