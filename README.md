@@ -9,9 +9,8 @@ A workspace for research code, an agent-editable LaTeX manuscript, and persisten
 ├── tests/             # Implementation checks
 ├── scripts/           # Repeatable commands and figure generation
 ├── thesis/
-│   ├── main.tex       # Manuscript entry point
-│   ├── metadata.tex   # Title, author, institution, supervisor, date
-│   ├── chapters/      # One editable file per chapter
+│   ├── main.tex       # Title page and manuscript content
+│   ├── chapters/      # Unused scaffold chapter files
 │   ├── references.bib # Verified bibliography entries
 │   ├── figures/       # Manuscript figures
 │   ├── tables/        # Reusable LaTeX tables
@@ -31,7 +30,7 @@ Open this folder in VS Code and install the recommended LaTeX Workshop extension
 A TeX distribution providing `pdflatex` and `latexmk` must be available on your PATH
 (for example, MacTeX or TeX Live).
 
-Edit `thesis/metadata.tex` and the files under `thesis/chapters/`. Open
+Edit `thesis/main.tex` for title-page details and manuscript content. Open
 `thesis/main.tex`, run **LaTeX Workshop: Build LaTeX project**, then
 **LaTeX Workshop: View LaTeX PDF file**. The workspace configures PDF output in
 `thesis/build/` and rebuilds when source files change, including agent edits.
@@ -44,8 +43,8 @@ make thesis  # Produce thesis/build/main.pdf
 make clean   # Remove LaTeX build products
 ```
 
-Add verified BibTeX entries to `thesis/references.bib`, enable the bibliography
-lines at the end of `thesis/main.tex`, and cite entries with `\cite{key}`.
+Replace the example entries in `thesis/bibliography.bib` with verified sources
+and cite entries with `\cite{key}`.
 The starter uses a generic report layout; adapt it to confirmed university rules.
 
 ## Research and agent workflow

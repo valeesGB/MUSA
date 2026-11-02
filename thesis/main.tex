@@ -34,7 +34,7 @@ top=    1 in
 %Page Style
 \usepackage{setspace}
 %\setstretch{2.5} 
-\doublespace
+\doublespacing
 
 %\cfoot{\thepage}
 \lhead[]{}
@@ -62,10 +62,49 @@ top=    1 in
 \begin{document}
 
 %\maketitle
-\input{0_frontespizio.tex}
+\begin{titlepage}
+\thispagestyle{empty}
+\raggedright % Allinea a sinistra
+
+\begin{tikzpicture}
+\node[anchor=south west] at (4,0) {\includegraphics[scale=0.75]{img/logo/logo_copertina_1}};
+\node[anchor=south west] at (0,1.5) {\includegraphics{img/logo/logo_copertina_2}};
+\node[anchor=south west] at (0,0.5) {\textsf{Scuola Politecnica e delle Scienze di Base}};
+\node[anchor=south west] at (0,0) {\textsf{Corso di Laurea in Ingegneria Informatica}};
+\end{tikzpicture}
+
+\vfill
+
+{\large Elaborato finale in \textbf{[Inserire qui la materia dell’elaborato finale eliminando le parentesi quadre]}}
+\\[1cm]
+{\textbf{\textit{\LARGE [Inserire qui il titolo dell’elaborato finale eliminando le parentesi quadre]}}}
+\\[1cm]
+{\large Anno Accademico [Inserire l’anno accademico eliminando le parentesi quadre]}
+
+\vfill
+
+
+\begin{table}[h]
+{\raggedright Candidato}
+\\
+\textbf{[Inserire il nome ed il cognome del candidato eliminando le parentesi quadre]}
+\\
+\textbf{matr. [Inserire la matricola del candidato eliminando le parentesi quadre]}
+\end{table}
+
+\end{titlepage}
+
 \frontmatter
 
-\input{dedica.tex}
+\cleardoublepage
+%\thispagestyle{empty}
+\vspace*{\stretch{1}}
+\begin{flushright}
+\itshape Una dedica...
+\end{flushright}
+\vspace{\stretch{2}}
+\cleardoublepage
+
 
 {\setstretch{1.5}
 \tableofcontents
@@ -73,12 +112,64 @@ top=    1 in
 
 \mainmatter
 
-\include{introduzione}
-\include{chapter1}
-\include{chapter2}
-\include{chapter3}
+\clearpage
+\chapter*{Introduzione}
 
-\include{conclusion}
+\addcontentsline{toc}{chapter}{Introduzione}
+
+\lipsum[1-3]
+
+% Esempio di citazioni bibliografiche - vedi file "bibliography.bib"
+\cite{librocitato}
+\cite{articolocitato}
+\cite{articoloconferenza}
+\cite{sitocitato}
+\clearpage
+\clearpage
+\chapter{Nome Capitolo}
+
+\lipsum[1][1-3]
+
+\section{Titolo paragrafo}
+
+\lipsum[1]
+
+\subsection{Titolo sottoparagrafo}
+
+\lipsum
+\clearpage
+\clearpage
+\chapter{Nome Capitolo}
+
+\lipsum[1][1-3]
+
+\section{Titolo paragrafo}
+
+\lipsum[1]
+
+\subsection{Titolo sottoparagrafo}
+
+\lipsum
+\clearpage
+\clearpage
+\chapter{Nome Capitolo}
+
+\lipsum[1][1-3]
+
+\section{Titolo paragrafo}
+
+\lipsum[1]
+
+\subsection{Titolo sottoparagrafo}
+
+\lipsum
+\clearpage
+
+\clearpage
+\chapter{Conclusioni}
+
+\lipsum[23]
+\clearpage
 
 \bibliography{bibliography}
 \bibliographystyle{plain}

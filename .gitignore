@@ -9,3 +9,4 @@ __pycache__/
 node_modules/
 thesis/build/
 *.synctex.gz
+main.pdf
