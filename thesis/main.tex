@@ -1,44 +1,86 @@
-% !TeX root = main.tex
-\documentclass[12pt,a4paper]{report}
+\documentclass[a4paper, 14pt, oneside]{extbook}
 \usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{graphicx}
-\usepackage[hidelinks]{hyperref}
-\graphicspath{{figures/}}
-\input{metadata}
+\usepackage[utf8x]{inputenc}
+\usepackage{geometry}
+\usepackage{courier}
+\usepackage[bookmarks]{hyperref}
+\newgeometry{
+left=   1.5 in,
+bottom= 1.5 in,
+right=  1 in,
+top=    1 in
+}
+
+\usepackage{fancyhdr}
+
+% Grafica
+\usepackage{graphicx,pstricks}
+\usepackage{graphics}
+\graphicspath{{img/}}
+
+% Package usati per il frontespizio
+\usepackage{tikz}
+\usepackage{pgf-pie}
+\usepackage{pgfplots}
+\pgfplotsset{width=7cm,compat=1.8}
+\usetikzlibrary{patterns}
+
+
+%Algorithm
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+
+\setlength\headheight{44.2pt}
+%Page Style
+\usepackage{setspace}
+%\setstretch{2.5} 
+\doublespace
+
+%\cfoot{\thepage}
+\lhead[]{}
+\rhead[]{\leftmark}
+
+\pagestyle{fancy}{
+\lhead{\includegraphics[scale=0.3]{img/logo/hlogo.png}}
+\rhead{\footnotesize{Titolo abbreviato come intestazione}}
+}
+
+%Other
+\usepackage{comment}
+\usepackage{amsmath}
+
+%Testo riempitivo
+\usepackage{lipsum}
+
+%Titolo indice
+\renewcommand*\contentsname{Indice}
+
+%Inclusione bibliografia nell'indice
+\renewcommand\bibname{Bibliografia}
+\usepackage[nottoc,notlot,notlof]{tocbibind}
 
 \begin{document}
-\hypersetup{pageanchor=false}
-\begin{titlepage}
-  \centering
-  {\Large \thesisinstitution\par}
-  \vspace{2cm}
-  {\huge\bfseries \thesistitle\par}
-  \vspace{1cm}
-  {\Large Bachelor's thesis\par}
-  \vfill
-  {\large Author: \thesisauthor\par}
-  {\large Supervisor: \thesissupervisor\par}
-  \vspace{1cm}
-  {\large \thesisdate\par}
-\end{titlepage}
 
-\pagenumbering{roman}
-\hypersetup{pageanchor=true}
-\input{chapters/00-abstract}
+%\maketitle
+\input{0_frontespizio.tex}
+\frontmatter
+
+\input{dedica.tex}
+
+{\setstretch{1.5}
 \tableofcontents
-\clearpage
-\pagenumbering{arabic}
-\input{chapters/01-introduction}
-\input{chapters/02-background}
-\input{chapters/03-methodology}
-\input{chapters/04-results}
-\input{chapters/05-conclusions}
+}
 
-% Enable these lines once references.bib contains verified entries cited above.
-% \bibliographystyle{plain}
-% \bibliography{references}
+\mainmatter
 
-\appendix
-\input{chapters/06-appendix}
+\include{introduzione}
+\include{chapter1}
+\include{chapter2}
+\include{chapter3}
+
+\include{conclusion}
+
+\bibliography{bibliography}
+\bibliographystyle{plain}
+
 \end{document}
