@@ -3,10 +3,26 @@
 ## State
 
 The current `thesis/main.tex` template compiles to `thesis/build/main.pdf`
-(22 pages). Research scope remains unconfirmed.
+(24 pages). The abstract proposes multimodal RAG for music production in REAPER;
+implementation and evaluation remain unspecified.
 
 ## Completed
 
+- Exported the two abstract pages (text and pipeline) to `output/pdf/abstract.pdf`
+  from pages 2–3 of the compiled thesis; verified page count and rendering.
+- Fitted the abstract and pipeline into exactly two pages: text on page i,
+  diagram and caption on page ii. Used local 12 pt text with 1.1 line spacing;
+  preserved the prose and the SVG icons. `make thesis` and visual review passed.
+- Replaced the single SVG diagram with a native TikZ layout in
+  `thesis/figures/pipeline.tex` and nine individual SVG icons in
+  `thesis/figures/icons/`, following the user's clarification.
+- The pipeline covers library preparation, retrieval, composition, MCP, REAPER,
+  and feedback. Text, cards, and arrows are editable directly in LaTeX.
+- Included the existing abstract in `main.tex` and corrected its unsupported
+  `abstract` environment for `extbook`.
+- `make thesis` converts only the icons to vector PDFs under
+  `thesis/build/figures/icons/` using `rsvg-convert` (librsvg).
+  Build and visual figure-page review completed.
 - Added root-level `assets/` with a `.gitkeep` placeholder.
 - Consolidated the title page, dedication, introduction, chapters, and conclusion
   into `thesis/main.tex`; removed their separate top-level `.tex` files and unused

@@ -1,0 +1,54 @@
+% Diagram layout is native TikZ; only the individual icons originate as SVG.
+\begingroup
+\definecolor{pipelineInk}{HTML}{172A43}
+\definecolor{pipelineTeal}{HTML}{176E74}
+\definecolor{pipelineBlue}{HTML}{435F9D}
+\definecolor{pipelinePurple}{HTML}{77569C}
+\definecolor{pipelineOrange}{HTML}{AC582B}
+\newcommand{\pipelineIcon}[1]{\includegraphics[height=0.75cm]{build/figures/icons/#1.pdf}}
+\newcommand{\pipelineCard}[3]{%
+  \begin{minipage}[c][3.1cm][c]{3.4cm}
+    \centering\setstretch{1}\fontsize{11}{13}\selectfont
+    \pipelineIcon{#1}\par\vspace{4pt}
+    {\bfseries #2\par}\vspace{4pt}
+    {\fontsize{9.5}{11.5}\selectfont #3\par}
+  \end{minipage}}
+\setstretch{1}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  every node/.style={font=\sffamily\fontsize{12}{15}\selectfont,text=pipelineInk},
+  stage/.style={draw=pipelineTeal!25,fill=pipelineTeal!4,rounded corners=8pt,
+    text width=3.4cm,minimum height=2.8cm,align=center,inner sep=9pt},
+  flow/.style={->,>=stealth,line width=1.1pt,draw=pipelineInk!65},
+  phase/.style={anchor=west,font=\sffamily\bfseries\fontsize{11}{14}\selectfont},
+  feedback/.style={flow,dashed,draw=pipelineOrange}
+]
+\node[phase,text=pipelineTeal] at (-1.95,2.1) {01 / PREPARAZIONE DELLE LIBRERIE};
+\node[stage] (library) at (0,0) {\pipelineCard{library}{Librerie audio}{Campioni musicali\\da fonti eterogenee}};
+\node[stage] (analysis) at (4.8,0) {\pipelineCard{analysis}{Analisi multimodale}{Embeddings audio, caratteristiche\\acustiche e descrizioni semantiche}};
+\node[stage] (index) at (9.6,0) {\pipelineCard{index}{Indice multimodale}{Campioni associati\\alle rappresentazioni}};
+\draw[flow] (library.east) -- (analysis.west);
+\draw[flow] (analysis.east) -- (index.west);
+
+\node[phase,text=pipelineBlue] at (-1.95,-2.2) {02 / RICHIESTA E RECUPERO};
+\node[stage,fill=pipelineBlue!4,draw=pipelineBlue!25] (prompt) at (0,-4.3) {\pipelineCard{prompt}{Intenzione dell'utente}{Richiesta in\\linguaggio naturale}};
+\node[stage,fill=pipelineBlue!4,draw=pipelineBlue!25] (retrieval) at (4.8,-4.3) {\pipelineCard{retrieval}{Recupero multimodale}{RAG: ricerca dei campioni\\per timbro, ritmo e stile}};
+\node[stage,fill=pipelineBlue!4,draw=pipelineBlue!25] (composition) at (9.6,-4.3) {\pipelineCard{composition}{Composizione}{Organizzazione dei campioni\\in una struttura musicale}};
+\draw[flow] (prompt.east) -- (retrieval.west);
+\draw[flow] (retrieval.east) -- (composition.west);
+\draw[flow] (index.south) -- ++(0,-0.35) -| (retrieval.north);
+
+\node[phase,text=pipelinePurple] at (-1.95,-6.5) {03 / DAW E REVISIONE};
+\node[stage,fill=pipelineOrange!5,draw=pipelineOrange!25] (listen) at (0,-8.6) {\pipelineCard{feedback}{Ascolto e feedback}{Revisione iterativa\\della richiesta}};
+\node[stage,fill=pipelinePurple!4,draw=pipelinePurple!25] (reaper) at (4.8,-8.6) {\pipelineCard{reaper}{REAPER / timeline}{Tracce e clip modificabili\\Campioni originali preservati}};
+\node[stage,fill=pipelinePurple!4,draw=pipelinePurple!25] (mcp) at (9.6,-8.6) {\pipelineCard{mcp}{Interfaccia MCP}{Inserimento della composizione\\nella DAW}};
+\draw[flow] (composition.south) -- (mcp.north);
+\draw[flow] (mcp.west) -- (reaper.east);
+\draw[feedback] (reaper.west) -- (listen.east);
+\draw[feedback] (listen.west) -- ++(-0.45,0) |- (prompt.west);
+\node[anchor=west,font=\sffamily\fontsize{10}{13}\selectfont,text=pipelineInk!75]
+  at (-1.95,-10.7) {Architettura proposta\quad /\quad Tratteggio: ciclo di feedback dell'utente};
+\end{tikzpicture}%
+}
+\endgroup

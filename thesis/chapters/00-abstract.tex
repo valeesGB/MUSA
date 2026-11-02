@@ -1,4 +1,59 @@
 % !TeX root = ../main.tex
+\begingroup
+\setlength{\emergencystretch}{1em}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\theHfigure}{abstract.\arabic{figure}}
 \chapter*{Abstract}
 \addcontentsline{toc}{chapter}{Abstract}
-TODO: Summarize the problem, method, main findings, and contribution after the research is complete.
+\fontsize{12}{14}\selectfont
+\setstretch{1.1}
+Il progetto propone lo sviluppo di un sistema intelligente
+per la produzione musicale assistita da modelli linguistici,
+basato sull'integrazione di un motore di
+\textit{Multimodal Retrieval-Augmented Generation (RAG)}
+con una Digital Audio Workstation (DAW).
+
+Il nucleo innovativo del sistema è rappresentato da
+un'architettura di \textit{multimodal retrieval} capace
+di indicizzare, analizzare e recuperare campioni audio
+da librerie musicali eterogenee, combinando
+\textit{audio embeddings}, caratteristiche acustiche
+e descrizioni semantiche. Attraverso interrogazioni
+in linguaggio naturale, il sistema identifica e seleziona
+i suoni più pertinenti rispetto alle caratteristiche
+timbriche, ritmiche e stilistiche richieste dall'utente.
+
+I campioni recuperati vengono successivamente organizzati
+da un motore di composizione musicale e inseriti
+automaticamente nella timeline di REAPER attraverso
+un'interfaccia basata su Model Context Protocol (MCP).
+A differenza dei tradizionali approcci di generazione
+audio end-to-end, il sistema produce composizioni
+strutturate, scomponibili e completamente modificabili,
+preservando i campioni originali e consentendo
+un'interazione iterativa tra utente e agente intelligente.
+
+L'obiettivo è realizzare un ambiente di produzione
+musicale \textit{AI-native}, in cui il recupero
+multimodale delle informazioni costituisce il collegamento
+tra intenzione creativa, conoscenza del contenuto audio
+e composizione musicale automatizzata.
+
+La Figura~\ref{fig:pipeline} riassume l'architettura proposta,
+dalla preparazione delle librerie audio alla revisione iterativa
+della composizione nella DAW.
+
+\clearpage
+\begin{figure}[p]
+  \centering
+  \setstretch{1}
+  \input{figures/pipeline}
+  \caption{Pipeline proposta per la produzione musicale assistita:
+  preparazione dell'indice multimodale, recupero dei campioni guidato
+  dalla richiesta, composizione e inserimento nella timeline di REAPER
+  tramite MCP. Il percorso tratteggiato rappresenta il ciclo di ascolto
+  e revisione dell'utente.}
+  \label{fig:pipeline}
+\end{figure}
+\clearpage
+\endgroup

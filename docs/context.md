@@ -5,12 +5,16 @@
 - Bachelor's thesis workspace with separate research code and manuscript source.
 - Coding agents edit project files; the manuscript is viewed in VS Code.
 - `docs/` provides persistent project memory.
+- Abstract and pipeline together must occupy at most two pages.
 
 ## Research scope
 
-- Topic and working title: TODO.
+- Proposed topic from `thesis/chapters/00-abstract.tex`: assisted music production
+  using multimodal RAG over audio libraries, a composition engine, and REAPER
+  controlled through MCP. Working title: TODO.
 - Research questions and expected contribution: TODO.
-- Methods, datasets, and evaluation criteria: TODO.
+- Proposed retrieval inputs: audio embeddings, acoustic features, and semantic
+  descriptions. Implementation, datasets, and evaluation criteria: TODO.
 
 ## Requirements to confirm
 
