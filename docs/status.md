@@ -26,7 +26,9 @@ this work changed no LaTeX and did not rebuild the PDF.
   tooling implemented. [Experiment](experiments/2026-11-05-clap-validation.md)
   records 127 passing tests, two identical CPU exports and separate-process CPU
   compatibility (maximum differences `0.0`). GPU readiness and real GPU/CPU agreement remain pending;
-  the user cannot reboot now. Encoder settings are not adopted. TODO draft PR URL.
+  the user cannot reboot now. Encoder settings are not adopted.
+  [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open as a draft against `main`,
+  unmerged and awaiting GPU acceptance before review readiness; issue #5 stays open.
 
 ## Completed
 

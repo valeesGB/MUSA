@@ -26,7 +26,8 @@ Confirmed by the user during roadmap drafting:
 - Deliver a reusable retrieval engine and CLI accepting text and explicit constraints.
 - Queries are English only; no translation layer.
 - Build incrementally toward a reproducible thesis evaluation.
-- Offline GPU access is available elsewhere; jobs must be resumable and artifacts portable.
+- TASK-005 uses this workstation’s two RTX A6000 GPUs, replacing the unspecified
+  external environment; jobs must be resumable and artifacts portable.
 - Use automatic evaluation only. Perceived stylistic relevance remains unvalidated.
 
 LLM query interpretation, reference-audio queries, composition, and REAPER
@@ -170,7 +171,8 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
   cache reuse and preserved sources; see [evidence](../experiments/2026-11-05-acoustic-descriptors.md).
 - TASK-005 tooling and CPU verification are implemented on this workstation;
   two RTX A6000 GPUs replace the unspecified external environment. GPU acceptance
-  is pending and encoder adoption remains open. [Protocol](../design/clap-candidate-v1.md).
+  is pending and encoder adoption remains open. [PR #17](https://github.com/valeesGB/MUSA/pull/17)
+  is open as a draft, unmerged and awaiting GPU acceptance. [Protocol](../design/clap-candidate-v1.md).
 - Next tasks: complete TASK-005 GPU acceptance and TASK-010 benchmark protocol.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.

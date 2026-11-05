@@ -58,7 +58,9 @@ remain pending; no acceptance boxes are checked on tooling evidence alone.
 - Next action: after workstation readiness is restored, run two real GPU smoke
   commands, compare exported vectors, then run separate-process CPU compatibility.
   Keep checkpoint adoption and all GPU acceptance pending until measured.
-- Delivery: TODO draft pull request URL; do not merge or close issue #5.
+- Delivery: [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open as a draft against `main`;
+  GPU acceptance is pending, review readiness has not been requested, and it is
+  unmerged. `Closes #5` is included; issue #5 remains open. Do not merge.
 
 ## Related files and memory
 

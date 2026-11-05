@@ -4,6 +4,8 @@
 
 Recorded CPU observations. TASK-005 is blocked on GPU readiness; GPU smoke tests and CPU/GPU
 compatibility remain pending. No final encoder adoption or retrieval-quality claim.
+Delivery: [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open as a draft against
+`main`, unmerged; issue #5 remains open pending acceptance and merge.
 
 ## Updated
 
