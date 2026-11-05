@@ -1,5 +1,35 @@
 # Metriche di Valutazione del Modulo RAG Multimodale (MUSA)
 
+## State
+
+Metric definitions and historical evaluation proposals from 2026-11-04; no results.
+The current automatic-only scope in [RM-001](../roadmaps/RM-001-multimodal-retrieval.md)
+supersedes the broader LLM/DAW workflow described below. Inputs are English text
+and explicit constraints. Role precision requires audited label provenance;
+filter compliance alone does not independently validate labels or musical quality.
+
+Semantic Recall@k, stylistic MRR/NDCG and perceived relevance cannot be claimed
+without independent relevance judgments. All target values below are untested
+hypotheses. The graded harmonic/Camelot policy is a historical proposal; the
+roadmap proposes exact-key matching initially and opt-in half/double-tempo matching.
+LLM decomposition, multitrack latency and ensemble/REAPER validation are deferred.
+Current latency planning separates encoding and retrieval, cold/warm runs, median/p95.
+
+TODO: freeze aggregation/denominators, handling of fewer than k or empty results,
+eligible annotation subsets, and thresholds before running the benchmark. The
+formulas below are retained definitions/proposals, not a finalized executable protocol.
+
+## Updated
+
+2026-11-05.
+
+## Related records
+
+[Evaluation index](index.md), [ablation proposal](ablation-study.md),
+[TASK-001](../tasks/TASK-001-catalog-audit.md), and [context](../context.md).
+
+## Historical metric proposal — read with the scope above
+
 Questo documento definisce il framework di valutazione quantitativo per il modulo di retrieval multimodale di MUSA. Il sistema riceve una richiesta utente in linguaggio naturale (es. *"crea una base jazz anni 80 bass boosted"*), la scompone tramite LLM in una serie di query strutturate per ciascuna traccia (basso, batteria, tastiere, ecc.) e interroga la libreria audio combinando **metadati di catalogo**, **descrittori acustici estratti via `librosa`** ed **embedding semantici audio-testo (CLAP)**.
 
 La valutazione quantitativa del sistema si concentra sulle prime due dimensioni operative, mentre l'analisi comparativa dell'architettura è trattata separatamente nello studio di ablazione:
@@ -9,7 +39,7 @@ La valutazione quantitativa del sistema si concentra sulle prime due dimensioni 
 4. **Coerenza globale dell'arrangiamento multitraccia** [Estensione futura]
 
 > [!NOTE]
-> Il protocollo sperimentale per il confronto tra le diverse configurazioni del sistema è documentato separatamente in [docs/experiments/ablation-study.md](file:///Users/valeriolisita/Projects/bsc-thesis/docs/experiments/ablation-study.md).
+> Il protocollo sperimentale per il confronto tra le diverse configurazioni del sistema è documentato separatamente in [docs/evaluation/ablation-study.md](ablation-study.md).
 
 ---
 
@@ -101,9 +131,9 @@ Una volta inseriti i campioni nelle tracce di REAPER ($x_1, x_2, \dots, x_M$), f
 
 ---
 
-## 5. Sintesi delle Metriche del Core Benchmark
+## 5. Sintesi storica: obiettivi ipotetici, non risultati
 
-| Dimensione | Metrica | Descrizione | Target ottimale |
+| Dimensione | Metrica | Descrizione | Target storico non validato |
 | :--- | :--- | :--- | :--- |
 | **Tempo / Ritmica** | $\text{TCR}_{\text{BPM}}$ | % loop entro $\pm 4\%$ dal BPM target | $> 95\%$ |
 | **Armonia** | $\text{HCR}$ | Grado di compatibilità armonica tra le tracce tonali | $> 85\%$ |

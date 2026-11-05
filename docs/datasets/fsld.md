@@ -1,5 +1,33 @@
 # Specifiche dei Dataset per il Modulo RAG Multimodale (MUSA)
 
+## State
+
+Working dataset specification with historical proposals, not an annotation audit.
+Confirmed use: a 400-loop proxy followed by the full FSLD library. The download
+record reports 9,486 WAV files; the historical description below says 9,455.
+TODO: reconcile those counts and annotation coverage/provenance in
+[TASK-001](../tasks/TASK-001-catalog-audit.md). Integrity verification does not
+establish musical ground truth. In particular, role mappings may be inferred;
+BPM/key coverage and consolidation rules are unaudited.
+
+The pipeline and Section 4 schema are proposals, not a complete description of
+implemented fields. Proxy IDs are SHA-256 hashes; full IDs currently use
+`fsld_full_<sound_id>`. Acoustic features and embeddings remain unimplemented.
+The older 200–500 subset range has been replaced by the 400-loop proxy;
+local extraction-time estimates and REAPER workflows are historical expectations.
+License/redistribution statements below require per-file verification before reuse.
+
+## Updated
+
+2026-11-05.
+
+## Related records
+
+[Dataset index](index.md), [download evidence](../experiments/2026-11-05-fsld-download.md),
+[design](../design/multimodal-retrieval.md), and [RM-001](../roadmaps/RM-001-multimodal-retrieval.md).
+
+## Historical specification and proposed catalog fields
+
 Questo documento descrive i dataset selezionati per l'indicizzazione, il recupero multimodale e la valutazione sperimentale del sistema MUSA.
 
 > [!IMPORTANT]
@@ -30,7 +58,7 @@ FSLD è stato curato dal Music Technology Group (MTG) dell'Universitat Pompeu Fa
 * **Tag e Descrittori Testuali**: genere musicale, aggettivi timbrici e descrizioni testuali fornite dagli utenti di Freesound.
 
 ### 1.2 Pipeline di Ingestione in MUSA
-Ogni loop di FSLD viene processato offline secondo la pipeline descritta in [thesis/chapters/07-multimodal-retrieval.tex](file:///Users/valeriolisita/Projects/bsc-thesis/thesis/chapters/07-multimodal-retrieval.tex):
+Ogni loop di FSLD viene processato offline secondo la pipeline descritta in [thesis/chapters/07-multimodal-retrieval.tex](../../thesis/chapters/07-multimodal-retrieval.tex):
 1. **Analisi acustica con `librosa`**:
    * Stima e validazione del BPM (`librosa.beat.beat_track`) a confronto con il ground truth.
    * Calcolo del profilo armonico e cromagramma (`librosa.feature.chroma_cqt`).
@@ -44,31 +72,9 @@ Ogni loop di FSLD viene processato offline secondo la pipeline descritta in [the
 
 ---
 
-## 2. Dataset Secondario di Validazione Multitraccia: MedleyDB
+## 2–3. Dataset secondari (rinviati)
 
-* **Riferimento accademico**: Bittner et al., *"MedleyDB: A Multitrack Dataset for Annotation-Intensive MIR Research"*, ISMIR 2014.
-* **Hosting**: NYU Music and Audio Research Laboratory (MARL).
-* **Licenza**: Non commerciale per ricerca accademica.
-* **Dimensione**: 108 brani musicali completi registrati in multitraccia, suddivisi per genere (incluso **Jazz**, Rock, Pop, Classica).
-
-### 2.1 Ruolo in MUSA
-Mentre FSLD raccoglie loop eterogenei, MedleyDB fornisce **stem isolati provenienti dalla stessa registrazione musicale** (es. traccia di contrabbasso jazz registrata in simultanea con batteria jazz a spazzole e pianoforte):
-* **Ground Truth di Compatibilità Armonica e Stilistica**: consente di verificare se, a fronte di una richiesta di arrangiamento completo (es. *"base jazz"*), il sistema recupera stem che provengono dallo stesso brano o da contesti musicalmente compatibili.
-* **Valutazione di Mascheramento Spettrale**: fornisce registrazioni reali bilanciate per testare l'indice di sovrapposizione spettrale ($\text{SMI}$) descritto nelle estensioni future di [docs/experiments/retrieval-metrics.md](file:///Users/valeriolisita/Projects/bsc-thesis/docs/experiments/retrieval-metrics.md).
-
----
-
-## 3. Dataset per i Baseline di Retrieval Vettoriale Cross-Modale
-
-Per validare la correttezza del solo encoder CLAP prima della fusione ibrida, si utilizzano i benchmark accademici standard di information retrieval audio-testo:
-
-### 3.1 MusicCaps (Google)
-* **Descrizione**: 5.521 clip musicali da 10 secondi con descrizioni in linguaggio naturale redatte da musicisti professionisti.
-* **Utilizzo**: test di confronto per calcolare $R@1$, $R@5$, $R@10$ e confrontarli direttamente con i valori di letteratura dei modelli CLAP (LAION-CLAP, MS-CLAP, CLaMP).
-
-### 3.2 Song Describer Dataset (SDD)
-* **Descrizione**: ~1.100 brani da Jamendo con oltre 1.000 descrizioni testuali controllate prive di sovrapposizioni con i dataset di pre-training di CLAP (zero data contamination).
-* **Utilizzo**: benchmark zero-shot non contaminato per confermare le metriche $R@1 \approx 5.7\%$ e $R@10 \approx 24.1\%$.
+Le descrizioni e la tabella storica delle priorità sono in [alternative](alternatives.md).
 
 ---
 
@@ -93,11 +99,7 @@ Il catalogo locale di MUSA memorizza ciascun campione audio secondo una struttur
 
 ---
 
-## 5. Sintesi della Priorità dei Dataset
+## 5. Priorità attuale
 
-| Dataset | Tipologia Campioni | Priorità e Ruolo nel Progetto | Metriche associate |
-| :--- | :--- | :--- | :--- |
-| **FSLD (Starter subset 200–500)** | Loop isolati | **Priorità 1 (Immediata)**: prototipazione rapida end-to-end (LLM $\rightarrow$ RAG $\rightarrow$ REAPER) | $\text{TCR}_{\text{BPM}}$, $\text{ATC}_{\text{bass}}$, $\text{P}@K$, $\text{NDCG}@5$, Latenza |
-| **FSLD (Full 9.455 loop)** | Loop isolati | **Priorità 2**: benchmark definitivo a catalogo completo | Stesse metriche su larga scala |
-| **MedleyDB** | Stem multitraccia (108 brani) | **Priorità 3 (Opzionale)**: validazione compatibilità armonica d'insieme | Coerenza tra tracce provenienti dallo stesso brano |
-| **MusicCaps / SDD** | Clip musicali complete (10s) | **Priorità 4 (Opzionale)**: confronto teorico baseline CLAP con la letteratura | $R@1$, $R@5$, $R@10$, $\text{MRR}$ |
+FSLD è la sola libreria del primo deliverable: proxy di 400 loop, poi catalogo completo.
+Vedere [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) per la sequenza di lavoro.

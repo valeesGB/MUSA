@@ -6,7 +6,7 @@ Repeatable CLI commands, data ingestion pipelines, and experiment execution scri
 
 ### 1. Download Proxy Dataset (`FSLD`)
 
-Downloads and indexes a balanced, stratified proxy subset of the Freesound Loop Dataset (FSLD, Zenodo record `3967852`) following the specifications in [docs/experiments/datasets.md](file:///Users/valeriolisita/Projects/bsc-thesis/docs/experiments/datasets.md).
+Downloads and indexes a balanced, stratified proxy subset of the Freesound Loop Dataset (FSLD, Zenodo record `3967852`) following the specifications in [docs/datasets/fsld.md](../docs/datasets/fsld.md).
 
 ```bash
 python scripts/download_proxy_dataset.py --quota-per-role 100 --seed 42 --max-workers 6

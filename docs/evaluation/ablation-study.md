@@ -1,8 +1,36 @@
 # Studio di Ablazione del Modulo RAG Multimodale (MUSA)
 
+## State
+
+Planned comparisons, not executed experiments. The A–D architecture comparisons
+remain candidates under [RM-001](../roadmaps/RM-001-multimodal-retrieval.md), which
+also proposes D without BM25 to isolate the lexical branch. No improvement or
+latency result has been measured. The numerical matrix and success thresholds
+below are illustrative, untested predictions retained from 2026-11-04.
+
+The roadmap supersedes the Italian multitrack/LLM prompt workflow for the first
+deliverable: freeze English text queries plus explicit constraints, separate
+development/evaluation sets, include impossible requests, and report coverage,
+empty results and failures. Stylistic NDCG/semantic Recall require independent
+judgments and are excluded from current claims. Completion requires reproducible
+evaluation, not a predetermined win for Config D. REAPER validation is deferred.
+TODO: freeze benchmark queries, configurations, thresholds and eligible labels
+after [TASK-001](../tasks/TASK-001-catalog-audit.md).
+
+## Updated
+
+2026-11-05.
+
+## Related records
+
+[Evaluation index](index.md), [metrics](retrieval-metrics.md),
+[design](../design/multimodal-retrieval.md), and [context](../context.md).
+
+## Historical comparison proposal — superseded where noted above
+
 Questo documento definisce il protocollo sperimentale dello **studio di ablazione** per il modulo di retrieval multimodale di MUSA. L'obiettivo è isolare il contributo relativo di ciascun componente dell'architettura proposta (metadati di catalogo, feature acustiche estratte con `librosa`, embedding audio-testo CLAP e ricerca lessicale BM25) rispetto alle prestazioni complessive di recupero.
 
-Le metriche di riferimento utilizzate per valutare ciascuna configurazione sono definite in [docs/experiments/retrieval-metrics.md](file:///Users/valeriolisita/Projects/bsc-thesis/docs/experiments/retrieval-metrics.md).
+Le metriche di riferimento utilizzate per valutare ciascuna configurazione sono definite in [docs/evaluation/retrieval-metrics.md](retrieval-metrics.md).
 
 ---
 
@@ -68,9 +96,10 @@ Lo studio viene condotto su un set bilanciato di **query multitraccia** generate
 
 ---
 
-## 4. Matrice dei Risultati Attesi
+## 4. Predizioni illustrative storiche — nessun risultato misurato
 
-Per ciascuna configurazione vengono misurate le metriche definite in `docs/experiments/retrieval-metrics.md`:
+La tabella conserva predizioni non verificate per le [metriche proposte](retrieval-metrics.md);
+non descrive esperimenti eseguiti:
 
 | Metrica | Config A (Solo CLAP) | Config B (Solo Filtri/Librosa) | Config C (Ibrido senza Librosa) | Config D (MUSA Full Hybrid) |
 | :--- | :---: | :---: | :---: | :---: |
@@ -82,7 +111,11 @@ Per ciascuna configurazione vengono misurate le metriche definite in `docs/exper
 
 ---
 
-## 5. Criteri di Successo per la Tesi
+## 5. Criteri di successo storici — superati per il primo deliverable
+
+La valutazione riproducibile prevista da [RM-001](../roadmaps/RM-001-multimodal-retrieval.md)
+non richiede una vittoria predeterminata né validazione stilistica/REAPER.
+I criteri originari seguenti sono conservati come proposta storica:
 
 L'approccio MUSA risulterà validato con successo se la **Config D**:
 1. Mostra un miglioramento statisticamente significativo su $\text{NDCG}@5$ rispetto a tutte le baseline parziali.

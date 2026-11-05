@@ -1,5 +1,25 @@
 # Multimodal retrieval: sources and proposed design
 
+## State
+
+Archived mixed source/design/export note. Preserved original body; current guidance
+is split into [source notes](../literature/index.md), [proposed design](../design/multimodal-retrieval.md),
+[dataset specification](../datasets/fsld.md), [evaluation proposals](../evaluation/index.md),
+and [export instructions](../manuscript/exports.md).
+The 9,455 count, secondary dataset selection, unresolved query-language wording,
+and page indices below are historical; see [TASK-001](../tasks/TASK-001-catalog-audit.md)
+and [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) before reuse.
+
+## Updated
+
+2026-11-05 (archived).
+
+## Related records
+
+[Archive index](index.md) and [migration record](../experiments/2026-11-05-docs-reorganization.md).
+
+## Original note
+
 Verified on 2026-11-02. This is a design proposal, not an implemented system.
 
 ## Primary sources

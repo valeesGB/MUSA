@@ -16,7 +16,7 @@ data/
 │       ├── proxy/
 │       │   └── audio/               # 400 clean, single-instrument .wav loops (~430 MB)
 │       └── full/
-│           ├── FSL10K.zip           # Complete 8.84 GB raw Zenodo archive (in progress)
+│           ├── FSL10K.zip           # Complete 8.84 GB raw Zenodo archive
 │           └── audio/               # Full unpacked .wav collection (9,486 loops)
 └── processed/
     ├── fsld_proxy_catalog.parquet   # Columnar proxy catalog (400 rows, pointing to proxy/audio/)
@@ -43,3 +43,17 @@ python scripts/download_full_dataset.py --extract
 # Rebuild only the master full catalog (Parquet + CSV)
 python scripts/download_full_dataset.py --build-catalog-only
 ```
+
+### 3. Verify Both Downloads
+
+After downloading the proxy and extracting the full dataset, save the source
+record and verify archive checksums, audio integrity, and catalog paths:
+
+```bash
+curl --fail --location --retry 3 https://zenodo.org/api/records/3967852 \
+  --output data/raw/fsld/zenodo_record_3967852.json
+python scripts/verify_fsld_datasets.py
+```
+
+The verifier writes `data/processed/fsld_download_verification.json`. Download
+and verification notes are in the [dated download record](../docs/experiments/2026-11-05-fsld-download.md).

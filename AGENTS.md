@@ -4,6 +4,8 @@
 
 - Read `README.md`, `docs/context.md`, and `docs/status.md` before making changes.
 - Read `docs/decisions.md` for established choices and any relevant literature or experiment notes.
+- Read `docs/README.md` for memory conventions and `docs/roadmaps/index.md` for planned work; open the relevant roadmap and linked task before continuing it.
+- Use `docs/README.md` as the navigation hub and follow section indexes for relevant notes. Archived logs and historical proposals are not current guidance; follow replacement links and state labels.
 - Use the `fff` MCP server by default for file discovery and text search. Use `rg` only when `fff` is unavailable or cannot perform the needed search.
 
 ## Repository boundaries
@@ -31,4 +33,9 @@
 - Record durable choices and their reasons in `docs/decisions.md`.
 - Update `docs/context.md` when the research scope or confirmed requirements change.
 - Store source summaries in `docs/literature/` and reproducibility notes in `docs/experiments/`.
+- Store data specifications in `docs/datasets/`, technical explanations in `docs/design/`, proposed benchmarks in `docs/evaluation/`, and writing/export notes in `docs/manuscript/`. Register notes in their section indexes; use `docs/templates/note.md` and `docs/templates/experiment.md` where appropriate.
+- Context owns confirmed scope; decisions own rationale; design owns explanations; roadmaps/tasks own execution; experiment notes own measured evidence. Link to owners instead of repeating details. Label state, update date and related records; do not present predictions or download integrity as annotation/semantic-quality validation.
 - Keep memory concise and factual. Distinguish confirmed facts, proposals, and open questions; link to files instead of duplicating their contents.
+- Save every new roadmap in `docs/roadmaps/` using `docs/templates/roadmap.md` and register it in `docs/roadmaps/index.md`. Create actionable task records using `docs/templates/task.md` and register them in `docs/tasks/index.md`.
+- Allocate permanent sequential `RM-NNN` and `TASK-NNN` IDs from the registries; never reuse IDs. Follow the status and retrieval rules in `docs/README.md`.
+- After meaningful progress, update the relevant record, its registry row, and `docs/status.md`. Mark tasks done only with acceptance evidence; retain completed and superseded records with replacement links.

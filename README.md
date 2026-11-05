@@ -18,11 +18,20 @@ A workspace for research code, an agent-editable LaTeX manuscript, and persisten
 │   ├── tables/        # Reusable LaTeX tables
 │   └── build/         # Generated PDF and auxiliary files (ignored)
 ├── docs/
+│   ├── README.md      # Research knowledge-base navigation hub
 │   ├── context.md     # Scope, requirements, and open questions
 │   ├── status.md      # Current state and next actions
-│   ├── decisions.md   # Durable decisions and rationale
-│   ├── literature/   # Source summaries
-│   └── experiments/  # Methods, commands, and results
+│   ├── decisions.md   # Choices by topic, linked to historical entries
+│   ├── design/        # Technical proposals
+│   ├── datasets/      # Data specifications and deferred alternatives
+│   ├── literature/    # One summary per source
+│   ├── evaluation/    # Metrics and planned comparisons
+│   ├── experiments/   # Recorded commands, observations, and limits
+│   ├── manuscript/    # Outline and export instructions
+│   ├── roadmaps/      # Permanent roadmap registry and records
+│   ├── tasks/         # Permanent task registry and acceptance evidence
+│   ├── templates/     # Memory and planning templates
+│   └── archive/       # Historical logs and superseded notes
 └── .vscode/           # Extension recommendation and build settings
 ```
 
@@ -71,4 +80,9 @@ python scripts/download_proxy_dataset.py --quota-per-role 100 --seed 42
 ```
 
 Use `docs/` as shared memory and update it when work changes the project state.
-See `docs/README.md` for note templates and conventions.
+Start at the [research knowledge base](docs/README.md) for navigation and memory
+conventions. Browse [design](docs/design/index.md), [datasets](docs/datasets/index.md),
+[sources](docs/literature/index.md), [evaluation](docs/evaluation/index.md),
+[recorded runs](docs/experiments/index.md), and [manuscript planning](docs/manuscript/index.md).
+Execution plans remain in the [roadmap](docs/roadmaps/index.md) and
+[task](docs/tasks/index.md) registries.

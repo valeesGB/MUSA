@@ -1,5 +1,30 @@
 # Scaletta della Tesi di Laurea (MUSA)
 
+## State
+
+Writing proposal and page budget from 2026-11-04; not a report of completed experiments
+or a verified university format. Preserve the roughly 40-page aim and 10-page
+experimental chapter as recorded planning choices; exact institutional requirements
+remain open in [context](../context.md).
+
+The broader LLM planner, composition, REAPER workflow, qualitative listening,
+500-loop example and assumed macOS setup below are historical proposals.
+[RM-001](../roadmaps/RM-001-multimodal-retrieval.md) narrows the first deliverable to
+English text/constraints, a 400-loop proxy then the full library, and automatic-only
+evaluation. Semantic targets are not results. TODO: align the chapter plan with
+that scope when manuscript work resumes; this migration changes no LaTeX content.
+
+## Updated
+
+2026-11-05.
+
+## Related records
+
+[Manuscript index](index.md), [export instructions](exports.md), and
+[evaluation proposals](../evaluation/index.md).
+
+## Historical outline and page budget
+
 **Titolo provvisorio**: *MUSA: Agente per la composizione musicale con RAG multimodale audio-testo e controllo della DAW tramite MCP*  
 **Corso di Laurea**: Ingegneria Informatica (Laurea Triennale) — Università degli Studi di Napoli Federico II  
 **Budget complessivo**: **~40 pagine di corpo testo**, di cui **10 pagine dedicate alla sezione sperimentale**.
