@@ -62,3 +62,15 @@ outcomes and dated experiment links before checking acceptance boxes.
 ## Change history
 
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+
+## Saved implementation plan — 2026-11-05
+
+1. Integrate frozen TASK-010 benchmark and verified TASK-009 engine.
+2. Implement reusable proxy/full adapter, original-request metrics, raw latency
+   worker protocol and frozen input provenance; test hand-calculated cases.
+3. Validate all proxy artifacts and controls; execute exact frozen cold/warm CPU
+   protocol with real CLAP, retain machine-readable evidence.
+4. Freeze identical full-run settings, document commands/limits and acceptance,
+   publish linked PR without merging dependencies.
+
+TASK-009 verified revision remains pending; final evaluation waits for it.
