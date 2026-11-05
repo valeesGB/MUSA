@@ -29,7 +29,11 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 [task registry](../tasks/index.md), [experiment template](../templates/experiment.md).
 
 - [Strict filter verification](2026-11-05-strict-filters.md): recorded observations; 147 tests and read-only proxy constraint checks.
+
+- [Full library](2026-11-05-full-library-evaluation.md): recorded observations; 175 tests, 9,486-loop coverage, explicit failure accounting for 0-frame loop, all five ablations and 2,450 timed retrieval samples.
 - [Benchmark freeze verification](2026-11-05-benchmark-freeze.md): 28 validated
   requests, executable ablations/metric helpers and hash lock; no retrieval results.
 
 - [Engine/CLI verification](2026-11-05-engine-cli.md): 161 tests and exact real CPU Python/CLI equality (recorded observations).
+
+- [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
