@@ -126,3 +126,7 @@ No dataset download or audit blockers. The published 9,455 versus distributed
 9,486 discrepancy remains unexplained. Annotation agreement and integrity checks
 do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); the [CLAP settings](design/clap-candidate-v1.md) are frozen; benchmark v1 is frozen in [the protocol](../benchmarks/v1/protocol.md). No stylistic relevance or retrieval performance claims have
 been established by this reorganization.
+
+TASK-010 publication: [PR #19](https://github.com/valeesGB/MUSA/pull/19) is open
+against main, unmerged; issue #10 remains open until merge. Branch
+`issue-10-benchmark`, implementation commit `8d3d51d`.

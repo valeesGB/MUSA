@@ -75,3 +75,10 @@ Acceptance is backed by the [protocol verification](../experiments/2026-11-05-be
 5. Test negative schemas, split leakage, ranking and freeze tampering; validate
    and lock the suite before any final retrieval runs. Publish scoped PR with
    evidence; final retrieval comparisons remain TASK-011/012.
+
+## Publication and review
+
+Implementation commit `8d3d51d` pushed on `issue-10-benchmark`.
+[PR #19](https://github.com/valeesGB/MUSA/pull/19) is open against main with
+`Closes #10`; unmerged, issue #10 remains open until merge. Acceptance means
+protocol readiness, not completion of TASK-011/012 evaluation.
