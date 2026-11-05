@@ -67,5 +67,11 @@ No retrieval performance is claimed.
 
 ## Change history
 
-- 2026-11-05: Implemented and verified all acceptance criteria; publication pending below.
+- 2026-11-05: Implemented and verified all acceptance criteria; published in PR #15, open for review.
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+
+## Pull request publication
+
+Implementation commit `586df89` is pushed on `issue-3-retrieval-contracts`.
+[PR #15](https://github.com/valeesGB/MUSA/pull/15) targets `main`, includes `Closes #3`,
+and is open for review. Issue #3 remains open until merge; no merge was performed.

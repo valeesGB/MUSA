@@ -26,6 +26,8 @@ this work changed no LaTeX and did not rebuild the PDF.
   fixtures. [Verification](experiments/2026-11-05-retrieval-contracts.md): 92 tests;
   9,486 canonical samples; all 9,886 audio copies match hashes. Ten catalog role
   differences and seven distinct-source byte-duplicate pairs are preserved.
+  [PR #15](https://github.com/valeesGB/MUSA/pull/15) is open for review against `main`
+  with `Closes #3`; issue #3 remains open pending merge.
   No extraction, ranking or retrieval performance claim.
 
 - Adopted the user-requested [issue delivery workflow](../AGENTS.md#resolving-github-issues):

@@ -81,5 +81,6 @@ ignored audit/audio inputs or rerunning the recorded audit.
 
 ## Delivery
 
-PR publication and review state are recorded in TASK-003 and project status.
-Issue #3 stays open until the linked PR is merged by the user.
+Implementation commit `586df89` is published in [PR #15](https://github.com/valeesGB/MUSA/pull/15),
+open against `main` with `Closes #3`. TASK-003 and project status record the same
+review state. Issue #3 stays open until merge; no merge was performed.
