@@ -7,20 +7,56 @@ sources, evaluation, experiments and manuscript planning by purpose. Original
 [status](archive/2026-11-05-status-log.md) and
 [decision](archive/2026-11-05-decisions-log.md) logs remain accessible as history.
 
-Ingestion is implemented. The [download run](experiments/2026-11-05-fsld-download.md)
-recorded 400 proxy WAV files (100 per role) and 9,486 full WAV files, passing
-archive/audio/catalog integrity checks and six existing implementation tests.
-These are observations from that run, not an annotation audit or retrieval result.
-The prior manuscript build report was 32 pages; this documentation work changed
-no LaTeX and did not rebuild the PDF.
+Ingestion and the offline catalog/annotation audit are implemented. The
+[audit run](experiments/2026-11-05-fsld-catalog-audit.md) measures 400 proxy and
+9,486 full rows, 2,936 human-annotated sounds, seven full-library duplicate-byte
+pairs and ten proxy/full role differences. Separate key corrections affect
+206 proxy and 1,132 full rows. Per-field eligibility and exclusions are exported;
+these are annotation-based checks, not independent musical validation.
 
-[RM-001](roadmaps/RM-001-multimodal-retrieval.md) remains `draft`;
-[TASK-001](tasks/TASK-001-catalog-audit.md) remains `todo` with no audit acceptance
-criteria completed. Feature extraction, embeddings, indexes and retrieval remain
-to build under that roadmap. See [context](context.md) for confirmed scope and
-[decisions](decisions.md) for rationale.
+[RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
+35 passing tests, zero structural failures and 14 identical repeat artifacts. Contracts are next under TASK-003, followed by features,
+embeddings and retrieval. The previous manuscript build report was 32 pages;
+this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- Adopted the user-requested [issue delivery workflow](../AGENTS.md#resolving-github-issues):
+  verified changes are committed and pushed on a dedicated branch, then delivered
+  through a PR linked to the issue. Issue closure follows merge; merging requires
+  a user request. Publishing the TASK-001 audit PR is in progress.
+
+- [TASK-001](tasks/TASK-001-catalog-audit.md): implemented reusable offline audit,
+  identity/provenance/eligibility tables and separate formatting corrections.
+  [Acceptance evidence](experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence)
+  links measured counts, preservation checks, 35 passing tests and two identical
+  local audit bundles. All six criteria are met; GitHub readback confirms issue #2 closed as completed.
+  TASK-003 is unblocked.
+
+- Inspected the live open issue list and ingestion code, and saved a detailed
+  [resolution plan for the first actionable issue #2](tasks/TASK-001-catalog-audit.md#detailed-resolution-plan--2026-11-05).
+  The original planning inspection supplied no acceptance evidence. Its execution
+  is now recorded in the [audit experiment](experiments/2026-11-05-fsld-catalog-audit.md).
+
+- Added scoped labels to all thirteen RM-001 issues and assigned twelve task
+  issues to the roadmap's five GitHub milestones. API readback verified saved
+  labels/assignments, unchanged task bodies/states/assignees and no due dates.
+  See [roadmap organization](roadmaps/RM-001-multimodal-retrieval.md#github-labels-and-milestones).
+  RM-001 remains draft; task acceptance is still pending.
+
+- Decomposed draft RM-001 into [tracking issue #1](https://github.com/valeesGB/MUSA/issues/1)
+  and twelve task issues linked in the [roadmap](roadmaps/RM-001-multimodal-retrieval.md)
+  and [task registry](tasks/index.md). Preserved TASK-001, left completed TASK-002
+  unchanged, and allocated TASK-003–TASK-013. All implementation tasks remain
+  `todo`, with unchecked acceptance criteria; RM-001 remains `draft`.
+- GitHub CLI verified `valeesGB/MUSA` and an empty issue list before creation.
+  Connector access returned 404/422. The local origin still names `bsc-thesis`
+  despite the earlier rename entry below; canonical GitHub identity is MUSA.
+  New local records require commit/push before GitHub blob links resolve.
+- Decomposition checks passed: issue/task acceptance parity, reciprocal links,
+  dependency consistency, permanent ID uniqueness, five-milestone coverage,
+  local Markdown targets and `git diff --check`. Evidence is recorded in RM-001;
+  no implementation acceptance or research result is implied.
 
 - Renamed GitHub repository from `valeesGB/bsc-thesis` to `valeesGB/MUSA` and updated the local `origin` remote.
 - Updated the root [README](../README.md) to present MUSA with its existing logo,
@@ -45,17 +81,16 @@ to build under that roadmap. See [context](context.md) for confirmed scope and
 
 ## Next actions
 
-1. Begin [TASK-001](tasks/TASK-001-catalog-audit.md): reconcile historical counts
-   (9,455 versus the downloaded 9,486), audit annotation coverage/provenance,
-   inferred roles, key formatting and proxy/full identity conventions.
-2. Define query/result contracts, then follow RM-001's feature, dense retrieval,
-   hybrid retrieval and automatic evaluation milestones.
+1. Define query/result and artifact contracts under [TASK-003](tasks/TASK-003-retrieval-contracts.md).
+2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
+   evaluation milestones using audited provenance and corrected exports.
 3. Confirm open research questions and university requirements in context;
    align the [writing proposal](manuscript/outline.md) when manuscript work resumes.
 
 ## Blockers and limits
 
-No dataset download blockers reported. Annotation validity remains unresolved;
-integrity checks do not establish ground truth. Model, extraction and benchmark
+No dataset download or audit blockers. The published 9,455 versus distributed
+9,486 discrepancy remains unexplained. Annotation agreement and integrity checks
+do not independently establish musical ground truth. Model, extraction and benchmark
 choices remain open. No stylistic relevance or retrieval performance claims have
 been established by this reorganization.

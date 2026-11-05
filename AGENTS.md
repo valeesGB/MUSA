@@ -27,6 +27,14 @@
 - Never put credentials, private participant information, or large datasets in the repository.
 - Run checks appropriate to the change. After LaTeX edits, run `make thesis`; report if tooling prevents verification.
 
+## Resolving GitHub issues
+
+- When solving an issue, create a dedicated branch, implement and verify the change, commit and push the scoped work, and open a pull request against the default branch.
+- Link the pull request to the issue using a closing reference such as `Closes #2` in its description. Include the resulting behavior, relevant verification, and material limitations.
+- Keep the issue open while the pull request is under review; let merging the linked pull request close it. Do not merge the pull request unless the user asks.
+- Record the pull request link and review/merge state in the relevant task and project status. Include the pull request URL in the final response.
+- Apply this workflow by default when the user asks to solve an issue; do not stop at local changes or close the issue before opening its pull request. Follow any explicit user exception.
+
 ## Maintain memory
 
 - Update `docs/status.md` after meaningful work: current state, completed work, next actions, and blockers.

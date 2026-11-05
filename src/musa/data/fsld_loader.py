@@ -55,14 +55,14 @@ class FsldDataLoader:
 
     @staticmethod
     def consolidate_annotations(sound_raw_records: Dict[int, List[dict]]) -> Dict[int, FsldAnnotation]:
-        """Consolidate multiple annotations per sound using consensus rules.
+        """Replay the existing ingestion aggregation (not a consensus guarantee).
 
-        Rules:
-        1. If any annotator marked discard=True, loop is marked discard=True.
-        2. well_cut requires all annotators to confirm well_cut=True.
-        3. defined_tempo requires consensus.
-        4. Instrumentation active flags are determined by majority vote across annotators.
-        5. BPM and Key take consensus or verified non-empty values.
+        Discard uses any; well_cut uses all with missing values defaulting true;
+        defined_tempo uses any. Instrument votes accept ties (count >= n/2).
+        Positive BPM values use the upper middle sorted value, regardless of
+        defined_tempo. Key and mode independently use their first nonempty value
+        and therefore depend on input order. See data.audit for provenance and
+        conservative evaluation eligibility; these aggregation rules are retained.
         """
         consolidated: Dict[int, FsldAnnotation] = {}
 

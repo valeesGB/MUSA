@@ -24,6 +24,20 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   and link replacements. [TASK-002](tasks/TASK-002-docs-knowledge-base.md) and
   [migration evidence](experiments/2026-11-05-docs-reorganization.md).
 
+- **2026-11-05 — GitHub organization:** use one `roadmap:rm-001` label across
+  the roadmap issues, `epic` for the tracker, and area labels for work domains;
+  reuse `documentation` for the final report. Match GitHub milestones to RM-001's
+  five existing milestones so issue filtering and progress match the local plan.
+  Dates and assignees remain unset; labels do not adopt the draft for execution.
+  [Organization and verified assignments](roadmaps/RM-001-multimodal-retrieval.md#github-labels-and-milestones).
+
+- **2026-11-05 — Issue delivery workflow:** user requires a pull request linked
+  to the issue whenever an issue is solved. Use a dedicated branch, verified
+  commits and push, and a closing reference in the PR description; keep the issue
+  open until merge and do not merge without a user request. This makes the
+  implementation reviewable before issue closure. The durable agent rule lives in
+  [AGENTS.md](../AGENTS.md#resolving-github-issues).
+
 ## Retrieval scope and evaluation
 
 - First deliver a reusable Python engine/CLI for English text and explicit
@@ -37,7 +51,8 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   targets and DAW workflow are superseded for the first deliverable by the scope
   above. Predictions are not results. [Current evaluation notes](evaluation/index.md)
   preserve them with explicit limits; [RM-001](roadmaps/RM-001-multimodal-retrieval.md)
-  owns detailed planning and remains a draft.
+  owns detailed planning; execution is now active, with later technical
+  proposals still provisional.
 
 ## Data and provenance
 
@@ -49,11 +64,30 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   Use resumable full downloads and selective HTTP Range proxy ingestion.
   [Dual data layout](archive/2026-11-05-decisions-log.md#2026-11-05--dual-dataset-architecture-proxy-and-full-dataset-separation)
   and [selective ingestion](archive/2026-11-05-decisions-log.md#2026-11-05--data-engineering-architecture-and-http-range-selective-proxy-ingestion).
-- Older claims of ground-truth coverage/consensus and 9,455 loops are unresolved,
-  not adopted facts. The [download run](experiments/2026-11-05-fsld-download.md)
-  recorded 9,486 WAV files and integrity checks; [TASK-001](tasks/TASK-001-catalog-audit.md)
-  still owns count reconciliation, label provenance and evaluation eligibility.
-  See [dataset specification](datasets/fsld.md).
+- The [audit](experiments/2026-11-05-fsld-catalog-audit.md) replaces unsupported
+  blanket ground-truth claims with measured provenance and eligibility. Published
+  9,455 and distributed 9,486 counts still differ without a verified explanation.
+
+### FSLD audit and corrections
+
+- **2026-11-05:** retain original catalogs/audio/annotations and existing IDs;
+  export only confirmed key-formatting changes separately. Normalize `min`/`minor`
+  and `maj`/`major`, trim whitespace/case and reject invalid or missing tonic/mode.
+  Raw evidence and [source interpretation](literature/fsld-2020.md) distinguish
+  unknown/no mode from major; neither supports changing voting or aggregation.
+- Keep any-tempo flags, tied votes, upper-middle BPM, independent first key/mode
+  selection, role priority and proxy/full membership policies unchanged. Correct
+  the loader documentation to describe actual behavior; retain uncertainty in
+  provenance and field-specific exclusions rather than inventing source consensus.
+- Adopt `fsld-conservative-1` for annotation-based checks: common available-audio,
+  traceable-identity, discard/cut requirements; role needs complete unanimous source
+  flags and one supported role; BPM needs exact finite positive agreement and all
+  tempo flags true; key needs each record's own identical valid pair. Count single
+  annotations explicitly. Require the six documented source flags, retaining absent
+  optional `other`; text-valued `other` excludes role evaluation. No tolerance or
+  independent musical validity is implied. [Exact policy and evidence](experiments/2026-11-05-fsld-catalog-audit.md).
+- Preserve byte-duplicate groups for later split design. Defer ID migration to
+  TASK-003 and perceptual duplicate analysis to future scoped work.
 
 ## Manuscript and presentation
 

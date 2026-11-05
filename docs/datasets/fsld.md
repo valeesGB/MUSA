@@ -2,13 +2,38 @@
 
 ## State
 
-Working dataset specification with historical proposals, not an annotation audit.
-Confirmed use: a 400-loop proxy followed by the full FSLD library. The download
-record reports 9,486 WAV files; the historical description below says 9,455.
-TODO: reconcile those counts and annotation coverage/provenance in
-[TASK-001](../tasks/TASK-001-catalog-audit.md). Integrity verification does not
-establish musical ground truth. In particular, role mappings may be inferred;
-BPM/key coverage and consolidation rules are unaudited.
+Audited library specification, with historical proposals retained below. The
+[2026-11-05 audit](../experiments/2026-11-05-fsld-catalog-audit.md) measures 400 proxy
+and 9,486 full rows/files, 2,936 human-annotated sounds and 6,550 full sounds without
+human annotations. The published 9,455 count is traceable to source descriptions;
+its 31-file difference from the archive remains unresolved. Annotation agreement
+does not establish musical correctness.
+
+## Current audit and evaluation use
+
+Run `.venv/bin/python scripts/audit_fsld_catalogs.py --root . --output-dir
+data/processed/fsld_audit` from the repository root. Outputs are ignored local
+artifacts: see the [bundle and measured results](../experiments/2026-11-05-fsld-catalog-audit.md#outputs-and-observations).
+Original catalogs, audio, annotations and sample IDs remain unchanged. Corrections
+are separate CSV/Parquet exports and only change `key_gt` formatting: normalize
+major/minor aliases and reject incomplete/invalid tonic/mode pairs.
+
+Use `field_eligibility.parquet` with the **corrected** catalog for annotation-based
+checks, joining by catalog and row (with sample ID for verification). Policy
+`fsld-conservative-1` separately requires unanimous complete instrument flags,
+exact finite positive BPM agreement with defined tempo, or matching valid pairs
+from each record, with common audio/identity/discard/cut checks. Six documented
+source instrument flags are required; optional `other` is retained and text values
+exclude role evaluation. Single-annotator counts remain explicit. Keyword and
+fallback roles, ties, multiple instruments and incomplete/conflicting values are
+excluded per field. See the experiment for exact rules and counts.
+
+`raw_annotations.parquet` retains member paths, directory source IDs, hashes,
+input order and raw values. `field_provenance.parquet` retains votes, original and
+corrected values, aggregation diagnostics and exclusion reasons. The identity
+crosswalk retains hashes and both ID conventions. Seven duplicate-byte pairs
+within the full catalog must remain available to later split design; perceptual
+duplicates are outside this audit. Contracts and ID migration remain TASK-003.
 
 The pipeline and Section 4 schema are proposals, not a complete description of
 implemented fields. Proxy IDs are SHA-256 hashes; full IDs currently use
