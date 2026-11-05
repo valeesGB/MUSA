@@ -45,7 +45,7 @@ text even though v1 queries use text and constraints only.
 
 ## Task and issue decomposition
 
-TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); TASK-004 descriptors are complete with [evidence](../experiments/2026-11-05-acoustic-descriptors.md); nine remaining implementation tasks are `todo`. Issue creation alone
+TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); TASK-004 descriptors are complete with [evidence](../experiments/2026-11-05-acoustic-descriptors.md); TASK-005 is blocked on GPU readiness with [candidate validation evidence](../experiments/2026-11-05-clap-validation.md); eight remaining implementation tasks are `todo`. Issue creation alone
 supplies no implementation acceptance evidence. Supporting task records are published with the audit in
 [PR #14](https://github.com/valeesGB/MUSA/pull/14), merged on 2026-11-05.
 
@@ -168,7 +168,10 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
 - M2 is complete: [PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review;
   two validated 400-row proxy passes, zero field failures, complete
   cache reuse and preserved sources; see [evidence](../experiments/2026-11-05-acoustic-descriptors.md).
-- Next tasks: TASK-005 encoder validation and TASK-010 benchmark protocol.
+- TASK-005 tooling and CPU verification are implemented on this workstation;
+  two RTX A6000 GPUs replace the unspecified external environment. GPU acceptance
+  is pending and encoder adoption remains open. [Protocol](../design/clap-candidate-v1.md).
+- Next tasks: complete TASK-005 GPU acceptance and TASK-010 benchmark protocol.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction

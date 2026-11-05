@@ -19,6 +19,15 @@ these are annotation-based checks, not independent musical validation.
 both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval remains next. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
+## In progress
+
+- [TASK-005](tasks/TASK-005-clap-validation.md): optional pinned CLAP candidate,
+  deterministic preprocessing, portable manifests/report and CPU compatibility
+  tooling implemented. [Experiment](experiments/2026-11-05-clap-validation.md)
+  records 127 passing tests, two identical CPU exports and separate-process CPU
+  compatibility (maximum differences `0.0`). GPU readiness and real GPU/CPU agreement remain pending;
+  the user cannot reboot now. Encoder settings are not adopted. TODO draft PR URL.
+
 ## Completed
 
 - [TASK-004](tasks/TASK-004-acoustic-descriptors.md): CPU descriptor extraction,

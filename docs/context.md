@@ -28,7 +28,8 @@
   files with verified integrity; annotation provenance and conservative eligibility are now
   [audited](experiments/2026-11-05-fsld-catalog-audit.md); musical correctness is
   independently unvalidated.
-- Confirmed resource/evaluation choices: offline GPU access elsewhere, portable
+- Confirmed resource/evaluation choices: this workstation’s two RTX A6000 GPUs
+  for TASK-005 (replacing the unspecified external environment), portable
   extraction artifacts, automatic evaluation only. Perceived stylistic relevance
   remains unvalidated without independent judgments.
 - LLM query interpretation, reference-audio queries, composition, and REAPER
@@ -39,7 +40,7 @@
 
 - University template, citation style, and submission format.
 - Manuscript language, deadline, supervisor, and degree programme.
-- Exact model checkpoint, extraction parameters, external GPU environment, and
+- Final encoder adoption and extraction parameters, plus
   benchmark specification; track these in RM-001 and linked tasks.
 
 The generic LaTeX layout is a starting point, pending university requirements.

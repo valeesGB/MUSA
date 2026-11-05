@@ -1,0 +1,107 @@
+{
+  "policy": "first canonical ID per role/duration; authoritative input order",
+  "rows": [
+    {
+      "sample_id": "fsld:102011",
+      "audio_sha256": "6149fdfcbbe888eccde885949cd2f95933133e861bc4236b10d4b4d037661ff4",
+      "path": "data/raw/fsld/proxy/audio/102011.wav",
+      "role": "drums",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 192436,
+      "duration_seconds": 4.363628117913832
+    },
+    {
+      "sample_id": "fsld:104109",
+      "audio_sha256": "5a1d15b1ca6611d81d99786ffdfeebf3e4eb2d8864fbf6cd0d16184135f89e8e",
+      "path": "data/raw/fsld/proxy/audio/104109.wav",
+      "role": "lead",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 756001,
+      "duration_seconds": 17.142879818594103
+    },
+    {
+      "sample_id": "fsld:104310",
+      "audio_sha256": "181cc75d730d6f1edf5c65b332558b1758247e1b8b4f8230b2e0d5e956525186",
+      "path": "data/raw/fsld/proxy/audio/104310.wav",
+      "role": "lead",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 378001,
+      "duration_seconds": 8.571451247165532
+    },
+    {
+      "sample_id": "fsld:11116",
+      "audio_sha256": "ea756009ae56e7f638727e1cba5cfa2f0e4416718e70c9949b98e9fa6f47a811",
+      "path": "data/raw/fsld/proxy/audio/11116.wav",
+      "role": "bass",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 1048576,
+      "duration_seconds": 23.777233560090703
+    },
+    {
+      "sample_id": "fsld:111301",
+      "audio_sha256": "7766fa17e448949a11950fdfa21b73453f59c964f294439fc7f5bafc8bf24c9d",
+      "path": "data/raw/fsld/proxy/audio/111301.wav",
+      "role": "drums",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 632772,
+      "duration_seconds": 14.348571428571429
+    },
+    {
+      "sample_id": "fsld:11526",
+      "audio_sha256": "d75a67fd5501b4aa539036bba27ec9be18cab1d156a65ff52b24bf535a227636",
+      "path": "data/raw/fsld/proxy/audio/11526.wav",
+      "role": "keys",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 176248,
+      "duration_seconds": 3.9965532879818593
+    },
+    {
+      "sample_id": "fsld:121989",
+      "audio_sha256": "a4853c0109d711584e0bbdf75f98c0a9e9a56d3383c1b3d0048da42483008311",
+      "path": "data/raw/fsld/proxy/audio/121989.wav",
+      "role": "bass",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 192437,
+      "duration_seconds": 4.363650793650794
+    },
+    {
+      "sample_id": "fsld:132910",
+      "audio_sha256": "dc49a013737e695eb791a918ac89cb9b189fe7b5510941b750e6dccbc714e15f",
+      "path": "data/raw/fsld/proxy/audio/132910.wav",
+      "role": "keys",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 604800,
+      "duration_seconds": 13.714285714285714
+    }
+  ],
+  "audit_inputs": [
+    {
+      "path": "input_manifest.json",
+      "sha256": "39457990aa444b52d85de012e019ca5ea2f77c5646dbf3dbad354573f1cc416d"
+    },
+    {
+      "path": "identity_crosswalk.parquet",
+      "sha256": "b78de4549bb2bb22bb3e133b8e5040ff191112a01d08c9eb6d5a3ae172089f3c"
+    },
+    {
+      "path": "field_provenance.parquet",
+      "sha256": "cd9384e1e5e0ab84b905e05ac720b8e7400c3e5aea246d01084c608b2ee821f0"
+    },
+    {
+      "path": "fsld_proxy_catalog.corrected.parquet",
+      "sha256": "096bbceac4f4520f65b4b2de7da027d3fd9fa45cb5454181e7621b53c84977ce"
+    },
+    {
+      "path": "fsld_full_catalog.corrected.parquet",
+      "sha256": "b9c6c2a2848478f5f80d79c5d96f5794078097adf18c4ba14f56c6d6f3a5ca75"
+    }
+  ]
+}

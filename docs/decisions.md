@@ -77,6 +77,15 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   [Exact settings/rationale](design/acoustic-descriptors-v1.md) and
   [acceptance observations](experiments/2026-11-05-acoustic-descriptors.md).
 
+- **2026-11-05 — TASK-005 execution resources and candidate protocol:** use this
+  workstation’s two RTX A6000 GPUs in place of the unspecified external machine;
+  infer on one GPU and preserve portable artifacts and local CPU query checks.
+  Implement the official music checkpoint as a pinned candidate with deterministic
+  center cropping/repeat-pad and exact tokenizer settings. The official music
+  recommendation motivates testing, not adoption; CPU-only evidence cannot freeze
+  the final encoder. [Candidate rationale](design/clap-candidate-v1.md),
+  [acceptance record](tasks/TASK-005-clap-validation.md).
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500

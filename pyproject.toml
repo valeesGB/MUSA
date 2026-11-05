@@ -28,6 +28,18 @@ audio = [
     "soundfile>=0.12.0",
     "librosa==0.11.0",
 ]
+clap = [
+    "laion-clap @ git+https://github.com/LAION-AI/CLAP.git@1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+    "numpy==1.26.4",
+    "torch==2.5.1",
+    "torchaudio==2.5.1",
+    "torchvision==0.20.1",
+    "transformers==4.51.3",
+    "librosa==0.11.0",
+    "soundfile==0.13.1",
+    "pandas==2.2.3",
+    "pyarrow==19.0.1",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

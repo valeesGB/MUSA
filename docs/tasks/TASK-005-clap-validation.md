@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-005 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | todo |
+| Status | blocked |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#5](https://github.com/valeesGB/MUSA/issues/5) |
@@ -14,11 +14,13 @@
 
 ## Objective
 
-Validate CLAP on the external GPU and freeze encoder settings for RM-001 milestone 3.
+Validate CLAP on this workstation’s two RTX A6000 GPUs and freeze encoder settings
+for RM-001 milestone 3. The user-approved execution plan replaces the previously
+unspecified external environment; one GPU is sufficient for inference.
 
 ## Prerequisites and constraints
 
-Complete the linked dependencies before acceptance. RM-001 remains draft; its
+TASK-003 is complete. RM-001 is active; its
 technical defaults are proposals until adopted with documented rationale and evidence.
 Use English-only structured queries, automatic-only evaluation and portable GPU
 artifacts. Exclude LLM interpretation, reference audio, composition and REAPER.
@@ -45,13 +47,18 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+127 tests pass; two independent CPU smoke exports and separate-process CPU query
+verification have maximum vector difference `0.0`. Implementation and CPU checks: see the [experiment record](../experiments/2026-11-05-clap-validation.md)
+and [candidate settings](../design/clap-candidate-v1.md). GPU and CPU/GPU acceptance
+remain pending; no acceptance boxes are checked on tooling evidence alone.
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then inspect external GPU capabilities and candidate CLAP checkpoint requirements.
+- Blocker: workstation GPU readiness is unavailable; user cannot reboot now.
+- Next action: after workstation readiness is restored, run two real GPU smoke
+  commands, compare exported vectors, then run separate-process CPU compatibility.
+  Keep checkpoint adoption and all GPU acceptance pending until measured.
+- Delivery: TODO draft pull request URL; do not merge or close issue #5.
 
 ## Related files and memory
 
@@ -62,3 +69,7 @@ outcomes and dated experiment links before checking acceptance boxes.
 ## Change history
 
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+
+- 2026-11-05: Began authorized execution on a branch from updated main; optional
+  pinned CLAP environment, deterministic wrapper, smoke/export and CPU validation
+  implemented. Workstation replaces external GPU; GPU acceptance remains pending.
