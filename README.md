@@ -1,88 +1,80 @@
-# Bachelor's thesis
+<p align="center">
+  <img src="assets/musa-logo.svg" alt="MUSA" width="480">
+</p>
 
-A workspace for research code, an agent-editable LaTeX manuscript, and persistent project memory.
+<h1 align="center">Multimodal Understanding and Sound Arrangement</h1>
 
-```text
-.
-├── AGENTS.md          # Instructions for coding agents
-├── assets/            # Project assets and architecture schemas
-│   └── MUSA-rag-architecture.excalidraw # Excalidraw MUSA RAG architecture schema
-├── src/               # Research implementation
-├── tests/             # Implementation checks
-├── scripts/           # Repeatable commands and figure generation
-├── thesis/
-│   ├── main.tex       # Title page and chapter assembly
-│   ├── chapters/      # Manuscript chapter sources
-│   ├── bibliography.bib # Verified bibliography entries
-│   ├── figures/       # Manuscript figures
-│   ├── tables/        # Reusable LaTeX tables
-│   └── build/         # Generated PDF and auxiliary files (ignored)
-├── docs/
-│   ├── README.md      # Research knowledge-base navigation hub
-│   ├── context.md     # Scope, requirements, and open questions
-│   ├── status.md      # Current state and next actions
-│   ├── decisions.md   # Choices by topic, linked to historical entries
-│   ├── design/        # Technical proposals
-│   ├── datasets/      # Data specifications and deferred alternatives
-│   ├── literature/    # One summary per source
-│   ├── evaluation/    # Metrics and planned comparisons
-│   ├── experiments/   # Recorded commands, observations, and limits
-│   ├── manuscript/    # Outline and export instructions
-│   ├── roadmaps/      # Permanent roadmap registry and records
-│   ├── tasks/         # Permanent task registry and acceptance evidence
-│   ├── templates/     # Memory and planning templates
-│   └── archive/       # Historical logs and superseded notes
-└── .vscode/           # Extension recommendation and build settings
-```
+MUSA is a project for assisted music production through multimodal retrieval over
+audio libraries. Its broader direction connects sound discovery, composition,
+and DAW control through REAPER and the Model Context Protocol (MCP).
 
-## Write and preview
+The current focus is a reusable **Python retrieval engine and CLI**: search for
+audio loops using English descriptions and explicit musical constraints, such as
+instrument role, tempo, and key. The library will combine audio representations
+and text metadata; the first interface will accept text and structured constraints.
 
-Open this folder in VS Code and install the recommended LaTeX Workshop extension.
-A TeX distribution providing `pdflatex` and `latexmk` must be available on your PATH
-(for example, MacTeX or TeX Live).
+## Current state
 
-Edit `thesis/main.tex` for title-page details and chapter assembly; edit manuscript content in `thesis/chapters/`. Open
-`thesis/main.tex`, run **LaTeX Workshop: Build LaTeX project**, then
-**LaTeX Workshop: View LaTeX PDF file**. The workspace configures PDF output in
-`thesis/build/` and rebuilds when source files change, including agent edits.
-See the [LaTeX Workshop build documentation](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile).
+Dataset ingestion and catalog generation are implemented for the Freesound Loop
+Dataset (FSLD). The [recorded download run](docs/experiments/2026-11-05-fsld-download.md)
+contains a 400-loop proxy (100 per role) and 9,486 full-library WAV files with
+archive, audio, and catalog integrity checks. Annotation provenance and coverage
+still require an audit.
 
-From a terminal at the repository root:
+Retrieval is planned, not yet implemented or evaluated. The
+[retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) proceeds through:
+
+1. Audit catalog annotations and define query/result contracts.
+2. Extract cached acoustic descriptors and audio-text embeddings.
+3. Combine semantic search, lexical search, and explicit musical filters.
+4. Evaluate automatically on the proxy, then scale to the full library.
+
+CLAP, BM25, and rank fusion are proposed methods; model and extraction settings
+remain open. Automatic evaluation will cover constraints and annotation-based
+checks; perceived stylistic relevance remains unvalidated. LLM query
+interpretation, reference-audio queries, composition, and REAPER integration are
+longer-term work beyond the first retrieval deliverable.
+
+## Getting started
+
+Use Python 3.11 or newer. With `uv` installed, run from the repository root:
 
 ```sh
-make thesis  # Produce thesis/build/main.pdf
-make clean   # Remove LaTeX build products
-```
-
-Add verified sources to `thesis/bibliography.bib`
-and cite entries with `\cite{key}`.
-The starter uses a generic report layout; adapt it to confirmed university rules.
-
-## Research and agent workflow
-
-Start each session with `AGENTS.md`, `docs/context.md`, and `docs/status.md`.
-Implementation lives in `src/musa/`, checks in `tests/`, and repeatable commands in
-`scripts/`. The Python environment is managed via `uv` and `pyproject.toml`.
-
-### Python environment and data ingestion
-
-```sh
-# Setup virtual environment and dependencies
 uv venv --python 3.12 .venv
 source .venv/bin/activate
 uv pip install -e ".[dev]"
 
-# Run tests
+# Run implementation checks
 pytest tests
 
-# Download and index the FSLD proxy dataset (400 loops: 100/role)
+# Download audio and build the 400-loop proxy catalog
 python scripts/download_proxy_dataset.py --quota-per-role 100 --seed 42
 ```
 
-Use `docs/` as shared memory and update it when work changes the project state.
-Start at the [research knowledge base](docs/README.md) for navigation and memory
-conventions. Browse [design](docs/design/index.md), [datasets](docs/datasets/index.md),
-[sources](docs/literature/index.md), [evaluation](docs/evaluation/index.md),
-[recorded runs](docs/experiments/index.md), and [manuscript planning](docs/manuscript/index.md).
-Execution plans remain in the [roadmap](docs/roadmaps/index.md) and
-[task](docs/tasks/index.md) registries.
+The download command fetches external dataset files. Raw audio and shared
+annotations live under `data/raw/fsld/`; generated CSV and Parquet catalogs live
+under `data/processed/`. See the [dataset notes](docs/datasets/fsld.md) for layout,
+provenance, and known limits.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `src/musa/` | Python implementation and data pipelines |
+| `tests/` | Implementation checks |
+| `scripts/` | Repeatable ingestion, analysis, and figure commands |
+| `assets/` | MUSA branding and architecture diagrams |
+| `docs/` | Scope, design, data notes, experiments, and execution plans |
+| `thesis/` | LaTeX documentation and manuscript sources |
+
+## Project documentation
+
+Start with the [knowledge base](docs/README.md), [current status](docs/status.md),
+and [confirmed scope](docs/context.md). Explore the
+[retrieval design](docs/design/index.md), [datasets](docs/datasets/index.md),
+[evaluation plans](docs/evaluation/index.md), and
+[recorded runs](docs/experiments/index.md). Planned work is tracked in the
+[roadmap](docs/roadmaps/index.md) and [task](docs/tasks/index.md) registries.
+
+For manuscript builds and exports, see the [writing documentation](docs/manuscript/index.md).
+Coding agents should read [AGENTS.md](AGENTS.md) before making changes.

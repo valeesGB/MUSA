@@ -22,6 +22,11 @@ to build under that roadmap. See [context](context.md) for confirmed scope and
 
 ## Completed
 
+- Updated the root [README](../README.md) to present MUSA with its existing logo,
+  current retrieval scope, implementation state, setup, and documentation links.
+  Composition and REAPER integration remain explicitly deferred; no code or
+  manuscript sources changed.
+
 - Repository cleanup (2026-11-05): removed unused methodology/results/appendix
   scaffolds, empty bibliography, duplicate figure logos and duplicate font tree.
   Font files now share the thesis root for both engine branches. Corrected README
