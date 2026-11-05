@@ -72,6 +72,14 @@ pydantic 2.14.3; Linux 7.2.5-3-omarchy x86_64, glibc 2.44.
 TODO: record measured completion, alignment, hash preservation, imported artifact
 validity, resume/cache results, full environment and frozen evaluation outputs.
 
+Extraction coordination: both extraction processes were suspended with SIGSTOP
+after approximately four minutes, at TASK-011 timing request. Completed cache
+entries remain reusable; resuming the same processes does not change numerical
+settings. Both resumed with SIGCONT after TASK-011 released timing resources; approximately
+27 minutes of suspension affects extraction wall-clock time only. Parent accepted
+proxy prerequisite evidence; final full evaluation waits integration of its final
+recorded revision.
+
 ## Interpretation and limits
 
 Final indexing and evaluation wait for TASK-011 acceptance and verified engine/
