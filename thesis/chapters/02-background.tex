@@ -1,4 +1,65 @@
 % !TeX root = ../main.tex
-\chapter{Background and Related Work}
+\chapter{Stato dell'Arte e Tecnologie Abilitanti}
 \label{chap:background}
-TODO: Define the relevant concepts and compare verified prior work with citations.
+
+Questo capitolo presenta le basi teoriche e gli strumenti tecnologici su cui
+si fonda MUSA, collocando il progetto all'intersezione tra Information Retrieval,
+Music Information Retrieval (MIR) e protocolli di interazione per agenti.
+
+\section{Retrieval-Augmented Generation e Ricerca Multimodale}
+\label{sec:bg-rag}
+
+Il paradigma della \textit{Retrieval-Augmented Generation} (RAG) nasce per
+ancorare le capacità generative dei modelli linguistici a basi di conoscenza
+esterne verificabili. Nel dominio multimodale, la ricerca si estende oltre i
+documenti testuali, integrando segnali audio ed embedding densi. La combinazione
+di ricerca lessicale (BM25) e vettoriale per mezzo di tecniche di fusione dei
+ranghi, come la \textit{Reciprocal Rank Fusion} (RRF), permette di combinare
+la precisione sui termini esatti con la flessibilità semantica degli spazi latenti.
+
+\section{Music Information Retrieval e Descrittori di Segnale}
+\label{sec:bg-mir}
+
+L'estrazione di proprietà acustiche dal segnale audio è essenziale per
+garantire la compatibilità musicale dei campioni. Strumenti consolidati di
+analisi audio come \texttt{librosa}~\cite{librosaFeatures,librosaBeat}
+consentono di estrarre:
+\begin{itemize}
+    \item \textbf{Proprietà temporali e ritmiche}: stima del tempo (BPM) e tracciamento
+    dei beat per la sincronizzazione dei loop.
+    \item \textbf{Proprietà armoniche}: profili cromagramma (Chroma CQT) per
+    identificare la tonalità (chiave e modo) dei campioni melodici.
+    \item \textbf{Caratteristiche timbriche e spettrali}: baricentro spettrale
+    (\textit{spectral centroid}), \textit{spectral rolloff} ed energia RMS.
+    Tali parametri permettono di quantificare nozioni percettive quali
+    la brillantezza, la scurezza o la concentrazione di energia sulle basse
+    frequenze (\textit{Low-Frequency Energy Ratio}, LFER).
+\end{itemize}
+
+\section{Spazi Condivisi Audio-Testo: CLAP}
+\label{sec:bg-clap}
+
+I modelli basati su \textit{Contrastive Language-Audio Pretraining} (CLAP)~\cite{laionClap}
+proiettano segnali audio e descrizioni testuali in un unico spazio di embedding
+multimodale. Attraverso funzioni di perdita contrastive, il modello apprende
+a massimizzare la similarità tra coppie audio-testo corrispondenti. Sebbene CLAP
+eccella nella comprensione di generi, mood e stili, da solo non garantisce
+la stima esatta di proprietà fisiche continue (come il tempo esatto o la presenza
+di sub-frequenze), rendendo necessario l'approccio ibrido introdotto in MUSA.
+
+\section{Controllo della DAW e Model Context Protocol}
+\label{sec:bg-mcp}
+
+Le Digital Audio Workstation tradizionali supportano l'automazione mediante API
+interne (es. ReaScript per REAPER). L'introduzione del \textit{Model Context Protocol}
+(MCP) standardizza l'esposizione di strumenti e risorse contestuali verso
+agenti intelligenti, consentendo a un modello di manipolare tracce, inserire
+clip e impostare volumi e posizionamenti temporali in modo strutturato.
+
+\section{Sintesi dei Limiti della Letteratura e Posizionamento}
+\label{sec:bg-summary}
+
+Mentre i lavori esistenti trattano separatamente l'analisi acustica MIR,
+il recupero semantico CLAP e l'automazione DAW, MUSA unifica questi tre
+livelli in un'unica architettura agente-centrica, verificabile sia
+sul piano del recupero delle informazioni che su quello della produzione musicale.

@@ -16,7 +16,7 @@ top=    1 in
 % Grafica
 \usepackage{graphicx,pstricks}
 \usepackage{graphics}
-\graphicspath{{img/}}
+\graphicspath{{img/}{figures/}{build/figures/}}
 
 % Package usati per il frontespizio
 \usepackage{tikz}
@@ -33,7 +33,7 @@ top=    1 in
 \setlength\headheight{44.2pt}
 %Page Style
 \usepackage{setspace}
-%\setstretch{2.5} 
+%\setstretch{2.5}
 \doublespacing
 
 %\cfoot{\thepage}
@@ -75,28 +75,39 @@ top=    1 in
 
 \vfill
 
-{\large Elaborato finale in \textbf{[Inserire qui la materia dell’elaborato finale eliminando le parentesi quadre]}}
-\\[1cm]
-{\textbf{\textit{\LARGE [Inserire qui il titolo dell’elaborato finale eliminando le parentesi quadre]}}}
-\\[1cm]
-{\large Anno Accademico [Inserire l’anno accademico eliminando le parentesi quadre]}
+{\normalsize Elaborato finale in}\\[0.15cm]
+{\large\textbf{Elementi di Intelligenza Artificiale}}
+\\[0.9cm]
+{\raggedright\noindent
+{\singlespacing
+\includegraphics[height=3.0em,keepaspectratio]{img/musa-logo}\\[-0.15cm]
+{\fontsize{26}{30}\selectfont\bfseries Multimodal Understanding\\
+and Sound Arrangement\par}
+}}
+\vspace{0.8cm}
+{\normalsize Anno Accademico 2025/2026}
 
 \vfill
 
+\noindent
+\begin{minipage}[t]{0.52\textwidth}
+  \raggedright
+  {\normalsize Relatore:}\\[0.1cm]
+  \textbf{\large Prof. Giancarlo Sperlì}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
+  \raggedright
+  {\normalsize Candidato:}\\[0.1cm]
+  \textbf{\large Valerio Lisita}\\[0.1cm]
+  {\normalsize matr. N46006910}
+\end{minipage}
 
-\begin{table}[h]
-{\raggedright Candidato}
-\\
-\textbf{[Inserire il nome ed il cognome del candidato eliminando le parentesi quadre]}
-\\
-\textbf{matr. [Inserire la matricola del candidato eliminando le parentesi quadre]}
-\end{table}
+\vspace{0.6cm}
 
 \end{titlepage}
 
 \frontmatter
-
-\input{chapters/00-abstract}
 
 \cleardoublepage
 %\thispagestyle{empty}
@@ -114,67 +125,13 @@ top=    1 in
 
 \mainmatter
 
-\clearpage
-\chapter*{Introduzione}
-
-\addcontentsline{toc}{chapter}{Introduzione}
-
-\lipsum[1-3]
-
-% Esempio di citazioni bibliografiche - vedi file "bibliography.bib"
-\cite{librocitato}
-\cite{articolocitato}
-\cite{articoloconferenza}
-\cite{sitocitato}
-\clearpage
-\clearpage
-\input{chapters/07-multimodal-retrieval}
-
-\chapter{Nome Capitolo}
-
-\lipsum[1][1-3]
-
-\section{Titolo paragrafo}
-
-\lipsum[1]
-
-\subsection{Titolo sottoparagrafo}
-
-\lipsum
-\clearpage
-\clearpage
-\chapter{Nome Capitolo}
-
-\lipsum[1][1-3]
-
-\section{Titolo paragrafo}
-
-\lipsum[1]
-
-\subsection{Titolo sottoparagrafo}
-
-\lipsum
-\clearpage
-\clearpage
-\chapter{Nome Capitolo}
-
-\lipsum[1][1-3]
-
-\section{Titolo paragrafo}
-
-\lipsum[1]
-
-\subsection{Titolo sottoparagrafo}
-
-\lipsum
-\clearpage
+\input{chapters/01-introduction}
+\input{chapters/02-background}
+\input{chapters/03-architecture}
+\input{chapters/04-experiments}
+\input{chapters/05-conclusions}
 
 \clearpage
-\chapter{Conclusioni}
-
-\lipsum[23]
-\clearpage
-
 \bibliography{bibliography}
 \bibliographystyle{plain}
 

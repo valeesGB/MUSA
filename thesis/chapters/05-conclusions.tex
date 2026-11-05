@@ -1,4 +1,49 @@
 % !TeX root = ../main.tex
-\chapter{Conclusions}
+\chapter{Conclusioni e Sviluppi Futuri}
 \label{chap:conclusions}
-TODO: Summarize supported findings, contributions, and future work.
+
+Questo capitolo sintetizza i principali risultati ottenuti con la progettazione
+e la sperimentazione di MUSA, delineando le prospettive di ricerca e di
+sviluppo futuro.
+
+\section{Sintesi del Lavoro e Risultati Raggiunti}
+\label{sec:concl-summary}
+
+Il lavoro svolto ha dimostrato la fattibilità e l'efficacia di un agente per
+la produzione musicale assistita basato su RAG multimodale e controllo della DAW:
+\begin{itemize}
+    \item È stata formalizzata una pipeline in grado di scomporre prompt musicali
+    complessi in query strutturate a livello di singola traccia.
+    \item Il motore di retrieval ibrido ha dimostrato che l'integrazione di
+    descrittori acustici (\texttt{librosa}) colma i limiti dei soli modelli
+    linguistico-vettoriali (CLAP) nel garantire vincoli fisici quali BPM e
+    riserva spettrale.
+    \item L'interfaccia MCP verso REAPER ha permesso di trasformare l'output del
+    recupero in sessioni musicali editabili e pronte per il flusso di lavoro del
+    produttore.
+\end{itemize}
+
+\section{Implicazioni per la Produzione Musicale Assistita}
+\label{sec:concl-implications}
+
+Il paradigma introdotto da MUSA propone un'alternativa concreta ai modelli
+generativi audio end-to-end "a scatola chiusa". Preservando la trasparenza,
+la modularità delle tracce e l'utilizzo di campioni audio reali, il sistema si
+integra naturalmente nelle pratiche creative professionali, lasciando all'utente
+il pieno controllo sul mix, sull'arrangiamento e sull'editing di fino.
+
+\section{Sviluppi Futuri ed Estensioni}
+\label{sec:concl-future}
+
+I futuri sviluppi del progetto potranno esplorare diverse direzioni:
+\begin{itemize}
+    \item \textbf{Metriche di Ensemble e Coerenza Globale}: implementazione di
+    valutazioni automatiche dell'arrangiamento completo, misurando la sovrapposizione
+    spettrale (\textit{Spectral Masking Index}, SMI) per prevenire conflitti acustici
+    tra tracce concorrenti.
+    \item \textbf{Estensione a Dataset Multitraccia Complessi}: validazione su
+    stem completi derivati da dataset come MedleyDB.
+    \item \textbf{Loop di Feedback Attivo in DAW}: introduzione di meccanismi di
+    revisione interattivi in cui l'utente può rigenerare singole tracce o
+    richiedere variazioni direttamente dall'ascolto nella timeline di REAPER.
+\end{itemize}

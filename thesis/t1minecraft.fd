@@ -1,0 +1,7 @@
+\ProvidesFile{t1minecraft.fd}[Minecraft Font Definition]
+\DeclareFontFamily{T1}{minecraft}{}
+\DeclareFontShape{T1}{minecraft}{m}{n}{<-> minecraft}{}
+\DeclareFontShape{T1}{minecraft}{b}{n}{<-> ssub * minecraft/m/n}{}
+\DeclareFontShape{T1}{minecraft}{bx}{n}{<-> ssub * minecraft/m/n}{}
+\DeclareFontShape{T1}{minecraft}{m}{it}{<-> ssub * minecraft/m/n}{}
+\DeclareFontShape{T1}{minecraft}{m}{sl}{<-> ssub * minecraft/m/n}{}

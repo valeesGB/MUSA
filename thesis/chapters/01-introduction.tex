@@ -1,4 +1,69 @@
 % !TeX root = ../main.tex
-\chapter{Introduction}
+\chapter{Introduzione e Motivazione}
 \label{chap:introduction}
-TODO: Introduce the problem, motivation, research questions, scope, and contributions.
+
+La crescente diffusione dei modelli di intelligenza artificiale generativa
+ha aperto nuove prospettive per la creatività computazionale e l'assistenza
+alla produzione artistica. Nel dominio musicale, tuttavia, la maggior parte
+degli sviluppi recenti si è concentrata sulla generazione audio end-to-end
+in forma di blocco unico, una modalità che si discosta profondamente dalle
+pratiche e dalle esigenze del produttore musicale professionista.
+Questo elaborato presenta MUSA (\textit{Multimodal Understanding and Sound
+Arrangement}), un agente intelligente che integra modelli linguistici,
+tecniche di \textit{Retrieval-Augmented Generation} (RAG) multimodale e
+automazione di una Digital Audio Workstation (DAW) attraverso il Model
+Context Protocol (MCP).
+
+\section{Il contesto dell'AI generativa nella musica}
+\label{sec:intro-context}
+
+Negli ultimi anni, la convergenza tra elaborazione del linguaggio naturale
+e modelli audio generativi ha dato origine a sistemi capaci di sintetizzare
+interi brani a partire da prompt testuali.
+Tuttavia, all'interno di una DAW come REAPER, la produzione musicale si
+basa su campioni audio discreti (loop, one-shot, frasi e texture),
+arrangiati su tracce indipendenti lungo una timeline modificabile.
+
+\section{Limiti degli approcci attuali}
+\label{sec:intro-limits}
+
+I sistemi generativi audio monolitici presentano limiti operativi cruciali:
+\begin{itemize}
+    \item \textbf{Opacità e mancanza di controllo}: l'audio sintetizzato non
+    permette di separare o modificare singole linee strumentali con accuratezza.
+    \item \textbf{Incompatibilità con il flusso DAW}: i produttori operano
+    attraverso il riutilizzo, la manipolazione timbrica e la micro-strutturazione
+    di campioni sonori reali.
+    \item \textbf{Allucinazioni di contesto}: i modelli linguistici puri non
+    hanno contezza fisica delle proprietà del segnale audio (BPM, riserva di
+    basse frequenze, compatibilità armonica).
+\end{itemize}
+
+\section{La proposta MUSA}
+\label{sec:intro-proposal}
+
+MUSA affronta tali limitazioni trasformando la richiesta creativa in una
+struttura di progetto modificabile. L'architettura scompone il prompt
+dell'utente in un piano di arrangiamento multitraccia, interroga una libreria
+di campioni mediante un motore RAG ibrido (filtri di catalogo, descrittori
+acustici di segnale ed embedding multimodali CLAP) e trasferisce le tracce
+selezionate nella timeline di REAPER tramite un server MCP dedicato.
+
+\section{Obiettivi della tesi e struttura dell'elaborato}
+\label{sec:intro-structure}
+
+Il presente lavoro si pone i seguenti obiettivi:
+\begin{enumerate}
+    \item Formalizzare un'architettura RAG ibrida per il recupero di campioni
+    musicali con vincoli fisici e semantici.
+    \item Definire un protocollo di valutazione sperimentale quantitativo
+    conforme agli standard del Music Information Retrieval.
+    \item Validare l'efficacia del recupero ibrido attraverso uno studio di
+    ablazione su librerie di loop reali (Freesound Loop Dataset).
+\end{enumerate}
+
+La tesi è organizzata come segue: il Capitolo~\ref{chap:background} descrive
+lo stato dell'arte e le tecnologie abilitanti; il Capitolo~\ref{chap:architecture}
+dettaglia l'architettura di MUSA; il Capitolo~\ref{chap:experiments} presenta la
+valutazione sperimentale, le metriche e lo studio di ablazione; infine, il
+Capitolo~\ref{chap:conclusions} sintetizza i risultati e delinea gli sviluppi futuri.

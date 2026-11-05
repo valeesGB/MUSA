@@ -1,3 +1,5 @@
+export PATH := /usr/local/texlive/2026basic/bin/universal-darwin:$(PATH)
+
 .PHONY: thesis clean figures
 
 thesis: figures
@@ -10,7 +12,7 @@ figures: $(ICON_PDFS)
 
 thesis/build/figures/icons/%.pdf: thesis/figures/icons/%.svg
 	mkdir -p thesis/build/figures/icons
-	rsvg-convert --format=pdf --output=$@.tmp $<
+	which rsvg-convert >/dev/null 2>&1 && rsvg-convert --format=pdf --output=$@.tmp $< || sips -s format pdf $< --out $@.tmp >/dev/null
 	mv $@.tmp $@
 
 clean:

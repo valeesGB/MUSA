@@ -6,7 +6,14 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+*.log
 node_modules/
 thesis/build/
 *.synctex.gz
 main.pdf
+
+# Data directories (data files, raw audio, and caches must not be committed)
+data/*
+!data/README.md
+!data/.gitkeep
+

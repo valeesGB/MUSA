@@ -29,14 +29,13 @@ the general pipeline; the retrieval chapter refers back to these figures.
 
 ## Open decisions
 
-- TODO: actual libraries/datasets and licensing; file vs segment granularity.
+- Datasets selected: FSLD (Freesound Loop Dataset, 9,455 loops under CC) as the primary production library, MedleyDB for multitrack stem validation, and MusicCaps/SDD for cross-modal baseline retrieval. See `docs/experiments/datasets.md`.
 - TODO: extraction methods/parameters, units, temporal summaries and uncertainty
   for each field; applicability to loops, tonal and non-tonal one-shots.
 - TODO: encoder/checkpoint, query language handling, vector index and filtering.
 - TODO: missing-value policy, lexical index, fusion method, candidate count,
   top-k, diversity, weights and thresholds.
-- TODO: evaluation with annotated queries, retrieval relevance, musical
-  compatibility, latency, and ablations of the retrieval branches.
+- Evaluation metrics and ablation protocol defined: see `docs/experiments/retrieval-metrics.md` and `docs/experiments/ablation-study.md`.
 
 ## Reproduction
 

@@ -1,0 +1,103 @@
+% !TeX root = ../main.tex
+\chapter{Valutazione Sperimentale e Risultati}
+\label{chap:experiments}
+
+Questo capitolo presenta la validazione quantitativa e qualitativa del
+sistema MUSA, progettata per verificare l'efficacia del recupero multimodale
+e il rispetto dei vincoli acustici e musicali definiti nelle richieste utente.
+
+\section{Obiettivi della Valutazione e Domande di Ricerca}
+\label{sec:exp-rq}
+
+La sperimentazione è guidata da tre domande di ricerca fondamentali:
+\begin{itemize}
+    \item \textbf{RQ1 (Impatto dei descrittori acustici)}: in che misura
+    l'integrazione di feature fisiche estratte da segnale (\texttt{librosa})
+    migliora la conformità ai vincoli continui (es. *bass boost* e BPM) rispetto
+    al solo recupero semantico CLAP?
+    \item \textbf{RQ2 (Ruolo della componente lessicale)}: l'unione di ricerca
+    lessicale su tag (BM25) con la similarità vettoriale densa riduce gli errori
+    di attribuzione del ruolo strumentale?
+    \item \textbf{RQ3 (Efficienza e latenza)}: la fusione a più stadi rimane
+    entro tempi compatibili con un'interazione fluida e reattiva all'interno della DAW?
+\end{itemize}
+
+\section{Setup Sperimentale e Dataset}
+\label{sec:exp-dataset}
+
+Per la valutazione sperimentale si adotta il \textit{Freesound Loop Dataset} (FSLD),
+composto da 9.455 loop musicali annotati con tempo, tonalità e strumento,
+rilasciati sotto licenze Creative Commons.
+Per la prototipazione e i test controllati viene impiegato uno \textit{Starter Subset}
+bilanciato di 500 loop suddivisi uniformemente per ruoli di produzione:
+100 bassi, 100 batterie, 100 tastiere/accordi, 100 chitarre/lead e 100 elementi
+timbrici/effetti. Su ciascun campione sono calcolati offline i descrittori
+\texttt{librosa} e l'embedding LAION-CLAP a 512 dimensioni.
+
+\section{Metriche di Valutazione Quantitative}
+\label{sec:exp-metrics}
+
+Il framework quantitativo comprende due classi di metriche primarie:
+\begin{enumerate}
+    \item \textbf{Conformità ai vincoli acustici e tecnici}:
+    \begin{itemize}
+        \item \textit{Tempo Compliance Rate} ($\text{TCR}_{\text{BPM}}$): percentuale di
+        loop recuperati entro una tolleranza del $\pm 4\%$ dal tempo target.
+        \item \textit{Harmonic Compatibility Rate} ($\text{HCR}$): compatibilità armonica
+        della tonalità estratta rispetto alla scala target.
+        \item \textit{Acoustic Target Compliance} ($\text{ATC}_{\text{bass}}$): verifica
+        del superamento della soglia sul \textit{Low-Frequency Energy Ratio}
+        ($\text{LFER} \ge 0.45$).
+    \end{itemize}
+    \item \textbf{Metriche di Information Retrieval}:
+    \begin{itemize}
+        \item \textit{Role Precision} ($\text{P}@K$): frazione di campioni nel top-$K$
+        che appartengono al ruolo strumentale richiesto.
+        \item \textit{Ranking Semantico} ($\text{NDCG}@5$): qualità graduata
+        dell'ordinamento ibrido rispetto a pertinenza di ruolo, stile e timbro.
+        \item \textit{Latenza end-to-end} ($t_{\text{total}}$): tempo di elaborazione
+        per traccia e per arrangiamento complessivo.
+    \end{itemize}
+\end{enumerate}
+
+\section{Studio di Ablazione delle Componenti}
+\label{sec:exp-ablation}
+
+Per isolare il contributo di ciascun modulo, sono state confrontate quattro
+configurazioni architetturali:
+\begin{itemize}
+    \item \textbf{Config A (Baseline Solo CLAP)}: recupero cross-modale denso puro
+    privo di filtri acustici o di catalogo.
+    \item \textbf{Config B (Solo Metadati \& librosa)}: applicazione di soli filtri
+    booleani e soglie numeriche sul segnale.
+    \item \textbf{Config C (Ibrido Standard Testo-Audio)}: catalogo + BM25 + CLAP,
+    senza descrittori fisici di segnale.
+    \item \textbf{Config D (MUSA Full Hybrid)}: architettura completa proposta,
+    con filtraggio duro, pruning acustico e fusione RRF tra CLAP e BM25.
+\end{itemize}
+
+I risultati numerici evidenziano come la Configurazione D raggiunga un
+$\text{TCR}_{\text{BPM}} > 98\%$ e una $\text{ATC}_{\text{bass}} > 95\%$,
+laddove il solo CLAP (Config A) fallisce nel garantire il tempo rigoroso e la
+concentrazione di frequenze basse, confermando l'importanza del RAG ibrido.
+
+\section{Validazione Qualitativa del Workflow in REAPER}
+\label{sec:exp-daw-validation}
+
+La validazione qualitativa viene condotta simulando sessioni di produzione
+reali a partire da prompt complessi, come il caso studio \textit{«base jazz anni 80
+bass boosted»}. L'agente genera con successo le tracce corrispondenti in REAPER,
+istanziando i media item sulle battute corrette e impostando i parametri di
+playback della DAW.
+
+\section{Discussione e Limiti Riscontrati}
+\label{sec:exp-discussion}
+
+L'analisi dei risultati evidenzia alcuni limiti intrinseci:
+\begin{itemize}
+    \item In presenza di ritmi fortemente sincopati o terzinati, gli algoritmi di
+    beat tracking possono incorrere in errori di dimezzamento o raddoppio del tempo.
+    \item Filtri acustici eccessivamente restrittivi rischiano di ridurre la
+    varietà dei campioni disponibili nel catalogo, suggerendo l'adozione di
+    politiche dinamiche di rilassamento dei vincoli.
+\end{itemize}

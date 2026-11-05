@@ -5,7 +5,8 @@ A workspace for research code, an agent-editable LaTeX manuscript, and persisten
 ```text
 .
 ├── AGENTS.md          # Instructions for coding agents
-├── assets/            # Project assets
+├── assets/            # Project assets and architecture schemas
+│   └── MUSA-rag-architecture.excalidraw # Excalidraw MUSA RAG architecture schema
 ├── src/               # Research implementation
 ├── tests/             # Implementation checks
 ├── scripts/           # Repeatable commands and figure generation
@@ -51,9 +52,23 @@ The starter uses a generic report layout; adapt it to confirmed university rules
 ## Research and agent workflow
 
 Start each session with `AGENTS.md`, `docs/context.md`, and `docs/status.md`.
-Put implementation in `src/`, checks in `tests/`, and repeatable commands in
-`scripts/`. The programming language and dependency setup are intentionally
-unspecified until the research requirements are known.
+Implementation lives in `src/musa/`, checks in `tests/`, and repeatable commands in
+`scripts/`. The Python environment is managed via `uv` and `pyproject.toml`.
+
+### Python environment and data ingestion
+
+```sh
+# Setup virtual environment and dependencies
+uv venv --python 3.12 .venv
+source .venv/bin/activate
+uv pip install -e ".[dev]"
+
+# Run tests
+pytest tests
+
+# Download and index the FSLD proxy dataset (400 loops: 100/role)
+python scripts/download_proxy_dataset.py --quota-per-role 100 --seed 42
+```
 
 Use `docs/` as shared memory and update it when work changes the project state.
 See `docs/README.md` for note templates and conventions.

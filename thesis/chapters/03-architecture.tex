@@ -1,0 +1,99 @@
+% !TeX root = ../main.tex
+\chapter{Architettura e Metodologia di MUSA}
+\label{chap:architecture}
+
+Questo capitolo illustra l'architettura dettagliata di MUSA, descrivendo
+il flusso che trasforma una richiesta espressa in linguaggio naturale in
+una sessione multitraccia funzionante all'interno di REAPER.
+
+\section{Panoramica dell'Architettura del Sistema}
+\label{sec:arch-overview}
+
+Il sistema è strutturato su due fasi operative distinte e complementari:
+\begin{enumerate}
+    \item \textbf{Fase Offline (Ingestione e Indicizzazione)}: la libreria di
+    campioni audio viene analizzata per estrarre descrittori di segnale,
+    annotazioni lessicali ed embedding vettoriali condivisi.
+    \item \textbf{Fase Online (Interazione, Retrieval e Composizione)}:
+    l'agente decompone la richiesta dell'utente in un piano multitraccia,
+    interroga il motore RAG ibrido ed emette i comandi MCP per posizionare i
+    campioni selezionati nella timeline della DAW.
+\end{enumerate}
+
+\section{Ingestione della Libreria e Indicizzazione Offline}
+\label{sec:arch-indexing}
+
+I file originali della libreria (loop e one-shot) vengono conservati immutati
+e associati a un identificatore univoco stabile (\texttt{sample\_id}).
+L'analisi offline produce una rappresentazione a tre livelli:
+\begin{itemize}
+    \item \textbf{Metadati di catalogo}: ruolo strumentale, provenienza,
+    licenza, durata e canali.
+    \item \textbf{Descrittori acustici di segnale}: parametri estratti con
+    \texttt{librosa}~\cite{librosaFeatures,librosaBeat}, tra cui stima di BPM,
+    tonalità e modo, baricentro spettrale, e bilanciamento energetico a basse
+    frequenze (LFER).
+    \item \textbf{Rappresentazioni dense}: embedding audio a 512 dimensioni
+    ottenuti tramite il modello CLAP~\cite{laionClap}.
+\end{itemize}
+
+I dettagli dei campi e dei descrittori estratti nel catalogo sono riportati
+nella Tabella~\ref{tab:retrieval-descriptors}.
+
+\begin{table}[htbp]
+\centering
+\input{tables/retrieval-descriptors}
+\caption{Famiglie di descrittori e campi candidati per il catalogo multimodale.}
+\label{tab:retrieval-descriptors}
+\end{table}
+
+\section{Query Planning e Decomposizione con LLM}
+\label{sec:arch-query-planning}
+
+All'inizio della sessione online, l'utente formula una richiesta ad alto livello,
+quale ad esempio: \textit{«Crea una base jazz anni 80 bass boosted»}.
+Il modulo di ragionamento (LLM Orchestrator) assume il ruolo di arrangiatore
+musicale e scompone il prompt in uno schema strutturato a $M$ tracce:
+\begin{itemize}
+    \item \textbf{Traccia Basso}: ruolo \texttt{bass}, stile \textit{80s jazz},
+    vincolo fisico acustico su basse frequenze ($\text{LFER} \ge 0.45$).
+    \item \textbf{Traccia Batteria}: ruolo \texttt{drums}, scansione jazz swing,
+    vincolo sul tempo target (BPM tra 110 e 125).
+    \item \textbf{Traccia Armonia}: ruolo \texttt{keys}, accordi di piano elettrico,
+    tonalità compatibile.
+\end{itemize}
+Ciascuna sotto-richiesta viene convertita in una query formale composta da
+filtri categorici, soglie acustiche e prompt semantico per l'encoder CLAP.
+
+\section{Motore di Retrieval Multimodale Ibrido}
+\label{sec:arch-retrieval}
+
+La ricerca dei campioni ottimali avviene secondo una strategia a cascata
+e parallela:
+\begin{enumerate}
+    \item \textbf{Filtraggio duro di catalogo}: esclusione dei campioni che non
+    soddisfano i vincoli obbligatori di ruolo strumentale, durata e intervallo BPM.
+    \item \textbf{Potatura e verifica acustica}: filtraggio su soglie continue di
+    segnale (\texttt{librosa}), come l'effettivo soddisfacimento del bass boost.
+    \item \textbf{Recupero parallelo lessicale e vettoriale}:
+    sui candidati ammissibili, la ricerca lessicale (BM25 sui tag) e la similarità
+    coseno nello spazio latente di CLAP producono due graduatorie distinte.
+    \item \textbf{Fusione dei ranghi (RRF)}: combinazione dei punteggi tramite
+    \textit{Reciprocal Rank Fusion} per determinare il top-$K$ finale da inviare
+    al motore di arrangiamento.
+\end{enumerate}
+
+\section{Integrazione con la DAW tramite Model Context Protocol}
+\label{sec:arch-mcp}
+
+I campioni selezionati vengono trasmessi all'agente compositore insieme a
+identificatore, percorso del file, durata e metadati di intonazione. L'agente
+invoca gli strumenti messi a disposizione dal server MCP di REAPER:
+\begin{itemize}
+    \item Creazione automatica delle tracce nominate per strumento.
+    \item Inserimento dei loop audio (\textit{media items}) alle battute appropriate.
+    \item Configurazione del time-stretching nativo di REAPER per sincronizzare
+    eventuali minime variazioni di tempo rispetto al master BPM.
+\end{itemize}
+L'utente può così ascoltare immediatamente l'arrangiamento e interagire
+ulteriormente tramite il ciclo di feedback.
