@@ -22,3 +22,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 ## Related records
 
 [Knowledge base](../README.md), [context](../context.md), [RM-001](../roadmaps/RM-001-multimodal-retrieval.md).
+
+- [Engine and JSON CLI v1](engine-cli-v1.md): public API, validated inputs, strict ranking and failure behavior (implemented).

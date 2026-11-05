@@ -31,3 +31,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Strict filter verification](2026-11-05-strict-filters.md): recorded observations; 147 tests and read-only proxy constraint checks.
 - [Benchmark freeze verification](2026-11-05-benchmark-freeze.md): 28 validated
   requests, executable ablations/metric helpers and hash lock; no retrieval results.
+
+- [Engine/CLI verification](2026-11-05-engine-cli.md): 161 tests and exact real CPU Python/CLI equality (recorded observations).
