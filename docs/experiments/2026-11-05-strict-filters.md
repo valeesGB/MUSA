@@ -3,6 +3,7 @@
 ## State
 
 Recorded observations; TASK-007 implementation acceptance complete.
+[PR #18](https://github.com/valeesGB/MUSA/pull/18) is open, unmerged.
 
 ## Updated
 

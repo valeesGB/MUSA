@@ -26,6 +26,8 @@ this work changed no LaTeX and did not rebuild the PDF.
   diagnostics. [Evidence](experiments/2026-11-05-strict-filters.md): 147 tests pass;
   read-only 400-row proxy checks and impossible requests pass. Ranking integration
   remains TASK-008/009; no musical-quality claim.
+  [PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
+  `main`, unmerged; issue #7 remains open until merge.
 
 
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings

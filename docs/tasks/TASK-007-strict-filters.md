@@ -43,6 +43,12 @@ Filter compliance does not establish annotation validity or perceived relevance.
 - [x] Annotated versus estimated BPM selection preserves provenance.
 - [x] Optional half/double-tempo matching is explicit and tested separately from default matching.
 
+## Delivery
+
+[PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
+`main`, unmerged, with `Closes #7`. Issue #7 remains open until merge.
+Implementation commit: `06d9ecc`.
+
 ## Verification evidence
 
 All four criteria are verified by 20 focused tests and the 147-test full suite.
