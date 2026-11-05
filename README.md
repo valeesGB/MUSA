@@ -18,8 +18,9 @@ and text metadata; the first interface will accept text and structured constrain
 Dataset ingestion and catalog generation are implemented for the Freesound Loop
 Dataset (FSLD). The [recorded download run](docs/experiments/2026-11-05-fsld-download.md)
 contains a 400-loop proxy (100 per role) and 9,486 full-library WAV files with
-archive, audio, and catalog integrity checks. Annotation provenance and coverage
-still require an audit.
+archive, audio, and catalog integrity checks. The [catalog audit](docs/experiments/2026-11-05-fsld-catalog-audit.md) records
+annotation provenance, separate key corrections and conservative per-field
+evaluation eligibility; musical correctness remains independently unvalidated.
 
 Retrieval is planned, not yet implemented or evaluated. The
 [retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) proceeds through:

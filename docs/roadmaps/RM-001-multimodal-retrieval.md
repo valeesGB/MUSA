@@ -3,9 +3,10 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-001 |
-| Status | draft |
+| Status | active |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
+| GitHub tracker | [#1](https://github.com/valeesGB/MUSA/issues/1) |
 | Supersedes | none |
 | Replaced by | none |
 
@@ -36,11 +37,64 @@ text even though v1 queries use text and constraints only.
 
 | Order | Milestone | Work and deliverables | Exit criterion | Dependencies / tasks |
 | --- | --- | --- | --- | --- |
-| 1 | Audit the library and freeze contracts | Check annotation coverage, inferred roles, key formatting, duplicate audio, and proxy/full ID consistency. Resolve discrepancies between annotation consolidation and its documentation. Preserve source IDs and label provenance. | A reproducible audit distinguishes verified annotations, inferred labels, missing values, and eligible evaluation subsets; initial query/result contracts are defined. | [TASK-001](../tasks/TASK-001-catalog-audit.md); query/result contract task to be created when actionable. |
-| 2 | Extract acoustic descriptors | Implement cached extraction of estimated BPM, chroma summary, LFER, spectral centroid, and mean RMS. Document preprocessing, units, parameters, and failure handling. Preserve original audio. | Every proxy loop has features or a recorded extraction failure; rerunning reuses valid cached outputs. | Milestone 1 |
-| 3 | Establish dense retrieval | Smoke-test the proposed LAION-CLAP encoder on the external GPU, freeze the checkpoint and preprocessing in a manifest, then extract proxy embeddings. Implement normalized cosine search using an exact in-memory matrix. | An English text query returns reproducible ranked loops with valid file paths and scores. | Milestone 1; features are not required for the dense baseline. |
-| 4 | Implement hybrid retrieval | Add catalog filters, acoustic thresholds, BM25 over existing text tags, and reciprocal rank fusion of dense and lexical results. | Structured queries work end to end through Python and CLI interfaces; requested hard constraints are never silently relaxed. | Milestones 2 and 3 |
-| 5 | Evaluate and scale | Run automatic comparisons on the proxy, freeze configuration, then extract and index the full library using the same pipeline. | Versioned reports contain constraint compliance, annotation-based relevance, result coverage, failures, and latency for both library sizes. | Milestone 4 |
+| 1 | Audit the library and freeze contracts | Check annotation coverage, inferred roles, key formatting, duplicate audio, and proxy/full ID consistency. Resolve discrepancies between annotation consolidation and its documentation. Preserve source IDs and label provenance. | A reproducible audit distinguishes verified annotations, inferred labels, missing values, and eligible evaluation subsets; initial query/result contracts are defined. | [TASK-001](../tasks/TASK-001-catalog-audit.md); [TASK-003](../tasks/TASK-003-retrieval-contracts.md). |
+| 2 | Extract acoustic descriptors | Implement cached extraction of estimated BPM, chroma summary, LFER, spectral centroid, and mean RMS. Document preprocessing, units, parameters, and failure handling. Preserve original audio. | Every proxy loop has features or a recorded extraction failure; rerunning reuses valid cached outputs. | [TASK-004](../tasks/TASK-004-acoustic-descriptors.md) after [TASK-003](../tasks/TASK-003-retrieval-contracts.md) |
+| 3 | Establish dense retrieval | Smoke-test the proposed LAION-CLAP encoder on the external GPU, freeze the checkpoint and preprocessing in a manifest, then extract proxy embeddings. Implement normalized cosine search using an exact in-memory matrix. | An English text query returns reproducible ranked loops with valid file paths and scores. | [TASK-005](../tasks/TASK-005-clap-validation.md) → [TASK-006](../tasks/TASK-006-dense-retrieval.md); after contracts, independent of descriptors. |
+| 4 | Implement hybrid retrieval | Add catalog filters, acoustic thresholds, BM25 over existing text tags, and reciprocal rank fusion of dense and lexical results. | Structured queries work end to end through Python and CLI interfaces; requested hard constraints are never silently relaxed. | [TASK-007](../tasks/TASK-007-strict-filters.md); [TASK-008](../tasks/TASK-008-bm25-fusion.md); [TASK-009](../tasks/TASK-009-engine-cli.md) |
+| 5 | Evaluate and scale | Run automatic comparisons on the proxy, freeze configuration, then extract and index the full library using the same pipeline. | Versioned reports contain constraint compliance, annotation-based relevance, result coverage, failures, and latency for both library sizes. | [TASK-010](../tasks/TASK-010-benchmark-protocol.md); [TASK-011](../tasks/TASK-011-proxy-evaluation.md); [TASK-012](../tasks/TASK-012-full-library-evaluation.md); [TASK-013](../tasks/TASK-013-retrieval-report.md) |
+
+## Task and issue decomposition
+
+TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); eleven remaining implementation tasks are `todo`. Issue creation alone
+supplies no implementation acceptance evidence. Supporting task records are published with the audit in
+[PR #14](https://github.com/valeesGB/MUSA/pull/14), pending review/merge.
+
+| Task | Issue | Depends on |
+| --- | --- | --- |
+| [TASK-001](../tasks/TASK-001-catalog-audit.md): Audit FSLD catalogs and annotation provenance | [#2](https://github.com/valeesGB/MUSA/issues/2) | none |
+| [TASK-003](../tasks/TASK-003-retrieval-contracts.md): Define retrieval query, result, and artifact contracts | [#3](https://github.com/valeesGB/MUSA/issues/3) | [TASK-001](../tasks/TASK-001-catalog-audit.md) |
+| [TASK-004](../tasks/TASK-004-acoustic-descriptors.md): Implement cached acoustic descriptor extraction | [#4](https://github.com/valeesGB/MUSA/issues/4) | [TASK-003](../tasks/TASK-003-retrieval-contracts.md) |
+| [TASK-005](../tasks/TASK-005-clap-validation.md): Validate CLAP on the external GPU and freeze encoder settings | [#5](https://github.com/valeesGB/MUSA/issues/5) | [TASK-003](../tasks/TASK-003-retrieval-contracts.md) |
+| [TASK-006](../tasks/TASK-006-dense-retrieval.md): Build resumable embedding extraction and exact dense retrieval | [#6](https://github.com/valeesGB/MUSA/issues/6) | [TASK-005](../tasks/TASK-005-clap-validation.md) |
+| [TASK-007](../tasks/TASK-007-strict-filters.md): Implement strict catalog and acoustic filters | [#7](https://github.com/valeesGB/MUSA/issues/7) | [TASK-004](../tasks/TASK-004-acoustic-descriptors.md) |
+| [TASK-008](../tasks/TASK-008-bm25-fusion.md): Implement BM25 indexing and reciprocal rank fusion | [#8](https://github.com/valeesGB/MUSA/issues/8) | [TASK-006](../tasks/TASK-006-dense-retrieval.md), [TASK-007](../tasks/TASK-007-strict-filters.md) |
+| [TASK-009](../tasks/TASK-009-engine-cli.md): Expose retrieval through a reusable engine and CLI | [#9](https://github.com/valeesGB/MUSA/issues/9) | [TASK-008](../tasks/TASK-008-bm25-fusion.md) |
+| [TASK-010](../tasks/TASK-010-benchmark-protocol.md): Freeze the automatic benchmark and ablation protocol | [#10](https://github.com/valeesGB/MUSA/issues/10) | [TASK-003](../tasks/TASK-003-retrieval-contracts.md) |
+| [TASK-011](../tasks/TASK-011-proxy-evaluation.md): Run and document proxy evaluation | [#11](https://github.com/valeesGB/MUSA/issues/11) | [TASK-009](../tasks/TASK-009-engine-cli.md), [TASK-010](../tasks/TASK-010-benchmark-protocol.md) |
+| [TASK-012](../tasks/TASK-012-full-library-evaluation.md): Extract, index, and evaluate the full FSLD library | [#12](https://github.com/valeesGB/MUSA/issues/12) | [TASK-011](../tasks/TASK-011-proxy-evaluation.md) |
+| [TASK-013](../tasks/TASK-013-retrieval-report.md): Publish reproducibility instructions and final retrieval report | [#13](https://github.com/valeesGB/MUSA/issues/13) | [TASK-012](../tasks/TASK-012-full-library-evaluation.md) |
+
+TASK-010 can proceed alongside extraction/retrieval after TASK-003. Descriptor
+extraction (TASK-004) and CLAP validation (TASK-005) can proceed independently
+after contracts. Adoption of checkpoint, extraction and ranking defaults requires
+documented rationale and evidence in the responsible task; this decomposition
+does not adopt RM-001 for execution.
+
+## GitHub labels and milestones
+
+Organized on 2026-11-05 at the user's request. All thirteen issues use
+`roadmap:rm-001`; the tracker also uses `epic`. Task area labels are
+`area:data`, `area:contracts`, `area:audio-features`, `area:embeddings`,
+`area:retrieval`, `area:cli` and `area:evaluation`; the final report also uses
+`documentation`. Labels describe scope, not implementation status or priority.
+
+| GitHub milestone | Task issues |
+| --- | --- |
+| [RM-001 M1: Audit and contracts](https://github.com/valeesGB/MUSA/milestone/1) | [#2](https://github.com/valeesGB/MUSA/issues/2), [#3](https://github.com/valeesGB/MUSA/issues/3) |
+| [RM-001 M2: Acoustic descriptors](https://github.com/valeesGB/MUSA/milestone/2) | [#4](https://github.com/valeesGB/MUSA/issues/4) |
+| [RM-001 M3: Dense retrieval](https://github.com/valeesGB/MUSA/milestone/3) | [#5](https://github.com/valeesGB/MUSA/issues/5), [#6](https://github.com/valeesGB/MUSA/issues/6) |
+| [RM-001 M4: Hybrid engine and CLI](https://github.com/valeesGB/MUSA/milestone/4) | [#7](https://github.com/valeesGB/MUSA/issues/7), [#8](https://github.com/valeesGB/MUSA/issues/8), [#9](https://github.com/valeesGB/MUSA/issues/9) |
+| [RM-001 M5: Evaluation and scaling](https://github.com/valeesGB/MUSA/milestone/5) | [#10](https://github.com/valeesGB/MUSA/issues/10), [#11](https://github.com/valeesGB/MUSA/issues/11), [#12](https://github.com/valeesGB/MUSA/issues/12), [#13](https://github.com/valeesGB/MUSA/issues/13) |
+
+No due dates or assignees were added. The tracker spans all five milestones and
+has no single milestone. TASK-010 belongs to milestone 5 by deliverable, but can
+start after contracts alongside extraction, as its dependencies specify.
+
+Verification: GitHub API readback confirmed labels on all thirteen issues,
+milestone assignments on all twelve task issues, no milestone due dates, and
+unchanged task bodies, issue states and assignees. RM-001 remains draft and all
+implementation acceptance criteria remain unchecked. Earlier decomposition
+verification below records the state before this metadata update.
 
 ## Interfaces and behavior — proposed defaults
 
@@ -105,14 +159,29 @@ These are roadmap proposals, not implemented behavior or experimentally validate
 
 ## Progress and next action
 
-- Planning record saved; retrieval implementation has not begun under this roadmap.
-- First implementation deliverable: catalog audit and query/result contracts,
-  before feature extraction.
-- Next task: [TASK-001: Audit FSLD catalogs and annotation provenance](../tasks/TASK-001-catalog-audit.md).
+- Active execution authorized for TASK-001; model/extraction/ranking proposals
+  remain provisional. Audit implementation and measured provenance/eligibility are
+  recorded in the [experiment](../experiments/2026-11-05-fsld-catalog-audit.md).
+- M1 audit is complete: 35 tests pass, two local runs exit `0`, and all 14
+  comparable report artifacts match. Contracts
+  remain open, so M1 is not complete.
+- Next task after audit acceptance: [TASK-003: Retrieval contracts](../tasks/TASK-003-retrieval-contracts.md).
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction
   settings and benchmark commands in experiment notes.
+
+## Decomposition verification — 2026-11-05
+
+Read back all 13 issues using `gh issue list --repo valeesGB/MUSA --state all
+--limit 100 --json number,title,body,url,state,assignees,labels,milestone`.
+Verified twelve unique task IDs, reciprocal task/roadmap/issue links, dependency
+order and consistency, coverage of all five milestones, and verbatim acceptance
+checklist agreement between task records and issue bodies. At that readback all issues were open,
+unassigned, without labels or milestones. Local Markdown targets resolve;
+`git diff --check` passes. TASK-002 is unchanged. These checks verify planning
+consistency only; no retrieval implementation or research claim was validated.
+No LaTeX changed, so `make thesis` was not required.
 
 ## Change history
 
@@ -120,3 +189,12 @@ These are roadmap proposals, not implemented behavior or experimentally validate
   user-confirmed scope from proposed implementation defaults.
 - 2026-11-05: Refreshed links for the knowledge-base migration; draft status,
   milestone scope and next audit task are unchanged.
+- 2026-11-05: Decomposed into twelve linked GitHub issues and task records,
+  preserving TASK-001 and completed TASK-002; draft status and technical proposals remain unchanged.
+- 2026-11-05: Added scoped labels and five GitHub milestones at user request;
+  synchronized task metadata and verified persisted assignments.
+
+- 2026-11-05: Began authorized TASK-001 execution; activated roadmap, retaining
+  later tasks and technical choices as pending/provisional. Audit evidence linked above.
+
+- 2026-11-05: Completed TASK-001; contracts TASK-003 is next and M1 remains open.

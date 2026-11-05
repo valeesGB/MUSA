@@ -25,7 +25,9 @@
   English-only semantic text and explicit musical constraints. Build incrementally
   on the 400-loop FSLD proxy, then evaluate on the full library. The
   [download record](experiments/2026-11-05-fsld-download.md) reports 9,486 WAV
-  files with verified integrity; annotation correctness is still unaudited.
+  files with verified integrity; annotation provenance and conservative eligibility are now
+  [audited](experiments/2026-11-05-fsld-catalog-audit.md); musical correctness is
+  independently unvalidated.
 - Confirmed resource/evaluation choices: offline GPU access elsewhere, portable
   extraction artifacts, automatic evaluation only. Perceived stylistic relevance
   remains unvalidated without independent judgments.
@@ -45,6 +47,7 @@ The generic LaTeX layout is a starting point, pending university requirements.
 ## Related records
 
 [Knowledge base](README.md), [current status](status.md), [decisions](decisions.md),
-and [dataset specification](datasets/fsld.md). TODO: reconcile the older 9,455
-count with the recorded 9,486 files, and audit annotation provenance through
-[TASK-001](tasks/TASK-001-catalog-audit.md). This reorganization does not resolve it.
+and [dataset specification](datasets/fsld.md). The [catalog audit](experiments/2026-11-05-fsld-catalog-audit.md)
+traces the older 9,455 count to published sources; the discrepancy relative to
+9,486 archive files remains unresolved. Field eligibility supports annotation-based
+checks and does not establish independently validated musical correctness.

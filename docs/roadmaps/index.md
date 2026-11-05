@@ -5,4 +5,4 @@ IDs are permanent. Allocate the next unused number; retain completed and superse
 
 | ID | Title | Status | Updated | Record | Next task |
 | --- | --- | --- | --- | --- | --- |
-| RM-001 | MUSA multimodal music-library retrieval | draft | 2026-11-05 | [Roadmap](RM-001-multimodal-retrieval.md) | [TASK-001: Catalog audit](../tasks/TASK-001-catalog-audit.md) |
+| RM-001 | MUSA multimodal music-library retrieval | active | 2026-11-05 | [Roadmap](RM-001-multimodal-retrieval.md) · [Tracker #1](https://github.com/valeesGB/MUSA/issues/1) | [TASK-003: Retrieval contracts](../tasks/TASK-003-retrieval-contracts.md) |

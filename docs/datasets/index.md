@@ -3,7 +3,8 @@
 ## State
 
 Dataset specifications and deferred options. Integrity observations live in experiments;
-annotation correctness remains an open audit.
+annotation provenance and evaluation eligibility are recorded in the FSLD audit;
+musical correctness remains independently unvalidated.
 
 ## Updated
 
@@ -13,7 +14,7 @@ annotation correctness remains an open audit.
 
 | Note | Purpose | State |
 | --- | --- | --- |
-| [FSLD](fsld.md) | Primary library, annotation questions and proposed catalog fields | Working specification; historical counts/provenance unresolved |
+| [FSLD](fsld.md) | Primary library, annotation questions and proposed catalog fields | Audited provenance/policy; historical count discrepancy unresolved |
 | [Alternatives](alternatives.md) | MedleyDB, MusicCaps, SDD and historical priority table | Deferred; source claims need verification before reuse |
 
 ## Related records

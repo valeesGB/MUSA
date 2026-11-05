@@ -1,6 +1,7 @@
 """Catalog generator and exporter conforming to MUSA specifications."""
 
 import hashlib
+import re
 from pathlib import Path
 from typing import List, Optional
 
@@ -24,12 +25,17 @@ def compute_file_sha256(file_path: Path) -> str:
 
 def format_key_scale(key: Optional[str], mode: Optional[str]) -> Optional[str]:
     """Format key and mode into standard musical notation (e.g. 'C', 'Dm', 'F#m')."""
-    if not key or key.lower() == "none":
+    if not isinstance(key, str) or not isinstance(mode, str):
         return None
-    k = key.strip().capitalize()
-    if mode and mode.lower() == "minor":
-        return f"{k}m"
-    return k
+    tonic = key.strip()
+    scale = mode.strip().lower()
+    if not re.fullmatch(r"[A-Ga-g][#b]?", tonic):
+        return None
+    if scale not in {"min", "minor", "maj", "major"}:
+        return None
+    tonic = tonic[0].upper() + tonic[1:]
+    return tonic + ("m" if scale in {"min", "minor"} else "")
+
 
 
 def build_catalog_entry(sample: ProxySample, audio_path: Path, root_dir: Path) -> CatalogEntry:
