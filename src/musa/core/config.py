@@ -39,10 +39,34 @@ class Settings:
     def fsld_raw_dir(self) -> Path:
         return self.raw_dir / "fsld"
 
+    # Proxy dataset paths
+    @property
+    def fsld_proxy_dir(self) -> Path:
+        return self.fsld_raw_dir / "proxy"
+
+    @property
+    def fsld_proxy_audio_dir(self) -> Path:
+        return self.fsld_proxy_dir / "audio"
+
+    # Backward compatibility alias
     @property
     def fsld_audio_dir(self) -> Path:
-        return self.fsld_raw_dir / "audio"
+        return self.fsld_proxy_audio_dir
 
+    # Full dataset paths
+    @property
+    def fsld_full_dir(self) -> Path:
+        return self.fsld_raw_dir / "full"
+
+    @property
+    def fsld_full_zip_path(self) -> Path:
+        return self.fsld_full_dir / self.fsl10k_zip_filename
+
+    @property
+    def fsld_full_audio_dir(self) -> Path:
+        return self.fsld_full_dir / "audio"
+
+    # Shared metadata and annotations
     @property
     def fsld_annotations_dir(self) -> Path:
         return self.fsld_raw_dir / "annotations"
@@ -63,6 +87,14 @@ class Settings:
     @property
     def fsld_catalog_csv(self) -> Path:
         return self.processed_dir / "fsld_proxy_catalog.csv"
+
+    @property
+    def fsld_full_catalog_parquet(self) -> Path:
+        return self.processed_dir / "fsld_full_catalog.parquet"
+
+    @property
+    def fsld_full_catalog_csv(self) -> Path:
+        return self.processed_dir / "fsld_full_catalog.csv"
 
     # Zenodo constants
     zenodo_record_id: str = "3967852"

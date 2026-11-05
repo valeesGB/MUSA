@@ -1,5 +1,24 @@
 # Decision log
 
+## 2026-11-05 — Dual dataset architecture: proxy and full dataset separation
+
+- Decision: restructure `data/raw/fsld/` into explicit `proxy/` and `full/` subdirectories, while sharing common annotations (`annotations/`) and master metadata (`metadata.json`). Move the 400 proxy loops to `data/raw/fsld/proxy/audio/` and point `fsld_proxy_catalog.parquet` / `.csv` to this location. Build `scripts/download_full_dataset.py` with `download_file_resumable` to stream `FSL10K.zip` (8.84 GB) into `data/raw/fsld/full/` with HTTP Range resumption. Pre-generate the master full catalog (`fsld_full_catalog.parquet` and `.csv`, 9,486 rows) from cached metadata.
+- Reason: allows researchers to seamlessly switch between the lightweight 400-loop proxy dataset (for rapid testing, feature extraction verification, and CI) and the full 9,486-loop dataset (for large-scale benchmarking and final thesis evaluation) without path collisions or data duplication. Resumable downloads protect against network timeouts on the 8.84 GB payload.
+- Consequence: both catalogs co-exist in `data/processed/`. Download of the full 8.84 GB archive runs in the background with automatic resumption if interrupted.
+
+
+## 2026-11-05 — Acknowledgments chapter with Minecraft font and Julian Gough's End Poem
+
+- Decision: write the thesis acknowledgments in `thesis/chapters/00-acknowledgments.tex` using the text of Julian Gough's *End Poem* from Minecraft (dedicated by the author to the public domain, CC0) rendered in the authentic bitmap pixel font (`Minecraft.ttf` from dafont). Include it in `thesis/main.tex` in `\frontmatter` under the heading `Ringraziamenti`.
+- Reason: user requested writing the acknowledgments with the dafont Minecraft font and Julian Gough's End Poem in a separated TeX file in chapters.
+- Implementation:
+  - Downloaded `Minecraft.ttf` from dafont to `thesis/fonts/`.
+  - Generated `minecraft.enc`, `Minecraft.afm`, and `minecraft.tfm` using `fonttools` and TeX Live `afm2tfm`, along with `t1minecraft.fd` and dual-engine setup in `thesis/main.tex` (`pdfmapline` for pdfTeX, `fontspec` fallback for XeTeX/LuaTeX).
+  - Formatted the dialogue into the iconic centered layout with two distinct, print-friendly voice colors: Dark Aqua (`#007575`) for Speaker 1 and Dark Green (`#1A752C`) for Speaker 2.
+  - Parameterized the player name as `Valees_` with `\catcode`\_=12` in the chapter scope to support literal underscores without math-mode conflict, and preserved glitched thought tokens (`***§§§???`, `**??§§`).
+  - Added TeX Live binary path export to `Makefile` for standalone build reliability.
+- Consequence: `make thesis` compiles cleanly to `thesis/build/main.pdf` (32 pages), incorporating the acknowledgments spanning pages ii–vii in frontmatter, indexed in `Indice`.
+
 ## 2026-11-05 — Data engineering architecture and HTTP Range selective proxy ingestion
 
 - Decision: implement a dedicated data engineering pipeline in `src/musa/` backed by `ZenodoClient`, using HTTP Range requests to remotely inspect the central directory of Zenodo archive `FSL10K.zip` (8.84 GB) and extract only the target 400 proxy loops (`data/raw/fsld/audio/`) and `metadata.json`, coupled with consensus parsing of `annotations.zip`. Generate the local catalog conforming strictly to Section 4 of `docs/experiments/datasets.md` exported to `data/processed/fsld_proxy_catalog.parquet` and `.csv`.

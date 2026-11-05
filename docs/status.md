@@ -2,9 +2,24 @@
 
 ## State
 
-The research codebase is initialized in `src/musa/` using Python 3.12 managed with `uv` and `pyproject.toml`. The Freesound Loop Dataset (FSLD) proxy dataset (400 balanced loops: 100 bass, 100 drums, 100 keys, 100 lead) has been downloaded via HTTP Range requests and indexed to `data/processed/fsld_proxy_catalog.parquet` and `.csv`. All unit tests in `tests/` pass (6/6). The LaTeX manuscript compiles cleanly via TeX Live to `thesis/build/main.pdf` (26 pages).
+The research codebase in `src/musa/` manages both proxy and full dataset catalogs. The proxy dataset (400 balanced loops: 100 bass, 100 drums, 100 keys, 100 lead) is located in `data/raw/fsld/proxy/audio/` and indexed in `data/processed/fsld_proxy_catalog.parquet` and `.csv`. The master full dataset catalog (9,486 entries) has been generated in `data/processed/fsld_full_catalog.parquet` and `.csv`, and the background download of the complete 8.84 GB `FSL10K.zip` archive with HTTP Range resumption is running into `data/raw/fsld/full/`. All unit tests pass (6/6), and the LaTeX manuscript compiles cleanly via TeX Live to `thesis/build/main.pdf` (32 pages).
 
 ## Completed
+
+- Reorganized data folder for dual proxy & full dataset management:
+  - Structured `data/raw/fsld/` into distinct `proxy/` and `full/` subtrees while sharing common ground-truth annotations (`annotations/`), master catalog (`metadata.json`), and binary central directory cache.
+  - Relocated the 400 proxy loops to `data/raw/fsld/proxy/audio/` and updated `fsld_proxy_catalog.parquet` and `.csv` paths accordingly.
+  - Implemented `FSLDFullPipeline` in `src/musa/data/pipeline.py` and `scripts/download_full_dataset.py`, adding `download_file_resumable` to `ZenodoClient` to support resuming multi-gigabyte downloads over HTTP Range.
+  - Pre-generated the master full catalog (`data/processed/fsld_full_catalog.parquet` and `.csv`) with 9,486 entries, linking expert annotations, inferred instrument roles, BPM ground-truth, and BM25 text tags.
+  - Launched background download of the full 8.84 GB `FSL10K.zip` archive into `data/raw/fsld/full/` with progress tracking and automatic resume capability.
+
+
+- Integrated Minecraft font and Julian Gough's End Poem into thesis acknowledgments:
+  - Created dedicated chapter file `thesis/chapters/00-acknowledgments.tex`.
+  - Installed and configured the dafont Minecraft font (`thesis/fonts/Minecraft.ttf`) for TeX: generated TeX Font Metric (`minecraft.tfm`), custom character encoding (`minecraft.enc`), and NFSS font definition (`t1minecraft.fd`), with dual-engine support for pdfLaTeX and XeLaTeX/LuaLaTeX.
+  - Typeset Julian Gough's Minecraft End Poem (CC0) in authentic centered two-voice dialogue: Speaker 1 in Dark Aqua (`#007575`) and Speaker 2 in Dark Green (`#1A752C`), with player name set to `Valees_` (with `\catcode`\_=12` scoping to ensure literal underscores render natively without TeX math mode collisions) and styled glitched thoughts (`\mcglitch`).
+  - Added the acknowledgments chapter to `\frontmatter` in `thesis/main.tex` with `\markboth` and table of contents inclusion (`Ringraziamenti`).
+  - Verified clean compilation with `make thesis`, producing `thesis/build/main.pdf` (32 pages).
 
 - Implemented MUSA data engineering pipeline for FSLD proxy dataset:
   - Built `src/musa/data/zenodo_client.py`: enables selective HTTP Range requests to remotely parse the central directory of the 8.84 GB `FSL10K.zip` archive on Zenodo (record `3967852`) and decompress only the needed `.wav` and metadata files with exponential backoff and rate limit handling.

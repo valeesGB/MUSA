@@ -1,26 +1,45 @@
 # Data Directory Layout
 
-This directory stores datasets and processed catalogs for the MUSA project.
-Raw audio files and generated catalog binaries are excluded from version control (`.gitignore`).
+This directory stores datasets and processed catalogs for the MUSA project, organized to cleanly separate the rapid-prototyping **proxy dataset** (400 loops) from the **full production dataset** (9,486 loops).
 
-## Structure
+All raw audio files and catalog binaries are excluded from version control (`.gitignore`).
+
+## Directory Structure
 
 ```text
 data/
 ├── raw/
 │   └── fsld/
-│       ├── annotations/       # Expert ground-truth annotations (JSON) from Zenodo (record 3967852)
-│       ├── metadata.json      # Complete FSL10K metadata catalog from Zenodo
-│       └── audio/             # Downloaded .wav loop samples (2-15s)
+│       ├── annotations/             # Shared expert ground-truth annotations (JSON)
+│       ├── metadata.json            # Master FSL10K metadata catalog (JSON)
+│       ├── fsl10k_central_directory.bin # Cached ZIP64 central directory index
+│       ├── proxy/
+│       │   └── audio/               # 400 clean, single-instrument .wav loops (~430 MB)
+│       └── full/
+│           ├── FSL10K.zip           # Complete 8.84 GB raw Zenodo archive (in progress)
+│           └── audio/               # Full unpacked .wav collection (9,486 loops)
 └── processed/
-    ├── fsld_proxy_catalog.parquet  # Fast columnar catalog for MUSA multimodal retrieval
-    └── fsld_proxy_catalog.csv      # Human-readable export of the proxy catalog
+    ├── fsld_proxy_catalog.parquet   # Columnar proxy catalog (400 rows, pointing to proxy/audio/)
+    ├── fsld_proxy_catalog.csv       # Human-readable proxy catalog
+    ├── fsld_full_catalog.parquet    # Master full catalog (9,486 rows, pointing to full/audio/)
+    └── fsld_full_catalog.csv        # Human-readable full catalog
 ```
 
-## Reproducibility
+## Dataset Commands
 
-The proxy dataset can be downloaded and recreated deterministically at any time using:
-
+### 1. Proxy Dataset (400 loops, 100/role)
 ```bash
-python scripts/download_proxy_dataset.py --target-total 400 --seed 42
+python scripts/download_proxy_dataset.py --quota-per-role 100 --seed 42
+```
+
+### 2. Full Dataset (9,486 loops, 8.84 GB)
+```bash
+# Download complete archive with automatic resume support
+python scripts/download_full_dataset.py
+
+# Download archive and unpack all audio loops into data/raw/fsld/full/audio/
+python scripts/download_full_dataset.py --extract
+
+# Rebuild only the master full catalog (Parquet + CSV)
+python scripts/download_full_dataset.py --build-catalog-only
 ```

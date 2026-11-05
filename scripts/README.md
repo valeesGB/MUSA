@@ -4,7 +4,7 @@ Repeatable CLI commands, data ingestion pipelines, and experiment execution scri
 
 ## Ingestion & Dataset Preparation
 
-### Download Proxy Dataset (`FSLD`)
+### 1. Download Proxy Dataset (`FSLD`)
 
 Downloads and indexes a balanced, stratified proxy subset of the Freesound Loop Dataset (FSLD, Zenodo record `3967852`) following the specifications in [docs/experiments/datasets.md](file:///Users/valeriolisita/Projects/bsc-thesis/docs/experiments/datasets.md).
 
@@ -19,6 +19,29 @@ Parameters:
 * `--force`: force re-download of existing raw files.
 
 Output files:
-* `data/raw/fsld/audio/*.wav`: 400 clean, single-role, well-cut 44.1 kHz `.wav` loops.
+* `data/raw/fsld/proxy/audio/*.wav`: 400 clean, single-role, well-cut 44.1 kHz `.wav` loops.
 * `data/processed/fsld_proxy_catalog.parquet`: columnar catalog containing metadata and SHA-256 hashes.
 * `data/processed/fsld_proxy_catalog.csv`: human-readable catalog table.
+
+---
+
+### 2. Download Full Dataset (`FSLD` / `FSL10K`)
+
+Downloads the complete 8.84 GB `FSL10K.zip` archive with automatic resumption support, generates the 9,486-entry master catalog, and optionally extracts all audio files.
+
+```bash
+# Start background/interactive download with resume support
+python scripts/download_full_dataset.py
+
+# Download and extract all .wav files
+python scripts/download_full_dataset.py --extract
+
+# Rebuild only the full catalog from cached metadata
+python scripts/download_full_dataset.py --build-catalog-only
+```
+
+Output files:
+* `data/raw/fsld/full/FSL10K.zip`: complete Zenodo archive (8,841,802,341 bytes).
+* `data/raw/fsld/full/audio/*.wav`: 9,486 unpacked loop files (when `--extract` is used).
+* `data/processed/fsld_full_catalog.parquet`: 9,486-row master dataset catalog.
+* `data/processed/fsld_full_catalog.csv`: human-readable full catalog.

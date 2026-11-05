@@ -31,7 +31,7 @@ class FSLDProxyPipeline:
     def prepare_directories(self) -> None:
         """Create required directory hierarchy."""
         self.settings.fsld_annotations_dir.mkdir(parents=True, exist_ok=True)
-        self.settings.fsld_audio_dir.mkdir(parents=True, exist_ok=True)
+        self.settings.fsld_proxy_audio_dir.mkdir(parents=True, exist_ok=True)
         self.settings.processed_dir.mkdir(parents=True, exist_ok=True)
 
     def get_zenodo_files_map(self) -> Dict[str, dict]:
@@ -118,14 +118,14 @@ class FSLDProxyPipeline:
         to_download: List[Tuple[ProxySample, Path]] = []
 
         for sample in samples:
-            dest_wav = self.settings.fsld_audio_dir / f"{sample.sound_id}.wav"
+            dest_wav = self.settings.fsld_proxy_audio_dir / f"{sample.sound_id}.wav"
             if dest_wav.exists() and dest_wav.stat().st_size > 0 and not force:
                 downloaded.append((sample, dest_wav))
             else:
                 to_download.append((sample, dest_wav))
 
         if not to_download:
-            logger.info(f"All {len(downloaded)} proxy audio files already exist locally in {self.settings.fsld_audio_dir}")
+            logger.info(f"All {len(downloaded)} proxy audio files already exist locally in {self.settings.fsld_proxy_audio_dir}")
             return downloaded
 
         logger.info(f"Downloading {len(to_download)} audio files ({len(downloaded)} already cached)...")
@@ -224,4 +224,194 @@ class FSLDProxyPipeline:
         logger.info(f"CSV catalog:     {self.settings.fsld_catalog_csv}")
         logger.info("==================================================")
 
+        return df
+
+
+class FSLDFullPipeline:
+    """Orchestrates downloading the complete FSL10K.zip archive (8.84 GB),
+    extracting the full dataset, and generating the master full local catalog.
+    """
+
+    def __init__(self, settings: Optional[Settings] = None, client: Optional[ZenodoClient] = None):
+        self.settings = settings or get_settings()
+        self.client = client or ZenodoClient()
+        self._record_data: Optional[dict] = None
+
+    def prepare_directories(self) -> None:
+        """Create directory structure for full dataset."""
+        self.settings.fsld_full_dir.mkdir(parents=True, exist_ok=True)
+        self.settings.fsld_full_audio_dir.mkdir(parents=True, exist_ok=True)
+        self.settings.fsld_annotations_dir.mkdir(parents=True, exist_ok=True)
+        self.settings.processed_dir.mkdir(parents=True, exist_ok=True)
+
+    def get_zenodo_files_map(self) -> Dict[str, dict]:
+        if self._record_data is None:
+            self._record_data = self.client.get_record(self.settings.zenodo_record_id)
+        files = self._record_data.get("files", [])
+        return {f["key"]: f for f in files}
+
+    def download_archive(self, force: bool = False) -> Path:
+        """Download FSL10K.zip with resumption support."""
+        self.prepare_directories()
+        files_map = self.get_zenodo_files_map()
+        fsl10k_meta = files_map.get(self.settings.fsl10k_zip_filename)
+        if not fsl10k_meta:
+            raise KeyError(f"{self.settings.fsl10k_zip_filename} not found in Zenodo record")
+
+        url = fsl10k_meta["links"]["self"]
+        size = fsl10k_meta["size"]
+        dest = self.settings.fsld_full_zip_path
+
+        logger.info("==================================================")
+        logger.info("Starting Full FSLD Dataset Download (FSL10K.zip)")
+        logger.info(f"Target archive: {dest} ({size:,} bytes)")
+        logger.info("==================================================")
+
+        return self.client.download_file_resumable(url=url, dest_path=dest, expected_size=size)
+
+    def extract_audio_from_archive(self, force: bool = False) -> int:
+        """Extract all audio/wav/*.wav files from local FSL10K.zip into full/audio/."""
+        zip_path = self.settings.fsld_full_zip_path
+        if not zip_path.exists():
+            raise FileNotFoundError(f"Archive {zip_path} not found. Must download first.")
+
+        logger.info(f"Scanning archive {zip_path} for audio files...")
+        extracted_count = 0
+        with zipfile.ZipFile(zip_path, "r") as z:
+            audio_members = [m for m in z.namelist() if m.startswith("audio/wav/") and m.endswith(".wav")]
+            logger.info(f"Found {len(audio_members)} audio files in archive. Extracting to {self.settings.fsld_full_audio_dir}...")
+
+            with tqdm(total=len(audio_members), desc="Extracting full audio", unit="file") as pbar:
+                for member in audio_members:
+                    filename = member[len("audio/wav/") :]
+                    sid_str = filename.split("_")[0]
+                    try:
+                        dest_wav = self.settings.fsld_full_audio_dir / f"{sid_str}.wav"
+                        if not dest_wav.exists() or force:
+                            with z.open(member) as source, open(dest_wav, "wb") as target:
+                                target.write(source.read())
+                        extracted_count += 1
+                    except Exception as e:
+                        logger.warning(f"Error extracting {member}: {e}")
+                    pbar.update(1)
+
+        return extracted_count
+
+    def build_full_catalog(self) -> pd.DataFrame:
+        """Generate master catalog for all 9,486 loops in the full dataset."""
+        logger.info("Building master full dataset catalog (Parquet and CSV) from metadata and annotations...")
+        self.prepare_directories()
+
+        # 1. Central directory
+        if self.settings.fsld_cd_cache_path.exists():
+            with open(self.settings.fsld_cd_cache_path, "rb") as f:
+                cd_bytes = f.read()
+            cd_entries = self.client.parse_zip_central_directory(cd_bytes)
+        else:
+            files_map = self.get_zenodo_files_map()
+            meta = files_map[self.settings.fsl10k_zip_filename]
+            cd_entries = self.client.get_zip_central_directory(
+                meta["links"]["self"],
+                meta["size"],
+                cache_path=self.settings.fsld_cd_cache_path,
+            )
+
+        audio_by_sid: Dict[int, str] = {}
+        for name in cd_entries.keys():
+            if name.startswith("audio/wav/") and name.endswith(".wav"):
+                filename = name[len("audio/wav/") :]
+                sid_str = filename.split("_")[0]
+                try:
+                    audio_by_sid[int(sid_str)] = filename
+                except ValueError:
+                    pass
+
+        # 2. Annotations & Metadata
+        annotations = FsldDataLoader.load_annotations_from_dir(self.settings.fsld_annotations_dir)
+        metadata = FsldDataLoader.load_metadata(self.settings.fsld_metadata_path)
+
+        # Role keyword inference for un-annotated loops
+        role_mapping = self.settings.instrumentation_to_role
+        catalog_entries: List[CatalogEntry] = []
+
+        from musa.data.catalog import format_key_scale
+
+        for sid, filename in sorted(audio_by_sid.items()):
+            annot = annotations.get(sid)
+            meta_item = metadata.get(sid)
+
+            # Determine role
+            role = "other"
+            if annot and annot.active_instruments:
+                for inst in annot.active_instruments:
+                    if inst in role_mapping:
+                        role = role_mapping[inst]
+                        break
+                if role == "other":
+                    role = annot.active_instruments[0]
+            elif meta_item:
+                tags_str = " ".join(t.lower() for t in meta_item.tags)
+                name_str = meta_item.name.lower()
+                full_text = f"{tags_str} {name_str}"
+                if "bass" in full_text:
+                    role = "bass"
+                elif any(w in full_text for w in ["drum", "beat", "percussion"]):
+                    role = "drums"
+                elif any(w in full_text for w in ["piano", "organ", "chord", "key", "string", "pad", "harmony"]):
+                    role = "keys"
+                elif any(w in full_text for w in ["guitar", "lead", "synth", "solo", "melody", "riff"]):
+                    role = "lead"
+
+            # Determine BPM
+            bpm = None
+            if annot and annot.bpm:
+                bpm = annot.bpm
+
+            # Key
+            key_gt = None
+            if annot and annot.key and annot.key != "none":
+                key_gt = format_key_scale(annot.key, annot.mode)
+
+            # Text tags
+            text_parts = []
+            if meta_item and meta_item.name:
+                text_parts.append(meta_item.name)
+            if meta_item and meta_item.tags:
+                text_parts.extend(meta_item.tags)
+            if annot and annot.genres:
+                text_parts.extend(annot.genres)
+            text_parts.append(role)
+            seen = set()
+            clean_tags = []
+            for t in text_parts:
+                t_clean = t.strip()
+                if t_clean.lower() not in seen:
+                    seen.add(t_clean.lower())
+                    clean_tags.append(t_clean)
+            text_tags = ", ".join(clean_tags)
+
+            rel_path = f"data/raw/fsld/full/audio/{sid}.wav"
+
+            entry = CatalogEntry(
+                sample_id=f"fsld_full_{sid}",
+                file_path=rel_path,
+                source_dataset="FSLD",
+                role=role,
+                bpm_gt=bpm,
+                bpm_librosa=None,
+                key_gt=key_gt,
+                lfer=None,
+                spectral_centroid=None,
+                rms_mean=None,
+                text_tags=text_tags,
+                embedding_id=None,
+            )
+            catalog_entries.append(entry)
+
+        df = export_catalog(
+            entries=catalog_entries,
+            parquet_path=self.settings.fsld_full_catalog_parquet,
+            csv_path=self.settings.fsld_full_catalog_csv,
+        )
+        logger.info(f"Master full catalog generated: {len(df)} entries exported to {self.settings.fsld_full_catalog_parquet}")
         return df

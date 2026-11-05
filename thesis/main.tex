@@ -45,9 +45,23 @@ top=    1 in
 \rhead{\footnotesize{Titolo abbreviato come intestazione}}
 }
 
-%Other
+% Other
 \usepackage{comment}
 \usepackage{amsmath}
+
+% Font Minecraft per i ringraziamenti
+\usepackage{iftex}
+\ifpdftex
+  \pdfmapline{+minecraft Minecraft <minecraft.enc <Minecraft.ttf}
+  \newcommand{\minecraftfont}{\fontfamily{minecraft}\selectfont}
+\else
+  \usepackage{fontspec}
+  \newfontfamily\minecraftfont{Minecraft}[
+    Path = fonts/,
+    Extension = .ttf,
+    UprightFont = *
+  ]
+\fi
 
 %Testo riempitivo
 \usepackage{lipsum}
@@ -119,6 +133,10 @@ and Sound Arrangement\par}
 \cleardoublepage
 
 
+\cleardoublepage
+\input{chapters/00-acknowledgments}
+
+\cleardoublepage
 {\setstretch{1.5}
 \tableofcontents
 }

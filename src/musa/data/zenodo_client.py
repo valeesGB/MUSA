@@ -104,6 +104,84 @@ class ZenodoClient:
                 logger.warning(f"Download attempt {attempt} failed: {err}. Retrying in {sleep_time}s...")
                 time.sleep(sleep_time)
 
+    def download_file_resumable(
+        self,
+        url: str,
+        dest_path: Path,
+        expected_size: Optional[int] = None,
+        chunk_size: int = 1024 * 1024,
+    ) -> Path:
+        """Stream and download a large file with support for resuming interrupted downloads."""
+        dest_path.parent.mkdir(parents=True, exist_ok=True)
+        if dest_path.exists() and (expected_size is None or dest_path.stat().st_size == expected_size):
+            logger.info(f"Target file already completely downloaded: {dest_path} ({dest_path.stat().st_size:,} bytes)")
+            return dest_path
+
+        part_path = dest_path.with_suffix(dest_path.suffix + ".part")
+        downloaded_bytes = part_path.stat().st_size if part_path.exists() else 0
+
+        if expected_size and downloaded_bytes == expected_size:
+            os.replace(part_path, dest_path)
+            logger.info(f"Finalized completed download: {dest_path}")
+            return dest_path
+
+        for attempt in range(1, self.max_retries + 1):
+            try:
+                headers = {}
+                if downloaded_bytes > 0:
+                    headers["Range"] = f"bytes={downloaded_bytes}-"
+                    logger.info(f"Resuming download of {dest_path.name} from byte {downloaded_bytes:,} / {expected_size or 'unknown'}...")
+                    mode = "ab"
+                else:
+                    logger.info(f"Starting download of {dest_path.name} ({expected_size or 'unknown'} bytes)...")
+                    mode = "wb"
+
+                with self.session.get(url, headers=headers, stream=True, timeout=self.timeout) as resp:
+                    if resp.status_code == 429:
+                        retry_after = int(resp.headers.get("Retry-After", 2**attempt))
+                        sleep_time = max(retry_after, 2**attempt)
+                        logger.warning(f"Rate limited (429). Retrying in {sleep_time}s...")
+                        time.sleep(sleep_time)
+                        continue
+
+                    if downloaded_bytes > 0 and resp.status_code == 200:
+                        logger.warning("Server ignored Range header; restarting download from byte 0")
+                        downloaded_bytes = 0
+                        mode = "wb"
+
+                    resp.raise_for_status()
+                    total_size = expected_size or (int(resp.headers.get("content-length", 0)) + downloaded_bytes)
+
+                    with open(part_path, mode) as f, tqdm(
+                        total=total_size,
+                        initial=downloaded_bytes,
+                        unit="B",
+                        unit_scale=True,
+                        desc=dest_path.name,
+                    ) as pbar:
+                        for chunk in resp.iter_content(chunk_size=chunk_size):
+                            if chunk:
+                                f.write(chunk)
+                                downloaded_bytes += len(chunk)
+                                pbar.update(len(chunk))
+
+                # Check completeness
+                final_size = part_path.stat().st_size
+                if expected_size and final_size != expected_size:
+                    raise IOError(f"Part file size {final_size} does not match expected {expected_size}")
+
+                os.replace(part_path, dest_path)
+                logger.info(f"Successfully downloaded {dest_path} ({final_size:,} bytes)")
+                return dest_path
+
+            except Exception as err:
+                if attempt == self.max_retries:
+                    raise RuntimeError(f"Failed to download {dest_path.name} after {attempt} attempts: {err}")
+                downloaded_bytes = part_path.stat().st_size if part_path.exists() else 0
+                sleep_time = 2**attempt
+                logger.warning(f"Download attempt {attempt} failed ({err}). Resuming in {sleep_time}s...")
+                time.sleep(sleep_time)
+
     def fetch_range(self, url: str, start_byte: int, end_byte: int) -> bytes:
         """Fetch a specific byte range over HTTP with retries and 429 rate limit handling."""
         headers = {"Range": f"bytes={start_byte}-{end_byte}"}
