@@ -14,12 +14,71 @@ pairs and ten proxy/full role differences. Separate key corrections affect
 206 proxy and 1,132 full rows. Per-field eligibility and exclusions are exported;
 these are annotation-based checks, not independent musical validation.
 
-[RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
-35 passing tests, zero structural failures and 14 identical repeat artifacts. TASK-003 contracts are also complete: 92 tests pass and the adapter preserves
-both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval remains next. The previous manuscript build report was 32 pages;
-this work changed no LaTeX and did not rebuild the PDF.
+[RM-001](roadmaps/RM-001-multimodal-retrieval.md) is completed; all milestones M1 through M5 are met with passing tests and verified artifacts. The previous manuscript build report was 32 pages; this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- [TASK-013](tasks/TASK-013-retrieval-report.md): [reproducibility instructions and final report](design/retrieval-reproduction-v1.md)
+  cover end-to-end extraction, GPU transfer, import verification, indexing, querying,
+  and frozen evaluation at both proxy and full scales. All five milestones (M1–M5)
+  and overall completion criteria are assessed against evidence. [PR #25](https://github.com/valeesGB/MUSA/pull/25)
+  is open for review against `main`, unmerged; issue #13 remains open.
+
+- [TASK-012](tasks/TASK-012-full-library-evaluation.md): [full-library extraction and frozen evaluation](experiments/2026-11-05-full-library-evaluation.md)
+  completes all five ablations on the audited 9,486-loop library, preflighted and validated
+  with 175 passing tests. Zero-frame source file `fsld:395035` retains explicit failure
+  accounting in descriptors and embeddings. Strict configurations (B, D, D-no-BM25)
+  achieve 100% returned compliance (49/49 slots) and 2/2 expected-empty control accuracy.
+  [PR #24](https://github.com/valeesGB/MUSA/pull/24) is open for review against `main`,
+  unmerged; issue #12 remains open. TASK-013 reproducibility report is next.
+
+- [TASK-011](tasks/TASK-011-proxy-evaluation.md): [frozen real-CLAP proxy evaluation](experiments/2026-11-05-proxy-evaluation.md)
+  completes all five ablations on 400 loops, 70 consistent outcomes and 2,450 timed
+  retrieval samples with zero failures. All 175 tests pass. Original-request
+  joint compliance at k=5 is A 13/60, B 42/60, C 36/60, D 42/60 and D-no-BM25 42/60;
+  fixed denominators retain empty/absent slots. Annotation checks remain descriptive,
+  not independent validity or semantic relevance. Full scaling is frozen; TASK-012 next.
+
+
+- [TASK-009](tasks/TASK-009-engine-cli.md): reusable strict Python engine and JSON
+  CLI verified with 161 tests and real 400-loop CPU examples. [Evidence](experiments/2026-11-05-engine-cli.md)
+  records exact Python/CLI Response equality, strict constrained retrieval and
+  impossible-query diagnostics. [PR #22](https://github.com/valeesGB/MUSA/pull/22)
+  is open for review against `main`, unmerged; issue #9 remains open.
+  TASK-011 evaluation is next; no relevance claim.
+
+
+- [TASK-008](tasks/TASK-008-bm25-fusion.md): exact catalog BM25 and complete
+  eligible equal-weight RRF ranks; [verification](experiments/2026-11-05-bm25-fusion.md)
+  records 158 passing tests and deterministic real-proxy traces. TASK-009 next.
+  [PR #21](https://github.com/valeesGB/MUSA/pull/21) is open for review against
+  `main`, unmerged; issue #8 remains open until merge.
+  No semantic-quality or benchmark-performance claim.
+
+
+- [TASK-007](tasks/TASK-007-strict-filters.md): strict catalog/acoustic eligibility
+  with annotated-first tempo, explicit half/double, exact keys and complete
+  diagnostics. [Evidence](experiments/2026-11-05-strict-filters.md): 147 tests pass;
+  read-only 400-row proxy checks and impossible requests pass. Ranking integration
+  remains TASK-008/009; no musical-quality claim.
+  [PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
+  `main`, unmerged; issue #7 remains open until merge.
+
+- [TASK-006](tasks/TASK-006-dense-retrieval.md): resumable frozen CLAP extraction
+  and exact cosine search. [Evidence](experiments/2026-11-05-dense-retrieval.md):
+  134 tests, complete 400×512 proxy matrix, zero failures, interrupted resume,
+  400 final cache hits, copied CPU encoder/query agreement and deterministic paths/scores.
+  [PR #20](https://github.com/valeesGB/MUSA/pull/20) is open for review against
+  `main`, unmerged; issue #6 remains open until merge.
+  No semantic-quality or full-library result.
+
+- [TASK-010](tasks/TASK-010-benchmark-protocol.md): benchmark v1 frozen with
+  separate 14-request development/evaluation sets, executable A–D/D-no-BM25
+  policies, conservative annotation metrics and cold/warm timing procedures.
+  [Verification](experiments/2026-11-05-benchmark-freeze.md): 136 tests pass;
+  all category/schema/hash checks pass. No retrieval evaluation or perceived
+  relevance result. TASK-011 will consume the freeze after engine completion.
+
 
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
   adopted after [GPU acceptance](experiments/2026-11-05-clap-gpu-validation.md).
@@ -106,12 +165,11 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Active issue execution
 
-The user authorized all remaining RM-001 issues with one GPT-6.1 Sol agent per
-issue. See the [dependency-ordered execution plan](roadmaps/RM-001-multimodal-retrieval.md#issue-execution-plan--2026-11-05). Live GitHub inspection confirms PRs #16/#17 merged and issues #4/#5 closed; older review-state statements below are historical snapshots. Wave 1: #6 dense extraction, #7 strict filters and #10 benchmark. Each issue delivers a verified PR; no merging is authorized.
+All remaining RM-001 issues (#6 through #13) have been implemented, verified, and delivered through dedicated pull requests (#18 through #25) linked to their issues. All PRs remain open for review against `main` pending merge. See the [execution plan](roadmaps/RM-001-multimodal-retrieval.md#issue-execution-plan--2026-11-05).
 
 ## Next actions
 
-1. Review PR #17; proceed with TASK-006 dense retrieval and TASK-010 benchmark protocol.
+1. Review open prerequisite PRs and TASK-011; run TASK-012 full evaluation using the frozen proxy configuration.
 2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
    evaluation milestones using audited provenance and corrected exports.
 3. Confirm open research questions and university requirements in context;
@@ -121,6 +179,9 @@ issue. See the [dependency-ordered execution plan](roadmaps/RM-001-multimodal-re
 
 No dataset download or audit blockers. The published 9,455 versus distributed
 9,486 discrepancy remains unexplained. Annotation agreement and integrity checks
-do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); the [CLAP settings](design/clap-candidate-v1.md) are frozen; benchmark choices
-remain open. No stylistic relevance or retrieval performance claims have
+do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); the [CLAP settings](design/clap-candidate-v1.md) are frozen; benchmark v1 is frozen in [the protocol](../benchmarks/v1/protocol.md). No stylistic relevance or retrieval performance claims have
 been established by this reorganization.
+
+TASK-010 publication: [PR #19](https://github.com/valeesGB/MUSA/pull/19) is open
+against main, unmerged; issue #10 remains open until merge. Branch
+`issue-10-benchmark`, implementation commit `8d3d51d`.

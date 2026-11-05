@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "split": "development",
+  "queries": [
+    {
+      "id": "development-01",
+      "category": "role-only",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "role": "bass"
+      }
+    },
+    {
+      "id": "development-02",
+      "category": "role-only",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "role": "drums"
+      }
+    },
+    {
+      "id": "development-03",
+      "category": "semantic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Warm jazz bass groove"
+      }
+    },
+    {
+      "id": "development-04",
+      "category": "semantic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Dry shuffled percussion"
+      }
+    },
+    {
+      "id": "development-05",
+      "category": "BPM",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "bpm": {
+          "target": 100
+        }
+      }
+    },
+    {
+      "id": "development-06",
+      "category": "BPM",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "bpm": {
+          "target": 110,
+          "half_double": true
+        }
+      }
+    },
+    {
+      "id": "development-07",
+      "category": "key",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "key": "Am"
+      }
+    },
+    {
+      "id": "development-08",
+      "category": "key",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "key": "G"
+      }
+    },
+    {
+      "id": "development-09",
+      "category": "acoustic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "lfer": {
+          "lower": 0.45
+        }
+      }
+    },
+    {
+      "id": "development-10",
+      "category": "acoustic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "spectral_centroid_hz": {
+          "upper": 1800
+        }
+      }
+    },
+    {
+      "id": "development-11",
+      "category": "combined",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Warm jazz bass groove",
+        "role": "bass",
+        "bpm": {
+          "target": 100
+        },
+        "key": "Am",
+        "lfer": {
+          "lower": 0.4
+        }
+      }
+    },
+    {
+      "id": "development-12",
+      "category": "combined",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "role": "bass",
+        "rms_mean": {
+          "lower": 0.01
+        },
+        "spectral_centroid_hz": {
+          "lower": 500
+        }
+      }
+    },
+    {
+      "id": "development-13",
+      "category": "impossible",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "bpm": {
+          "target": 1000000000.0,
+          "tolerance": 0
+        }
+      }
+    },
+    {
+      "id": "development-14",
+      "category": "impossible",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "spectral_centroid_hz": {
+          "lower": 1000000000.0
+        }
+      }
+    }
+  ]
+}

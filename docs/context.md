@@ -41,7 +41,7 @@
 
 - University template, citation style, and submission format.
 - Manuscript language, deadline, supervisor, and degree programme.
-- Full-library extraction policy and benchmark specification; track these in RM-001 and linked tasks.
+- Full-library extraction/evaluation proceeds through TASK-012 using the [frozen proxy settings](experiments/artifacts/proxy-evaluation-v1/scaling.json); independent semantic judgments remain outside the automatic-only scope.
 
 The generic LaTeX layout is a starting point, pending university requirements.
 

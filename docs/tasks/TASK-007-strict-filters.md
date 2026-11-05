@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-007 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#7](https://github.com/valeesGB/MUSA/issues/7) |
@@ -18,8 +18,8 @@ Implement strict catalog and acoustic filters for RM-001 milestone 4.
 
 ## Prerequisites and constraints
 
-Complete the linked dependencies before acceptance. RM-001 remains draft; its
-technical defaults are proposals until adopted with documented rationale and evidence.
+TASK-004 acceptance is complete. RM-001 is active; adopted query semantics and
+acoustic domains are fixed in their linked design records.
 Use English-only structured queries, automatic-only evaluation and portable GPU
 artifacts. Exclude LLM interpretation, reference audio, composition and REAPER.
 Filter compliance does not establish annotation validity or perceived relevance.
@@ -38,20 +38,27 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Acceptance criteria
 
-- [ ] Role, BPM, exact-key and acoustic constraints obey the adopted query contract without silent relaxation.
-- [ ] Missing values, inclusive/exclusive boundaries, invalid inputs and impossible requests have verified behavior and diagnostics.
-- [ ] Annotated versus estimated BPM selection preserves provenance.
-- [ ] Optional half/double-tempo matching is explicit and tested separately from default matching.
+- [x] Role, BPM, exact-key and acoustic constraints obey the adopted query contract without silent relaxation.
+- [x] Missing values, inclusive/exclusive boundaries, invalid inputs and impossible requests have verified behavior and diagnostics.
+- [x] Annotated versus estimated BPM selection preserves provenance.
+- [x] Optional half/double-tempo matching is explicit and tested separately from default matching.
+
+## Delivery
+
+[PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
+`main`, unmerged, with `Closes #7`. Issue #7 remains open until merge.
+Implementation commit: `06d9ecc`.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+All four criteria are verified by 20 focused tests and the 147-test full suite.
+Read-only proxy checks cover 400 candidates, independent diagnostics, impossible
+constraints and input-order invariance. See [recorded evidence](../experiments/2026-11-05-strict-filters.md).
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then implement candidate eligibility using contract-defined provenance and missing-value rules.
+- Blockers: none; prerequisite TASK-004 acceptance is complete.
+- Next action: review the linked pull request; integrate filtering before ranking in TASK-008/009.
 
 ## Related files and memory
 
@@ -62,3 +69,19 @@ outcomes and dated experiment links before checking acceptance boxes.
 ## Change history
 
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+
+## Detailed resolution plan — 2026-11-05
+
+1. Add a reusable `filter_candidates` API over validated Query, Sample and optional
+   Descriptors records, requiring explicit proxy/full catalog selection. Validate
+   duplicate IDs, descriptor identity/hash alignment and all input domains.
+2. Evaluate every requested field independently for every selected membership;
+   retain per-candidate observations and aggregate pass/fail/missing counts.
+   Preserve label and descriptor provenance; prefer annotated BPM regardless of
+   evaluation eligibility. Return every eligible candidate for downstream ranking.
+3. Use adopted Tempo matching and exact normalized keys, inclusive bounds, explicit
+   half/double opt-in, and strict missing exclusions only on requested fields.
+   Sort by canonical ID, preserve failure reasons, and never relax impossible queries.
+4. Verify synthetic boundary/missing/invalid/role-disagreement cases and real proxy
+   descriptors read-only, run the complete test suite, record commands and limits
+   in a dated registered experiment, then commit/push and open a linked PR.
