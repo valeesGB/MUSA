@@ -1,6 +1,5 @@
 """End-to-end ingestion and sampling pipeline for MUSA Freesound Loop Dataset."""
 
-import os
 import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path

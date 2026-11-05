@@ -17,7 +17,7 @@ src/musa/
     ├── fsld_loader.py    # Consensus parser for annotations.zip and metadata.json
     ├── pipeline.py       # End-to-end download, selective ZIP extraction, and indexing orchestrator
     ├── sampler.py        # Deterministic stratified sampler balancing musical roles
-    ├── schemas.py        # Pydantic schemas strictly matching docs/experiments/datasets.md
+    ├── schemas.py        # Pydantic schemas strictly matching docs/datasets/fsld.md
     └── zenodo_client.py  # HTTP Range requests, remote ZIP directory parser, and retry backoff
 ```
 

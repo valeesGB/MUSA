@@ -22,6 +22,13 @@ to build under that roadmap. See [context](context.md) for confirmed scope and
 
 ## Completed
 
+- Repository cleanup (2026-11-05): removed unused methodology/results/appendix
+  scaffolds, empty bibliography, duplicate figure logos and duplicate font tree.
+  Font files now share the thesis root for both engine branches. Corrected README
+  assembly/bibliography guidance and source documentation's dataset path; removed
+  unused configuration and imports. Retained the historical abstract PDF pending
+  a reproducible standalone export workflow. All six Python tests pass.
+  `make thesis` converted icons but could not build: `latexmk` is unavailable.
 - Reorganized documentation and added question-based navigation, section indexes,
   state labels, source summaries and memory templates. See
   [TASK-002](tasks/TASK-002-docs-knowledge-base.md) and the

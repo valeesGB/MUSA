@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict
 
 
 def find_project_root() -> Path:
@@ -47,11 +47,6 @@ class Settings:
     @property
     def fsld_proxy_audio_dir(self) -> Path:
         return self.fsld_proxy_dir / "audio"
-
-    # Backward compatibility alias
-    @property
-    def fsld_audio_dir(self) -> Path:
-        return self.fsld_proxy_audio_dir
 
     # Full dataset paths
     @property
@@ -98,14 +93,8 @@ class Settings:
 
     # Zenodo constants
     zenodo_record_id: str = "3967852"
-    zenodo_api_url: str = "https://zenodo.org/api/records/3967852"
     annotations_filename: str = "annotations.zip"
     fsl10k_zip_filename: str = "FSL10K.zip"
-
-    # Proxy dataset sampling parameters
-    default_seed: int = 42
-    default_quota_per_role: int = 100
-    target_roles: Tuple[str, ...] = ("bass", "drums", "keys", "lead")
 
     # Mapping raw annotation keys to MUSA standardized roles
     instrumentation_to_role: Dict[str, str] = field(

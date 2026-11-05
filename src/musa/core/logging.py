@@ -2,7 +2,6 @@
 
 import logging
 import sys
-from typing import Optional
 
 
 def get_logger(name: str = "musa", level: int = logging.INFO) -> logging.Logger:
