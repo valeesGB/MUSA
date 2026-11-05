@@ -104,6 +104,11 @@ this work changed no LaTeX and did not rebuild the PDF.
   [download evidence](experiments/2026-11-05-fsld-download.md) and
   [historical status log](archive/2026-11-05-status-log.md).
 
+## Active issue execution
+
+The user authorized all remaining RM-001 issues with one GPT-6.1 Sol agent per
+issue. See the [dependency-ordered execution plan](roadmaps/RM-001-multimodal-retrieval.md#issue-execution-plan--2026-11-05). Live GitHub inspection confirms PRs #16/#17 merged and issues #4/#5 closed; older review-state statements below are historical snapshots. Wave 1: #6 dense extraction, #7 strict filters and #10 benchmark. Each issue delivers a verified PR; no merging is authorized.
+
 ## Next actions
 
 1. Review PR #17; proceed with TASK-006 dense retrieval and TASK-010 benchmark protocol.

@@ -214,3 +214,37 @@ No LaTeX changed, so `make thesis` was not required.
 
 - 2026-11-05: Completed TASK-005 GPU/CPU acceptance and adopted encoder settings;
   TASK-006 is next and M3 remains open.
+
+## Issue execution plan — 2026-11-05
+
+User authorized all open issues, one GPT-6.1 Sol agent per issue, using low
+reasoning effort (the available equivalent of requested “light”). Live inspection
+found issues #1 and #6–#13 open; PRs #14–#17 are merged. Main baseline: `259e46c`.
+The GitHub connector returned 422; authenticated `gh` supplies repository access.
+The fff MCP server is unavailable in this session; use `rg` for discovery.
+
+| Wave | Issue / owner | Planned implementation and verification |
+| --- | --- | --- |
+| 1 | #6 / dense agent | Resumable hash/config-keyed frozen CLAP extraction, portable aligned manifests, exact cosine ranking; interruption/staleness/tie tests and real 400-loop GPU extraction plus CPU query/transfer checks. |
+| 1 | #7 / filters agent | Contract-based role, annotated-first tempo, exact key and inclusive acoustic bounds; test missing values, boundaries, impossible requests, diagnostics and explicit half/double tempo. |
+| 1 | #10 / benchmark agent | Freeze versioned English development/evaluation queries, executable A–D and no-BM25 definitions, metric denominators and cold/warm latency protocol; validate schemas and category coverage before evaluation. |
+| 2 | #8 / fusion agent | Integrate verified #6/#7, document BM25 fields/tokenization and equal-weight RRF; test complete eligible rankings, ties, empty lexical matches and reproducibility. |
+| 3 | #9 / engine agent | Reusable engine and structured JSON CLI, actionable errors and proxy examples; verify Python/CLI equivalence and contract-valid results. |
+| 4 | #11 / proxy agent | Integrate #9/#10, run frozen five-configuration proxy evaluation, preserve machine-readable reports, environment, failures and separate latencies; freeze scaling configuration. |
+| 5 | #12 / full agent | Run same portable/resumable pipeline and benchmark on all 9,486 samples; validate completeness/alignment/hashes and document deviations and comparability. |
+| 6 | #13 / report agent | Verify reproducibility commands, link both reports and frozen versions, assess each completion criterion with evidence and explicit limits. |
+| 7 | #1 / tracker agent | Reconcile roadmap, registries and current status with all verified deliverables and PR states; assess tracker acceptance and open final linked PR. |
+
+At most three issue agents run concurrently. Each owns an isolated worktree and
+issue branch; dependent branches integrate prerequisite commits without merging
+GitHub PRs. Shared source data remain unchanged. Each agent reads startup guidance
+and linked task/design/experiment records, records an issue-specific plan before
+edits, and updates its task, registry, project status, relevant design/decisions
+and experiment index with commands and actual evidence. Registry edits are
+reconciled when dependent branches integrate. No new task IDs are needed.
+
+Every issue delivers verified commits, a pushed branch and a PR against `main`
+with `Closes #N`, behavior, verification and limitations. PR links/review state are
+recorded in memory. Issues remain open pending merge; no agent may merge PRs.
+Later acceptance waits for prerequisite evidence; automatic annotation checks
+never establish independent musical validity or perceived semantic relevance.
