@@ -25,6 +25,8 @@ this work changed no LaTeX and did not rebuild the PDF.
   and exact cosine search. [Evidence](experiments/2026-11-05-dense-retrieval.md):
   134 tests, complete 400×512 proxy matrix, zero failures, interrupted resume,
   400 final cache hits, copied CPU encoder/query agreement and deterministic paths/scores.
+  [PR #20](https://github.com/valeesGB/MUSA/pull/20) is open for review against
+  `main`, unmerged; issue #6 remains open until merge.
   No semantic-quality or full-library result.
 
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings

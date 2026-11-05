@@ -52,6 +52,9 @@ Copied-bundle CPU vectors agree within 1.30385160446167e-07; repeated exact
 search returns identical IDs/scores and valid paths. Tests reject stale config,
 identity, tokenizer, changed audio and corrupt artifacts/cache entries.
 
+[PR #20](https://github.com/valeesGB/MUSA/pull/20) is open for review against
+`main`, unmerged, with `Closes #6`; issue #6 stays open until merge.
+
 ## Blockers and next action
 
 - Blockers: none. TASK-005 encoder acceptance is complete.

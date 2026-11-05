@@ -176,7 +176,11 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
   [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open for review, unmerged.
   [Encoder settings](../design/clap-candidate-v1.md) are adopted; M3 remains open
   until TASK-006 delivers dense retrieval.
-- Next tasks: TASK-006 dense retrieval and TASK-010 benchmark protocol.
+- TASK-006 is complete: [proxy evidence](../experiments/2026-11-05-dense-retrieval.md)
+  records all 400 embeddings, zero failures, safe resume/cache reuse, copied CPU
+  compatibility and exact deterministic retrieval. M3 exit criteria are met.
+  [PR #20](https://github.com/valeesGB/MUSA/pull/20) is open for review, unmerged.
+- Next tasks: hybrid integration TASK-008 and benchmark protocol TASK-010.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction
