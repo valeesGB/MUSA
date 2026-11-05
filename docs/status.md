@@ -16,10 +16,18 @@ these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
 35 passing tests, zero structural failures and 14 identical repeat artifacts. TASK-003 contracts are also complete: 92 tests pass and the adapter preserves
-both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval is now verified; hybrid integration remains next. The previous manuscript build report was 32 pages;
+both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval is now verified; hybrid engine and frozen proxy evaluation are now verified. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- [TASK-011](tasks/TASK-011-proxy-evaluation.md): [frozen real-CLAP proxy evaluation](experiments/2026-11-05-proxy-evaluation.md)
+  completes all five ablations on 400 loops, 70 consistent outcomes and 2,450 timed
+  retrieval samples with zero failures. All 175 tests pass. Original-request
+  joint compliance at k=5 is A 13/60, B 42/60, C 36/60, D 42/60 and D-no-BM25 42/60;
+  fixed denominators retain empty/absent slots. Annotation checks remain descriptive,
+  not independent validity or semantic relevance. Full scaling is frozen; TASK-012 next.
+
 
 - [TASK-009](tasks/TASK-009-engine-cli.md): reusable strict Python engine and JSON
   CLI verified with 161 tests and real 400-loop CPU examples. [Evidence](experiments/2026-11-05-engine-cli.md)
@@ -146,7 +154,7 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Next actions
 
-1. Review PR #17; proceed with TASK-006 dense retrieval and TASK-010 benchmark protocol.
+1. Review open prerequisite PRs and TASK-011; run TASK-012 full evaluation using the frozen proxy configuration.
 2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
    evaluation milestones using audited provenance and corrected exports.
 3. Confirm open research questions and university requirements in context;

@@ -195,3 +195,11 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 [Knowledge base](README.md), [context](context.md), [current status](status.md),
 [archive index](archive/index.md).
+
+- **2026-11-05 — Freeze proxy-to-full evaluation settings:** retain benchmark v1,
+  all five ablations, adopted encoder/descriptors/BM25/RRF and exact cold/warm CPU
+  repetitions for full scaling. No settings were chosen from evaluation outcomes;
+  D remains the established production configuration. Reason: comparable runs with
+  explicit missing slots, field eligibility and uncertainty, without a required
+  performance gain. [Measured proxy evidence](experiments/2026-11-05-proxy-evaluation.md)
+  and [frozen scaling record](experiments/artifacts/proxy-evaluation-v1/scaling.json).

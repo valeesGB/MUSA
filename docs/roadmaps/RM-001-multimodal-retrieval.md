@@ -228,3 +228,7 @@ TASK-009 meets M4 interface/strictness criteria with [recorded verification](../
 [PR #22](https://github.com/valeesGB/MUSA/pull/22) is open and unmerged against
 main; prerequisite PRs #18/#20/#21 remain separate review work. TASK-011 benchmark
 evaluation follows; this acceptance establishes no semantic-quality claim.
+
+- 2026-11-05: TASK-011 acceptance complete: [all five proxy ablations and exact timing protocol](../experiments/2026-11-05-proxy-evaluation.md),
+  175 tests and no failures. TASK-012 full scaling is next under the frozen settings;
+  independent semantic relevance remains unvalidated.
