@@ -46,8 +46,8 @@ text even though v1 queries use text and constraints only.
 ## Task and issue decomposition
 
 TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); eleven remaining implementation tasks are `todo`. Issue creation alone
-supplies no implementation acceptance evidence. New task records are local until committed
-and pushed, so their GitHub blob links may not resolve yet.
+supplies no implementation acceptance evidence. Supporting task records are published with the audit in
+[PR #14](https://github.com/valeesGB/MUSA/pull/14), pending review/merge.
 
 | Task | Issue | Depends on |
 | --- | --- | --- |

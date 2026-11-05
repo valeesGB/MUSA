@@ -177,10 +177,21 @@ proxy/full hash disagreement, inferred/fallback roles, incomplete/text flags,
 ties/multiple instruments, conflicting/nonfinite BPM, mixed-source key/mode,
 order sensitivity, strict mode aliases and unknown modes, unchanged originals and
 unrelated export fields, strict JSON, failure reports and CLI exit `2`.
-GitHub CLI readback verifies [issue #2](https://github.com/valeesGB/MUSA/issues/2)
+Initial GitHub CLI readback verified [issue #2](https://github.com/valeesGB/MUSA/issues/2)
 is `CLOSED` / `COMPLETED`, with six checked criteria and the exact saved evidence
 body. The body includes measured results and commands because new repository
 file links need commit/push. Connector access returned 404; the CLI succeeded.
 
-No LaTeX changed; no thesis build was required. Local reports and working-tree
-implementation must be preserved or regenerated; no commit/push is implied.
+No LaTeX changed; no thesis build was required. Local reports must be preserved or regenerated. See the publication record below
+for the subsequent commit/push and review state.
+
+## Pull request publication
+
+The audit implementation and supporting records were committed as `0edcb12`
+and pushed on `issue-2-fsld-catalog-audit`. [PR #14](https://github.com/valeesGB/MUSA/pull/14)
+is open against `main`, with `Closes #2`. At the user's request, issue #2 was
+reopened for review and will close on merge; no merge was requested. This
+supersedes the initial manual issue closure above. The measurements and input
+manifest still describe the earlier audit run; publishing does not change those
+recorded input versions or claim a new measurement. The 35 tests passed again
+before publication; the report bundles remain ignored local artifacts.

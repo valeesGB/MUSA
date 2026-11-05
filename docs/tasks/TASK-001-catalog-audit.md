@@ -8,6 +8,7 @@
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#2](https://github.com/valeesGB/MUSA/issues/2) |
+| Pull request | [#14](https://github.com/valeesGB/MUSA/pull/14) — open, awaiting review/merge |
 | GitHub milestone | [RM-001 M1: Audit and contracts](https://github.com/valeesGB/MUSA/milestone/1) |
 | GitHub labels | `roadmap:rm-001`, `area:data` |
 | Dependencies | none |
@@ -169,8 +170,9 @@ Implementation and the local audit are recorded in the
 The reusable [audit](../../src/musa/data/audit.py), [CLI](../../scripts/audit_fsld_catalogs.py)
 and [fixtures](../../tests/test_audit.py) preserve original inputs and produce
 separate corrected catalogs, provenance, identities and per-field eligibility.
-GitHub CLI readback verified issue #2 `CLOSED` / `COMPLETED` with six checked
-criteria and the saved evidence body. All six acceptance criteria are linked to the experiment's
+The implementation is committed and pushed in [PR #14](https://github.com/valeesGB/MUSA/pull/14),
+which links issue #2 through `Closes #2`. The issue was reopened to remain open
+during review and close on merge; implementation acceptance remains complete. All six acceptance criteria are linked to the experiment's
 [acceptance/evidence mapping](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence):
 35 tests passed, both full local audit runs exited `0`, zero structural failures,
 and all 14 comparable artifacts are byte-identical. Original catalogs/inputs and
@@ -204,3 +206,6 @@ independent musical-validity or stylistic-relevance claim is made.
 
 - 2026-11-05: Completed all six criteria with the linked audit experiment, separate
   formatting corrections, 35 passing tests and identical repeat artifacts.
+
+- 2026-11-05: Published PR #14 and reopened issue #2 under the user-required
+  PR delivery workflow. Review/merge is pending; no merge was requested.

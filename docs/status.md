@@ -24,13 +24,15 @@ this work changed no LaTeX and did not rebuild the PDF.
 - Adopted the user-requested [issue delivery workflow](../AGENTS.md#resolving-github-issues):
   verified changes are committed and pushed on a dedicated branch, then delivered
   through a PR linked to the issue. Issue closure follows merge; merging requires
-  a user request. Publishing the TASK-001 audit PR is in progress.
+  a user request. TASK-001 is published in
+  [PR #14](https://github.com/valeesGB/MUSA/pull/14), open for review and linked to issue #2; no merge was requested.
 
 - [TASK-001](tasks/TASK-001-catalog-audit.md): implemented reusable offline audit,
   identity/provenance/eligibility tables and separate formatting corrections.
   [Acceptance evidence](experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence)
   links measured counts, preservation checks, 35 passing tests and two identical
-  local audit bundles. All six criteria are met; GitHub readback confirms issue #2 closed as completed.
+  local audit bundles. All six criteria are met. Issue #2 is reopened pending review/merge of
+  [PR #14](https://github.com/valeesGB/MUSA/pull/14); the linked PR will close it on merge.
   TASK-003 is unblocked.
 
 - Inspected the live open issue list and ingestion code, and saved a detailed
