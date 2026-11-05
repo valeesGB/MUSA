@@ -24,6 +24,8 @@ this work changed no LaTeX and did not rebuild the PDF.
 - [TASK-008](tasks/TASK-008-bm25-fusion.md): exact catalog BM25 and complete
   eligible equal-weight RRF ranks; [verification](experiments/2026-11-05-bm25-fusion.md)
   records 158 passing tests and deterministic real-proxy traces. TASK-009 next.
+  [PR #21](https://github.com/valeesGB/MUSA/pull/21) is open for review against
+  `main`, unmerged; issue #8 remains open until merge.
   No semantic-quality or benchmark-performance claim.
 
 

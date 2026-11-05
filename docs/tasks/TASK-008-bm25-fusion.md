@@ -52,7 +52,9 @@ identical repeat traces. [Adopted specification](../design/lexical-fusion-v1.md)
 ## Blockers and next action
 
 - Blockers: none for implementation acceptance. Prerequisite PRs #18/#20 remain open.
-- Next action: open issue-linked PR, then TASK-009 engine/CLI.
+- [PR #21](https://github.com/valeesGB/MUSA/pull/21) is open for review against
+  `main`, unmerged; issue #8 remains open until merge.
+- Next action: review prerequisite PRs and this PR; TASK-009 engine/CLI.
 
 ## Related files and memory
 

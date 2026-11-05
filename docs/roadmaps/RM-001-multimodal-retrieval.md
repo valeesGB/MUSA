@@ -218,3 +218,6 @@ No LaTeX changed, so `make thesis` was not required.
 
 - 2026-11-05: Completed TASK-005 GPU/CPU acceptance and adopted encoder settings;
   TASK-006 is next and M3 remains open.
+
+- 2026-11-05: TASK-008 acceptance complete: [158 tests and real proxy traces](../experiments/2026-11-05-bm25-fusion.md);
+  [PR #21](https://github.com/valeesGB/MUSA/pull/21) open/unmerged. TASK-009 next.
