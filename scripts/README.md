@@ -52,3 +52,9 @@ Install the `audio` extra, then run `python scripts/extract_acoustic_descriptors
 to extract the proxy from the validated sample artifact. See the
 [baseline and full command](../docs/design/acoustic-descriptors-v1.md) for paths,
 settings, failure handling and cache behavior.
+
+## Dense embeddings
+
+Use `scripts/extract_embeddings.py` in the pinned CLAP environment to extract or
+resume a bundle, or pass `--verify-cpu` to check transferred query compatibility.
+See [dense retrieval v1](../docs/design/dense-retrieval-v1.md) for commands and API.

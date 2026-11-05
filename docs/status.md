@@ -16,10 +16,16 @@ these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
 35 passing tests, zero structural failures and 14 identical repeat artifacts. TASK-003 contracts are also complete: 92 tests pass and the adapter preserves
-both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval remains next. The previous manuscript build report was 32 pages;
+both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval is now verified; hybrid integration remains next. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- [TASK-006](tasks/TASK-006-dense-retrieval.md): resumable frozen CLAP extraction
+  and exact cosine search. [Evidence](experiments/2026-11-05-dense-retrieval.md):
+  134 tests, complete 400×512 proxy matrix, zero failures, interrupted resume,
+  400 final cache hits, copied CPU encoder/query agreement and deterministic paths/scores.
+  No semantic-quality or full-library result.
 
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
   adopted after [GPU acceptance](experiments/2026-11-05-clap-gpu-validation.md).

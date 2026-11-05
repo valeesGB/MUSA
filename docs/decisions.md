@@ -97,6 +97,14 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   Preserve the existing configuration hash/tag; this changes adoption state,
   not numerical settings. Semantic quality and crop/fusion quality remain unmeasured.
 
+- **2026-11-05 — Dense extraction and exact ranking:** retain frozen CLAP settings;
+  bind resumable state to ordered sample records/config/tokenizer and use verified
+  audio-hash/config cache entries with integrity receipts. This prevents accidental
+  stale reuse while preserving work across interruption. Rank all eligible unit
+  vectors by float64 dot product, then canonical ID; validate returned paths.
+  [Design](design/dense-retrieval-v1.md), [proxy acceptance](experiments/2026-11-05-dense-retrieval.md).
+  No semantic-quality conclusion follows.
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500
