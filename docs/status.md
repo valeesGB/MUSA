@@ -128,6 +128,10 @@ this work changed no LaTeX and did not rebuild the PDF.
   [download evidence](experiments/2026-11-05-fsld-download.md) and
   [historical status log](archive/2026-11-05-status-log.md).
 
+TASK-012 full extraction is in progress using adopted acoustic/CLAP settings;
+[run record](experiments/2026-11-05-full-library-evaluation.md). Full evaluation
+and acceptance wait for verified TASK-011; no full result is claimed.
+
 ## Next actions
 
 1. Review PR #17; proceed with TASK-006 dense retrieval and TASK-010 benchmark protocol.

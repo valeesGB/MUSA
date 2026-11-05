@@ -29,3 +29,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 [task registry](../tasks/index.md), [experiment template](../templates/experiment.md).
 
 - [Strict filter verification](2026-11-05-strict-filters.md): recorded observations; 147 tests and read-only proxy constraint checks.
+
+- [Full library](2026-11-05-full-library-evaluation.md): extraction in progress; evaluation pending TASK-011.
