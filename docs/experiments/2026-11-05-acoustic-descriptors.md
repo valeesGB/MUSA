@@ -2,7 +2,8 @@
 
 ## State
 
-Recorded observations; implementation acceptance complete, PR review pending.
+Recorded observations; implementation acceptance complete.
+[PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review; issue #4 remains open.
 
 ## Updated
 
@@ -19,7 +20,7 @@ Can the fixed CPU baseline account for every proxy loop, export valid portable
 artifacts and reuse successful numerical computations while preserving sources?
 
 - Revision: `3b43fa8cc44895a4ff62a36635ad6aec97312d6b` plus the working-tree
-  implementation delivered by this task. Extractor source SHA-256:
+  implementation delivered in commit `4ceaab8` by this task. Extractor source SHA-256:
   `9084ce401c3697c46844d85ab64d1579eb0cb0b16ab67fd4e7a1938c2b299a43`.
   The manifest records the Git base plus `+working-tree`; source hash identifies
   the numerical implementation independently of subsequent documentation commits.

@@ -24,7 +24,9 @@ this work changed no LaTeX and did not rebuild the PDF.
 - [TASK-004](tasks/TASK-004-acoustic-descriptors.md): CPU descriptor extraction,
   validated chroma extension, hash/config cache and batch CLI. [Evidence](experiments/2026-11-05-acoustic-descriptors.md):
   104 tests; two valid, identical 400-row proxy artifacts; zero field failures;
-  400 computations then 400 cache hits; all source hashes preserved. PR review pending.
+  400 computations then 400 cache hits; all source hashes preserved.
+  [PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review against `main`,
+  with `Closes #4`; issue #4 remains open pending merge.
   No musical accuracy or retrieval performance claim.
 
 - [TASK-003](tasks/TASK-003-retrieval-contracts.md): versioned strict query/result/

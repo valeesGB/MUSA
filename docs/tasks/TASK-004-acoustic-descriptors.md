@@ -53,7 +53,7 @@ units, preprocessing, configuration and failure/cache rules.
 
 ## Blockers and next action
 
-- Blockers: none. Implementation acceptance complete; PR review pending.
+- Blockers: none. Implementation acceptance complete; [PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review.
 - Next action: review the delivery PR; continue TASK-005 and TASK-010.
 
 ## Related files and memory
@@ -67,3 +67,10 @@ units, preprocessing, configuration and failure/cache rules.
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
 
 - 2026-11-05: Implemented fixed librosa 0.11.0 baseline and verified all acceptance criteria.
+
+## Pull request publication
+
+Implementation commit `4ceaab8` is pushed on `issue-4-acoustic-descriptors`.
+[PR #16](https://github.com/valeesGB/MUSA/pull/16) targets `main` and contains
+`Closes #4`. It is open for review; issue #4 remains open until merge.
+The branch starts from merged PR #15. No merge was performed by this task.

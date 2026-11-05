@@ -165,7 +165,8 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
 - M1 audit is complete: 35 tests pass, two local runs exit `0`, and all 14
   comparable report artifacts match. TASK-003 contracts are verified (92 tests
   and both local audited catalogs); M1 exit criteria are met.
-- M2 is complete: two validated 400-row proxy passes, zero field failures, complete
+- M2 is complete: [PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review;
+  two validated 400-row proxy passes, zero field failures, complete
   cache reuse and preserved sources; see [evidence](../experiments/2026-11-05-acoustic-descriptors.md).
 - Next tasks: TASK-005 encoder validation and TASK-010 benchmark protocol.
 - No dataset download blockers reported. Model, extraction, and evaluation
