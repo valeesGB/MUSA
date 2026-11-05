@@ -48,6 +48,9 @@ Filter compliance does not establish annotation validity or perceived relevance.
 [Verification](../experiments/2026-11-05-engine-cli.md): 161 passing tests;
 real 400-loop CPU semantic/constrained/impossible requests; exact fresh-process
 Python/CLI Response equality. Strict constraints and actionable failures verified.
+[PR #22](https://github.com/valeesGB/MUSA/pull/22) is open against `main`,
+unmerged, with `Closes #9`; issue #9 remains open until merge. Prerequisite
+PRs #18, #20 and #21 are listed for review.
 
 ## Blockers and next action
 

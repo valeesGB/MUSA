@@ -24,7 +24,9 @@ this work changed no LaTeX and did not rebuild the PDF.
 - [TASK-009](tasks/TASK-009-engine-cli.md): reusable strict Python engine and JSON
   CLI verified with 161 tests and real 400-loop CPU examples. [Evidence](experiments/2026-11-05-engine-cli.md)
   records exact Python/CLI Response equality, strict constrained retrieval and
-  impossible-query diagnostics. TASK-011 evaluation is next; no relevance claim.
+  impossible-query diagnostics. [PR #22](https://github.com/valeesGB/MUSA/pull/22)
+  is open for review against `main`, unmerged; issue #9 remains open.
+  TASK-011 evaluation is next; no relevance claim.
 
 
 - [TASK-008](tasks/TASK-008-bm25-fusion.md): exact catalog BM25 and complete
