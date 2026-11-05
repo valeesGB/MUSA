@@ -18,3 +18,5 @@ data/*
 !data/README.md
 !data/.gitkeep
 
+
+.venv-clap/

@@ -1,0 +1,59 @@
+{
+  "schema_version": "clap-gpu-evidence-1",
+  "bundles": {
+    "data/processed/clap_gpu_1": {
+      "audio.manifest.json": "ff3ca62818b86371e7af80b5738e8f297186571a40798b840d37f4b5e4f2196d",
+      "audio.npy": "150c6851dea63dc5377f6b9a84087b41c5ac748c3adad296ad509317161d3ed5",
+      "samples.manifest.json": "c42e710e52d05bbf86503176860918608c54fa45b78df19c85013aae92227825",
+      "samples.parquet": "d3efa9ffa11cdbd10b9b463303acaccf1849177118aba69ab6e7f6331e508540",
+      "selection.json": "fd391bf23464f094e071e7ab08eff0468d2882b8291a788e421801c15cb90a09",
+      "validation.json": "6ff78c5f196af73533e8b0bc022e453bbd2a42f7615e05c9f76f4a37f6c57b6c"
+    },
+    "data/processed/clap_gpu_2": {
+      "audio.manifest.json": "ff3ca62818b86371e7af80b5738e8f297186571a40798b840d37f4b5e4f2196d",
+      "audio.npy": "150c6851dea63dc5377f6b9a84087b41c5ac748c3adad296ad509317161d3ed5",
+      "samples.manifest.json": "c42e710e52d05bbf86503176860918608c54fa45b78df19c85013aae92227825",
+      "samples.parquet": "d3efa9ffa11cdbd10b9b463303acaccf1849177118aba69ab6e7f6331e508540",
+      "selection.json": "fd391bf23464f094e071e7ab08eff0468d2882b8291a788e421801c15cb90a09",
+      "validation.json": "6d01e2bd46c291c6944ba3e36a56ca578b7b42a4db0fc94ad843edc185f7a1a0"
+    }
+  },
+  "independent_comparison": {
+    "schema_version": "clap-repeat-1",
+    "audio": {
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    },
+    "text": {
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    }
+  },
+  "separate_process_cpu": {
+    "schema_version": "clap-cpu-compatibility-1",
+    "agreement": {
+      "passed": true,
+      "max_absolute_difference": 1.30385160446167e-07,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    }
+  },
+  "copied_bundle_cpu": {
+    "schema_version": "clap-cpu-compatibility-1",
+    "agreement": {
+      "passed": true,
+      "max_absolute_difference": 1.30385160446167e-07,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    }
+  },
+  "transferred_bundle": "/tmp/musa-clap-gpu-portable",
+  "tests": {
+    "passed": 127,
+    "environment": "requirements/clap.lock"
+  }
+}

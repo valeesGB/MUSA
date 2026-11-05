@@ -30,7 +30,7 @@ Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy l
 3. Combine semantic search, lexical search, and explicit musical filters.
 4. Evaluate automatically on the proxy, then scale to the full library.
 
-CLAP, BM25, and rank fusion are proposed methods; encoder settings remain open; the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation will cover constraints and annotation-based
+[CLAP encoder settings](docs/design/clap-candidate-v1.md) are validated and frozen; BM25 and rank fusion remain proposed methods; the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation will cover constraints and annotation-based
 checks; perceived stylistic relevance remains unvalidated. LLM query
 interpretation, reference-audio queries, composition, and REAPER integration are
 longer-term work beyond the first retrieval deliverable.
@@ -78,3 +78,35 @@ and [confirmed scope](docs/context.md). Explore the
 
 For manuscript builds and exports, see the [writing documentation](docs/manuscript/index.md).
 Coding agents should read [AGENTS.md](AGENTS.md) before making changes.
+
+## Optional CLAP validation
+
+TASK-005's [adopted encoder protocol](docs/design/clap-candidate-v1.md) provides a small
+reproducible smoke test and portable CPU query compatibility check. GPU acceptance
+is complete; full-proxy extraction and retrieval remain TASK-006.
+Use a separate Python 3.12 environment to avoid changing the acoustic environment:
+
+```sh
+uv venv --python 3.12 .venv-clap
+uv pip sync --python .venv-clap/bin/python requirements/clap.lock
+uv pip install --python .venv-clap/bin/python --no-deps -e .
+mkdir -p data/models/clap
+curl -L --fail -o data/models/clap/music_audioset_epoch_15_esc_90.14.pt \
+  https://huggingface.co/lukewys/laion_clap/resolve/b3708341862f581175dba5c356a4ebf74a9b6651/music_audioset_epoch_15_esc_90.14.pt
+.venv-clap/bin/python scripts/validate_clap.py \
+  --checkpoint data/models/clap/music_audioset_epoch_15_esc_90.14.pt \
+  --output-dir data/processed/clap_gpu_1
+# Repeat with output directory data/processed/clap_gpu_2, then compare:
+.venv-clap/bin/python scripts/validate_clap.py \
+  --compare-bundles data/processed/clap_gpu_1 data/processed/clap_gpu_2
+# Check the transferred bundle on CPU:
+.venv-clap/bin/python scripts/validate_clap.py \
+  --checkpoint data/models/clap/music_audioset_epoch_15_esc_90.14.pt \
+  --verify-cpu data/processed/clap_gpu_1
+```
+
+The first model construction downloads the pinned tokenizer and configuration.
+`--device cpu` permits CPU development checks and explicitly leaves GPU acceptance
+pending. Default CUDA runs require both workstation RTX A6000 GPUs to enumerate
+and allocate successfully. See the [GPU experiment record](docs/experiments/2026-11-05-clap-gpu-validation.md)
+for measured results and limitations.

@@ -28,19 +28,20 @@
   files with verified integrity; annotation provenance and conservative eligibility are now
   [audited](experiments/2026-11-05-fsld-catalog-audit.md); musical correctness is
   independently unvalidated.
-- Confirmed resource/evaluation choices: offline GPU access elsewhere, portable
+- Confirmed resource/evaluation choices: this workstation’s two RTX A6000 GPUs
+  for TASK-005 (replacing the unspecified external environment), portable
   extraction artifacts, automatic evaluation only. Perceived stylistic relevance
   remains unvalidated without independent judgments.
 - LLM query interpretation, reference-audio queries, composition, and REAPER
   integration are deferred beyond the first retrieval task. The user-selected [CPU acoustic baseline](design/acoustic-descriptors-v1.md) is implemented and verified on the proxy;
-  CLAP, BM25, and fusion remain proposed methods pending implementation/experiments.
+  [CLAP settings](design/clap-candidate-v1.md) are adopted after GPU/CPU validation;
+  BM25 and fusion remain proposals pending implementation/experiments.
 
 ## Requirements to confirm
 
 - University template, citation style, and submission format.
 - Manuscript language, deadline, supervisor, and degree programme.
-- Exact model checkpoint, extraction parameters, external GPU environment, and
-  benchmark specification; track these in RM-001 and linked tasks.
+- Full-library extraction policy and benchmark specification; track these in RM-001 and linked tasks.
 
 The generic LaTeX layout is a starting point, pending university requirements.
 

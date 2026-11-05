@@ -1,0 +1,7 @@
+# Known NumPy 1.26-compatible scientific stack for the optional legacy CLAP code.
+scipy==1.15.2
+scikit-learn==1.6.1
+numba==0.61.2
+llvmlite==0.44.0
+wandb==0.19.10
+setuptools==75.8.0

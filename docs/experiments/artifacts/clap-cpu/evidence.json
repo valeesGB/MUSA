@@ -1,0 +1,38 @@
+{
+  "schema_version": "clap-cpu-evidence-1",
+  "bundle": "data/processed/clap_cpu_3",
+  "compared_bundle": "data/processed/clap_cpu_2",
+  "gpu_acceptance": "pending",
+  "independent_run_comparison": {
+    "schema_version": "clap-repeat-1",
+    "audio": {
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    },
+    "text": {
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    }
+  },
+  "separate_process_cpu_compatibility": {
+    "schema_version": "clap-cpu-compatibility-1",
+    "agreement": {
+      "passed": true,
+      "max_absolute_difference": 0.0,
+      "atol": 0.0001,
+      "rtol": 0.0001
+    }
+  },
+  "files": {
+    "selection.json": "fd391bf23464f094e071e7ab08eff0468d2882b8291a788e421801c15cb90a09",
+    "samples.parquet": "d3efa9ffa11cdbd10b9b463303acaccf1849177118aba69ab6e7f6331e508540",
+    "samples.manifest.json": "9a3bc9a64669261333f4ed8dd839aa4749560ffccd24f12503be6a1a2bcd3294",
+    "audio.npy": "499fae78ae3a12914fa58238a4d5c5171a27af1e69740b0f8d3177633c65507c",
+    "audio.manifest.json": "ed48a17cb069c6def578363fa23e7885acc4df5725f1da7dae2407fafebce6ba",
+    "validation.json": "60d82e2188959a1dce770631e786044a6c04af167d29e71fa8278d3bab9cb97a"
+  }
+}
