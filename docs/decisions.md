@@ -54,6 +54,20 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   owns detailed planning; execution is now active, with later technical
   proposals still provisional.
 
+- **2026-11-05 — Retrieval contracts v1:** adopt `top_k=5`, relative tempo
+  tolerance `0.04`, annotated BPM before estimated, explicit opt-in half/double,
+  exact normalized keys, inclusive acoustic bounds and strict missing-value
+  exclusions only for requested constraints. These make explicit requests stable
+  without silently broadening them; no performance claim motivates these defaults.
+  Rank by declared score descending and canonical ID ascending for deterministic
+  ties; unused score components are null. Use `fsld:<sound_id>` to unify proxy/full
+  membership without collapsing distinct sounds sharing audio bytes. Preserve
+  catalog-specific labels and eligibility independently. Use versioned JSON
+  manifests, Parquet table envelopes and floating `.npy` matrices with explicit
+  ordered IDs/hashes and failure accounting for portable offline work. Details and
+  rationale: [contract](design/retrieval-contracts-v1.md); acceptance evidence:
+  [verification](experiments/2026-11-05-retrieval-contracts.md).
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500
@@ -86,8 +100,9 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   annotations explicitly. Require the six documented source flags, retaining absent
   optional `other`; text-valued `other` excludes role evaluation. No tolerance or
   independent musical validity is implied. [Exact policy and evidence](experiments/2026-11-05-fsld-catalog-audit.md).
-- Preserve byte-duplicate groups for later split design. Defer ID migration to
-  TASK-003 and perceptual duplicate analysis to future scoped work.
+- Preserve byte-duplicate groups for later split design. Canonical derived identity is now defined in
+  [TASK-003](tasks/TASK-003-retrieval-contracts.md), preserving legacy IDs.
+  Perceptual duplicate analysis remains deferred to future scoped work.
 
 ## Manuscript and presentation
 

@@ -7,7 +7,7 @@ IDs are permanent. Dependencies refer to task IDs; use `none` when absent.
 | --- | --- | --- | --- | --- | --- | --- |
 | TASK-001 | Audit FSLD catalogs and annotation provenance | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) | done | none | 2026-11-05 | [Task](TASK-001-catalog-audit.md) · [Issue #2](https://github.com/valeesGB/MUSA/issues/2) |
 | TASK-002 | Make docs a navigable research knowledge base | none | done | none | 2026-11-05 | [Task](TASK-002-docs-knowledge-base.md) |
-| TASK-003 | Define retrieval query, result, and artifact contracts | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) | todo | TASK-001 | 2026-11-05 | [Task](TASK-003-retrieval-contracts.md) · [Issue #3](https://github.com/valeesGB/MUSA/issues/3) |
+| TASK-003 | Define retrieval query, result, and artifact contracts | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) | done | TASK-001 | 2026-11-05 | [Task](TASK-003-retrieval-contracts.md) · [Issue #3](https://github.com/valeesGB/MUSA/issues/3) |
 | TASK-004 | Implement cached acoustic descriptor extraction | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) | todo | TASK-003 | 2026-11-05 | [Task](TASK-004-acoustic-descriptors.md) · [Issue #4](https://github.com/valeesGB/MUSA/issues/4) |
 | TASK-005 | Validate CLAP on the external GPU and freeze encoder settings | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) | todo | TASK-003 | 2026-11-05 | [Task](TASK-005-clap-validation.md) · [Issue #5](https://github.com/valeesGB/MUSA/issues/5) |
 | TASK-006 | Build resumable embedding extraction and exact dense retrieval | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) | todo | TASK-005 | 2026-11-05 | [Task](TASK-006-dense-retrieval.md) · [Issue #6](https://github.com/valeesGB/MUSA/issues/6) |
