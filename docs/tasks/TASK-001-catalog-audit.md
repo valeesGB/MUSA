@@ -209,3 +209,10 @@ independent musical-validity or stylistic-relevance claim is made.
 
 - 2026-11-05: Published PR #14 and reopened issue #2 under the user-required
   PR delivery workflow. Review/merge is pending; no merge was requested.
+
+## Review state update — 2026-11-05
+
+[PR #14](https://github.com/valeesGB/MUSA/pull/14) merged into `main` on
+2026-11-05 (verified with `gh pr view 14 --json state,mergedAt`). Issue #2 is
+closed by the merge. Earlier open/reopened publication wording describes the
+historical review state. TASK-003 dependency is satisfied.

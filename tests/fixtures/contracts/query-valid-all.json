@@ -1,0 +1,19 @@
+{
+  "text": "warm bass",
+  "role": "bass",
+  "bpm": {
+    "target": 120
+  },
+  "key": " f#M ",
+  "lfer": {
+    "lower": 0.2,
+    "upper": 0.8
+  },
+  "spectral_centroid_hz": {
+    "upper": 2000
+  },
+  "rms_mean": {
+    "lower": 0.01
+  },
+  "top_k": 5
+}

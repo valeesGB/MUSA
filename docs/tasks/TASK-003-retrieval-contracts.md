@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-003 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#3](https://github.com/valeesGB/MUSA/issues/3) |
@@ -18,8 +18,8 @@ Define retrieval query, result, and artifact contracts for RM-001 milestone 1.
 
 ## Prerequisites and constraints
 
-Complete the linked dependencies before acceptance. RM-001 remains draft; its
-technical defaults are proposals until adopted with documented rationale and evidence.
+TASK-001 is complete and PR #14 merged. RM-001 is active; this task adopts
+only the defaults recorded in the contract and decisions.
 Use English-only structured queries, automatic-only evaluation and portable GPU
 artifacts. Exclude LLM interpretation, reference audio, composition and REAPER.
 Filter compliance does not establish annotation validity or perceived relevance.
@@ -38,20 +38,26 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Acceptance criteria
 
-- [ ] Validated Python types and JSON examples cover English text, role, BPM target/tolerance, exact key, acoustic bounds and top_k, including invalid inputs.
-- [ ] Results expose IDs, relative paths, ranks, component/fused scores, descriptor and label provenance, and constraint diagnostics.
-- [ ] Artifact schemas validate ordered sample IDs, hashes, feature/embedding alignment, manifests and portable paths.
-- [ ] Adopted defaults, missing-value rules, tempo options and deterministic tie-breaking are documented as decisions rather than assumed roadmap settings.
+- [x] Validated Python types and JSON examples cover English text, role, BPM target/tolerance, exact key, acoustic bounds and top_k, including invalid inputs.
+- [x] Results expose IDs, relative paths, ranks, component/fused scores, descriptor and label provenance, and constraint diagnostics.
+- [x] Artifact schemas validate ordered sample IDs, hashes, feature/embedding alignment, manifests and portable paths.
+- [x] Adopted defaults, missing-value rules, tempo options and deterministic tie-breaking are documented as decisions rather than assumed roadmap settings.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+Implemented [public contracts](../../src/musa/retrieval/contracts/__init__.py),
+[specification](../design/retrieval-contracts-v1.md), twelve valid/invalid JSON fixtures
+and a reproducible local adapter verification script. [Acceptance evidence](../experiments/2026-11-05-retrieval-contracts.md):
+92 tests pass; 9,486 canonical samples preserve 400 proxy/9,486 full memberships,
+ten role differences and seven distinct-ID duplicate-byte groups. All 9,886 audio
+copies match audited hashes. Manifest/table round trips and generated schemas pass;
+invalid numeric, path, rank, provenance, hash and alignment cases reject.
+No retrieval performance is claimed.
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then inspect audited schemas and proposed defaults; decide and document the contract.
+- Blockers: none. Implementation acceptance is complete; PR review is pending.
+- Next action: review the linked PR; continue TASK-004, TASK-005 and TASK-010.
 
 ## Related files and memory
 
@@ -61,4 +67,11 @@ outcomes and dated experiment links before checking acceptance boxes.
 
 ## Change history
 
+- 2026-11-05: Implemented and verified all acceptance criteria; published in PR #15, open for review.
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+
+## Pull request publication
+
+Implementation commit `586df89` is pushed on `issue-3-retrieval-contracts`.
+[PR #15](https://github.com/valeesGB/MUSA/pull/15) targets `main`, includes `Closes #3`,
+and is open for review. Issue #3 remains open until merge; no merge was performed.

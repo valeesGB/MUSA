@@ -15,25 +15,32 @@ pairs and ten proxy/full role differences. Separate key corrections affect
 these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
-35 passing tests, zero structural failures and 14 identical repeat artifacts. Contracts are next under TASK-003, followed by features,
-embeddings and retrieval. The previous manuscript build report was 32 pages;
+35 passing tests, zero structural failures and 14 identical repeat artifacts. TASK-003 contracts are also complete: 92 tests pass and the adapter preserves
+both audited catalogs. M1 exit criteria are met; extraction and retrieval remain next. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- [TASK-003](tasks/TASK-003-retrieval-contracts.md): versioned strict query/result/
+  artifact contracts, audited catalog adapter, documented identity/defaults and
+  fixtures. [Verification](experiments/2026-11-05-retrieval-contracts.md): 92 tests;
+  9,486 canonical samples; all 9,886 audio copies match hashes. Ten catalog role
+  differences and seven distinct-source byte-duplicate pairs are preserved.
+  [PR #15](https://github.com/valeesGB/MUSA/pull/15) is open for review against `main`
+  with `Closes #3`; issue #3 remains open pending merge.
+  No extraction, ranking or retrieval performance claim.
 
 - Adopted the user-requested [issue delivery workflow](../AGENTS.md#resolving-github-issues):
   verified changes are committed and pushed on a dedicated branch, then delivered
   through a PR linked to the issue. Issue closure follows merge; merging requires
   a user request. TASK-001 is published in
-  [PR #14](https://github.com/valeesGB/MUSA/pull/14), open for review and linked to issue #2; no merge was requested.
+  [PR #14](https://github.com/valeesGB/MUSA/pull/14), merged on 2026-11-05; issue #2 is closed.
 
 - [TASK-001](tasks/TASK-001-catalog-audit.md): implemented reusable offline audit,
   identity/provenance/eligibility tables and separate formatting corrections.
   [Acceptance evidence](experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence)
   links measured counts, preservation checks, 35 passing tests and two identical
-  local audit bundles. All six criteria are met. Issue #2 is reopened pending review/merge of
-  [PR #14](https://github.com/valeesGB/MUSA/pull/14); the linked PR will close it on merge.
-  TASK-003 is unblocked.
+  local audit bundles. All six criteria are met. [PR #14](https://github.com/valeesGB/MUSA/pull/14) is merged.
 
 - Inspected the live open issue list and ingestion code, and saved a detailed
   [resolution plan for the first actionable issue #2](tasks/TASK-001-catalog-audit.md#detailed-resolution-plan--2026-11-05).
@@ -83,7 +90,7 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Next actions
 
-1. Define query/result and artifact contracts under [TASK-003](tasks/TASK-003-retrieval-contracts.md).
+1. Review TASK-003 delivery; proceed with TASK-004 descriptors, TASK-005 encoder validation and TASK-010 benchmark protocol.
 2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
    evaluation milestones using audited provenance and corrected exports.
 3. Confirm open research questions and university requirements in context;

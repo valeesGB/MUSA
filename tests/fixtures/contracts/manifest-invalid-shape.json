@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "embeddings",
+  "output": {
+    "path": "embeddings.npy",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "inputs": [
+    {
+      "path": "samples.parquet",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ],
+  "sample_ids": [
+    "fsld:1"
+  ],
+  "audio_sha256": [
+    "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  ],
+  "extraction_configuration": {},
+  "configuration_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "producer": "example",
+  "code_version": "example-v1",
+  "preprocessing": {},
+  "model_identifier": "future-producer-chosen-model",
+  "shape": [
+    2,
+    17
+  ],
+  "dtype": "float32",
+  "failures": []
+}

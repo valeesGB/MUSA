@@ -1,0 +1,13 @@
+{
+  "query": {
+    "role": "bass"
+  },
+  "artifact_references": [
+    "samples.json"
+  ],
+  "configuration_reference": "config.json",
+  "ranking_score": null,
+  "candidate_count": 1,
+  "results": [],
+  "diagnostics": []
+}

@@ -45,9 +45,9 @@ text even though v1 queries use text and constraints only.
 
 ## Task and issue decomposition
 
-TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); eleven remaining implementation tasks are `todo`. Issue creation alone
+TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); ten remaining implementation tasks are `todo`. Issue creation alone
 supplies no implementation acceptance evidence. Supporting task records are published with the audit in
-[PR #14](https://github.com/valeesGB/MUSA/pull/14), pending review/merge.
+[PR #14](https://github.com/valeesGB/MUSA/pull/14), merged on 2026-11-05.
 
 | Task | Issue | Depends on |
 | --- | --- | --- |
@@ -96,9 +96,9 @@ unchanged task bodies, issue states and assignees. RM-001 remains draft and all
 implementation acceptance criteria remain unchecked. Earlier decomposition
 verification below records the state before this metadata update.
 
-## Interfaces and behavior — proposed defaults
+## Interfaces and behavior — contract defaults and remaining proposals
 
-These are roadmap proposals, not implemented behavior or experimentally validated choices.
+Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval-contracts-v1.md). Ranking algorithms remain proposals, and no retrieval performance is established.
 
 - Define a validated query containing English `text`, optional role, BPM
   target/tolerance, exact key, acoustic bounds, and `top_k` (default 5).
@@ -159,13 +159,13 @@ These are roadmap proposals, not implemented behavior or experimentally validate
 
 ## Progress and next action
 
-- Active execution authorized for TASK-001; model/extraction/ranking proposals
+- Active execution authorized for TASK-001 and TASK-003; model/extraction/ranking proposals
   remain provisional. Audit implementation and measured provenance/eligibility are
   recorded in the [experiment](../experiments/2026-11-05-fsld-catalog-audit.md).
 - M1 audit is complete: 35 tests pass, two local runs exit `0`, and all 14
-  comparable report artifacts match. Contracts
-  remain open, so M1 is not complete.
-- Next task after audit acceptance: [TASK-003: Retrieval contracts](../tasks/TASK-003-retrieval-contracts.md).
+  comparable report artifacts match. TASK-003 contracts are verified (92 tests
+  and both local audited catalogs); M1 exit criteria are met.
+- Next tasks: TASK-004 descriptors, TASK-005 encoder validation and TASK-010 benchmark protocol.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction
@@ -198,3 +198,5 @@ No LaTeX changed, so `make thesis` was not required.
   later tasks and technical choices as pending/provisional. Audit evidence linked above.
 
 - 2026-11-05: Completed TASK-001; contracts TASK-003 is next and M1 remains open.
+
+- 2026-11-05: Completed TASK-003 contract acceptance; M1 exit criteria met. See contract verification evidence; PR review state is recorded in TASK-003.

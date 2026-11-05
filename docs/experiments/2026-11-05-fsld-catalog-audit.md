@@ -195,3 +195,10 @@ supersedes the initial manual issue closure above. The measurements and input
 manifest still describe the earlier audit run; publishing does not change those
 recorded input versions or claim a new measurement. The 35 tests passed again
 before publication; the report bundles remain ignored local artifacts.
+
+## Review state update — 2026-11-05
+
+[PR #14](https://github.com/valeesGB/MUSA/pull/14) merged into `main` on
+2026-11-05 (verified with `gh pr view 14 --json state,mergedAt`). Issue #2 is
+closed by the merge. Earlier open/reopened publication wording describes the
+historical review state. TASK-003 dependency is satisfied.
