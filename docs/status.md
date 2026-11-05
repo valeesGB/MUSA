@@ -2,9 +2,13 @@
 
 ## State
 
-The research codebase in `src/musa/` manages both proxy and full dataset catalogs. The proxy dataset (400 balanced loops: 100 bass, 100 drums, 100 keys, 100 lead) is located in `data/raw/fsld/proxy/audio/` and indexed in `data/processed/fsld_proxy_catalog.parquet` and `.csv`. The master full dataset catalog (9,486 entries) has been generated in `data/processed/fsld_full_catalog.parquet` and `.csv`, and the background download of the complete 8.84 GB `FSL10K.zip` archive with HTTP Range resumption is running into `data/raw/fsld/full/`. All unit tests pass (6/6), and the LaTeX manuscript compiles cleanly via TeX Live to `thesis/build/main.pdf` (32 pages).
+The research codebase in `src/musa/` manages both proxy and full dataset catalogs. The proxy dataset (400 balanced loops: 100 bass, 100 drums, 100 keys, 100 lead) is located in `data/raw/fsld/proxy/audio/` and indexed in `data/processed/fsld_proxy_catalog.parquet` and `.csv`. The full master dataset archive (`FSL10K.zip`, 8,841,802,341 bytes) is completely downloaded and verified in `data/raw/fsld/full/FSL10K.zip`, and indexed in `data/processed/fsld_full_catalog.parquet` and `.csv` (9,486 entries). All unit tests pass (6/6), and the LaTeX manuscript compiles cleanly via TeX Live to `thesis/build/main.pdf` (32 pages).
 
 ## Completed
+
+- Downloaded and verified complete FSLD production dataset:
+  - Completed download of `FSL10K.zip` (8.84 GB / 8,841,802,341 bytes) into `data/raw/fsld/full/` via `scripts/download_full_dataset.py`.
+  - Maintained both datasets simultaneously: 400-loop lightweight proxy dataset (`data/raw/fsld/proxy/audio/`) for rapid local prototyping and full 9,486-loop archive (`data/raw/fsld/full/FSL10K.zip`) for full-scale benchmarking.
 
 - Reorganized data folder for dual proxy & full dataset management:
   - Structured `data/raw/fsld/` into distinct `proxy/` and `full/` subtrees while sharing common ground-truth annotations (`annotations/`), master catalog (`metadata.json`), and binary central directory cache.
