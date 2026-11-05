@@ -3,6 +3,7 @@
 import argparse
 from contextlib import contextmanager
 import hashlib
+from importlib.metadata import distributions
 import json
 import os
 from pathlib import Path
@@ -114,7 +115,7 @@ def main(args):
                   timeout_seconds=120,threads=1,bm25=CONFIGURATION,bm25_sha256=configuration_hash(CONFIGURATION),
                   git_revision=revision,dirty_diff=dirty,python=sys.version,platform=platform.platform(),
                   cpu=Path('/proc/cpuinfo').read_text(),memory=Path('/proc/meminfo').read_text(),
-                  packages=subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True),
+                  packages=sorted(f'{d.metadata["Name"]}=={d.version}' for d in distributions()),
                   environment={k:os.environ.get(k) for k in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','CUDA_VISIBLE_DEVICES')},
                   os_file_cache='uncontrolled',device='cpu',worker_count=1)
     import torch
