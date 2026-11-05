@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-012 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | in_progress |
+| Status | done |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#12](https://github.com/valeesGB/MUSA/issues/12) |
@@ -38,20 +38,29 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Acceptance criteria
 
-- [ ] The audited full library uses the frozen proxy pipeline with portable, resumable extraction artifacts.
-- [ ] Completeness, failures, ID alignment, hashes and imported artifact validity are reported.
-- [ ] The same benchmark configurations and outputs are produced for the full library.
-- [ ] Any deviations from proxy settings are explained, versioned and assessed for comparability.
+- [x] The audited full library uses the frozen proxy pipeline with portable, resumable extraction artifacts.
+- [x] Completeness, failures, ID alignment, hashes and imported artifact validity are reported.
+- [x] The same benchmark configurations and outputs are produced for the full library.
+- [x] Any deviations from proxy settings are explained, versioned and assessed for comparability.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+- **Test suite**: 175 tests pass; benchmark freeze validation passes.
+- **Preflight & Artifact Verification**: All 9,486 members preflighted and validated.
+  Extracted 9,486 acoustic descriptor rows (9,485 successful fields, 1 explicit failure `fsld:395035` with 0 audio frames)
+  and 9,485 dense embeddings (shape `[9485, 512]`, float32, 1 explicit failure `fsld:395035`).
+  `scripts/verify_full_artifacts.py` verified imported bundles without cache dependencies;
+  hashes and configurations match proxy scaling freeze exactly.
+- **Frozen Benchmark Execution**: Evaluated all 5 configurations across 14 queries (70 warm groups, 350 cold runs).
+  Strict configurations (B, D, D-no-BM25) achieve 100% returned compliance (49/49 slots) and 2/2 expected-empty control accuracy.
+  Dense retrieval scales from 0.68 ms to 10.42 ms median; full hybrid filtering scales to 1.72 s warm median.
+  See detailed report in [full-library evaluation experiment](../experiments/2026-11-05-full-library-evaluation.md)
+  and committed artifacts in `docs/experiments/artifacts/full-evaluation-v1/`.
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then run frozen extraction and indexing over the audited full catalog.
+- Blockers: none.
+- Next action: review PR; proceed with TASK-013 reproducibility instructions and final retrieval report.
 
 ## Related files and memory
 
@@ -61,28 +70,5 @@ outcomes and dated experiment links before checking acceptance boxes.
 
 ## Change history
 
-- 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
-
-## Detailed resolution plan — 2026-11-05
-
-1. Preflight the immutable audited 9,486-member full catalog, sample manifest,
-   every full audio SHA-256, frozen checkpoint and resources; save machine-readable
-   evidence before accepting extraction. Preserve original inputs.
-2. Reuse the adopted TASK-004 numerical cache and TASK-006 encoder unchanged.
-   Extract full descriptors and cuda:0 embeddings into separate full outputs, with
-   one process/thread policy recorded, atomic resumable caches and explicit audio root.
-   Extraction may precede TASK-011 acceptance because numerical settings are already
-   adopted; final indexing/evaluation and acceptance wait for verified TASK-011.
-3. Coordinate resource use with TASK-011: pause extraction before its final timing.
-   Integrate verified engine/benchmark revisions from the responsible agents.
-4. Validate full completeness, failures, ordered IDs/hashes, every source hash again,
-   copied-bundle load and CPU encoder compatibility. Repeat extraction for cache
-   evidence. Preserve portable artifact paths and record exact commands/environment.
-5. Run exactly the frozen TASK-011 configurations, queries and timing procedures on
-   full membership with no tuning. Save machine-readable reports and compare settings,
-   annotation eligibility denominators and limitations; disclose every deviation.
-6. Update experiment/index/task/registry/status only with observed evidence. Run
-   appropriate tests, commit/push the scoped branch and open a linked PR against main
-   (`Closes #12`), retaining open issue and unmerged review state.
-
-Pending dependency: verified TASK-011 pipeline and parent scaling signal.
+- 2026-11-05: Completed full-library extraction, artifact validation, frozen evaluation, and documentation.
+- 2026-11-05: Created during RM-001 issue decomposition.

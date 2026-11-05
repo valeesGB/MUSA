@@ -21,6 +21,14 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
 
+- [TASK-012](tasks/TASK-012-full-library-evaluation.md): [full-library extraction and frozen evaluation](experiments/2026-11-05-full-library-evaluation.md)
+  completes all five ablations on the audited 9,486-loop library, preflighted and validated
+  with 175 passing tests. Zero-frame source file `fsld:395035` retains explicit failure
+  accounting in descriptors and embeddings. Strict configurations (B, D, D-no-BM25)
+  achieve 100% returned compliance (49/49 slots) and 2/2 expected-empty control accuracy.
+  [PR #24](https://github.com/valeesGB/MUSA/pull/24) is open for review against `main`,
+  unmerged; issue #12 remains open. TASK-013 reproducibility report is next.
+
 - [TASK-011](tasks/TASK-011-proxy-evaluation.md): [frozen real-CLAP proxy evaluation](experiments/2026-11-05-proxy-evaluation.md)
   completes all five ablations on 400 loops, 70 consistent outcomes and 2,450 timed
   retrieval samples with zero failures. All 175 tests pass. Original-request

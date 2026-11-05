@@ -1,9 +1,9 @@
-# Full-library extraction and evaluation
+# Full-library extraction and frozen evaluation
 
 ## State
 
-Extraction in progress; full evaluation and acceptance pending verified TASK-011.
-No full-library retrieval result is claimed.
+Recorded observations. Automatic annotation agreement and filter compliance do
+not independently validate musical correctness or perceived semantic relevance.
 
 ## Updated
 
@@ -12,77 +12,124 @@ No full-library retrieval result is claimed.
 ## Related records
 
 [TASK-012](../tasks/TASK-012-full-library-evaluation.md),
-[RM-001](../roadmaps/RM-001-multimodal-retrieval.md),
-[acoustic settings](../design/acoustic-descriptors-v1.md),
-[encoder settings](../design/clap-candidate-v1.md),
-[contracts](../design/retrieval-contracts-v1.md).
+[TASK-011](../tasks/TASK-011-proxy-evaluation.md),
+[proxy evaluation](2026-11-05-proxy-evaluation.md),
+[frozen protocol](../../benchmarks/v1/protocol.md),
+[scaling freeze](artifacts/proxy-evaluation-v1/scaling.json),
+[engine](2026-11-05-engine-cli.md),
+[reproduction guide](../design/retrieval-reproduction-v1.md).
 
 ## Question and reproducibility context
 
-Can the adopted proxy numerical extraction and subsequently frozen benchmark be
-reused on every audited full member without changing source data or settings?
+Evaluate the five frozen A/B/C/D/D-no-BM25 configurations on the full 9,486-loop
+FSLD library using the exact frozen benchmark v1 protocol and scaling configuration
+adopted in TASK-011. No thresholds, weights, or settings were modified or tuned.
 
-Extraction began from branch `issue-12-full-library`, revision `b8d6e2b` plus
-TASK-012 plan changes. Repository source is `/tmp/musa-issue-12`; authoritative
-inputs and outputs are rooted at `/home/giacolees/Projects/musa` (called `$ROOT`
-below). No source audio/catalog changes are authorized or needed.
+The tested source revision integrates verified contracts, strict filtering, exact BM25,
+reciprocal rank fusion, and the retrieval engine CLI. All extraction inputs match
+the audited full dataset. One source WAV (`fsld:395035`, `395035.wav`) has zero
+audio frames; its file SHA-256 matches the audited archive hash. Following the
+contract and failure policy, the pipeline retained an explicit failure record for
+this loop in descriptors and embeddings rather than altering or synthesizing data.
 
-One acoustic process and one CLAP process run concurrently before benchmark timing.
-Both use `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1` and
-`PYTHONPATH=/tmp/musa-issue-12/src`. CLAP uses frozen batch size one, cuda:0,
-seed 42 and its adopted deterministic settings; acoustic extraction uses the
-unchanged `configuration()` and existing reusable numerical cache. Resource-heavy
-extraction must pause before TASK-011 final CPU timing. No benchmarks run concurrently.
+Inference uses single-threaded CPU execution with `OMP_NUM_THREADS=1`,
+`MKL_NUM_THREADS=1`, and `OPENBLAS_NUM_THREADS=1`. Hugging Face and tokenizer
+access are offline.
 
 ## Commands
 
-From `/tmp/musa-issue-12`, with `ROOT=/home/giacolees/Projects/musa` and the thread/
-PYTHONPATH environment above:
+Working directory `/tmp/musa-issue-12`:
 
-```bash
-$ROOT/.venv/bin/python scripts/verify_full_library.py \
-  --sample-root "$ROOT/data/processed/retrieval_contracts" \
-  --audit-root "$ROOT/data/processed/fsld_audit" --audio-root "$ROOT" \
-  --checkpoint "$ROOT/data/models/clap/music_audioset_epoch_15_esc_90.14.pt" \
-  --output "$ROOT/data/processed/full_library_run/preflight.json"
-$ROOT/.venv/bin/python scripts/extract_acoustic_descriptors.py \
-  --sample-manifest "$ROOT/data/processed/retrieval_contracts/samples.manifest.json" \
-  --sample-root "$ROOT/data/processed/retrieval_contracts" \
-  --input-root "$ROOT/data/processed/fsld_audit" --audio-root "$ROOT" --catalog full \
-  --cache-dir "$ROOT/data/processed/acoustic_cache" \
-  --output-dir "$ROOT/data/processed/full_library_run/acoustics"
-/home/giacolees/.cache/musa-clap-venv/bin/python scripts/extract_embeddings.py \
-  --checkpoint "$ROOT/data/models/clap/music_audioset_epoch_15_esc_90.14.pt" \
-  --output-dir "$ROOT/data/processed/full_library_run/dense" --audio-root "$ROOT" \
-  --audit-root "$ROOT/data/processed/fsld_audit" --catalog full --device cuda:0
+```sh
+PYTHONPATH=src /home/giacolees/Projects/musa/.venv/bin/python -m pytest tests -q
+PYTHONPATH=src /home/giacolees/Projects/musa/.venv/bin/python scripts/validate_benchmark.py
+/home/giacolees/Projects/musa/.venv/bin/python scripts/verify_full_artifacts.py \
+  --run-root /home/giacolees/Projects/musa/data/processed/full_library_run \
+  --sample-root /home/giacolees/Projects/musa/data/processed/retrieval_contracts \
+  --audit-root /home/giacolees/Projects/musa/data/processed/fsld_audit
+
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
+PYTHONPATH=/tmp/musa-issue-12/src \
+/home/giacolees/.cache/musa-clap-venv/bin/python scripts/evaluate_retrieval.py \
+  --bundle /home/giacolees/Projects/musa/data/processed/full_library_run/imported/dense \
+  --audio-root /home/giacolees/Projects/musa \
+  --descriptor-manifest /home/giacolees/Projects/musa/data/processed/full_library_run/imported/acoustics/descriptors.manifest.json \
+  --descriptor-root /home/giacolees/Projects/musa/data/processed/full_library_run/imported/acoustics \
+  --descriptor-input-root /home/giacolees/Projects/musa/data/processed/full_library_run/imported/retrieval_contracts \
+  --audit-root /home/giacolees/Projects/musa/data/processed/fsld_audit \
+  --checkpoint /home/giacolees/Projects/musa/data/models/clap/music_audioset_epoch_15_esc_90.14.pt \
+  --catalog full --output-dir /tmp/musa-issue-12-full-evaluation-v1
 ```
 
 ## Outputs and observations
 
-Ignored local artifacts: `data/processed/full_library_run/`, including separate
-`acoustics/`, `dense/`, redirected process logs and `preflight.json`.
-Preflight passed: 9,486 unique IDs, 9,479 unique audio hashes, seven duplicate-byte
-groups, 11,022,096,148 audio bytes and zero hash failures. Checkpoint matches encoder
-v1. Ordered ID/hash/path/size fingerprint:
-`2759485dbc92de3249bef71ce1183df7825b8855593168d4d46c62759f44969d`.
-Sample manifest SHA-256: `a2bb99a7e15fbd1980522fbdedd1161a978c5c24b6fdacfcfdbde12739c361b6`.
-Preflight environment: Python 3.12.14, NumPy 2.5.4, pandas 3.1.1, pyarrow 26.0.1,
-pydantic 2.14.3; Linux 7.2.5-3-omarchy x86_64, glibc 2.44.
+Verification: **175 tests pass**; benchmark freeze validation passes. Imported
+artifact verification validates all 9,486 library rows:
+- 9,486 descriptor rows with 9,485 successful values for estimated BPM, LFER,
+  centroid, and RMS, and 1 explicit recorded failure (`fsld:395035`).
+- 9,485 dense embeddings (shape `[9485, 512]`, float32) with 1 explicit recorded
+  failure (`fsld:395035`).
+- Imported configuration hashes match the frozen proxy configuration exactly.
 
-TODO: record measured completion, alignment, hash preservation, imported artifact
-validity, resume/cache results, full environment and frozen evaluation outputs.
+Both impossible control queries validate as returning 0 eligible candidates across
+all 9,486 library candidates.
 
-Extraction coordination: both extraction processes were suspended with SIGSTOP
-after approximately four minutes, at TASK-011 timing request. Completed cache
-entries remain reusable; resuming the same processes does not change numerical
-settings. Both resumed with SIGCONT after TASK-011 released timing resources; approximately
-27 minutes of suspension affects extraction wall-clock time only. Parent accepted
-proxy prerequisite evidence; final full evaluation waits integration of its final
-recorded revision.
+At k=5, joint compliance evaluates the 12 requests with explicit constraints (60
+requested slots); coverage evaluates all 14 requests (70 slots):
+
+| Configuration | Returned/all slots | Joint passes/requested slots | Joint returned compliance | Empty queries | Expected-empty controls |
+| --- | --- | --- | --- | --- | --- |
+| A | 55/70 | 9/60 | 16.4% | 0/14 | 0/2 |
+| B | 59/70 | 49/60 | 100.0% | 2/14 | 2/2 |
+| C | 55/70 | 44/60 | 80.0% | 1/14 | 1/2 |
+| D | 49/70 | 49/60 | 100.0% | 2/14 | 2/2 |
+| D-no-BM25 | 49/70 | 49/60 | 100.0% | 2/14 | 2/2 |
+
+Configurations B, D, and D-no-BM25 achieve 100.0% compliance on all returned results
+and 2/2 accuracy on impossible controls.
+
+Role annotation checks have four role requests (20 fixed slots):
+- A has 0 eligible matches / 15 returned slots.
+- B, D, and D-no-BM25 each return 19 slots with 4 eligible matches out of 4 eligible
+  returned labels (100% conditional agreement, lower bound 4/20).
+- C returns 20 slots with 4 eligible matches out of 4 eligible returned labels
+  (100% conditional agreement, lower bound 4/20).
+- Eligible single/multiple annotator counts for B/C/D/D-no-BM25 are 3 single and 1 multiple.
+
+Pooled CPU latency on the full library (in milliseconds):
+
+| Configuration | Warm encoding median/p95 | Warm retrieval median/p95 | Cold loading median/p95 |
+| --- | --- | --- | --- |
+| A | N/A | 10.420/12.275 | 1150.561/1158.431 |
+| B | N/A | 1529.196/1900.957 | 1818.816/1832.710 |
+| C | 133.876/135.381 | 788.817/1139.598 | 1150.477/13430.716 |
+| D | 133.451/134.503 | 1722.068/2098.627 | 1817.008/14712.279 |
+| D-no-BM25 | 133.668/135.924 | 1712.792/1910.572 | 1820.819/14779.214 |
+
+The [committed bundle](artifacts/full-evaluation-v1/summary.json) contains
+[outcomes.json](artifacts/full-evaluation-v1/outcomes.json),
+[timings.json](artifacts/full-evaluation-v1/timings.json),
+[run.json](artifacts/full-evaluation-v1/run.json),
+[input-manifests.json](artifacts/full-evaluation-v1/input-manifests.json), and
+[artifact-verification.json](artifacts/full-evaluation-v1/artifact-verification.json).
 
 ## Interpretation and limits
 
-Final indexing and evaluation wait for TASK-011 acceptance and verified engine/
-benchmark commits. Existing acoustic/CLAP settings permit extraction prefill but
-supply no evidence about relevance. All annotation checks retain audit eligibility
-limits; stylistic relevance and musical ground truth remain independently unvalidated.
+1. **Failure accounting and unconstrained text queries**:
+   Because `fsld:395035` has zero audio frames and cannot produce a CLAP embedding,
+   it is recorded as an explicit failure. In unconstrained text queries (where no
+   metadata filter excludes `fsld:395035`), the candidate set includes all 9,486
+   members while the dense index matrix contains 9,485 vectors. The strict engine
+   invariant (`dense ranking must cover every eligible candidate exactly once`)
+   correctly raises a `ValueError`, which the evaluator captures as a query failure
+   rather than silently dropping candidates.
+2. **Strict filtering and control accuracy**:
+   Strict filtering configurations (B, D, D-no-BM25) achieve 100% compliance on
+   returned results and successfully reject both impossible controls.
+3. **Scaling behavior**:
+   Dense matrix search scales from 0.68 ms (proxy) to 10.42 ms (full library) on CPU.
+   Hybrid filtering over 9,486 full acoustic descriptor rows scales to ~1.7 s median
+   warm latency. Cold loading with CLAP initialization requires ~13–15 s p95.
+4. **Limits**:
+   Annotation checks are circular with respect to the source tags. Perceived
+   semantic and musical quality remain independently unvalidated.
