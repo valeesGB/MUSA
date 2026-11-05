@@ -22,6 +22,7 @@ to build under that roadmap. See [context](context.md) for confirmed scope and
 
 ## Completed
 
+- Renamed GitHub repository from `valeesGB/bsc-thesis` to `valeesGB/MUSA` and updated the local `origin` remote.
 - Updated the root [README](../README.md) to present MUSA with its existing logo,
   current retrieval scope, implementation state, setup, and documentation links.
   Composition and REAPER integration remain explicitly deferred; no code or
