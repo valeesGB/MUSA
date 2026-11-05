@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "query": {
+    "schema_version": "1.0.0",
+    "language": "en",
+    "text": "bass",
+    "role": null,
+    "bpm": null,
+    "key": null,
+    "lfer": null,
+    "spectral_centroid_hz": null,
+    "rms_mean": null,
+    "top_k": 5
+  },
+  "artifact_references": [
+    "manifest.json"
+  ],
+  "configuration_reference": "config.json",
+  "ranking_score": "fused_score",
+  "candidate_count": 2,
+  "results": [
+    {
+      "sample_id": "fsld:1",
+      "audio_path": "audio/1.wav",
+      "rank": 1,
+      "dense_score": null,
+      "bm25_score": null,
+      "fused_score": 0.0,
+      "labels": {
+        "sample_id": "fsld:1",
+        "catalog": "proxy",
+        "row": 0,
+        "legacy_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "audio_path": "audio/1.wav",
+        "role": "bass",
+        "bpm": 120.0,
+        "key": "Dm",
+        "text_tags": "bass",
+        "labels": {
+          "role": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "bpm": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "key": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          }
+        }
+      },
+      "descriptors": {
+        "sample_id": "fsld:1",
+        "audio_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "estimated_bpm": {
+          "value": 120.0,
+          "provenance": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "lfer": {
+          "value": 0.5,
+          "provenance": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "spectral_centroid_hz": {
+          "value": 440.0,
+          "provenance": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "rms_mean": {
+          "value": 0.2,
+          "provenance": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "chroma": {
+          "value": null,
+          "provenance": {
+            "source": "annotation",
+            "reference": "audit.parquet",
+            "row": 0,
+            "transformation": "retained",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": "undefined for silence"
+        }
+      },
+      "observations": []
+    }
+  ],
+  "diagnostics": []
+}

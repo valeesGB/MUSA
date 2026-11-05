@@ -68,6 +68,15 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   rationale: [contract](design/retrieval-contracts-v1.md); acceptance evidence:
   [verification](experiments/2026-11-05-retrieval-contracts.md).
 
+- **2026-11-05 — Acoustic baseline v1:** adopt the user-selected librosa 0.11.0
+  CPU baseline: whole-loop float64, channel mean, 22,050 Hz soxr_hq, fixed
+  spectral settings, BPM/chroma/LFER/centroid/RMS. Preserve amplitude and sources.
+  Hash verified byte snapshots before cache lookup; keep identity outside reusable
+  numerical entries; retry failed fields and retain explicit failures. This makes
+  extraction reproducible and portable without assuming musical correctness.
+  [Exact settings/rationale](design/acoustic-descriptors-v1.md) and
+  [acceptance observations](experiments/2026-11-05-acoustic-descriptors.md).
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500

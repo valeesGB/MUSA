@@ -10,7 +10,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 from musa.retrieval.contracts import (
-    Manifest, Query, Response, adapt_audited_catalogs, audit_fingerprints,
+    Descriptors, Manifest, Query, Response, adapt_audited_catalogs, audit_fingerprints,
     configuration_hash, file_hash, validate_artifact, verify_sample_audio, write_table,
 )
 
@@ -37,7 +37,7 @@ def main():
     (output/'samples.manifest.json').write_text(manifest.model_dump_json(indent=2)+'\n')
     restored=validate_artifact(Manifest.model_validate_json((output/'samples.manifest.json').read_text()),output,input_root=audit)
     assert restored==samples
-    for model in (Query,Response,Manifest):
+    for model in (Query,Response,Manifest,Descriptors):
         (output/(model.__name__.lower()+'.schema.json')).write_text(json.dumps(model.model_json_schema(),indent=2)+'\n')
     memberships=Counter(m.catalog for s in samples for m in s.memberships)
     shared=[s for s in samples if len(s.memberships)==2]

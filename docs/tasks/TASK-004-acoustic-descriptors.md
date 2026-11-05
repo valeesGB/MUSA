@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-004 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#4](https://github.com/valeesGB/MUSA/issues/4) |
@@ -18,8 +18,8 @@ Implement cached acoustic descriptor extraction for RM-001 milestone 2.
 
 ## Prerequisites and constraints
 
-Complete the linked dependencies before acceptance. RM-001 remains draft; its
-technical defaults are proposals until adopted with documented rationale and evidence.
+TASK-003 contracts are merged through PR #15. RM-001 is active; the user
+adopted the fixed CPU baseline documented in the design and decisions.
 Use English-only structured queries, automatic-only evaluation and portable GPU
 artifacts. Exclude LLM interpretation, reference audio, composition and REAPER.
 Filter compliance does not establish annotation validity or perceived relevance.
@@ -38,20 +38,23 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Acceptance criteria
 
-- [ ] Every proxy loop has BPM estimates, chroma summaries, LFER, spectral centroid and mean RMS, or an explicit failure record.
-- [ ] Preprocessing, parameters, units, audio hashes and configuration identities are recorded; raw audio is preserved.
-- [ ] Cache reuse, changed audio/config invalidation and reruns are verified.
-- [ ] Synthetic signal behavior, missing/corrupt audio and numerical edge cases have focused verification.
+- [x] Every proxy loop has BPM estimates, chroma summaries, LFER, spectral centroid and mean RMS, or an explicit failure record.
+- [x] Preprocessing, parameters, units, audio hashes and configuration identities are recorded; raw audio is preserved.
+- [x] Cache reuse, changed audio/config invalidation and reruns are verified.
+- [x] Synthetic signal behavior, missing/corrupt audio and numerical edge cases have focused verification.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+[Acceptance evidence](../experiments/2026-11-05-acoustic-descriptors.md): 104 tests
+pass; two valid, byte-identical 400-row proxy artifacts; 400 computations then
+400 cache hits/zero computations; zero field failures; all 400 source hashes
+rechecked unchanged. [Baseline](../design/acoustic-descriptors-v1.md) records
+units, preprocessing, configuration and failure/cache rules.
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then define and document descriptor computations and units.
+- Blockers: none. Implementation acceptance complete; [PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review.
+- Next action: review the delivery PR; continue TASK-005 and TASK-010.
 
 ## Related files and memory
 
@@ -62,3 +65,12 @@ outcomes and dated experiment links before checking acceptance boxes.
 ## Change history
 
 - 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+
+- 2026-11-05: Implemented fixed librosa 0.11.0 baseline and verified all acceptance criteria.
+
+## Pull request publication
+
+Implementation commit `4ceaab8` is pushed on `issue-4-acoustic-descriptors`.
+[PR #16](https://github.com/valeesGB/MUSA/pull/16) targets `main` and contains
+`Closes #4`. It is open for review; issue #4 remains open until merge.
+The branch starts from merged PR #15. No merge was performed by this task.

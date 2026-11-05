@@ -12,6 +12,7 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Acoustic descriptors v1](acoustic-descriptors-v1.md) | CPU preprocessing, measurements, cache and batch artifacts | Confirmed baseline |
 | [Retrieval contracts v1](retrieval-contracts-v1.md) | Queries, responses, provenance and portable extraction validation | Confirmed interface; verified under TASK-003 |
 | [Multimodal retrieval](multimodal-retrieval.md) | Offline library and online retrieval architecture, figure links, open choices | Proposed; retrieval not implemented/evaluated |
 

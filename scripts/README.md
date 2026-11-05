@@ -45,3 +45,10 @@ Output files:
 * `data/raw/fsld/full/audio/*.wav`: 9,486 unpacked loop files (when `--extract` is used).
 * `data/processed/fsld_full_catalog.parquet`: 9,486-row master dataset catalog.
 * `data/processed/fsld_full_catalog.csv`: human-readable full catalog.
+
+## Acoustic descriptors
+
+Install the `audio` extra, then run `python scripts/extract_acoustic_descriptors.py`
+to extract the proxy from the validated sample artifact. See the
+[baseline and full command](../docs/design/acoustic-descriptors-v1.md) for paths,
+settings, failure handling and cache behavior.
