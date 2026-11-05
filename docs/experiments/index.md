@@ -25,3 +25,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 [Knowledge base](../README.md), [evaluation proposals](../evaluation/index.md),
 [task registry](../tasks/index.md), [experiment template](../templates/experiment.md).
+
+- [Strict filter verification](2026-11-05-strict-filters.md): recorded observations; 147 tests and read-only proxy constraint checks.

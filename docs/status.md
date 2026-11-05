@@ -21,6 +21,13 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
 
+- [TASK-007](tasks/TASK-007-strict-filters.md): strict catalog/acoustic eligibility
+  with annotated-first tempo, explicit half/double, exact keys and complete
+  diagnostics. [Evidence](experiments/2026-11-05-strict-filters.md): 147 tests pass;
+  read-only 400-row proxy checks and impossible requests pass. Ranking integration
+  remains TASK-008/009; no musical-quality claim.
+
+
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
   adopted after [GPU acceptance](experiments/2026-11-05-clap-gpu-validation.md).
   Both RTX A6000 GPUs pass allocation/computation; two GPU exports agree exactly;
