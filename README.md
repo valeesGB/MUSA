@@ -157,3 +157,12 @@ Reuse one engine/encoder across queries. `verify_encoder()`, `encode_query(query
 and `retrieve(query, query_vector=vector)` support separate initialization,
 encoding and ranking measurements. See [API details](docs/design/engine-cli-v1.md)
 and [actual proxy verification](docs/experiments/2026-11-05-engine-cli.md).
+
+## Reproduce retrieval and evaluation
+
+The [retrieval reproduction guide](docs/design/retrieval-reproduction-v1.md)
+connects isolated environment/model preparation, audited samples, CPU descriptors,
+resumable GPU embeddings, checksummed transfer/import, exact indexing and CLI
+queries to the frozen proxy/full evaluator. It also assesses roadmap completion
+against evidence. Final full-library findings remain pending TASK-012; artifact
+integrity and constraint compliance do not validate perceived relevance.

@@ -19,6 +19,12 @@ these are annotation-based checks, not independent musical validation.
 both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval is now verified; hybrid integration remains next. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
+TASK-013 reproduction/report documentation is in progress; the saved
+[plan](tasks/TASK-013-retrieval-report.md#detailed-resolution-plan--2026-11-05)
+and [workflow draft](design/retrieval-reproduction-v1.md) cover the implemented
+commands. Final proxy/full assessment awaits TASK-012 evidence; no completion
+claim or new timed run is made.
+
 ## Completed
 
 - [TASK-009](tasks/TASK-009-engine-cli.md): reusable strict Python engine and JSON
