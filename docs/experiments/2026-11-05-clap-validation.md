@@ -2,10 +2,11 @@
 
 ## State
 
-Recorded CPU observations. TASK-005 is blocked on GPU readiness; GPU smoke tests and CPU/GPU
-compatibility remain pending. No final encoder adoption or retrieval-quality claim.
-Delivery: [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open as a draft against
-`main`, unmerged; issue #5 remains open pending acceptance and merge.
+Recorded earlier CPU observations. Final GPU acceptance and encoder adoption are
+recorded in the [subsequent GPU experiment](2026-11-05-clap-gpu-validation.md).
+The earlier blockers and pending instructions below describe the CPU-only stage.
+[PR #17](https://github.com/valeesGB/MUSA/pull/17) is now open for review, unmerged;
+issue #5 remains open pending merge.
 
 ## Updated
 
@@ -97,7 +98,7 @@ This confirms that incompatible artifacts are not silently accepted.
   Workstation servicing records are kept outside the repository.
 - No LaTeX files changed; no thesis build required.
 
-## Remaining GPU acceptance
+## GPU acceptance commands (subsequently completed)
 
 Once workstation readiness is restored, use the same environment/checkpoint:
 

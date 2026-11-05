@@ -46,7 +46,7 @@ text even though v1 queries use text and constraints only.
 
 ## Task and issue decomposition
 
-TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); TASK-004 descriptors are complete with [evidence](../experiments/2026-11-05-acoustic-descriptors.md); TASK-005 is blocked on GPU readiness with [candidate validation evidence](../experiments/2026-11-05-clap-validation.md); eight remaining implementation tasks are `todo`. Issue creation alone
+TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); TASK-004 descriptors are complete with [evidence](../experiments/2026-11-05-acoustic-descriptors.md); TASK-005 is complete with [GPU validation evidence](../experiments/2026-11-05-clap-gpu-validation.md); eight remaining implementation tasks are `todo`. Issue creation alone
 supplies no implementation acceptance evidence. Supporting task records are published with the audit in
 [PR #14](https://github.com/valeesGB/MUSA/pull/14), merged on 2026-11-05.
 
@@ -140,9 +140,10 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
 
 - Current starting point: verified proxy/full audio and catalogs; ingestion code
   exists, but feature extraction, embeddings, indexing, and retrieval remain to build.
-- TODO: exact CLAP checkpoint, GPU environment, preprocessing, descriptor
-  parameters, acoustic thresholds, and benchmark size. Resolve through documented
-  smoke tests and development experiments before final evaluation.
+- CLAP checkpoint, GPU environment and preprocessing are fixed by
+  [TASK-005](../tasks/TASK-005-clap-validation.md); CPU descriptors are fixed by
+  TASK-004. TODO: acoustic thresholds and benchmark size. Resolve through
+  documented development experiments before final evaluation.
 - Broad role mappings and missing musical annotations require audit before
   treating catalog fields as evaluation ground truth.
 - Older experiment notes contain illustrative predictions and broader evaluation
@@ -169,11 +170,13 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
 - M2 is complete: [PR #16](https://github.com/valeesGB/MUSA/pull/16) is open for review;
   two validated 400-row proxy passes, zero field failures, complete
   cache reuse and preserved sources; see [evidence](../experiments/2026-11-05-acoustic-descriptors.md).
-- TASK-005 tooling and CPU verification are implemented on this workstation;
-  two RTX A6000 GPUs replace the unspecified external environment. GPU acceptance
-  is pending and encoder adoption remains open. [PR #17](https://github.com/valeesGB/MUSA/pull/17)
-  is open as a draft, unmerged and awaiting GPU acceptance. [Protocol](../design/clap-candidate-v1.md).
-- Next tasks: complete TASK-005 GPU acceptance and TASK-010 benchmark protocol.
+- TASK-005 is complete: both RTX A6000 GPUs pass allocation/computation, two
+  GPU runs agree exactly, CPU/GPU text differences are at most `1.30385160446167e-07`,
+  and all 127 tests pass. [Evidence](../experiments/2026-11-05-clap-gpu-validation.md).
+  [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open for review, unmerged.
+  [Encoder settings](../design/clap-candidate-v1.md) are adopted; M3 remains open
+  until TASK-006 delivers dense retrieval.
+- Next tasks: TASK-006 dense retrieval and TASK-010 benchmark protocol.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction
@@ -208,3 +211,6 @@ No LaTeX changed, so `make thesis` was not required.
 - 2026-11-05: Completed TASK-001; contracts TASK-003 is next and M1 remains open.
 
 - 2026-11-05: Completed TASK-003 contract acceptance; M1 exit criteria met. See contract verification evidence; PR review state is recorded in TASK-003.
+
+- 2026-11-05: Completed TASK-005 GPU/CPU acceptance and adopted encoder settings;
+  TASK-006 is next and M3 remains open.

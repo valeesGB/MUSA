@@ -86,6 +86,17 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   the final encoder. [Candidate rationale](design/clap-candidate-v1.md),
   [acceptance record](tasks/TASK-005-clap-validation.md).
 
+- **2026-11-05 — Adopt CLAP encoder v1 for TASK-006:** freeze the pinned official
+  music checkpoint, HTSAT-base without fusion, deterministic 48 kHz mono
+  quantization/repeat-pad/center-crop, 77-token pinned RoBERTa, float32 evaluation
+  and L2 normalization described in [encoder v1](design/clap-candidate-v1.md).
+  Rationale: official music guidance plus two real GPU passes with identical
+  outputs, valid portable manifests, and CPU query agreement (maximum difference
+  `1.30385160446167e-07`, within `atol=1e-4, rtol=1e-4`). Both workstation GPUs
+  pass CUDA allocation/computation. [Measured evidence](experiments/2026-11-05-clap-gpu-validation.md).
+  Preserve the existing configuration hash/tag; this changes adoption state,
+  not numerical settings. Semantic quality and crop/fusion quality remain unmeasured.
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500

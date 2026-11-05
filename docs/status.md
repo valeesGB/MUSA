@@ -19,18 +19,16 @@ these are annotation-based checks, not independent musical validation.
 both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval remains next. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
-## In progress
-
-- [TASK-005](tasks/TASK-005-clap-validation.md): optional pinned CLAP candidate,
-  deterministic preprocessing, portable manifests/report and CPU compatibility
-  tooling implemented. [Experiment](experiments/2026-11-05-clap-validation.md)
-  records 127 passing tests, two identical CPU exports and separate-process CPU
-  compatibility (maximum differences `0.0`). GPU readiness and real GPU/CPU agreement remain pending;
-  the user cannot reboot now. Encoder settings are not adopted.
-  [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open as a draft against `main`,
-  unmerged and awaiting GPU acceptance before review readiness; issue #5 stays open.
-
 ## Completed
+
+- [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
+  adopted after [GPU acceptance](experiments/2026-11-05-clap-gpu-validation.md).
+  Both RTX A6000 GPUs pass allocation/computation; two GPU exports agree exactly;
+  separate-process and copied-bundle CPU query checks pass (maximum CPU/GPU
+  difference `1.30385160446167e-07`). All 127 tests pass; manifests preserve identity.
+  [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open for review against
+  `main`, unmerged; issue #5 remains open until merge. TASK-006 extraction/retrieval
+  is next; no semantic-quality or retrieval-performance claim.
 
 - [TASK-004](tasks/TASK-004-acoustic-descriptors.md): CPU descriptor extraction,
   validated chroma extension, hash/config cache and batch CLI. [Evidence](experiments/2026-11-05-acoustic-descriptors.md):
@@ -108,7 +106,7 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Next actions
 
-1. Review TASK-004 delivery; proceed with TASK-005 encoder validation and TASK-010 benchmark protocol.
+1. Review PR #17; proceed with TASK-006 dense retrieval and TASK-010 benchmark protocol.
 2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
    evaluation milestones using audited provenance and corrected exports.
 3. Confirm open research questions and university requirements in context;
@@ -118,6 +116,6 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 No dataset download or audit blockers. The published 9,455 versus distributed
 9,486 discrepancy remains unexplained. Annotation agreement and integrity checks
-do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); model and benchmark
-choices remain open. No stylistic relevance or retrieval performance claims have
+do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); the [CLAP settings](design/clap-candidate-v1.md) are frozen; benchmark choices
+remain open. No stylistic relevance or retrieval performance claims have
 been established by this reorganization.

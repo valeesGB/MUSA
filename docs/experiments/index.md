@@ -13,7 +13,8 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 | Note | Purpose | State |
 | --- | --- | --- |
-| [CLAP validation](2026-11-05-clap-validation.md) | Candidate environment, CPU smoke and portable checks | GPU acceptance pending; no encoder adoption |
+| [CLAP GPU acceptance](2026-11-05-clap-gpu-validation.md) | Two GPU runs, both-GPU readiness, portable CPU checks | Recorded acceptance; encoder settings adopted |
+| [CLAP validation](2026-11-05-clap-validation.md) | Candidate environment, CPU smoke and portable checks | Recorded CPU development checks; final acceptance in GPU record |
 | [Acoustic descriptors](2026-11-05-acoustic-descriptors.md) | Two complete proxy passes, cache and numerical verification | Recorded observations; no musical accuracy claim |
 | [Retrieval contracts](2026-11-05-retrieval-contracts.md) | Query/result round trips, artifact rejection and local audited adapter | Recorded verification; no retrieval performance claims |
 | [FSLD catalog audit](2026-11-05-fsld-catalog-audit.md) | Identity, annotations, corrections and versioned evaluation eligibility | Recorded audit; musical correctness unvalidated |

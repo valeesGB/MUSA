@@ -3,7 +3,7 @@
 ## State
 
 Official source rechecked 2026-11-05. A pinned music checkpoint is implemented
-as a validation candidate; GPU acceptance and adoption remain pending. See the
+and adopted after [GPU/CPU acceptance](../experiments/2026-11-05-clap-gpu-validation.md). See the
 [candidate protocol](../design/clap-candidate-v1.md) and
 [measured experiment](../experiments/2026-11-05-clap-validation.md).
 

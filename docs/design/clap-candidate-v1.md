@@ -1,10 +1,10 @@
-# CLAP candidate validation v1
+# CLAP encoder settings v1
 
 ## State
 
-Implemented validation protocol; candidate settings await GPU acceptance. This
-record does not adopt an encoder for TASK-006. Full-proxy extraction, ranking and
-retrieval remain TASK-006.
+Adopted encoder settings for TASK-006 after [measured GPU/CPU acceptance](../experiments/2026-11-05-clap-gpu-validation.md).
+Full-proxy extraction, ranking and retrieval remain TASK-006. The serialized
+`clap-candidate-1` configuration tag is retained for artifact compatibility.
 
 ## Updated
 
@@ -13,10 +13,10 @@ retrieval remain TASK-006.
 ## Related records
 
 [TASK-005](../tasks/TASK-005-clap-validation.md), [source summary](../literature/laion-clap.md),
-[experiment](../experiments/2026-11-05-clap-validation.md),
+[GPU experiment](../experiments/2026-11-05-clap-gpu-validation.md),
 [portable contracts](retrieval-contracts-v1.md).
 
-## Candidate and rationale
+## Checkpoint and rationale
 
 Use the officially recommended music checkpoint
 `music_audioset_epoch_15_esc_90.14.pt`, `HTSAT-base`, fusion disabled.
@@ -85,4 +85,5 @@ CPU-only exports explicitly say `pending_gpu`. GPU runs first require successful
 only one GPU runs inference. Run two separate GPU exports, compare outputs, then
 run `--verify-cpu` in a separate process on the transferred bundle. Any incompatible
 configuration, checkpoint/tokenizer, manifest, corrupt audio or invalid vector
-fails explicitly. TODO: measured GPU and CPU/GPU acceptance evidence.
+fails explicitly. [Measured acceptance](../experiments/2026-11-05-clap-gpu-validation.md)
+records two identical independent GPU runs and CPU/GPU agreement within tolerance.

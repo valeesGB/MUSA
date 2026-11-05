@@ -34,14 +34,14 @@
   remains unvalidated without independent judgments.
 - LLM query interpretation, reference-audio queries, composition, and REAPER
   integration are deferred beyond the first retrieval task. The user-selected [CPU acoustic baseline](design/acoustic-descriptors-v1.md) is implemented and verified on the proxy;
-  CLAP, BM25, and fusion remain proposed methods pending implementation/experiments.
+  [CLAP settings](design/clap-candidate-v1.md) are adopted after GPU/CPU validation;
+  BM25 and fusion remain proposals pending implementation/experiments.
 
 ## Requirements to confirm
 
 - University template, citation style, and submission format.
 - Manuscript language, deadline, supervisor, and degree programme.
-- Final encoder adoption and extraction parameters, plus
-  benchmark specification; track these in RM-001 and linked tasks.
+- Full-library extraction policy and benchmark specification; track these in RM-001 and linked tasks.
 
 The generic LaTeX layout is a starting point, pending university requirements.
 
