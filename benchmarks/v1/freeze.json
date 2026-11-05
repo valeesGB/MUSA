@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "files": {
+    "development.json": "72f21397fa938865ec47eb574b037911be396ed6b8b1759083309b7932afa2e8",
+    "evaluation.json": "cfebbe076e5a6505d03f8c5d1ec88d56feaee67d38a6d308ef19b130fef8c1c3",
+    "configurations.json": "6126d8963f85d606b5b12826827f1d7ab50df4fc87da764123a34ee020202960",
+    "protocol.md": "229d4a72638b373ebfc6067191c2d7512e09bb4455875a4ccceaf73f4f1288d6"
+  },
+  "sha256": "141431651e1ec983daa6b04e51416ca5a803b5bfbbd335fcbb490c158d4f6bf5"
+}
