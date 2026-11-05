@@ -11,6 +11,7 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 ## Notes
 
 | Note | Purpose | State |
+| [Lexical/fusion v1](lexical-fusion-v1.md) | Exact catalog BM25 and complete eligible RRF ranks | Adopted; implementation verified |
 | --- | --- | --- |
 | [Dense retrieval v1](dense-retrieval-v1.md) | Resumable extraction, portable import and exact cosine API | Implemented; evidence in TASK-006 |
 | [CLAP encoder v1](clap-candidate-v1.md) | Pinned encoder, deterministic preprocessing and portable compatibility protocol | Adopted; GPU/CPU compatibility verified |

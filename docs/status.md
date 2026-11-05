@@ -21,6 +21,12 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
 
+- [TASK-008](tasks/TASK-008-bm25-fusion.md): exact catalog BM25 and complete
+  eligible equal-weight RRF ranks; [verification](experiments/2026-11-05-bm25-fusion.md)
+  records 158 passing tests and deterministic real-proxy traces. TASK-009 next.
+  No semantic-quality or benchmark-performance claim.
+
+
 - [TASK-007](tasks/TASK-007-strict-filters.md): strict catalog/acoustic eligibility
   with annotated-first tempo, explicit half/double, exact keys and complete
   diagnostics. [Evidence](experiments/2026-11-05-strict-filters.md): 147 tests pass;

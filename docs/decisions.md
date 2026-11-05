@@ -105,6 +105,12 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   [Design](design/dense-retrieval-v1.md), [proxy acceptance](experiments/2026-11-05-dense-retrieval.md).
   No semantic-quality conclusion follows.
 
+- **2026-11-05 — Lexical/fusion v1:** adopt text_tags-only Unicode tokenization,
+  BM25 k1=1.2/b=0.75 with full-catalog statistics and positive IDF, and equal-weight
+  RRF k=60 on all eligible ranks including zero lexical scores. Established
+  defaults avoid evaluation tuning; canonical ties ensure repeatability. Missing
+  dense coverage fails explicitly. [Exact policy and primary references](design/lexical-fusion-v1.md).
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500
