@@ -20,6 +20,9 @@ dependencies = [
     "pyarrow>=15.0.0",
 ]
 
+[project.scripts]
+musa-retrieve = "musa.retrieval.cli:main"
+
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0.0",

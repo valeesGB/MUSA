@@ -29,3 +29,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 [task registry](../tasks/index.md), [experiment template](../templates/experiment.md).
 
 - [Strict filter verification](2026-11-05-strict-filters.md): recorded observations; 147 tests and read-only proxy constraint checks.
+
+- [Engine/CLI verification](2026-11-05-engine-cli.md): 161 tests and exact real CPU Python/CLI equality (recorded observations).

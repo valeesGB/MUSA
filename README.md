@@ -22,7 +22,7 @@ archive, audio, and catalog integrity checks. The [catalog audit](docs/experimen
 annotation provenance, separate key corrections and conservative per-field
 evaluation eligibility; musical correctness remains independently unvalidated.
 
-Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). [Resumable CLAP extraction and exact dense retrieval](docs/experiments/2026-11-05-dense-retrieval.md) are verified on all 400 proxy loops; hybrid retrieval and evaluation remain planned. The
+Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). [Resumable CLAP extraction and exact dense retrieval](docs/experiments/2026-11-05-dense-retrieval.md) are verified on all 400 proxy loops; strict hybrid retrieval and the JSON CLI are [verified](docs/experiments/2026-11-05-engine-cli.md); automatic benchmark evaluation remains next. The
 [retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) proceeds through:
 
 1. Audit catalog annotations and define query/result contracts.
@@ -30,7 +30,7 @@ Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy l
 3. Combine semantic search, lexical search, and explicit musical filters.
 4. Evaluate automatically on the proxy, then scale to the full library.
 
-[CLAP encoder settings](docs/design/clap-candidate-v1.md) are validated and frozen; BM25 and rank fusion remain proposed methods; the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation will cover constraints and annotation-based
+[CLAP encoder settings](docs/design/clap-candidate-v1.md) are validated and frozen; BM25 and rank fusion are [adopted](docs/design/lexical-fusion-v1.md); the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation will cover constraints and annotation-based
 checks; perceived stylistic relevance remains unvalidated. LLM query
 interpretation, reference-audio queries, composition, and REAPER integration are
 longer-term work beyond the first retrieval deliverable.
@@ -110,3 +110,50 @@ The first model construction downloads the pinned tokenizer and configuration.
 pending. Default CUDA runs require both workstation RTX A6000 GPUs to enumerate
 and allocate successfully. See the [GPU experiment record](docs/experiments/2026-11-05-clap-gpu-validation.md)
 for measured results and limitations.
+
+## Search the proxy
+
+Use the pinned CLAP environment for semantic queries. Set `BUNDLE` to the completed
+portable directory from `scripts/extract_embeddings.py` and `MUSA_ROOT` to the
+checkout containing the unchanged `data/` tree:
+
+```sh
+export BUNDLE=/path/to/proxy-bundle
+export MUSA_ROOT=/path/to/musa
+printf '%s\n' '{"text":"warm analog bass loop"}' > /tmp/semantic.query.json
+printf '%s\n' '{"text":"warm analog bass loop","role":"bass","bpm":{"target":120,"tolerance":0.04}}' > /tmp/constrained.query.json
+printf '%s\n' '{"role":"bass","bpm":{"target":99999,"tolerance":0}}' > /tmp/impossible.query.json
+
+.venv-clap/bin/python scripts/retrieve.py --bundle "$BUNDLE" \
+  --audio-root "$MUSA_ROOT" --query /tmp/constrained.query.json \
+  --checkpoint "$MUSA_ROOT/data/models/clap/music_audioset_epoch_15_esc_90.14.pt"
+# Repeat with /tmp/semantic.query.json; impossible requests need no encoder:
+python scripts/retrieve.py --bundle "$BUNDLE" --audio-root "$MUSA_ROOT" \
+  --query /tmp/impossible.query.json
+```
+
+The command returns a validated JSON Response with ranked paths, scores,
+provenance and independent constraint diagnostics. Impossible requests return zero
+results; constraints are never relaxed. Use `--query -` for stdin and
+`--dense-only` to disable lexical fusion while preserving constraints. Optional
+acoustic filtering accepts `--descriptor-manifest PATH` and, when separate,
+`--descriptor-input-root PATH` pointing to its original sample artifacts.
+Errors exit 2 with an actionable stderr message. Installed environments also
+provide `musa-retrieve`; `python -m musa.retrieval.cli` is equivalent.
+
+```python
+from pathlib import Path
+from musa.retrieval import Query, RetrievalEngine
+from musa.retrieval.clap import ClapEncoder
+
+engine = RetrievalEngine(Path("/path/to/proxy-bundle"), Path("/path/to/musa"),
+    encoder=ClapEncoder(Path("data/models/clap/music_audioset_epoch_15_esc_90.14.pt")))
+query = Query(text="warm analog bass loop", role="bass", top_k=5)
+response = engine.retrieve(query)
+print(response.model_dump_json(indent=2))
+```
+
+Reuse one engine/encoder across queries. `verify_encoder()`, `encode_query(query)`
+and `retrieve(query, query_vector=vector)` support separate initialization,
+encoding and ranking measurements. See [API details](docs/design/engine-cli-v1.md)
+and [actual proxy verification](docs/experiments/2026-11-05-engine-cli.md).
