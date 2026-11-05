@@ -45,7 +45,7 @@ text even though v1 queries use text and constraints only.
 
 ## Task and issue decomposition
 
-TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); ten remaining implementation tasks are `todo`. Issue creation alone
+TASK-001 audit is complete with [acceptance evidence](../experiments/2026-11-05-fsld-catalog-audit.md#acceptance-and-verification-evidence); TASK-003 contracts are also complete with [evidence](../experiments/2026-11-05-retrieval-contracts.md); TASK-004 descriptors are complete with [evidence](../experiments/2026-11-05-acoustic-descriptors.md); nine remaining implementation tasks are `todo`. Issue creation alone
 supplies no implementation acceptance evidence. Supporting task records are published with the audit in
 [PR #14](https://github.com/valeesGB/MUSA/pull/14), merged on 2026-11-05.
 
@@ -165,7 +165,9 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
 - M1 audit is complete: 35 tests pass, two local runs exit `0`, and all 14
   comparable report artifacts match. TASK-003 contracts are verified (92 tests
   and both local audited catalogs); M1 exit criteria are met.
-- Next tasks: TASK-004 descriptors, TASK-005 encoder validation and TASK-010 benchmark protocol.
+- M2 is complete: two validated 400-row proxy passes, zero field failures, complete
+  cache reuse and preserved sources; see [evidence](../experiments/2026-11-05-acoustic-descriptors.md).
+- Next tasks: TASK-005 encoder validation and TASK-010 benchmark protocol.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction

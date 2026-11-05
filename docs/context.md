@@ -32,7 +32,7 @@
   extraction artifacts, automatic evaluation only. Perceived stylistic relevance
   remains unvalidated without independent judgments.
 - LLM query interpretation, reference-audio queries, composition, and REAPER
-  integration are deferred beyond the first retrieval task. Acoustic features,
+  integration are deferred beyond the first retrieval task. The user-selected [CPU acoustic baseline](design/acoustic-descriptors-v1.md) is implemented and verified on the proxy;
   CLAP, BM25, and fusion remain proposed methods pending implementation/experiments.
 
 ## Requirements to confirm

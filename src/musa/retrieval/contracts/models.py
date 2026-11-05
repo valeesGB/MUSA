@@ -172,6 +172,18 @@ class Measurement(Contract):
         return self
 
 
+class ChromaMeasurement(Contract):
+    value: Annotated[list[Nonnegative], Field(min_length=12, max_length=12)] | None
+    provenance: Provenance
+    failure_reason: Nonblank | None = None
+
+    @model_validator(mode='after')
+    def failure(self):
+        if (self.value is None) != (self.failure_reason is not None):
+            raise ValueError('missing chroma requires failure reason; success must not have one')
+        return self
+
+
 class Descriptors(Contract):
     sample_id: SampleID
     audio_sha256: Sha256
@@ -179,6 +191,7 @@ class Descriptors(Contract):
     lfer: Measurement
     spectral_centroid_hz: Measurement
     rms_mean: Measurement
+    chroma: ChromaMeasurement | None = None
 
     @model_validator(mode='after')
     def domains(self):

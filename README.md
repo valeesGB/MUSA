@@ -22,7 +22,7 @@ archive, audio, and catalog integrity checks. The [catalog audit](docs/experimen
 annotation provenance, separate key corrections and conservative per-field
 evaluation eligibility; musical correctness remains independently unvalidated.
 
-Retrieval is planned, not yet implemented or evaluated. The
+Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). Retrieval is planned, not yet implemented or evaluated. The
 [retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) proceeds through:
 
 1. Audit catalog annotations and define query/result contracts.
@@ -30,8 +30,7 @@ Retrieval is planned, not yet implemented or evaluated. The
 3. Combine semantic search, lexical search, and explicit musical filters.
 4. Evaluate automatically on the proxy, then scale to the full library.
 
-CLAP, BM25, and rank fusion are proposed methods; model and extraction settings
-remain open. Automatic evaluation will cover constraints and annotation-based
+CLAP, BM25, and rank fusion are proposed methods; encoder settings remain open; the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation will cover constraints and annotation-based
 checks; perceived stylistic relevance remains unvalidated. LLM query
 interpretation, reference-audio queries, composition, and REAPER integration are
 longer-term work beyond the first retrieval deliverable.
@@ -43,7 +42,7 @@ Use Python 3.11 or newer. With `uv` installed, run from the repository root:
 ```sh
 uv venv --python 3.12 .venv
 source .venv/bin/activate
-uv pip install -e ".[dev]"
+uv pip install -e ".[dev,audio]"
 
 # Run implementation checks
 pytest tests

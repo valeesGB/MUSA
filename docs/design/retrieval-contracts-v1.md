@@ -4,7 +4,7 @@
 
 Confirmed interface, schema `1.0.0`, implemented in
 [`musa.retrieval.contracts`](../../src/musa/retrieval/contracts/__init__.py).
-Extraction, ranking and retrieval CLI remain subsequent tasks.
+CPU descriptor extraction is implemented in [acoustic descriptors v1](acoustic-descriptors-v1.md); ranking and retrieval CLI remain subsequent tasks.
 
 ## Updated
 
@@ -93,8 +93,8 @@ The final column contains a validated full Sample or Descriptors JSON record;
 this envelope avoids ambiguous nested Arrow schemas and retains public JSON
 round trips. Table shape is `[rows]`. Use `write_table` to produce the envelope.
 Descriptor records contain estimated BPM, LFER, centroid Hz and mean RMS;
-each `Measurement` requires provenance and either a value or an explicit failure
-reason. Partial failures remain in the table. No audio extraction occurs here.
+optional backward-compatible chroma has exactly 12 finite nonnegative values (or a failure); new extraction rows always include it. Each `Measurement` requires provenance and either a value or an explicit failure
+reason. Partial failures remain in the table. Numerical extraction is owned by the acoustic module.
 
 Embedding matrices use `.npy`, shape `[successful_rows, dimensions]`, declared
 floating dtype and model identifier. No pickle/object arrays. Finite values only.
@@ -134,5 +134,5 @@ retrieval CLI.
 
 ## Open questions
 
-Checkpoint/preprocessing and extraction parameters remain with TASK-004/TASK-005;
+Acoustic settings are frozen in [descriptors v1](acoustic-descriptors-v1.md); encoder checkpoint/preprocessing remains with TASK-005;
 ranking and benchmark choices remain with their owning tasks in RM-001.

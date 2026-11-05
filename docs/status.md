@@ -16,18 +16,23 @@ these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
 35 passing tests, zero structural failures and 14 identical repeat artifacts. TASK-003 contracts are also complete: 92 tests pass and the adapter preserves
-both audited catalogs. M1 exit criteria are met; extraction and retrieval remain next. The previous manuscript build report was 32 pages;
+both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval remains next. The previous manuscript build report was 32 pages;
 this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- [TASK-004](tasks/TASK-004-acoustic-descriptors.md): CPU descriptor extraction,
+  validated chroma extension, hash/config cache and batch CLI. [Evidence](experiments/2026-11-05-acoustic-descriptors.md):
+  104 tests; two valid, identical 400-row proxy artifacts; zero field failures;
+  400 computations then 400 cache hits; all source hashes preserved. PR review pending.
+  No musical accuracy or retrieval performance claim.
 
 - [TASK-003](tasks/TASK-003-retrieval-contracts.md): versioned strict query/result/
   artifact contracts, audited catalog adapter, documented identity/defaults and
   fixtures. [Verification](experiments/2026-11-05-retrieval-contracts.md): 92 tests;
   9,486 canonical samples; all 9,886 audio copies match hashes. Ten catalog role
   differences and seven distinct-source byte-duplicate pairs are preserved.
-  [PR #15](https://github.com/valeesGB/MUSA/pull/15) is open for review against `main`
-  with `Closes #3`; issue #3 remains open pending merge.
+  [PR #15](https://github.com/valeesGB/MUSA/pull/15) merged into `main` on 2026-11-05; issue #3 is closed.
   No extraction, ranking or retrieval performance claim.
 
 - Adopted the user-requested [issue delivery workflow](../AGENTS.md#resolving-github-issues):
@@ -90,7 +95,7 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 ## Next actions
 
-1. Review TASK-003 delivery; proceed with TASK-004 descriptors, TASK-005 encoder validation and TASK-010 benchmark protocol.
+1. Review TASK-004 delivery; proceed with TASK-005 encoder validation and TASK-010 benchmark protocol.
 2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
    evaluation milestones using audited provenance and corrected exports.
 3. Confirm open research questions and university requirements in context;
@@ -100,6 +105,6 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 No dataset download or audit blockers. The published 9,455 versus distributed
 9,486 discrepancy remains unexplained. Annotation agreement and integrity checks
-do not independently establish musical ground truth. Model, extraction and benchmark
+do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); model and benchmark
 choices remain open. No stylistic relevance or retrieval performance claims have
 been established by this reorganization.
