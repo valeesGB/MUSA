@@ -25,7 +25,8 @@ this work changed no LaTeX and did not rebuild the PDF.
   completes all five ablations on 400 loops, 70 consistent outcomes and 2,450 timed
   retrieval samples with zero failures. All 175 tests pass. Original-request
   joint compliance at k=5 is A 13/60, B 42/60, C 36/60, D 42/60 and D-no-BM25 42/60;
-  fixed denominators retain empty/absent slots. Annotation checks remain descriptive,
+  [PR #23](https://github.com/valeesGB/MUSA/pull/23) is open/unmerged against `main`;
+  issue #11 remains open until merge. Fixed denominators retain empty/absent slots. Annotation checks remain descriptive,
   not independent validity or semantic relevance. Full scaling is frozen; TASK-012 next.
 
 
