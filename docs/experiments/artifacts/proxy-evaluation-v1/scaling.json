@@ -1,0 +1,178 @@
+{
+  "version": "proxy-frozen-scaling-1",
+  "source_revision": "09b0deb946286d460581ca0f822841f0deb40c76",
+  "benchmark": {
+    "version": "1.0.0",
+    "files": {
+      "development.json": "72f21397fa938865ec47eb574b037911be396ed6b8b1759083309b7932afa2e8",
+      "evaluation.json": "cfebbe076e5a6505d03f8c5d1ec88d56feaee67d38a6d308ef19b130fef8c1c3",
+      "configurations.json": "6126d8963f85d606b5b12826827f1d7ab50df4fc87da764123a34ee020202960",
+      "protocol.md": "229d4a72638b373ebfc6067191c2d7512e09bb4455875a4ccceaf73f4f1288d6"
+    },
+    "sha256": "141431651e1ec983daa6b04e51416ca5a803b5bfbbd335fcbb490c158d4f6bf5"
+  },
+  "production_configuration": "D",
+  "comparisons": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "D-no-BM25"
+  ],
+  "rrf_constant": 60,
+  "bm25": {
+    "version": "bm25-v1",
+    "field": "text_tags",
+    "tokenizer": "unicode-casefold-alphanumeric-v1",
+    "k1": 1.2,
+    "b": 0.75,
+    "query_terms": "unique",
+    "statistics": "full-selected-catalog",
+    "empty_documents": "included"
+  },
+  "bm25_sha256": "488e6481429bdd0e0e17daf4c6ceeecba6d808c6e671796936e3783afd8fd3f8",
+  "descriptor_configuration": {
+    "centroid": {
+      "aggregate": "mean over nonzero frames",
+      "unit": "Hz",
+      "weight": "magnitude"
+    },
+    "chroma": {
+      "aggregate": "mean",
+      "base_c": true,
+      "ctroct": 5.0,
+      "n_chroma": 12,
+      "norm": "inf",
+      "octwidth": 2.0,
+      "tuning": 0.0
+    },
+    "decode": {
+      "dtype": "float64",
+      "mono": "channel arithmetic mean",
+      "normalize": false,
+      "trim": false
+    },
+    "dependencies": {
+      "librosa": "0.11.0",
+      "numba": "0.68.1",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "soundfile": "0.14.0",
+      "soxr": "1.1.0"
+    },
+    "extractor": "musa-acoustics-v1",
+    "lfer": {
+      "aggregate": "summed power",
+      "denominator": "20 Hz through Nyquist",
+      "high_hz": 250.0,
+      "low_hz": 20.0
+    },
+    "libsndfile": "1.2.2",
+    "resample": {
+      "fix": true,
+      "res_type": "soxr_hq",
+      "scale": false,
+      "sr": 22050
+    },
+    "revision": "9084ce401c3697c46844d85ab64d1579eb0cb0b16ab67fd4e7a1938c2b299a43",
+    "rms": {
+      "aggregate": "mean",
+      "domain": "time",
+      "dtype": "float64",
+      "unit": "linear amplitude"
+    },
+    "spectral": {
+      "center": true,
+      "hop_length": 512,
+      "n_fft": 2048,
+      "pad_mode": "constant",
+      "win_length": 2048,
+      "window": "hann"
+    },
+    "tempo": {
+      "ac_size": 8.0,
+      "aggregate": "mean",
+      "max_tempo": 320.0,
+      "onset": {
+        "aggregate": "mean",
+        "center": true,
+        "detrend": false,
+        "fmax": 11025.0,
+        "fmin": 0.0,
+        "htk": false,
+        "lag": 1,
+        "max_size": 1,
+        "n_mels": 128,
+        "norm": "slaney",
+        "power": 2.0
+      },
+      "start_bpm": 120,
+      "std_bpm": 1.0
+    }
+  },
+  "encoder_configuration": {
+    "schema_version": "clap-candidate-1",
+    "source_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+    "checkpoint": {
+      "repository": "lukewys/laion_clap",
+      "revision": "b3708341862f581175dba5c356a4ebf74a9b6651",
+      "filename": "music_audioset_epoch_15_esc_90.14.pt",
+      "sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd"
+    },
+    "architecture": "HTSAT-base",
+    "fusion": false,
+    "dimensions": 512,
+    "tokenizer": {
+      "repository": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "class_name": "RobertaTokenizer",
+      "max_length": 77,
+      "truncation": true,
+      "padding": "max_length"
+    },
+    "preprocessing": {
+      "decode": "soundfile float32 always_2d; reject empty/nonfinite",
+      "mono": "arithmetic channel mean float32",
+      "sample_rate": 48000,
+      "resample": "librosa soxr_hq; fix=True; scale=False",
+      "quantization": "clip [-1,1]; multiply 32767; int16 truncation; divide 32767 float32",
+      "clip_samples": 480000,
+      "short": "repeat floor(480000 / length) times; right zero pad remainder",
+      "long": "center crop; start=floor((length-480000)/2)"
+    },
+    "precision": "float32",
+    "normalization": "L2 rows",
+    "seed": 42,
+    "eval": true,
+    "inference_mode": true,
+    "batch_size": 1,
+    "deterministic_algorithms": true,
+    "allow_tf32": false,
+    "cpu_threads": 1,
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.5.1",
+      "torchaudio": "2.5.1",
+      "torchvision": "0.20.1",
+      "transformers": "4.51.3",
+      "librosa": "0.11.0",
+      "soundfile": "0.13.1",
+      "pandas": "2.2.3",
+      "pyarrow": "19.0.1"
+    }
+  },
+  "cold_repetitions": 5,
+  "warmups": 5,
+  "warm_repetitions": 30,
+  "timeout_seconds": 120,
+  "device": "cpu",
+  "threads": 1,
+  "worker_count": 1,
+  "quality_k": [
+    1,
+    3,
+    5
+  ],
+  "thresholds": "unchanged benchmarks/v1 requests; no evaluation tuning",
+  "full_inputs": "record separately; no source audio/model mutation"
+}
