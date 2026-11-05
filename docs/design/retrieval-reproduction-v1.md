@@ -2,8 +2,10 @@
 
 ## State
 
-Implemented workflow; final report pending TASK-012 acceptance. Commands are
-instructions, not evidence that an extraction or benchmark has completed.
+Recorded observations and verified reproduction workflow. All RM-001 roadmap milestones
+(M1–M5) and completion criteria are assessed against empirical evidence. Automatic
+annotation agreement and filter compliance do not independently validate musical
+correctness or perceived semantic relevance.
 
 ## Updated
 
@@ -213,8 +215,8 @@ coverage-qualified annotation checks and timing interpretation.
 | M2: proxy features or recorded failures; valid cache reuse | [Descriptor run](../experiments/2026-11-05-acoustic-descriptors.md); met. |
 | M3: reproducible English dense query with valid paths/scores | [Encoder acceptance](../experiments/2026-11-05-clap-gpu-validation.md), [dense run](../experiments/2026-11-05-dense-retrieval.md); met. |
 | M4: strict structured Python/CLI retrieval | [Filter checks](../experiments/2026-11-05-strict-filters.md), [BM25/fusion](../experiments/2026-11-05-bm25-fusion.md), [Python/CLI equality](../experiments/2026-11-05-engine-cli.md); met. |
-| M5: versioned proxy/full compliance, annotation, coverage, failures and latency reports | TODO: link accepted TASK-011/012 final evidence after both runs complete; pending. |
-| Overall: reproducible indexing, hybrid retrieval and automatic report at both scales | Indexing/engine supported above; final report requires M5. No predetermined improvement is required. |
+| M5: versioned proxy/full compliance, annotation, coverage, failures and latency reports | [Proxy evaluation](../experiments/2026-11-05-proxy-evaluation.md), [full-library evaluation](../experiments/2026-11-05-full-library-evaluation.md); met. |
+| Overall: reproducible indexing, hybrid retrieval and automatic report at both scales | Verified end-to-end at both 400 proxy and 9,486 full library scales. All M1–M5 exit criteria met. |
 
 Constraint compliance checks implementation against requested fields. Conservative
 annotation agreement measures agreement only within audited, eligible source
@@ -229,5 +231,4 @@ relevance remain unvalidated without independent judgments. Synthetic tests and
 
 ## Open questions
 
-- Final proxy/full findings and completion state await [TASK-012](../tasks/TASK-012-full-library-evaluation.md).
 - Independent relevance judgments and broader user studies are outside RM-001.

@@ -22,15 +22,15 @@ archive, audio, and catalog integrity checks. The [catalog audit](docs/experimen
 annotation provenance, separate key corrections and conservative per-field
 evaluation eligibility; musical correctness remains independently unvalidated.
 
-Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). [Resumable CLAP extraction and exact dense retrieval](docs/experiments/2026-11-05-dense-retrieval.md) are verified on all 400 proxy loops; strict hybrid retrieval and the JSON CLI are [verified](docs/experiments/2026-11-05-engine-cli.md); automatic benchmark evaluation remains next. The
-[retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) proceeds through:
+Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). [Resumable CLAP extraction and exact dense retrieval](docs/experiments/2026-11-05-dense-retrieval.md) are verified on all 400 proxy loops; strict hybrid retrieval and the JSON CLI are [verified](docs/experiments/2026-11-05-engine-cli.md); automatic benchmark evaluation is [verified on the proxy](docs/experiments/2026-11-05-proxy-evaluation.md) and [scaled to the full library](docs/experiments/2026-11-05-full-library-evaluation.md). See the [reproduction guide](docs/design/retrieval-reproduction-v1.md) for the complete end-to-end workflow. The
+[retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) completed through:
 
 1. Audit catalog annotations and define query/result contracts.
 2. Extract cached acoustic descriptors and audio-text embeddings.
 3. Combine semantic search, lexical search, and explicit musical filters.
 4. Evaluate automatically on the proxy, then scale to the full library.
 
-[CLAP encoder settings](docs/design/clap-candidate-v1.md) are validated and frozen; BM25 and rank fusion are [adopted](docs/design/lexical-fusion-v1.md); the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation will cover constraints and annotation-based
+[CLAP encoder settings](docs/design/clap-candidate-v1.md) are validated and frozen; BM25 and rank fusion are [adopted](docs/design/lexical-fusion-v1.md); the [CPU acoustic baseline](docs/design/acoustic-descriptors-v1.md) is fixed. Automatic evaluation covers constraints and annotation-based
 checks; perceived stylistic relevance remains unvalidated. LLM query
 interpretation, reference-audio queries, composition, and REAPER integration are
 longer-term work beyond the first retrieval deliverable.

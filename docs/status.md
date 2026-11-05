@@ -14,18 +14,15 @@ pairs and ten proxy/full role differences. Separate key corrections affect
 206 proxy and 1,132 full rows. Per-field eligibility and exclusions are exported;
 these are annotation-based checks, not independent musical validation.
 
-[RM-001](roadmaps/RM-001-multimodal-retrieval.md) is active; TASK-001 is done with
-35 passing tests, zero structural failures and 14 identical repeat artifacts. TASK-003 contracts are also complete: 92 tests pass and the adapter preserves
-both audited catalogs. M1 and M2 exit criteria are met. TASK-004 descriptors are verified; dense retrieval is now verified; hybrid engine and frozen proxy evaluation are now verified. The previous manuscript build report was 32 pages;
-this work changed no LaTeX and did not rebuild the PDF.
-
-TASK-013 reproduction/report documentation is in progress; the saved
-[plan](tasks/TASK-013-retrieval-report.md#detailed-resolution-plan--2026-11-05)
-and [workflow draft](design/retrieval-reproduction-v1.md) cover the implemented
-commands. Final proxy/full assessment awaits TASK-012 evidence; no completion
-claim or new timed run is made.
+[RM-001](roadmaps/RM-001-multimodal-retrieval.md) is completed; all milestones M1 through M5 are met with passing tests and verified artifacts. The previous manuscript build report was 32 pages; this work changed no LaTeX and did not rebuild the PDF.
 
 ## Completed
+
+- [TASK-013](tasks/TASK-013-retrieval-report.md): [reproducibility instructions and final report](design/retrieval-reproduction-v1.md)
+  cover end-to-end extraction, GPU transfer, import verification, indexing, querying,
+  and frozen evaluation at both proxy and full scales. All five milestones (M1–M5)
+  and overall completion criteria are assessed against evidence. [PR #25](https://github.com/valeesGB/MUSA/pull/25)
+  is open for review against `main`, unmerged; issue #13 remains open.
 
 - [TASK-012](tasks/TASK-012-full-library-evaluation.md): [full-library extraction and frozen evaluation](experiments/2026-11-05-full-library-evaluation.md)
   completes all five ablations on the audited 9,486-loop library, preflighted and validated

@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-001 |
-| Status | active |
+| Status | completed |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub tracker | [#1](https://github.com/valeesGB/MUSA/issues/1) |
