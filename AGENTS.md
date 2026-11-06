@@ -7,6 +7,7 @@
 - Read `docs/README.md` for memory conventions and `docs/roadmaps/index.md` for planned work; open the relevant roadmap and linked task before continuing it.
 - Use `docs/README.md` as the navigation hub and follow section indexes for relevant notes. Archived logs and historical proposals are not current guidance; follow replacement links and state labels.
 - Use the `fff` MCP server by default for file discovery and text search. Use `rg` only when `fff` is unavailable or cannot perform the needed search.
+- Use `uv` by default for Python environment management, running scripts, and executing tests (`uv run pytest`).
 
 ## Repository boundaries
 
@@ -26,6 +27,7 @@
 - Generate figures and tables reproducibly when possible. Record the command, inputs, and relevant parameters with experiment notes.
 - Never put credentials, private participant information, or large datasets in the repository.
 - Run checks appropriate to the change. After LaTeX edits, run `make thesis`; report if tooling prevents verification.
+- Use `uv` instead of standard `venv` or `pip` for Python environment and dependency management. Run tests and commands using `uv run` (or activate `.venv` with `source .venv/bin/activate`). Sync dependencies with `uv pip sync requirements/clap.lock`.
 
 ## Resolving GitHub issues
 
