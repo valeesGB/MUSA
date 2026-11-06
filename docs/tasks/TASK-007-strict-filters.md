@@ -45,9 +45,9 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Delivery
 
-[PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
-`main`, unmerged, with `Closes #7`. Issue #7 remains open until merge.
-Implementation commit: `06d9ecc`.
+[PR #29](https://github.com/valeesGB/MUSA/pull/29) is open for review in the
+RM-001 review stack against `issue-6-dense-retrieval`, unmerged, with `Closes #7`.
+Issue #7 remains open until merge. Implementation commit: `06d9ecc`.
 
 ## Verification evidence
 
