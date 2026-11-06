@@ -238,3 +238,5 @@ Flamingo sources. Require native development acceptance before a fresh unchanged
 threshold pilot. Preserve earlier outcomes. No TASK-021/final or human collection.
 
 TASK-023 scoped development/source assessment is complete with explicit blockers; [experiment](../experiments/2026-11-06-open-audio-judges.md). No new profile reached pilot admission. The roadmap remains active and human agreement remains unsupported. Proposed versioned remediation is separate future work; TASK-021 remains gated.
+
+Delivery: [PR #49](https://github.com/valeesGB/MUSA/pull/49), ready for review and unmerged against main; issue #48 remains open until merge. Unmerged PR #47/#42–#46 prerequisites are disclosed.

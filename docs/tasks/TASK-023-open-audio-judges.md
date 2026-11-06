@@ -80,3 +80,10 @@ PR delivery is recorded below; issue #48 remains open until merge.
 ## Change history
 
 - 2026-11-06: User authorized newer open-model execution and added three repositories for assessment.
+
+## Delivery
+
+[PR #49](https://github.com/valeesGB/MUSA/pull/49) is ready for review, open and
+unmerged against main, with `Closes #48`. Commits `8d78366` and `e8ea297` contain
+the new candidate work; unmerged PR #47 and #42–#46 remain disclosed prerequisites.
+Issue #48 stays open until merge. No new reliable configuration was selected.

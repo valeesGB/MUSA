@@ -27,7 +27,7 @@ Also inspect the user-requested MOSS-Music, FIGMA and NVIDIA Audio Flamingo repo
 Branch `task-023-open-audio-judges` starts from unmerged PR #47 (`f35da72`), retaining
 its #42–#46 dependencies. Qwen development v2 uses implementation `8d78366`.
 MOSS development v1 uses that commit plus the MOSS adapter/configuration/runner
-changes in this PR; exact source-file hashes, package versions, lock, protocol,
+changes committed as `e8ea297`; exact source-file hashes, package versions, lock, protocol,
 processed audio identities and raw outputs are embedded in the linked artifacts.
 No core implementation changed after the MOSS development run.
 
@@ -137,3 +137,5 @@ profile for MOSS; or a longer-deadline/optimized native Qwen profile. Preserve t
 failed profiles and require fresh development acceptance, then all original pilot
 controls and thresholds. FIGMA remains a possible independent retrieval comparator;
 Flamingo needs verified native joint input, and Step needs access before inference.
+
+Delivery: [PR #49](https://github.com/valeesGB/MUSA/pull/49), ready for review, open/unmerged; issue #48 remains open until merge.

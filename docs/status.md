@@ -36,7 +36,7 @@ single/pair audio inputs but both outputs fail strict schema validation. Neither
 profile is admitted to a new pilot. FIGMA is a retrieval comparator; NVIDIA joint
 input is unverified; Step access is pending. 117 judging tests pass, with 29 also
 passing in the isolated MOSS environment. Remediation requires a separate version
-and fresh development/pilot evidence. No model is adopted; TASK-021 stays gated.
+and fresh development/pilot evidence. No model is adopted; TASK-021 stays gated. [PR #49](https://github.com/valeesGB/MUSA/pull/49) is ready for review, open/unmerged against main; issue #48 remains open until merge.
 
 Earlier progress entries below retain their historical blocked/review states;
 the current task record and this summary take precedence.
