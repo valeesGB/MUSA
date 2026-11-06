@@ -18,6 +18,9 @@ these are annotation-based checks, not independent musical validation.
 
 ## Completed
 
+- [TASK-014](tasks/TASK-014-human-listening-interface.md): [double-blind human listening interface and protocol](tasks/TASK-014-human-listening-interface.md)
+  implemented via FastAPI and static web frontend (`src/musa/evaluation/web/`). Pre-computed 25-trial listening suite (`benchmarks/v1/listening_queries.json`, `benchmarks/v1/listening_trials.json`) comparing Configuration D (multimodal hybrid), Baseline B (metadata-only, ID-ordered), and Configuration A (unconstrained text-only). Includes byte-range HTTP 206 audio streaming, randomized blinding, atomic session logging, and repeatable analysis script (`scripts/analyze_listening_results.py`). All 181 unit/integration tests pass. Linked to [Issue #26](https://github.com/valeesGB/MUSA/issues/26).
+
 - [TASK-013](tasks/TASK-013-retrieval-report.md): [reproducibility instructions and final report](design/retrieval-reproduction-v1.md)
   cover end-to-end extraction, GPU transfer, import verification, indexing, querying,
   and frozen evaluation at both proxy and full scales. All five milestones (M1–M5)

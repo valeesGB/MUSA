@@ -1,0 +1,317 @@
+{
+  "version": "1.0.0",
+  "name": "musa-listening-evaluation-suite-v1",
+  "description": "Curated 25-query listening evaluation suite for human double-blind subjective assessment (Configs A, B, and D)",
+  "queries": [
+    {
+      "id": "listen-01",
+      "category": "organic-acoustic",
+      "description": "Dry vintage acoustic drum break with crisp snare",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Dry vintage acoustic drum break with crisp snare",
+        "role": "drums",
+        "bpm": { "target": 90.0, "tolerance": 0.04 }
+      }
+    },
+    {
+      "id": "listen-02",
+      "category": "organic-acoustic",
+      "description": "Warm fingerpicked acoustic guitar progression in G",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Warm fingerpicked acoustic guitar progression",
+        "role": "keys",
+        "bpm": { "target": 110.0, "tolerance": 0.04 },
+        "key": "G"
+      }
+    },
+    {
+      "id": "listen-03",
+      "category": "organic-acoustic",
+      "description": "Live jazz upright bass walking groove",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Live jazz upright bass walking groove",
+        "role": "bass",
+        "bpm": { "target": 120.0, "tolerance": 0.04 }
+      }
+    },
+    {
+      "id": "listen-04",
+      "category": "organic-acoustic",
+      "description": "Soulful brass trumpet riff with room reverb",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Soulful brass trumpet riff with room reverb",
+        "role": "lead",
+        "key": "F"
+      }
+    },
+    {
+      "id": "listen-05",
+      "category": "organic-acoustic",
+      "description": "Funky electric rhythm guitar skank with clean tone in Am",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Funky electric rhythm guitar skank with clean tone",
+        "role": "lead",
+        "bpm": { "target": 115.0, "tolerance": 0.04 },
+        "key": "Am"
+      }
+    },
+    {
+      "id": "listen-06",
+      "category": "electronic-synth",
+      "description": "Acid 303 squelch bassline with resonance cutoff",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Acid 303 squelch bassline with resonance cutoff",
+        "role": "bass",
+        "bpm": { "target": 128.0, "tolerance": 0.04 }
+      }
+    },
+    {
+      "id": "listen-07",
+      "category": "electronic-synth",
+      "description": "Airy shimmering polyphonic synth pad with slow attack in Dm",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Airy shimmering polyphonic synth pad with slow attack",
+        "role": "keys",
+        "key": "Dm"
+      }
+    },
+    {
+      "id": "listen-08",
+      "category": "electronic-synth",
+      "description": "Glitchy electronic modular percussion rhythm",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Glitchy electronic modular percussion rhythm",
+        "role": "drums",
+        "bpm": { "target": 130.0, "tolerance": 0.04 }
+      }
+    },
+    {
+      "id": "listen-09",
+      "category": "electronic-synth",
+      "description": "Bright plucky synth arpeggio with stereo delay in C",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Bright plucky synth arpeggio with stereo delay",
+        "role": "lead",
+        "bpm": { "target": 124.0, "tolerance": 0.04 },
+        "key": "C"
+      }
+    },
+    {
+      "id": "listen-10",
+      "category": "electronic-synth",
+      "description": "Warm analog detuned saw lead synthesizer in Em",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Warm analog detuned saw lead synthesizer",
+        "role": "lead",
+        "bpm": { "target": 120.0, "tolerance": 0.04 },
+        "key": "Em"
+      }
+    },
+    {
+      "id": "listen-11",
+      "category": "harmonic-key",
+      "description": "Moody neo-soul electric piano chords with gentle vibrato in Dm",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Moody neo-soul electric piano chords with gentle vibrato",
+        "role": "keys",
+        "bpm": { "target": 85.0, "tolerance": 0.04 },
+        "key": "Dm"
+      }
+    },
+    {
+      "id": "listen-12",
+      "category": "harmonic-key",
+      "description": "Lo-fi jazzy electric piano chord progression with tape hiss in C",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Lo-fi jazzy electric piano chord progression with tape hiss",
+        "role": "keys",
+        "bpm": { "target": 80.0, "tolerance": 0.04 },
+        "key": "C"
+      }
+    },
+    {
+      "id": "listen-13",
+      "category": "harmonic-key",
+      "description": "Melancholic acoustic grand piano arpeggio in Am",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Melancholic acoustic grand piano arpeggio",
+        "role": "keys",
+        "bpm": { "target": 100.0, "tolerance": 0.04 },
+        "key": "Am"
+      }
+    },
+    {
+      "id": "listen-14",
+      "category": "harmonic-key",
+      "description": "Deep house chord stabs with short decay in Fm",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Deep house chord stabs with short decay",
+        "role": "keys",
+        "bpm": { "target": 122.0, "tolerance": 0.04 },
+        "key": "Fm"
+      }
+    },
+    {
+      "id": "listen-15",
+      "category": "harmonic-key",
+      "description": "Dreamy ambient organ chord swell in D",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Dreamy ambient organ chord swell",
+        "role": "keys",
+        "key": "D"
+      }
+    },
+    {
+      "id": "listen-16",
+      "category": "bass-rhythm",
+      "description": "Heavy sub-bass 808 glide with deep low-end",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Heavy sub-bass 808 glide with deep low-end",
+        "role": "bass",
+        "bpm": { "target": 140.0, "tolerance": 0.04 },
+        "lfer": { "lower": 0.5, "upper": 1.0 }
+      }
+    },
+    {
+      "id": "listen-17",
+      "category": "bass-rhythm",
+      "description": "Punchy slap bassline with bright string pop",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Punchy slap bassline with bright string pop",
+        "role": "bass",
+        "bpm": { "target": 105.0, "tolerance": 0.04 },
+        "spectral_centroid_hz": { "lower": 1500.0 }
+      }
+    },
+    {
+      "id": "listen-18",
+      "category": "bass-rhythm",
+      "description": "Distorted industrial synth bass riff",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Distorted industrial synth bass riff",
+        "role": "bass",
+        "bpm": { "target": 135.0, "tolerance": 0.04 },
+        "rms_mean": { "lower": 0.15 }
+      }
+    },
+    {
+      "id": "listen-19",
+      "category": "bass-rhythm",
+      "description": "Tight disco drum groove with prominent four on the floor kick",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Tight disco drum groove with prominent four on the floor kick",
+        "role": "drums",
+        "bpm": { "target": 124.0, "tolerance": 0.02 }
+      }
+    },
+    {
+      "id": "listen-20",
+      "category": "bass-rhythm",
+      "description": "Boom-bap hip-hop drum loop with swing and loose hi-hats",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Boom-bap hip-hop drum loop with swing and loose hi-hats",
+        "role": "drums",
+        "bpm": { "target": 92.0, "tolerance": 0.04 }
+      }
+    },
+    {
+      "id": "listen-21",
+      "category": "stylistic-ambient",
+      "description": "Dark cinematic drone atmosphere with evolving tension",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Dark cinematic drone atmosphere with evolving tension",
+        "lfer": { "lower": 0.3, "upper": 1.0 }
+      }
+    },
+    {
+      "id": "listen-22",
+      "category": "stylistic-ambient",
+      "description": "Bright sparkling bell melody with long natural reverb",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Bright sparkling bell melody with long natural reverb",
+        "role": "lead",
+        "spectral_centroid_hz": { "lower": 2500.0 }
+      }
+    },
+    {
+      "id": "listen-23",
+      "category": "stylistic-ambient",
+      "description": "Aggressive distorted lead hook with heavy overdrive in Em",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Aggressive distorted lead hook with heavy overdrive",
+        "role": "lead",
+        "key": "Em"
+      }
+    },
+    {
+      "id": "listen-24",
+      "category": "stylistic-ambient",
+      "description": "Soft hypnotic kalimba pattern with subtle stereo delay",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Soft hypnotic kalimba pattern with subtle stereo delay",
+        "role": "lead",
+        "bpm": { "target": 108.0, "tolerance": 0.04 }
+      }
+    },
+    {
+      "id": "listen-25",
+      "category": "stylistic-ambient",
+      "description": "Raw vinyl crackle breakbeat with saturated acoustic drums",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Raw vinyl crackle breakbeat with saturated acoustic drums",
+        "role": "drums",
+        "bpm": { "target": 95.0, "tolerance": 0.04 }
+      }
+    }
+  ]
+}

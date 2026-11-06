@@ -1,0 +1,1097 @@
+{
+  "version": "1.0.0",
+  "name": "musa-listening-trials-v1",
+  "generated_at": "2026-11-06T09:49:13.305891+00:00",
+  "description": "Pre-computed candidate loops for Configs A, B, and D across the 25 curated listening queries",
+  "trials": [
+    {
+      "query_id": "listen-01",
+      "category": "organic-acoustic",
+      "description": "Dry vintage acoustic drum break with crisp snare",
+      "prompt": "Dry vintage acoustic drum break with crisp snare",
+      "constraints": {
+        "role": "drums",
+        "bpm": {
+          "target": 90.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:418756",
+          "audio_path": "data/raw/fsld/full/audio/418756.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.47324736815458146
+        },
+        "B": {
+          "sample_id": "fsld:101122",
+          "audio_path": "data/raw/fsld/full/audio/101122.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 93.0,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:144482",
+          "audio_path": "data/raw/fsld/full/audio/144482.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 90.0,
+            "key": null
+          },
+          "score": 0.028949545078577336
+        }
+      }
+    },
+    {
+      "query_id": "listen-02",
+      "category": "organic-acoustic",
+      "description": "Warm fingerpicked acoustic guitar progression in G",
+      "prompt": "Warm fingerpicked acoustic guitar progression",
+      "constraints": {
+        "role": "keys",
+        "bpm": {
+          "target": 110.0,
+          "tolerance": 0.04
+        },
+        "key": "G"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:447737",
+          "audio_path": "data/raw/fsld/full/audio/447737.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.4621510165251448
+        },
+        "B": {
+          "sample_id": "fsld:317507",
+          "audio_path": "data/raw/fsld/full/audio/317507.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 110.0,
+            "key": "G"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:317507",
+          "audio_path": "data/raw/fsld/full/audio/317507.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 110.0,
+            "key": "G"
+          },
+          "score": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "query_id": "listen-03",
+      "category": "organic-acoustic",
+      "description": "Live jazz upright bass walking groove",
+      "prompt": "Live jazz upright bass walking groove",
+      "constraints": {
+        "role": "bass",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:324903",
+          "audio_path": "data/raw/fsld/full/audio/324903.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.34792319107675207
+        },
+        "B": {
+          "sample_id": "fsld:100270",
+          "audio_path": "data/raw/fsld/full/audio/100270.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:445606",
+          "audio_path": "data/raw/fsld/full/audio/445606.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.030621785881252923
+        }
+      }
+    },
+    {
+      "query_id": "listen-04",
+      "category": "organic-acoustic",
+      "description": "Soulful brass trumpet riff with room reverb",
+      "prompt": "Soulful brass trumpet riff with room reverb",
+      "constraints": {
+        "role": "lead",
+        "key": "F"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:77706",
+          "audio_path": "data/raw/fsld/full/audio/77706.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 90.0,
+            "key": "Fm"
+          },
+          "score": 0.5107117932362795
+        },
+        "B": {
+          "sample_id": "fsld:144863",
+          "audio_path": "data/raw/fsld/full/audio/144863.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 100.0,
+            "key": "F"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:77708",
+          "audio_path": "data/raw/fsld/full/audio/77708.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 90.0,
+            "key": "F"
+          },
+          "score": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "query_id": "listen-05",
+      "category": "organic-acoustic",
+      "description": "Funky electric rhythm guitar skank with clean tone in Am",
+      "prompt": "Funky electric rhythm guitar skank with clean tone",
+      "constraints": {
+        "role": "lead",
+        "bpm": {
+          "target": 115.0,
+          "tolerance": 0.04
+        },
+        "key": "Am"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:329826",
+          "audio_path": "data/raw/fsld/full/audio/329826.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5669191461554473
+        },
+        "B": {
+          "sample_id": "fsld:214515",
+          "audio_path": "data/raw/fsld/full/audio/214515.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 112.0,
+            "key": "Am"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:214515",
+          "audio_path": "data/raw/fsld/full/audio/214515.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 112.0,
+            "key": "Am"
+          },
+          "score": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "query_id": "listen-06",
+      "category": "electronic-synth",
+      "description": "Acid 303 squelch bassline with resonance cutoff",
+      "prompt": "Acid 303 squelch bassline with resonance cutoff",
+      "constraints": {
+        "role": "bass",
+        "bpm": {
+          "target": 128.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:466111",
+          "audio_path": "data/raw/fsld/full/audio/466111.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.516931846047048
+        },
+        "B": {
+          "sample_id": "fsld:100270",
+          "audio_path": "data/raw/fsld/full/audio/100270.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:465790",
+          "audio_path": "data/raw/fsld/full/audio/465790.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.03200204813108039
+        }
+      }
+    },
+    {
+      "query_id": "listen-07",
+      "category": "electronic-synth",
+      "description": "Airy shimmering polyphonic synth pad with slow attack in Dm",
+      "prompt": "Airy shimmering polyphonic synth pad with slow attack",
+      "constraints": {
+        "role": "keys",
+        "key": "Dm"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:215751",
+          "audio_path": "data/raw/fsld/full/audio/215751.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 70.0,
+            "key": "Gm"
+          },
+          "score": 0.5543888469545448
+        },
+        "B": {
+          "sample_id": "fsld:132581",
+          "audio_path": "data/raw/fsld/full/audio/132581.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 120.0,
+            "key": "Dm"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:237363",
+          "audio_path": "data/raw/fsld/full/audio/237363.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 126.0,
+            "key": "Dm"
+          },
+          "score": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "query_id": "listen-08",
+      "category": "electronic-synth",
+      "description": "Glitchy electronic modular percussion rhythm",
+      "prompt": "Glitchy electronic modular percussion rhythm",
+      "constraints": {
+        "role": "drums",
+        "bpm": {
+          "target": 130.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:19944",
+          "audio_path": "data/raw/fsld/full/audio/19944.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5100643663224731
+        },
+        "B": {
+          "sample_id": "fsld:101264",
+          "audio_path": "data/raw/fsld/full/audio/101264.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 125.0,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:331679",
+          "audio_path": "data/raw/fsld/full/audio/331679.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.029273504273504274
+        }
+      }
+    },
+    {
+      "query_id": "listen-09",
+      "category": "electronic-synth",
+      "description": "Bright plucky synth arpeggio with stereo delay in C",
+      "prompt": "Bright plucky synth arpeggio with stereo delay",
+      "constraints": {
+        "role": "lead",
+        "bpm": {
+          "target": 124.0,
+          "tolerance": 0.04
+        },
+        "key": "C"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:347725",
+          "audio_path": "data/raw/fsld/full/audio/347725.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.430369913808317
+        },
+        "B": {
+          "sample_id": "fsld:218346",
+          "audio_path": "data/raw/fsld/full/audio/218346.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 120.0,
+            "key": "C"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:346771",
+          "audio_path": "data/raw/fsld/full/audio/346771.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 120.0,
+            "key": "C"
+          },
+          "score": 0.03252247488101534
+        }
+      }
+    },
+    {
+      "query_id": "listen-10",
+      "category": "electronic-synth",
+      "description": "Warm analog detuned saw lead synthesizer in Em",
+      "prompt": "Warm analog detuned saw lead synthesizer",
+      "constraints": {
+        "role": "lead",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.04
+        },
+        "key": "Em"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:239504",
+          "audio_path": "data/raw/fsld/full/audio/239504.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": 140.0,
+            "key": "Gm"
+          },
+          "score": 0.4307898536424102
+        },
+        "B": {
+          "sample_id": "fsld:111254",
+          "audio_path": "data/raw/fsld/full/audio/111254.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 120.0,
+            "key": "Em"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:111254",
+          "audio_path": "data/raw/fsld/full/audio/111254.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 120.0,
+            "key": "Em"
+          },
+          "score": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "query_id": "listen-11",
+      "category": "harmonic-key",
+      "description": "Moody neo-soul electric piano chords with gentle vibrato in Dm",
+      "prompt": "Moody neo-soul electric piano chords with gentle vibrato",
+      "constraints": {
+        "role": "keys",
+        "bpm": {
+          "target": 85.0,
+          "tolerance": 0.04
+        },
+        "key": "Dm"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:454991",
+          "audio_path": "data/raw/fsld/full/audio/454991.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5585678890085196
+        }
+      }
+    },
+    {
+      "query_id": "listen-12",
+      "category": "harmonic-key",
+      "description": "Lo-fi jazzy electric piano chord progression with tape hiss in C",
+      "prompt": "Lo-fi jazzy electric piano chord progression with tape hiss",
+      "constraints": {
+        "role": "keys",
+        "bpm": {
+          "target": 80.0,
+          "tolerance": 0.04
+        },
+        "key": "C"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:151866",
+          "audio_path": "data/raw/fsld/full/audio/151866.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.49315800926416425
+        },
+        "B": {
+          "sample_id": "fsld:270670",
+          "audio_path": "data/raw/fsld/full/audio/270670.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 80.0,
+            "key": "C"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:270693",
+          "audio_path": "data/raw/fsld/full/audio/270693.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 80.0,
+            "key": "C"
+          },
+          "score": 0.03252247488101534
+        }
+      }
+    },
+    {
+      "query_id": "listen-13",
+      "category": "harmonic-key",
+      "description": "Melancholic acoustic grand piano arpeggio in Am",
+      "prompt": "Melancholic acoustic grand piano arpeggio",
+      "constraints": {
+        "role": "keys",
+        "bpm": {
+          "target": 100.0,
+          "tolerance": 0.04
+        },
+        "key": "Am"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:491283",
+          "audio_path": "data/raw/fsld/full/audio/491283.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 80.0,
+            "key": "A#m"
+          },
+          "score": 0.5089625593344856
+        }
+      }
+    },
+    {
+      "query_id": "listen-14",
+      "category": "harmonic-key",
+      "description": "Deep house chord stabs with short decay in Fm",
+      "prompt": "Deep house chord stabs with short decay",
+      "constraints": {
+        "role": "keys",
+        "bpm": {
+          "target": 122.0,
+          "tolerance": 0.04
+        },
+        "key": "Fm"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:332750",
+          "audio_path": "data/raw/fsld/full/audio/332750.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 125.0,
+            "key": "Gm"
+          },
+          "score": 0.560604917361585
+        },
+        "B": {
+          "sample_id": "fsld:20419",
+          "audio_path": "data/raw/fsld/full/audio/20419.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 120.0,
+            "key": "Fm"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:270692",
+          "audio_path": "data/raw/fsld/full/audio/270692.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 120.0,
+            "key": "Fm"
+          },
+          "score": 0.03252247488101534
+        }
+      }
+    },
+    {
+      "query_id": "listen-15",
+      "category": "harmonic-key",
+      "description": "Dreamy ambient organ chord swell in D",
+      "prompt": "Dreamy ambient organ chord swell",
+      "constraints": {
+        "role": "keys",
+        "key": "D"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:484650",
+          "audio_path": "data/raw/fsld/full/audio/484650.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.39182722884963256
+        },
+        "B": {
+          "sample_id": "fsld:132910",
+          "audio_path": "data/raw/fsld/full/audio/132910.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 140.0,
+            "key": "D"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:132910",
+          "audio_path": "data/raw/fsld/full/audio/132910.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 140.0,
+            "key": "D"
+          },
+          "score": 0.03252247488101534
+        }
+      }
+    },
+    {
+      "query_id": "listen-16",
+      "category": "bass-rhythm",
+      "description": "Heavy sub-bass 808 glide with deep low-end",
+      "prompt": "Heavy sub-bass 808 glide with deep low-end",
+      "constraints": {
+        "role": "bass",
+        "bpm": {
+          "target": 140.0,
+          "tolerance": 0.04
+        },
+        "lfer": {
+          "lower": 0.5,
+          "upper": 1.0
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:200839",
+          "audio_path": "data/raw/fsld/full/audio/200839.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5399782354359584
+        },
+        "B": {
+          "sample_id": "fsld:107166",
+          "audio_path": "data/raw/fsld/full/audio/107166.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": 140.0,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:239511",
+          "audio_path": "data/raw/fsld/full/audio/239511.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.03125763125763126
+        }
+      }
+    },
+    {
+      "query_id": "listen-17",
+      "category": "bass-rhythm",
+      "description": "Punchy slap bassline with bright string pop",
+      "prompt": "Punchy slap bassline with bright string pop",
+      "constraints": {
+        "role": "bass",
+        "bpm": {
+          "target": 105.0,
+          "tolerance": 0.04
+        },
+        "spectral_centroid_hz": {
+          "lower": 1500.0
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:161011",
+          "audio_path": "data/raw/fsld/full/audio/161011.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.4193561556199652
+        },
+        "B": {
+          "sample_id": "fsld:154912",
+          "audio_path": "data/raw/fsld/full/audio/154912.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": 101.0,
+            "key": "D#m"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:345910",
+          "audio_path": "data/raw/fsld/full/audio/345910.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": 108.0,
+            "key": "Em"
+          },
+          "score": 0.03200204813108039
+        }
+      }
+    },
+    {
+      "query_id": "listen-18",
+      "category": "bass-rhythm",
+      "description": "Distorted industrial synth bass riff",
+      "prompt": "Distorted industrial synth bass riff",
+      "constraints": {
+        "role": "bass",
+        "bpm": {
+          "target": 135.0,
+          "tolerance": 0.04
+        },
+        "rms_mean": {
+          "lower": 0.15
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:348397",
+          "audio_path": "data/raw/fsld/full/audio/348397.wav",
+          "labels": {
+            "role": "other",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5131107463092718
+        },
+        "B": {
+          "sample_id": "fsld:113745",
+          "audio_path": "data/raw/fsld/full/audio/113745.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": null,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:182118",
+          "audio_path": "data/raw/fsld/full/audio/182118.wav",
+          "labels": {
+            "role": "bass",
+            "bpm": 130.0,
+            "key": "B"
+          },
+          "score": 0.02928692699490662
+        }
+      }
+    },
+    {
+      "query_id": "listen-19",
+      "category": "bass-rhythm",
+      "description": "Tight disco drum groove with prominent four on the floor kick",
+      "prompt": "Tight disco drum groove with prominent four on the floor kick",
+      "constraints": {
+        "role": "drums",
+        "bpm": {
+          "target": 124.0,
+          "tolerance": 0.02
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:431182",
+          "audio_path": "data/raw/fsld/full/audio/431182.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 110.0,
+            "key": null
+          },
+          "score": 0.5116114549265658
+        },
+        "B": {
+          "sample_id": "fsld:101264",
+          "audio_path": "data/raw/fsld/full/audio/101264.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 125.0,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:260820",
+          "audio_path": "data/raw/fsld/full/audio/260820.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.02946236559139785
+        }
+      }
+    },
+    {
+      "query_id": "listen-20",
+      "category": "bass-rhythm",
+      "description": "Boom-bap hip-hop drum loop with swing and loose hi-hats",
+      "prompt": "Boom-bap hip-hop drum loop with swing and loose hi-hats",
+      "constraints": {
+        "role": "drums",
+        "bpm": {
+          "target": 92.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:395063",
+          "audio_path": "data/raw/fsld/full/audio/395063.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5557617398120268
+        },
+        "B": {
+          "sample_id": "fsld:101122",
+          "audio_path": "data/raw/fsld/full/audio/101122.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 93.0,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:138142",
+          "audio_path": "data/raw/fsld/full/audio/138142.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 95.0,
+            "key": null
+          },
+          "score": 0.029571646010002173
+        }
+      }
+    },
+    {
+      "query_id": "listen-21",
+      "category": "stylistic-ambient",
+      "description": "Dark cinematic drone atmosphere with evolving tension",
+      "prompt": "Dark cinematic drone atmosphere with evolving tension",
+      "constraints": {
+        "lfer": {
+          "lower": 0.3,
+          "upper": 1.0
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:411593",
+          "audio_path": "data/raw/fsld/full/audio/411593.wav",
+          "labels": {
+            "role": "fx",
+            "bpm": 84.0,
+            "key": null
+          },
+          "score": 0.43303120168869713
+        },
+        "B": {
+          "sample_id": "fsld:100269",
+          "audio_path": "data/raw/fsld/full/audio/100269.wav",
+          "labels": {
+            "role": "other",
+            "bpm": null,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:237363",
+          "audio_path": "data/raw/fsld/full/audio/237363.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 126.0,
+            "key": "Dm"
+          },
+          "score": 0.031754032258064516
+        }
+      }
+    },
+    {
+      "query_id": "listen-22",
+      "category": "stylistic-ambient",
+      "description": "Bright sparkling bell melody with long natural reverb",
+      "prompt": "Bright sparkling bell melody with long natural reverb",
+      "constraints": {
+        "role": "lead",
+        "spectral_centroid_hz": {
+          "lower": 2500.0
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:165834",
+          "audio_path": "data/raw/fsld/full/audio/165834.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 140.0,
+            "key": "A#m"
+          },
+          "score": 0.29704649439924974
+        },
+        "B": {
+          "sample_id": "fsld:111254",
+          "audio_path": "data/raw/fsld/full/audio/111254.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 120.0,
+            "key": "Em"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:171343",
+          "audio_path": "data/raw/fsld/full/audio/171343.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.03278688524590164
+        }
+      }
+    },
+    {
+      "query_id": "listen-23",
+      "category": "stylistic-ambient",
+      "description": "Aggressive distorted lead hook with heavy overdrive in Em",
+      "prompt": "Aggressive distorted lead hook with heavy overdrive",
+      "constraints": {
+        "role": "lead",
+        "key": "Em"
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:442828",
+          "audio_path": "data/raw/fsld/full/audio/442828.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.4742147503757535
+        },
+        "B": {
+          "sample_id": "fsld:111254",
+          "audio_path": "data/raw/fsld/full/audio/111254.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 120.0,
+            "key": "Em"
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:17699",
+          "audio_path": "data/raw/fsld/full/audio/17699.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": 90.0,
+            "key": "Em"
+          },
+          "score": 0.032266458495966696
+        }
+      }
+    },
+    {
+      "query_id": "listen-24",
+      "category": "stylistic-ambient",
+      "description": "Soft hypnotic kalimba pattern with subtle stereo delay",
+      "prompt": "Soft hypnotic kalimba pattern with subtle stereo delay",
+      "constraints": {
+        "role": "lead",
+        "bpm": {
+          "target": 108.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:474863",
+          "audio_path": "data/raw/fsld/full/audio/474863.wav",
+          "labels": {
+            "role": "keys",
+            "bpm": 156.0,
+            "key": "Am"
+          },
+          "score": 0.5217132134307785
+        },
+        "B": {
+          "sample_id": "fsld:11830",
+          "audio_path": "data/raw/fsld/full/audio/11830.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:352712",
+          "audio_path": "data/raw/fsld/full/audio/352712.wav",
+          "labels": {
+            "role": "lead",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.032266458495966696
+        }
+      }
+    },
+    {
+      "query_id": "listen-25",
+      "category": "stylistic-ambient",
+      "description": "Raw vinyl crackle breakbeat with saturated acoustic drums",
+      "prompt": "Raw vinyl crackle breakbeat with saturated acoustic drums",
+      "constraints": {
+        "role": "drums",
+        "bpm": {
+          "target": 95.0,
+          "tolerance": 0.04
+        }
+      },
+      "candidates": {
+        "A": {
+          "sample_id": "fsld:417761",
+          "audio_path": "data/raw/fsld/full/audio/417761.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.5105852284640087
+        },
+        "B": {
+          "sample_id": "fsld:101122",
+          "audio_path": "data/raw/fsld/full/audio/101122.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": 93.0,
+            "key": null
+          },
+          "score": null
+        },
+        "D": {
+          "sample_id": "fsld:248299",
+          "audio_path": "data/raw/fsld/full/audio/248299.wav",
+          "labels": {
+            "role": "drums",
+            "bpm": null,
+            "key": null
+          },
+          "score": 0.02681010928961749
+        }
+      }
+    }
+  ]
+}

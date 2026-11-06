@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSA Listening Evaluation Testbed</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <!-- Modal: Evaluator Name Entry -->
+  <div id="evaluator-modal" class="modal-backdrop">
+    <div class="modal">
+      <h2>MUSA Listening Evaluation</h2>
+      <p>Double-blind subjective evaluation study comparing multimodal retrieval configurations.</p>
+      <input type="text" id="evaluator-name-input" placeholder="Enter Evaluator ID (e.g. participant-01)" autofocus>
+      <button id="btn-start-session" class="btn btn-primary" style="width: 100%;">Begin Evaluation</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>MUSA Audio Loop Evaluation</h1>
+        <p>Double-blind subjective evaluation: Semantic Match &bull; Musical Fit &bull; Production Usability</p>
+      </div>
+      <div class="session-bar">
+        <div class="evaluator-badge">Evaluator: <strong id="display-evaluator">-</strong></div>
+        <div class="evaluator-badge">Session: <strong id="display-session-id">-</strong></div>
+      </div>
+    </header>
+
+    <div class="progress-container">
+      <div class="progress-header">
+        <span id="trial-progress-text">Trial 1 of 25</span>
+        <span>Double-Blind Audition</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div id="progress-bar-fill" class="progress-bar-fill"></div>
+      </div>
+    </div>
+
+    <!-- Active Query Details -->
+    <div class="query-card">
+      <div><span id="query-category" class="query-badge">Category</span></div>
+      <div id="query-prompt" class="query-prompt">“Loading prompt...”</div>
+      <div id="constraints-row" class="constraints-row"></div>
+    </div>
+
+    <!-- Blinded Candidates Audition Grid -->
+    <div id="candidates-grid" class="candidates-grid"></div>
+
+    <!-- Overall Preference Selection -->
+    <div class="preference-card">
+      <h3>Overall Forced-Choice Preference</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 14px;">
+        Considering both the semantic prompt and the musical constraints, which candidate is overall best suited?
+      </p>
+      <div id="preference-options" class="preference-options"></div>
+      <textarea id="trial-comment" class="comment-box" placeholder="Optional notes / reasoning for this trial..."></textarea>
+    </div>
+
+    <!-- Navigation Actions -->
+    <div class="nav-actions">
+      <button id="btn-prev" class="btn btn-secondary" disabled>&larr; Previous Trial</button>
+      <button id="btn-next" class="btn btn-primary">Next Trial &rarr;</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
