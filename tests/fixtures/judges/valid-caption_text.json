@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "execution": {
+    "request": {
+      "schema_version": "1.0.0",
+      "request_id": "requestA",
+      "presentation_id": "presentationA",
+      "family": "caption_text",
+      "mode": "pointwise",
+      "query": {
+        "text": "warm bass loop",
+        "language": "en",
+        "role": "bass",
+        "bpm": null,
+        "key": null,
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null
+      },
+      "candidates": [
+        {
+          "candidate_id": "opaqueA",
+          "caption": "Warm bass plays."
+        }
+      ]
+    },
+    "audio_assets": [
+      {
+        "candidate_id": "opaqueA",
+        "source_audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "processed_audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "path": "/private/music.wav",
+        "status": "ready",
+        "error": null
+      }
+    ],
+    "captions": [
+      {
+        "candidate_id": "opaqueA",
+        "source_audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "caption_sha256": "8519a02f69a926ea5eb056cf91f172057f05824d6eef1f93786bb7d3b33e9a63",
+        "processed_audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "transformation": "identity",
+        "original_caption_sha256": null,
+        "source_caption": null,
+        "generation_model_id": "captioner",
+        "generation_model_revision": "revision",
+        "generation_prompt": "Describe audio",
+        "generation_prompt_sha256": "ccbb572b96ade1b5ae697204f78cd940b885b07c0ee8e00427f9f5ebc87b053d",
+        "preprocessing": {},
+        "decoding": {},
+        "environment": {
+          "implementation_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "package_lock_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "seed": 42
+      }
+    ]
+  },
+  "config": {
+    "schema_version": "1.0.0",
+    "family": "caption_text",
+    "model_id": "judge",
+    "model_revision": "revision",
+    "provider": null,
+    "protocol_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rubric_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "prompt": "Judge audio",
+    "prompt_sha256": "6c0bf867b58e288da2a1c7cd16eff4b6e915aa3571bbd67e215787da1f9a916f",
+    "preprocessing": {
+      "sr": 16000
+    },
+    "decoding": {
+      "do_sample": false
+    },
+    "environment": {
+      "implementation_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "package_lock_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "seed": 42,
+    "timeout_seconds": 120.0,
+    "max_attempts": 3,
+    "retry_backoff": [
+      1.0,
+      2.0
+    ]
+  },
+  "cache_key": "9af48b2dbfd8e14b3548453eef764c6934f9da5f2d0a6197e7645b4b337ee1ca",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "latency_seconds": 0.5,
+      "usage": {},
+      "error": null,
+      "raw_response": null,
+      "raw_response_ref": null,
+      "judgment": {
+        "schema_version": "1.0.0",
+        "request_id": "requestA",
+        "presentation_id": "presentationA",
+        "family": "caption_text",
+        "mode": "pointwise",
+        "candidates": [
+          {
+            "candidate_id": "opaqueA",
+            "semantic_match": {
+              "status": "rated",
+              "score": 4,
+              "evidence": "The bass matches."
+            },
+            "musical_fit": {
+              "status": "unsupported",
+              "score": null,
+              "evidence": "Unavailable from caption."
+            },
+            "production_usability": {
+              "status": "unsupported",
+              "score": null,
+              "evidence": "Unavailable from caption."
+            }
+          }
+        ],
+        "status": "ok",
+        "preference": "not_applicable",
+        "error": null
+      }
+    }
+  ],
+  "state": "complete"
+}

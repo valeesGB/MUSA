@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "execution": {
+    "request": {
+      "schema_version": "1.0.0",
+      "request_id": "requestA",
+      "presentation_id": "presentationA",
+      "family": "local_audio",
+      "mode": "pointwise",
+      "query": {
+        "text": "warm bass loop",
+        "language": "en",
+        "role": "bass",
+        "bpm": null,
+        "key": null,
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null
+      },
+      "candidates": [
+        {
+          "candidate_id": "opaqueA",
+          "caption": null
+        }
+      ]
+    },
+    "audio_assets": [
+      {
+        "candidate_id": "opaqueA",
+        "source_audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "processed_audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "path": "/private/music.wav",
+        "status": "ready",
+        "error": null
+      }
+    ],
+    "captions": []
+  },
+  "config": {
+    "schema_version": "1.0.0",
+    "family": "local_audio",
+    "model_id": "judge",
+    "model_revision": "revision",
+    "provider": null,
+    "protocol_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rubric_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "prompt": "Judge audio",
+    "prompt_sha256": "6c0bf867b58e288da2a1c7cd16eff4b6e915aa3571bbd67e215787da1f9a916f",
+    "preprocessing": {
+      "sr": 16000
+    },
+    "decoding": {
+      "do_sample": false
+    },
+    "environment": {
+      "implementation_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "package_lock_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "seed": 42,
+    "timeout_seconds": 120.0,
+    "max_attempts": 3,
+    "retry_backoff": [
+      1.0,
+      2.0
+    ]
+  },
+  "cache_key": "1971818911ef5e9b6e554d6b50ec2543d35c602d48f7cde4f151f1037b3aa085",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "latency_seconds": 0.5,
+      "usage": {},
+      "error": null,
+      "raw_response": null,
+      "raw_response_ref": null,
+      "judgment": {
+        "schema_version": "1.0.0",
+        "request_id": "requestA",
+        "presentation_id": "presentationA",
+        "family": "local_audio",
+        "mode": "pointwise",
+        "candidates": [
+          {
+            "candidate_id": "opaqueA",
+            "semantic_match": {
+              "status": "rated",
+              "score": 4,
+              "evidence": "The bass matches."
+            },
+            "musical_fit": {
+              "status": "rated",
+              "score": 4,
+              "evidence": "The bass matches."
+            },
+            "production_usability": {
+              "status": "rated",
+              "score": 4,
+              "evidence": "The bass matches."
+            }
+          }
+        ],
+        "status": "ok",
+        "preference": "not_applicable",
+        "error": null
+      }
+    }
+  ],
+  "state": "complete"
+}

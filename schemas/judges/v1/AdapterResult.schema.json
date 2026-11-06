@@ -1,0 +1,228 @@
+{
+  "$defs": {
+    "CandidateRating": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "semantic_match": {
+          "$ref": "#/$defs/DimensionRating"
+        },
+        "musical_fit": {
+          "$ref": "#/$defs/DimensionRating"
+        },
+        "production_usability": {
+          "$ref": "#/$defs/DimensionRating"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "semantic_match",
+        "musical_fit",
+        "production_usability"
+      ],
+      "title": "CandidateRating",
+      "type": "object"
+    },
+    "DimensionRating": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "rated",
+            "abstain",
+            "unsupported"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Score"
+        },
+        "evidence": {
+          "minLength": 1,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "score",
+        "evidence"
+      ],
+      "title": "DimensionRating",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "JudgeError": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        },
+        "retryable": {
+          "default": false,
+          "title": "Retryable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "JudgeError",
+      "type": "object"
+    },
+    "JudgeJudgment": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "default": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "presentation_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Presentation Id",
+          "type": "string"
+        },
+        "family": {
+          "enum": [
+            "local_audio",
+            "hosted_audio",
+            "caption_text"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "pointwise",
+            "pairwise"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/CandidateRating"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Candidates",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "abstain",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "preference": {
+          "enum": [
+            "first",
+            "second",
+            "tie",
+            "abstain",
+            "not_applicable"
+          ],
+          "title": "Preference",
+          "type": "string"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/JudgeError"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "request_id",
+        "presentation_id",
+        "family",
+        "mode",
+        "candidates",
+        "status",
+        "preference"
+      ],
+      "title": "JudgeJudgment",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "judgment": {
+      "$ref": "#/$defs/JudgeJudgment"
+    },
+    "raw_response": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Raw Response"
+    },
+    "raw_response_ref": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Raw Response Ref"
+    },
+    "usage": {
+      "additionalProperties": {
+        "$ref": "#/$defs/JsonValue"
+      },
+      "title": "Usage",
+      "type": "object"
+    }
+  },
+  "required": [
+    "judgment"
+  ],
+  "title": "AdapterResult",
+  "type": "object"
+}

@@ -1,0 +1,280 @@
+{
+  "$defs": {
+    "Bounds": {
+      "additionalProperties": false,
+      "properties": {
+        "lower": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lower"
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upper"
+        }
+      },
+      "title": "Bounds",
+      "type": "object"
+    },
+    "JudgeCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        }
+      },
+      "required": [
+        "candidate_id"
+      ],
+      "title": "JudgeCandidate",
+      "type": "object"
+    },
+    "JudgeQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "language": {
+          "const": "en",
+          "default": "en",
+          "title": "Language",
+          "type": "string"
+        },
+        "role": {
+          "anyOf": [
+            {
+              "enum": [
+                "bass",
+                "drums",
+                "keys",
+                "lead"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Role"
+        },
+        "bpm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Tempo"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Key"
+        },
+        "lfer": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LFERBounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "spectral_centroid_hz": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "rms_mean": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "JudgeQuery",
+      "type": "object"
+    },
+    "LFERBounds": {
+      "additionalProperties": false,
+      "properties": {
+        "lower": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lower"
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upper"
+        }
+      },
+      "title": "LFERBounds",
+      "type": "object"
+    },
+    "Tempo": {
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "exclusiveMinimum": 0,
+          "title": "Target",
+          "type": "number"
+        },
+        "tolerance": {
+          "default": 0.04,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Tolerance",
+          "type": "number"
+        },
+        "half_double": {
+          "default": false,
+          "title": "Half Double",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "target"
+      ],
+      "title": "Tempo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0",
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+      "title": "Request Id",
+      "type": "string"
+    },
+    "presentation_id": {
+      "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+      "title": "Presentation Id",
+      "type": "string"
+    },
+    "family": {
+      "enum": [
+        "local_audio",
+        "hosted_audio",
+        "caption_text"
+      ],
+      "title": "Family",
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "pointwise",
+        "pairwise"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "query": {
+      "$ref": "#/$defs/JudgeQuery"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/JudgeCandidate"
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "title": "Candidates",
+      "type": "array"
+    }
+  },
+  "required": [
+    "request_id",
+    "presentation_id",
+    "family",
+    "mode",
+    "query",
+    "candidates"
+  ],
+  "title": "JudgeRequest",
+  "type": "object"
+}

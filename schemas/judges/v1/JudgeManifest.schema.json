@@ -1,0 +1,954 @@
+{
+  "$defs": {
+    "AttemptRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "attempt": {
+          "minimum": 1,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "error",
+            "interrupted"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "latency_seconds": {
+          "minimum": 0,
+          "title": "Latency Seconds",
+          "type": "number"
+        },
+        "usage": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Usage",
+          "type": "object"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/JudgeError"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "raw_response": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Response"
+        },
+        "raw_response_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Response Ref"
+        },
+        "judgment": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/JudgeJudgment"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "attempt",
+        "status",
+        "latency_seconds"
+      ],
+      "title": "AttemptRecord",
+      "type": "object"
+    },
+    "AudioAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "source_audio_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Audio Sha256"
+        },
+        "processed_audio_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Processed Audio Sha256"
+        },
+        "path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Path"
+        },
+        "status": {
+          "enum": [
+            "ready",
+            "missing",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "source_audio_sha256",
+        "processed_audio_sha256",
+        "path",
+        "status"
+      ],
+      "title": "AudioAsset",
+      "type": "object"
+    },
+    "Bounds": {
+      "additionalProperties": false,
+      "properties": {
+        "lower": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lower"
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upper"
+        }
+      },
+      "title": "Bounds",
+      "type": "object"
+    },
+    "CandidateRating": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "semantic_match": {
+          "$ref": "#/$defs/DimensionRating"
+        },
+        "musical_fit": {
+          "$ref": "#/$defs/DimensionRating"
+        },
+        "production_usability": {
+          "$ref": "#/$defs/DimensionRating"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "semantic_match",
+        "musical_fit",
+        "production_usability"
+      ],
+      "title": "CandidateRating",
+      "type": "object"
+    },
+    "CaptionProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "source_audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Source Audio Sha256",
+          "type": "string"
+        },
+        "caption_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Caption Sha256",
+          "type": "string"
+        },
+        "processed_audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Processed Audio Sha256",
+          "type": "string"
+        },
+        "transformation": {
+          "default": "identity",
+          "enum": [
+            "identity",
+            "repeat_twice"
+          ],
+          "title": "Transformation",
+          "type": "string"
+        },
+        "original_caption_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Caption Sha256"
+        },
+        "source_caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Caption"
+        },
+        "generation_model_id": {
+          "minLength": 1,
+          "title": "Generation Model Id",
+          "type": "string"
+        },
+        "generation_model_revision": {
+          "minLength": 1,
+          "title": "Generation Model Revision",
+          "type": "string"
+        },
+        "generation_prompt": {
+          "minLength": 1,
+          "title": "Generation Prompt",
+          "type": "string"
+        },
+        "generation_prompt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Generation Prompt Sha256",
+          "type": "string"
+        },
+        "preprocessing": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Preprocessing",
+          "type": "object"
+        },
+        "decoding": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Decoding",
+          "type": "object"
+        },
+        "environment": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Environment",
+          "type": "object"
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seed"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "source_audio_sha256",
+        "caption_sha256",
+        "processed_audio_sha256",
+        "generation_model_id",
+        "generation_model_revision",
+        "generation_prompt",
+        "generation_prompt_sha256",
+        "preprocessing",
+        "decoding",
+        "environment"
+      ],
+      "title": "CaptionProvenance",
+      "type": "object"
+    },
+    "DimensionRating": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "rated",
+            "abstain",
+            "unsupported"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Score"
+        },
+        "evidence": {
+          "minLength": 1,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "score",
+        "evidence"
+      ],
+      "title": "DimensionRating",
+      "type": "object"
+    },
+    "ExecutionInput": {
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/JudgeRequest"
+        },
+        "audio_assets": {
+          "items": {
+            "$ref": "#/$defs/AudioAsset"
+          },
+          "title": "Audio Assets",
+          "type": "array"
+        },
+        "captions": {
+          "items": {
+            "$ref": "#/$defs/CaptionProvenance"
+          },
+          "title": "Captions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "request",
+        "audio_assets"
+      ],
+      "title": "ExecutionInput",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "JudgeCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        }
+      },
+      "required": [
+        "candidate_id"
+      ],
+      "title": "JudgeCandidate",
+      "type": "object"
+    },
+    "JudgeError": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        },
+        "retryable": {
+          "default": false,
+          "title": "Retryable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "title": "JudgeError",
+      "type": "object"
+    },
+    "JudgeJudgment": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "default": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "presentation_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Presentation Id",
+          "type": "string"
+        },
+        "family": {
+          "enum": [
+            "local_audio",
+            "hosted_audio",
+            "caption_text"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "pointwise",
+            "pairwise"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/CandidateRating"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Candidates",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "abstain",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "preference": {
+          "enum": [
+            "first",
+            "second",
+            "tie",
+            "abstain",
+            "not_applicable"
+          ],
+          "title": "Preference",
+          "type": "string"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/JudgeError"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "request_id",
+        "presentation_id",
+        "family",
+        "mode",
+        "candidates",
+        "status",
+        "preference"
+      ],
+      "title": "JudgeJudgment",
+      "type": "object"
+    },
+    "JudgeQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "language": {
+          "const": "en",
+          "default": "en",
+          "title": "Language",
+          "type": "string"
+        },
+        "role": {
+          "anyOf": [
+            {
+              "enum": [
+                "bass",
+                "drums",
+                "keys",
+                "lead"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Role"
+        },
+        "bpm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Tempo"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Key"
+        },
+        "lfer": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LFERBounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "spectral_centroid_hz": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "rms_mean": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "JudgeQuery",
+      "type": "object"
+    },
+    "JudgeRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "default": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "request_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Request Id",
+          "type": "string"
+        },
+        "presentation_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,96}$",
+          "title": "Presentation Id",
+          "type": "string"
+        },
+        "family": {
+          "enum": [
+            "local_audio",
+            "hosted_audio",
+            "caption_text"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "pointwise",
+            "pairwise"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "query": {
+          "$ref": "#/$defs/JudgeQuery"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/JudgeCandidate"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Candidates",
+          "type": "array"
+        }
+      },
+      "required": [
+        "request_id",
+        "presentation_id",
+        "family",
+        "mode",
+        "query",
+        "candidates"
+      ],
+      "title": "JudgeRequest",
+      "type": "object"
+    },
+    "LFERBounds": {
+      "additionalProperties": false,
+      "properties": {
+        "lower": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lower"
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upper"
+        }
+      },
+      "title": "LFERBounds",
+      "type": "object"
+    },
+    "RunConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0",
+          "default": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "family": {
+          "enum": [
+            "local_audio",
+            "hosted_audio",
+            "caption_text"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "model_id": {
+          "minLength": 1,
+          "title": "Model Id",
+          "type": "string"
+        },
+        "model_revision": {
+          "minLength": 1,
+          "title": "Model Revision",
+          "type": "string"
+        },
+        "provider": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Provider"
+        },
+        "protocol_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Protocol Sha256",
+          "type": "string"
+        },
+        "rubric_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Rubric Sha256",
+          "type": "string"
+        },
+        "prompt": {
+          "minLength": 1,
+          "title": "Prompt",
+          "type": "string"
+        },
+        "prompt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Prompt Sha256",
+          "type": "string"
+        },
+        "preprocessing": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Preprocessing",
+          "type": "object"
+        },
+        "decoding": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Decoding",
+          "type": "object"
+        },
+        "environment": {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "title": "Environment",
+          "type": "object"
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seed"
+        },
+        "timeout_seconds": {
+          "default": 120.0,
+          "exclusiveMinimum": 0,
+          "title": "Timeout Seconds",
+          "type": "number"
+        },
+        "max_attempts": {
+          "default": 3,
+          "maximum": 3,
+          "minimum": 1,
+          "title": "Max Attempts",
+          "type": "integer"
+        },
+        "retry_backoff": {
+          "items": {
+            "minimum": 0,
+            "type": "number"
+          },
+          "title": "Retry Backoff",
+          "type": "array"
+        }
+      },
+      "required": [
+        "family",
+        "model_id",
+        "model_revision",
+        "protocol_sha256",
+        "rubric_sha256",
+        "prompt",
+        "prompt_sha256",
+        "preprocessing",
+        "decoding",
+        "environment"
+      ],
+      "title": "RunConfig",
+      "type": "object"
+    },
+    "Tempo": {
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "exclusiveMinimum": 0,
+          "title": "Target",
+          "type": "number"
+        },
+        "tolerance": {
+          "default": 0.04,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Tolerance",
+          "type": "number"
+        },
+        "half_double": {
+          "default": false,
+          "title": "Half Double",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "target"
+      ],
+      "title": "Tempo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0",
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "execution": {
+      "$ref": "#/$defs/ExecutionInput"
+    },
+    "config": {
+      "$ref": "#/$defs/RunConfig"
+    },
+    "cache_key": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Cache Key",
+      "type": "string"
+    },
+    "attempts": {
+      "items": {
+        "$ref": "#/$defs/AttemptRecord"
+      },
+      "title": "Attempts",
+      "type": "array"
+    },
+    "state": {
+      "enum": [
+        "pending",
+        "running",
+        "complete",
+        "failed"
+      ],
+      "title": "State",
+      "type": "string"
+    }
+  },
+  "required": [
+    "execution",
+    "config",
+    "cache_key",
+    "state"
+  ],
+  "title": "JudgeManifest",
+  "type": "object"
+}
