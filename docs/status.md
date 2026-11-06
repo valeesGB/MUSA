@@ -30,7 +30,9 @@ availability. TASK-015's survey is next.
   `uv.lock`, web dependencies in `requirements/clap.lock`, and pytest's repository-root
   import path. `uv lock --check --offline` and `uv run --no-sync pytest tests -q`
   pass (181 tests, two warnings); `git diff --check` is clean. No application
-  implementation or evaluation settings changed.
+  implementation or evaluation settings changed. Delivery:
+  [PR #41](https://github.com/valeesGB/MUSA/pull/41); user requested merge into
+  main and a synchronized local main checkout.
 
 - 2026-11-06: Registered draft [RM-002](roadmaps/RM-002-audio-language-judges.md),
   eight todo task records ([TASK-015–TASK-022](tasks/index.md)),
