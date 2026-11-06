@@ -28,10 +28,20 @@
   files with verified integrity; annotation provenance and conservative eligibility are now
   [audited](experiments/2026-11-05-fsld-catalog-audit.md); musical correctness is
   independently unvalidated.
-- Confirmed resource/evaluation choices: this workstation’s two RTX A6000 GPUs
+- Confirmed resource/evaluation choices for RM-001: this workstation’s two RTX A6000 GPUs
   for TASK-005 (replacing the unspecified external environment), portable
   extraction artifacts, automatic evaluation only. Perceived stylistic relevance
   remains unvalidated without independent judgments.
+- Confirmed follow-on evaluation planning (2026-11-06):
+  [RM-002](roadmaps/RM-002-audio-language-judges.md) studies local, hosted and
+  caption-based audio-language judges using audited listening queries and blinded
+  top-5 pools. Register the draft roadmap and TASK-015–TASK-022 now; implementation
+  remains unstarted. Survey, protocol freeze, contracts, resumable execution,
+  reliability controls, human/model comparison and reporting are planned.
+  Human agreement requires validated independent matched human data; TASK-014's
+  completed interface and top-1 trials do not establish data availability or top-5
+  human relevance labels. No model or scoring protocol is adopted by registration.
+  This additional study preserves RM-001's historical automatic-only scope.
 - LLM query interpretation, reference-audio queries, composition, and REAPER
   integration are deferred beyond the first retrieval task. The user-selected [CPU acoustic baseline](design/acoustic-descriptors-v1.md) is implemented and verified on the proxy;
   [CLAP settings](design/clap-candidate-v1.md) are adopted after GPU/CPU validation;
@@ -41,7 +51,11 @@
 
 - University template, citation style, and submission format.
 - Manuscript language, deadline, supervisor, and degree programme.
-- Full-library extraction/evaluation proceeds through TASK-012 using the [frozen proxy settings](experiments/artifacts/proxy-evaluation-v1/scaling.json); independent semantic judgments remain outside the automatic-only scope.
+- Full-library automatic evaluation used the [frozen proxy settings](experiments/artifacts/proxy-evaluation-v1/scaling.json)
+  in TASK-012; independent semantic judgments were outside RM-001's scope.
+  For RM-002, model/provider versions, access/budget, rubric anchors, splits,
+  controls, sample sizes and thresholds remain TODO for TASK-015/016;
+  actual matched human-data availability must be audited before agreement claims.
 
 The generic LaTeX layout is a starting point, pending university requirements.
 

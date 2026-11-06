@@ -40,6 +40,16 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Register a separate judge-evaluation roadmap:** user requested
+  [RM-002](roadmaps/RM-002-audio-language-judges.md) and eight task issues covering
+  local, hosted and caption-based judges. Preserve RM-001's historical first-deliverable
+  scope and frozen retrieval settings; this is a follow-on study. Keep the roadmap
+  draft, tasks todo and issues open while publishing planning in a dedicated PR
+  without closing references. Reason: registration supplies no implementation or
+  musical-quality evidence. Survey and protocol tasks own later model/rubric choices;
+  validated matched human data are required for agreement claims. Seed source notes
+  support the survey and do not select judges.
+
 - First deliver a reusable Python engine/CLI for English text and explicit
   constraints, using external offline GPU extraction and automatic evaluation.
   These are user choices; LLM interpretation, reference-audio input, composition
