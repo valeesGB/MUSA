@@ -12,6 +12,15 @@ import requests
 
 from .contracts import AdapterResult, ExecutionInput, JudgeJudgment, RunConfig, to_payload, error_judgment
 
+def _unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError('duplicate JSON key')
+        result[key] = value
+    return result
+
+
 MODEL = 'gemini-3.8-flash'
 ENDPOINT = f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent'
 
@@ -103,7 +112,8 @@ class GeminiAdapter:
             if len(candidates) != 1 or candidates[0].get('finishReason') != 'STOP':
                 return _error(execution, 'provider_incomplete', usage=usage)
             text = ''.join(p['text'] for p in candidates[0]['content']['parts'] if 'text' in p and not p.get('thought'))
-            judgment = JudgeJudgment.model_validate_json(text).validate_for(execution.request)
+            parsed = json.loads(text, object_pairs_hook=_unique_object)
+            judgment = JudgeJudgment.model_validate(parsed).validate_for(execution.request)
         except (ValueError, KeyError, TypeError, AttributeError):
             failed = _error(execution, 'malformed_output', usage=usage)
             failed.raw_response = text

@@ -90,3 +90,17 @@ def test_malformed_output_no_retry(inputs):
     execution,config,_=inputs; result=GeminiAdapter(transport=HTTP(malformed=True),environ={'GEMINI_API_KEY':'fake'}).judge(execution,config)
     assert result.judgment.error.code=='malformed_output'
     assert result.judgment.error.retryable is False
+    assert result.raw_response == 'bad'
+
+
+def test_ambiguous_duplicate_keys_rejected(inputs):
+    execution,config,_=inputs
+    class DuplicateHTTP(HTTP):
+        def post(self,*args,**kwargs):
+            response=super().post(*args,**kwargs)
+            data=response.json()
+            text=data['candidates'][0]['content']['parts'][0]['text']
+            data['candidates'][0]['content']['parts'][0]['text']=text.replace('"status": "ok"','"status": "error", "status": "ok"')
+            return SimpleNamespace(status_code=200,json=lambda:data)
+    result=GeminiAdapter(transport=DuplicateHTTP(),environ={'GEMINI_API_KEY':'fake'}).judge(execution,config)
+    assert result.judgment.error.code=='malformed_output' and result.raw_response
