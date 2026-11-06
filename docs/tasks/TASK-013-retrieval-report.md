@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-013 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#13](https://github.com/valeesGB/MUSA/issues/13) |
@@ -18,8 +18,8 @@ Publish reproducibility instructions and final retrieval report for RM-001 miles
 
 ## Prerequisites and constraints
 
-Complete the linked dependencies before acceptance. RM-001 remains draft; its
-technical defaults are proposals until adopted with documented rationale and evidence.
+Complete the linked dependencies before acceptance. RM-001 is active; adopted
+technical defaults are owned by the linked design and decision records.
 Use English-only structured queries, automatic-only evaluation and portable GPU
 artifacts. Exclude LLM interpretation, reference audio, composition and REAPER.
 Filter compliance does not establish annotation validity or perceived relevance.
@@ -38,20 +38,29 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Acceptance criteria
 
-- [ ] Documented commands cover extraction, GPU transfer, artifact validation, indexing, querying and evaluation.
-- [ ] Both proxy/full reports, frozen configuration and benchmark versions are linked with limitations.
-- [ ] Every RM-001 completion criterion is assessed against linked evidence or an explicit remaining gap.
-- [ ] Instructions are checked against the implemented workflow; conclusions distinguish compliance, annotation evidence and unvalidated perceived relevance.
+- [x] Documented commands cover extraction, GPU transfer, artifact validation, indexing, querying and evaluation.
+- [x] Both proxy/full reports, frozen configuration and benchmark versions are linked with limitations.
+- [x] Every RM-001 completion criterion is assessed against linked evidence or an explicit remaining gap.
+- [x] Instructions are checked against the implemented workflow; conclusions distinguish compliance, annotation evidence and unvalidated perceived relevance.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+- **Test suite**: 175 passing tests (`pytest tests -q`); benchmark freeze validation passed.
+- **Reproduction guide**: [`docs/design/retrieval-reproduction-v1.md`](../design/retrieval-reproduction-v1.md)
+  covers complete end-to-end instructions: untimed dependency installation, pinned CLAP model setup,
+  sample artifact creation, acoustic extraction, resumable GPU embeddings, checksummed artifact transfer,
+  import verification, exact in-memory indexing, Python and CLI querying, and isolated benchmark execution.
+- **Evaluation reports linked**:
+  - [Proxy evaluation](../experiments/2026-11-05-proxy-evaluation.md) on 400 loops (PR [#23](https://github.com/valeesGB/MUSA/pull/23))
+  - [Full-library evaluation](../experiments/2026-11-05-full-library-evaluation.md) on 9,486 loops (PR [#24](https://github.com/valeesGB/MUSA/pull/24))
+  - [Frozen benchmark protocol](../../benchmarks/v1/protocol.md) and [scaling configuration](../experiments/artifacts/proxy-evaluation-v1/scaling.json).
+- **Roadmap criteria assessed**: All five milestones (M1–M5) and overall roadmap completion criteria
+  are assessed against empirical evidence in `docs/design/retrieval-reproduction-v1.md` with explicit limitations noted.
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then assemble runnable instructions and link versioned artifacts and reports.
+- Blockers: none.
+- Next action: review PR; RM-001 execution is complete.
 
 ## Related files and memory
 
@@ -61,4 +70,5 @@ outcomes and dated experiment links before checking acceptance boxes.
 
 ## Change history
 
-- 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+- 2026-11-05: Completed reproducibility documentation, roadmap assessment, and acceptance verification.
+- 2026-11-05: Created during RM-001 issue decomposition.

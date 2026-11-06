@@ -2,7 +2,7 @@
 
 ## State
 
-Metric definitions and proposed comparisons, not results. RM-001's confirmed
+Frozen automatic protocol, reusable runner and recorded proxy evidence. RM-001's confirmed
 automatic-only scope takes precedence over the broader historical proposals.
 
 ## Updated
@@ -21,3 +21,6 @@ automatic-only scope takes precedence over the broader historical proposals.
 
 [Knowledge base](../README.md), [RM-001](../roadmaps/RM-001-multimodal-retrieval.md),
 [TASK-001](../tasks/TASK-001-catalog-audit.md), [measured evidence](../experiments/index.md).
+
+- [Running benchmark v1](running-benchmark-v1.md): verified proxy/full invocation and output/resume semantics.
+- [Proxy results](../experiments/2026-11-05-proxy-evaluation.md): measured automatic comparisons; independent relevance remains unvalidated.

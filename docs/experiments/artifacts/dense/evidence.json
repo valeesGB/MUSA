@@ -1,0 +1,46 @@
+{
+  "initial": {
+    "complete": false,
+    "computed": 7,
+    "cache_hits": 0,
+    "failures": 0
+  },
+  "resume": {
+    "complete": true,
+    "computed": 393,
+    "cache_hits": 7,
+    "failures": 0,
+    "shape": [
+      400,
+      512
+    ]
+  },
+  "reuse": {
+    "complete": true,
+    "computed": 0,
+    "cache_hits": 400,
+    "failures": 0,
+    "shape": [
+      400,
+      512
+    ]
+  },
+  "cpu": {
+    "passed": true,
+    "max_absolute_difference": 1.30385160446167e-07,
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "files": {
+    "audio.manifest.json": "56cf13a70ca6f97e28ba41653dc6e44b009cf31202a62a672bb5e08740976fa7",
+    "audio.npy": "9b641222b007b0655fab0a801f084c36d3137709556939c0b548c4be4542cae7",
+    "encoder.json": "03d3341bf1ec917af09353a2ad07a1706cd1a76085731e1d3a668fd1e838b1d2",
+    "samples.manifest.json": "038b9642f52c00739976a3fdae2a2a09cfa6547f5e7f04696671bf2e5078072f",
+    "samples.parquet": "65ada28bec9b3716cfb3b8203297259135623472c02e7169310d68a339ddd3cf",
+    "resume.json": "237edf6ae671eda1b6143c790951eac110b4b450cf1d44b3248f8a814f942a82"
+  },
+  "source_sha256": {
+    "src/musa/retrieval/dense.py": "e2291e64268d17e6975ef3d46c43f01d94993c1d94e18fa925e58b631f448e95",
+    "scripts/extract_embeddings.py": "5b1385e3d0557f1f1f30fcd47883586147f17959c0a33c2284010299286999ce"
+  }
+}

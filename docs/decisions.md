@@ -97,6 +97,20 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   Preserve the existing configuration hash/tag; this changes adoption state,
   not numerical settings. Semantic quality and crop/fusion quality remain unmeasured.
 
+- **2026-11-05 — Dense extraction and exact ranking:** retain frozen CLAP settings;
+  bind resumable state to ordered sample records/config/tokenizer and use verified
+  audio-hash/config cache entries with integrity receipts. This prevents accidental
+  stale reuse while preserving work across interruption. Rank all eligible unit
+  vectors by float64 dot product, then canonical ID; validate returned paths.
+  [Design](design/dense-retrieval-v1.md), [proxy acceptance](experiments/2026-11-05-dense-retrieval.md).
+  No semantic-quality conclusion follows.
+
+- **2026-11-05 — Lexical/fusion v1:** adopt text_tags-only Unicode tokenization,
+  BM25 k1=1.2/b=0.75 with full-catalog statistics and positive IDF, and equal-weight
+  RRF k=60 on all eligible ranks including zero lexical scores. Established
+  defaults avoid evaluation tuning; canonical ties ensure repeatability. Missing
+  dense coverage fails explicitly. [Exact policy and primary references](design/lexical-fusion-v1.md).
+
 - **2026-11-05 — Benchmark v1:** adopt balanced 14-request development and
   14-request evaluation suites as small diagnostic probes, fixed numeric acoustic
   thresholds without adjective-validity claims, full-candidate RRF60, and ID-only
@@ -182,3 +196,11 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 [Knowledge base](README.md), [context](context.md), [current status](status.md),
 [archive index](archive/index.md).
+
+- **2026-11-05 — Freeze proxy-to-full evaluation settings:** retain benchmark v1,
+  all five ablations, adopted encoder/descriptors/BM25/RRF and exact cold/warm CPU
+  repetitions for full scaling. No settings were chosen from evaluation outcomes;
+  D remains the established production configuration. Reason: comparable runs with
+  explicit missing slots, field eligibility and uncertainty, without a required
+  performance gain. [Measured proxy evidence](experiments/2026-11-05-proxy-evaluation.md)
+  and [frozen scaling record](experiments/artifacts/proxy-evaluation-v1/scaling.json).

@@ -41,7 +41,20 @@ booleans and fractional integer fields are rejected. Unknown fields are rejected
 
 A missing candidate value excludes it only when that field is constrained.
 Constraints must never be silently relaxed. These rules define the producer's
-obligations; the filtering engine remains TASK-007.
+obligations; the filtering engine is implemented in `musa.retrieval.filters`.
+
+`filter_candidates(query, samples, catalog="proxy", descriptors=...)` requires an
+explicit proxy/full catalog to avoid ambiguous role labels. It returns all evaluated
+`FilterCandidate` records plus independent aggregate diagnostics; `.eligible` selects
+passing records, sorted by canonical ID. No top_k truncation occurs before ranking.
+Samples without the selected membership are outside the candidate universe.
+Descriptor rows may cover any subset of supplied samples; unknown/duplicate IDs
+and audio-hash disagreements are errors. Each candidate retains full label and
+measurement provenance, plus observations for rejected constraints. No requested
+constraint is short-circuited by another failure. Missing descriptor rows and field
+failures are distinct recorded reasons. Observations use annotated/estimated BPM
+source labels; their full provenance remains in the candidate records.
+See [verification](../experiments/2026-11-05-strict-filters.md).
 
 ## Identity, provenance and responses
 

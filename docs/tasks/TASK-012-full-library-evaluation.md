@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-012 |
 | Parent roadmap | [RM-001](../roadmaps/RM-001-multimodal-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub issue | [#12](https://github.com/valeesGB/MUSA/issues/12) |
@@ -38,20 +38,29 @@ Filter compliance does not establish annotation validity or perceived relevance.
 
 ## Acceptance criteria
 
-- [ ] The audited full library uses the frozen proxy pipeline with portable, resumable extraction artifacts.
-- [ ] Completeness, failures, ID alignment, hashes and imported artifact validity are reported.
-- [ ] The same benchmark configurations and outputs are produced for the full library.
-- [ ] Any deviations from proxy settings are explained, versioned and assessed for comparability.
+- [x] The audited full library uses the frozen proxy pipeline with portable, resumable extraction artifacts.
+- [x] Completeness, failures, ID alignment, hashes and imported artifact validity are reported.
+- [x] The same benchmark configurations and outputs are produced for the full library.
+- [x] Any deviations from proxy settings are explained, versioned and assessed for comparability.
 
 ## Verification evidence
 
-Not started. Issue decomposition is planning evidence only; record commands,
-outcomes and dated experiment links before checking acceptance boxes.
+- **Test suite**: 175 tests pass; benchmark freeze validation passes.
+- **Preflight & Artifact Verification**: All 9,486 members preflighted and validated.
+  Extracted 9,486 acoustic descriptor rows (9,485 successful fields, 1 explicit failure `fsld:395035` with 0 audio frames)
+  and 9,485 dense embeddings (shape `[9485, 512]`, float32, 1 explicit failure `fsld:395035`).
+  `scripts/verify_full_artifacts.py` verified imported bundles without cache dependencies;
+  hashes and configurations match proxy scaling freeze exactly.
+- **Frozen Benchmark Execution**: Evaluated all 5 configurations across 14 queries (70 warm groups, 350 cold runs).
+  Strict configurations (B, D, D-no-BM25) achieve 100% returned compliance (49/49 slots) and 2/2 expected-empty control accuracy.
+  Dense retrieval scales from 0.68 ms to 10.42 ms median; full hybrid filtering scales to 1.72 s warm median.
+  See detailed report in [full-library evaluation experiment](../experiments/2026-11-05-full-library-evaluation.md)
+  and committed artifacts in `docs/experiments/artifacts/full-evaluation-v1/`.
 
 ## Blockers and next action
 
-- Blockers: prerequisite acceptance evidence is pending.
-- Next action: complete dependencies, then run frozen extraction and indexing over the audited full catalog.
+- Blockers: none.
+- Next action: review PR; proceed with TASK-013 reproducibility instructions and final retrieval report.
 
 ## Related files and memory
 
@@ -61,4 +70,5 @@ outcomes and dated experiment links before checking acceptance boxes.
 
 ## Change history
 
-- 2026-11-05: Created during RM-001 issue decomposition; implementation not started.
+- 2026-11-05: Completed full-library extraction, artifact validation, frozen evaluation, and documentation.
+- 2026-11-05: Created during RM-001 issue decomposition.

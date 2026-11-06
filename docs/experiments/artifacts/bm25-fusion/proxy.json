@@ -1,0 +1,60 @@
+{
+  "candidate_count": 400,
+  "eligible_count": 100,
+  "repeat_equal": true,
+  "oov_ranked": 400,
+  "query": {
+    "schema_version": "1.0.0",
+    "language": "en",
+    "text": "A bass loop.",
+    "role": "bass",
+    "bpm": null,
+    "key": null,
+    "lfer": null,
+    "spectral_centroid_hz": null,
+    "rms_mean": null,
+    "top_k": 5
+  },
+  "top5": [
+    {
+      "id": "fsld:192572",
+      "dense": 0.448757167754952,
+      "bm25": 4.546271585706817,
+      "fused": 0.03028233151183971,
+      "dense_rank": 12,
+      "bm25_rank": 1
+    },
+    {
+      "id": "fsld:239076",
+      "dense": 0.47301612845404983,
+      "bm25": 1.4990135102463447,
+      "fused": 0.028693528693528692,
+      "dense_rank": 3,
+      "bm25_rank": 18
+    },
+    {
+      "id": "fsld:45984",
+      "dense": 0.45318153016741586,
+      "bm25": 1.5526316391942443,
+      "fused": 0.027650648360030512,
+      "dense_rank": 9,
+      "bm25_rank": 16
+    },
+    {
+      "id": "fsld:177791",
+      "dense": 0.4493759452061594,
+      "bm25": 1.5695128017961002,
+      "fused": 0.027598020555767037,
+      "dense_rank": 11,
+      "bm25_rank": 14
+    },
+    {
+      "id": "fsld:189945",
+      "dense": 0.4539722215740669,
+      "bm25": 1.4246931649856636,
+      "fused": 0.026754075124025514,
+      "dense_rank": 8,
+      "bm25_rank": 23
+    }
+  ]
+}

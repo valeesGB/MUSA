@@ -1,0 +1,58 @@
+{
+  "copied_bundle_cache_present": false,
+  "copied_files_sha256": {
+    "acoustics/descriptors.manifest.json": "b35e715f4cbb02d1f947bf2a4b1fda7a509580e89cbebcc67b87af6b16fd37af",
+    "acoustics/descriptors.parquet": "d47b8625177a7dd48b1bd495eff592c8cc7ebe3c1165e9b2866410a8e71249aa",
+    "acoustics/summary.json": "afdb563ba88e904b8d8726049e3db8864dcfbda457f025453e1d5dfa0cf3679f",
+    "dense/audio.manifest.json": "87acddf99fb0fc3b09a39d6671ff2a2a96f27e244f282bca69388839980d0f22",
+    "dense/audio.npy": "5d8da6f1284895eb9cc742daf74ba7e144c35faa4a3dc3db9890ef50cad342f7",
+    "dense/encoder.json": "03d3341bf1ec917af09353a2ad07a1706cd1a76085731e1d3a668fd1e838b1d2",
+    "dense/resume.json": "b7f7323f84fe8136c88ef7d76227c7baaa604b118c65c77ac46fb3fd491b99e6",
+    "dense/samples.manifest.json": "abaf414f48e244131fcc08db8d2885b1eff372bacd73bbe8ecec2e2b6b2e28ff",
+    "dense/samples.parquet": "8e2e29067250c1bb31fb0fb1c7995fab3cf7c125e7402d6fbf73c8b9d189a530",
+    "retrieval_contracts/manifest.schema.json": "bde266f9b105166f060db537498af2391921b4f6b29c79455bead83190eb2455",
+    "retrieval_contracts/query.schema.json": "eb2bdf510d540c0581329458cd4a32fe574a5fe0aeaa4aeb1eab39e2998f85c6",
+    "retrieval_contracts/response.schema.json": "725c6076f1554f672a26394b08e3fd6c1825aaed90c5a2c5ff77dbe661fb932a",
+    "retrieval_contracts/samples.manifest.json": "a2bb99a7e15fbd1980522fbdedd1161a978c5c24b6fdacfcfdbde12739c361b6",
+    "retrieval_contracts/samples.parquet": "537ee2b31174e593763ed5921b8c2470d98203eed1b0484bec222f595f45fe84",
+    "retrieval_contracts/verification.json": "853bdc2add4a77e0bb7eea01ff10f6dbc0b7d96b45c9c1e28068b2153627eebb"
+  },
+  "descriptor_configuration_sha256": "e7e584b87371dc7796d33f05c1f7dd8fc2f55e320fe9ad7f7bc218640bfeb9ef",
+  "descriptor_configuration_unchanged": true,
+  "descriptor_failures": {
+    "chroma": [
+      "fsld:395035"
+    ],
+    "estimated_bpm": [
+      "fsld:395035"
+    ],
+    "lfer": [
+      "fsld:395035"
+    ],
+    "rms_mean": [
+      "fsld:395035"
+    ],
+    "spectral_centroid_hz": [
+      "fsld:395035"
+    ]
+  },
+  "descriptor_rows": 9486,
+  "embedding_dtype": "float32",
+  "embedding_failures": [
+    {
+      "audio_sha256": "1dd716e221cc440f397563c731c733ebd7c12364cab0f54ac9038d4b33c5a1ac",
+      "reason": "ValueError: invalid audio: 395035.wav",
+      "sample_id": "fsld:395035"
+    }
+  ],
+  "embedding_shape": [
+    9485,
+    512
+  ],
+  "encoder_configuration_sha256": "5518d8402fca17d85ff9b22e15cbc0022b91cc6b03c0a6be76643236d0def74d",
+  "encoder_configuration_unchanged": true,
+  "full_samples": 9486,
+  "imported_validation_passed": true,
+  "ordered_id_hash_sha256": "aae20d4eeeaa4aa86b62cdb1ad4a247ce758269869d2dda3d1fcb2a6b60072b1",
+  "schema_version": "1.0.0"
+}

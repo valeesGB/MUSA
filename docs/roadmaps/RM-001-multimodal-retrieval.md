@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-001 |
-| Status | active |
+| Status | completed |
 | Created | 2026-11-05 |
 | Updated | 2026-11-05 |
 | GitHub tracker | [#1](https://github.com/valeesGB/MUSA/issues/1) |
@@ -176,7 +176,11 @@ Query/result/artifact defaults are adopted in [contracts v1](../design/retrieval
   [PR #17](https://github.com/valeesGB/MUSA/pull/17) is open for review, unmerged.
   [Encoder settings](../design/clap-candidate-v1.md) are adopted; M3 remains open
   until TASK-006 delivers dense retrieval.
-- Next tasks: TASK-006 dense retrieval and TASK-010 benchmark protocol.
+- TASK-006 is complete: [proxy evidence](../experiments/2026-11-05-dense-retrieval.md)
+  records all 400 embeddings, zero failures, safe resume/cache reuse, copied CPU
+  compatibility and exact deterministic retrieval. M3 exit criteria are met.
+  [PR #20](https://github.com/valeesGB/MUSA/pull/20) is open for review, unmerged.
+- Next tasks: hybrid integration TASK-008 and benchmark protocol TASK-010.
 - No dataset download blockers reported. Model, extraction, and evaluation
   choices remain open as listed above.
 - After each milestone, update project status and decisions; record extraction
@@ -214,3 +218,17 @@ No LaTeX changed, so `make thesis` was not required.
 
 - 2026-11-05: Completed TASK-005 GPU/CPU acceptance and adopted encoder settings;
   TASK-006 is next and M3 remains open.
+
+- 2026-11-05: TASK-008 acceptance complete: [158 tests and real proxy traces](../experiments/2026-11-05-bm25-fusion.md);
+  [PR #21](https://github.com/valeesGB/MUSA/pull/21) open/unmerged. TASK-009 next.
+
+### M4 engine acceptance — 2026-11-05
+
+TASK-009 meets M4 interface/strictness criteria with [recorded verification](../experiments/2026-11-05-engine-cli.md).
+[PR #22](https://github.com/valeesGB/MUSA/pull/22) is open and unmerged against
+main; prerequisite PRs #18/#20/#21 remain separate review work. TASK-011 benchmark
+evaluation follows; this acceptance establishes no semantic-quality claim.
+
+- 2026-11-05: TASK-011 acceptance complete: [all five proxy ablations and exact timing protocol](../experiments/2026-11-05-proxy-evaluation.md),
+  175 tests and no failures. TASK-012 full scaling is next under the frozen settings;
+  independent semantic relevance remains unvalidated.
