@@ -2,8 +2,8 @@
 
 ## State
 
-Recorded development acceptance; frozen pilot running. No reliability conclusion
-or final-inference authorization until the complete saved evidence is analyzed.
+Recorded development acceptance and completed frozen pilot. Format remediation
+succeeds; exact v1.5 reliability decision is no-go. No final-inference authorization.
 
 ## Updated
 
@@ -76,16 +76,78 @@ Identity IDs differ but bytes match; reverse presentations preserve audio IDs.
 
 The execution stops after one completed presentation, then resumes using its
 unchanged manifest. `resume-before.json` records its original file digest for
-post-run comparison. No final queries or excluded human records are read.
+post-run comparison. No final query is submitted for judgment, and no excluded human record is read.
 
-Pilot result: TODO after complete execution and independent recount. No pilot
-outcome changes the model, prompt, grammar or thresholds.
+Pilot completed: 102/102 valid responses in 102 attempts, zero terminal errors,
+zero missing/unavailable work. Twenty overall abstentions and 176 unsupported
+candidate/dimension ratings are retained. All nine applicable gates are
+independently recounted from unmodified raw responses, both in the original
+private bundle and the sanitized export. No pilot outcome changes implementation,
+prompt, grammar or thresholds.
+
+| Gate | Numerator / denominator | Frozen threshold | Result |
+| --- | --- | --- | --- |
+| Semantic coverage | 31/42 | >=0.9 | fail |
+| Ordinary terminal errors | 0/42 | <=0.05 | pass |
+| Repeat score difference <=1 | 8/10 | >=0.9 | fail |
+| Order consistency | 8/10 | >=0.9 | fail |
+| Identical-input ties | 9/10 | >=0.9 | pass |
+| Real audio over silence | 2/10 | >=0.9 | fail |
+| Silence detection / low rating | 10/10 | >=0.9 | pass |
+| Corruption rejection | 2/2 | 1.0 | pass |
+| Leakage checks | 20/20 | 1.0 | pass |
+
+Caption verbosity is inapplicable to this direct-audio family. Comparisons use
+exact fractions; no rounded gate decisions. All 75 ranked slots, exclusions and
+42 eligible units remain accounted for in the [generated report](artifacts/open-audio-judges/moss-structured-summary.md).
+
+Pilot adapter latency is 3052.521950 seconds excluding model load; generation
+2730.536455 seconds and format setup 312.765432 seconds are recorded separately.
+Model loading totals 10.316109 seconds across the first stopped process and the
+resumed process. Peak allocated VRAM is 18,861,289,472 bytes. Observed usage:
+114,716 input and 25,280 output tokens. API charge zero; total monetary cost
+unknown because hardware/electricity are unmeasured. Exact per-attempt values
+are in the [sanitized pilot evidence](artifacts/open-audio-judges/moss-structured-pilot.json).
+
+The complete terminal CLI resume changes none of the 102 manifest hashes, and
+the first pre-restart manifest is unchanged. Summary recomputation is identical.
+The exact failed receipt rejects final inference, and runtime/configuration
+identity validation still passes after execution. [Verification record](artifacts/open-audio-judges/moss-structured-verification.json)
+retains all manifest hashes and assertions. No new provider calls occur on resume.
+
+Post-run commands (same environment):
+
+```sh
+uv run --no-sync python scripts/summarize_judge_pilot.py --plan output/judges/v1.5/pilot/moss/plan.json --config output/judges/v1.5/pilot/moss/config.json --output-dir output/judges/v1.5/pilot/moss/runs --summary output/judges/v1.5/pilot/moss/summary.json --receipt output/judges/v1.5/pilot/moss/receipt.json
+uv run --no-sync python scripts/verify_judge_pilot.py output/judges/v1.5/pilot/moss
+uv run --no-sync python scripts/export_judge_pilot.py output/judges/v1.5/pilot/moss --output docs/experiments/artifacts/open-audio-judges/moss-structured-pilot.json
+uv run --no-sync python scripts/verify_judge_pilot.py docs/experiments/artifacts/open-audio-judges/moss-structured-pilot.json --artifact
+uv run --no-sync python scripts/report_judge_pilot.py docs/experiments/artifacts/open-audio-judges/moss-structured-pilot.json --output docs/experiments/artifacts/open-audio-judges/moss-structured-summary.md
+```
+
+Re-run the last execution command from the earlier block after completion to
+verify terminal resume. SHA-256 each manifest before/after and compare maps;
+load `resume-before.json` to compare the first presentation's original digest.
+`validate_go_receipt` with this receipt/config/public pool raises
+`ValueError('missing, failed or stale exact-configuration pilot go')`.
+
+Exact configuration: `61def957b4d726c02d00593701a04a3f3a1bd36a498b12f607b98af0f26dde12`.
+Protocol: `1777052a6b98494adf721e6af3ef0ad57ec79972e1aa3e286f383878b44307db`.
+All implementation remains at `bc57bbf`; later commits contain documentation and
+sanitized observations only.
 
 ## Interpretation and limits
 
-This remedies schema compliance, not musical reliability. Pairwise development
-still marks some audible dimensions unsupported, and the pilot must measure
-coverage, stability, order/identity, mismatch and silence without tuning. Local
-resource failures remain pending, rather than musical-reliability no-go.
+This remedies schema compliance but does not produce an adopted reliable judge.
+The completed pilot fails coverage, repeat stability, order consistency and
+real-over-silence preference. Silence/identity controls pass at their unchanged
+thresholds. These conclusions apply to this exact configuration on this small
+pilot, not all possible MOSS uses or human relevance agreement. Local resource
+failures would remain pending; none occurred in this pilot.
+
+Proposed remediation is future work: version any development-only changes to
+prompt modality handling or judge architecture, preserving all negative evidence;
+require fresh development acceptance and a complete fresh pilot. Do not tune the
+current profile on these pilot outcomes or relax thresholds.
 Zero usable human observations; agreement is null. No paid calls, retrieval or
 split changes, TASK-021, final inference or human collection.

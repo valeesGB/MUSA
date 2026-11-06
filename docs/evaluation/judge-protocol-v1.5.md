@@ -2,8 +2,9 @@
 
 ## State
 
-Frozen development remediation at the user's request. Prior v1.4 failures remain
-unchanged. Development acceptance precedes a fresh full reliability pilot.
+Frozen remediation at the user's request. Native development passes and the full
+pilot completes with 102/102 valid outputs, but reliability is no-go. Prior v1.4
+failures remain unchanged. [Evidence](../experiments/2026-11-06-moss-structured-judge.md).
 
 ## Updated
 

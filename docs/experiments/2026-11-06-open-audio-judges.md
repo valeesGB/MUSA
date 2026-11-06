@@ -2,7 +2,7 @@
 
 ## State
 
-Recorded development observations and source audit. Neither new configuration is
+Historical v1.3/v1.4 development observations and source audit. Neither of those configurations is
 admitted to the reliability pilot. Resource/input limitations remain pending;
 these are not measured musical-reliability no-go results.
 
@@ -139,3 +139,5 @@ controls and thresholds. FIGMA remains a possible independent retrieval comparat
 Flamingo needs verified native joint input, and Step needs access before inference.
 
 Delivery: [PR #49](https://github.com/valeesGB/MUSA/pull/49), ready for review, open/unmerged; issue #48 remains open until merge.
+
+Subsequent user-authorized [v1.5 MOSS remediation](2026-11-06-moss-structured-judge.md) fixes schema compliance and completes a fresh reliability pilot with a no-go outcome. These v1.3/v1.4 observations remain unchanged.

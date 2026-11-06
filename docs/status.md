@@ -28,17 +28,19 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
-Current follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 has
-completed its scoped development/source assessment on `task-023-open-audio-judges`,
-based on unmerged PR #47. [Evidence](experiments/2026-11-06-open-audio-judges.md):
-Qwen3 pointwise passes but pairwise times out three times; MOSS runs distinct
-single/pair audio inputs but both outputs fail strict schema validation. Neither
-profile is admitted to a new pilot. FIGMA is a retrieval comparator; NVIDIA joint
-input is unverified; Step access is pending. 117 judging tests pass, with 29 also
-passing in the isolated MOSS environment. Remediation requires a separate version
-and fresh development/pilot evidence. No model is adopted; TASK-021 stays gated. [PR #49](https://github.com/valeesGB/MUSA/pull/49) is ready for review, open/unmerged against main; issue #48 remains open until merge.
-
-MOSS remediation is now active at the user’s request: v1.5 constrains tokens during generation, preserves prior failures, and requires fresh development acceptance before the unchanged full pilot.
+Current follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
+complete with [MOSS remediation evidence](experiments/2026-11-06-moss-structured-judge.md).
+V1.5 generation-time constraints fix native output: 102/102 pilot responses valid,
+zero terminal errors or missing work. The complete frozen pilot is reliability
+no-go: coverage 31/42, repeats 8/10, order 8/10 and real-over-silence 2/10 fail.
+Identity, silence, corruption and leakage pass. Independent raw/artifact recounts
+reproduce all nine gates; full resume preserves all 102 manifests and the failed
+receipt rejects final inference. 121 judging tests pass. No model is adopted.
+[PR #49](https://github.com/valeesGB/MUSA/pull/49) is ready for review, open/unmerged
+against main with unmerged PR #47/#42–#46 dependencies; issue #48 stays open until
+merge. Earlier Qwen/FIGMA/NVIDIA/Step dispositions remain recorded. Further MOSS
+quality remediation requires a versioned development change and fresh full pilot.
+TASK-021 remains gated; no paid calls or new human data.
 
 Earlier progress entries below retain their historical blocked/review states;
 the current task record and this summary take precedence.

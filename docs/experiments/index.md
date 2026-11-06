@@ -59,4 +59,4 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [Open-weight judge follow-up](2026-11-06-open-audio-judges.md): real Qwen3/MOSS development, strict output and timeout blockers, user-requested FIGMA/NVIDIA source assessment; no new pilot admission.
 
-- [MOSS constrained judge](2026-11-06-moss-structured-judge.md): v1.5 native development acceptance and fresh unchanged-threshold pilot; running, final decision pending.
+- [MOSS constrained judge](2026-11-06-moss-structured-judge.md): v1.5 fixes native schema output (102/102 valid); completed unchanged-threshold pilot no-go, independently recounted.

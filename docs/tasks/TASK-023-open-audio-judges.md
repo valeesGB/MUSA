@@ -4,11 +4,15 @@
 | --- | --- |
 | ID | TASK-023 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | in_progress |
+| Status | done |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | TASK-019, TASK-020 |
 | GitHub issue | [#48](https://github.com/valeesGB/MUSA/issues/48) |
+
+Latest result: MOSS v1.5 now generates valid judgments, but the complete pilot is
+reliability no-go. See the remediation completion record below. Earlier
+v1.3/v1.4 failures remain historical evidence.
 
 ## Objective
 
@@ -63,7 +67,7 @@ Independent raw parsing and manifest/receipt/config seals verify the published
 artifacts. FIGMA is a retrieval comparator, NVIDIA joint input remains unverified,
 and Step access remains pending. Earlier pilot evidence remains unchanged.
 
-## Blockers and next action
+## Original blockers and next action (before remediation)
 
 This scoped development/source-assessment deliverable is complete with explicit
 blockers, not a reliable judge selection. Proposed follow-up: separately version
@@ -98,3 +102,19 @@ pointwise/pairwise development checks precede the fresh pilot. No TASK-021.
 pointwise/pairwise now pass with generation-time constraints. 121 judging tests
 pass. Implementation/configuration frozen at `bc57bbf`; fresh full pilot running.
 Earlier development conclusions above remain historical and are not erased.
+
+## MOSS remediation completed — 2026-11-06
+
+V1.5 fixes native output compliance: 102/102 pilot generations are valid, with no
+errors or missing work. The full pilot is reliability no-go: coverage 31/42,
+repeat stability 8/10, order consistency 8/10 and real-over-silence 2/10 fail.
+Identity 9/10, silence 10/10, corruption 2/2 and leakage 20/20 pass. All nine
+applicable gates are independently recounted from saved raw responses and the
+sanitized artifact. Full terminal resume leaves all 102 manifests unchanged;
+summary recomputation is identical and the exact failed receipt blocks final
+inference. 121 judging tests pass. [Final evidence](../experiments/2026-11-06-moss-structured-judge.md).
+
+PR #49 contains the completed remediation and no-go evidence, ready for review,
+open/unmerged. Issue #48 stays open until merge. Future quality remediation needs
+a separately versioned development change and fresh full pilot; do not tune this
+profile on pilot outcomes. TASK-021 remains gated and no model is adopted.

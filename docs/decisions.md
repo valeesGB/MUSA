@@ -306,3 +306,10 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   then all unchanged pilot controls. Resource-unavailable local runs remain
   pending, consistent with the existing resource-aware hosted policy.
   [Protocol](evaluation/judge-protocol-v1.5.md).
+
+- **2026-11-06 — Keep MOSS format acceptance separate from reliability:** retain
+  the exact v1.5 no-go after schema remediation, with no threshold relaxation or
+  prompt/score tuning on pilot outcomes. Future quality changes require another
+  versioned development profile and fresh complete pilot. Working structured
+  generation is insufficient to authorize final relevance inference.
+  [Measured evidence](experiments/2026-11-06-moss-structured-judge.md).
