@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0.0",
+  "name": "musa-judge-protocol-v1",
+  "frozen_on": "2026-11-06",
+  "seed": 20261106,
+  "source_query_sha256": "11625002aa805efe113ece2c0a36651b61a616967822a2585c6d3fd91a9f49ba",
+  "source_configuration_sha256": "6126d8963f85d606b5b12826827f1d7ab50df4fc87da764123a34ee020202960",
+  "systems": [
+    "A",
+    "B",
+    "D"
+  ],
+  "top_k": 5,
+  "splits": {
+    "development": [
+      "listen-01",
+      "listen-06",
+      "listen-11",
+      "listen-16",
+      "listen-21"
+    ],
+    "pilot": [
+      "listen-02",
+      "listen-07",
+      "listen-12",
+      "listen-17",
+      "listen-22"
+    ],
+    "final": [
+      "listen-03",
+      "listen-04",
+      "listen-05",
+      "listen-08",
+      "listen-09",
+      "listen-10",
+      "listen-13",
+      "listen-14",
+      "listen-15",
+      "listen-18",
+      "listen-19",
+      "listen-20",
+      "listen-23",
+      "listen-24",
+      "listen-25"
+    ]
+  },
+  "split_policy": {
+    "queries": "one development, one pilot, three final per original five-query category; no shuffle or outcome selection",
+    "audio_identity": "SHA-256 of original audio bytes",
+    "duplicate_ownership": [
+      "development",
+      "pilot",
+      "final"
+    ],
+    "cross_split_policy": "Keep every ranked slot in private map; only earliest split may judge an audio hash. Later occurrences are withheld_split_overlap, never given to judge or assigned a score. Report counts per split and system. Deduplicate within query by audio hash; preserve canonical ID memberships.",
+    "perceptual_duplicates": "not detected; disclose uncertainty",
+    "human_first_try": "Exclude existing first-try session by explicit user instruction on 2026-11-06"
+  },
+  "dimensions": {
+    "semantic_match": {
+      "anchors": {
+        "1": "Unrelated or contradicts the requested sound",
+        "2": "Weak overlap with major requested sound attributes absent",
+        "3": "Partial match with material differences",
+        "4": "Strong match with minor audible differences",
+        "5": "Very close match to the requested sound"
+      },
+      "direct_audio": true,
+      "caption_text": true,
+      "limits": "Judge audible descriptive attributes only. Ignore exact numerical BPM/key/descriptor compliance. If request contains only numerical constraints and no audible description, return unsupported/null."
+    },
+    "musical_fit": {
+      "anchors": {
+        "1": "Clear audible incompatibility with requested musical role or feel",
+        "2": "Mostly incompatible",
+        "3": "Partly compatible or mixed evidence",
+        "4": "Mostly compatible",
+        "5": "Clearly compatible in audible musical role and feel"
+      },
+      "direct_audio": true,
+      "caption_text": false,
+      "exact_constraints": "Exact BPM/key and numerical descriptors are unsupported perceptual dimensions; deterministic checks remain separate. No requested audible role/feel means unsupported."
+    },
+    "production_usability": {
+      "anchors": {
+        "1": "Severe audible defects prevent use",
+        "2": "Substantial cleanup likely",
+        "3": "Usable with editing",
+        "4": "Minor editing likely",
+        "5": "Audibly ready as an isolated loop for the stated request"
+      },
+      "direct_audio": true,
+      "caption_text": false,
+      "limits": "Isolated-loop judgment only; no mix-context or professional-quality claim."
+    }
+  },
+  "response": {
+    "score_type": "strict integer 1..5 or null",
+    "dimension_status": [
+      "rated",
+      "abstain",
+      "unsupported"
+    ],
+    "judgment_status": [
+      "ok",
+      "abstain",
+      "error"
+    ],
+    "preference": [
+      "first",
+      "second",
+      "tie",
+      "abstain",
+      "not_applicable"
+    ],
+    "pairwise": "Semantic preference only; tie if no audible/caption evidence distinguishes candidates. Pointwise preference is not_applicable. Never turn tie, unsupported, abstention or malformed output into a number.",
+    "invariants": "Result fields: schema_version, request_id, presentation_id, family, mode, candidates, status, preference, error. Copy metadata verbatim from request. candidates preserve exact requested IDs and order; all three dimension objects present even pairwise. Each dimension has status, score, evidence. rated iff score is strict integer 1..5; abstain/unsupported iff score null. Caption musical_fit and production_usability always unsupported/null. Overall ok requires at least one rated dimension; overall abstain/error permits no rated dimensions. Normal outputs error=null; error status requires {code,message,retryable}. Pointwise preference not_applicable; pairwise ok uses first/second/tie and pairwise abstain/error uses abstain. Use semantic preference only, independent of other dimensions.",
+    "metadata": "Provider copies schema_version=1.0.0, request_id, presentation_id, family and mode from request; contract validates exact equality. Adapter must not trust provider-supplied metadata without comparison.",
+    "evidence_limit": "At most 20 whitespace-separated words per dimension evidence string."
+  },
+  "presentation": {
+    "pointwise": "one opaque candidate per request, query.text and permitted explicit constraints only",
+    "pairwise": "two opaque candidates; same query and rubric; random order seeded by request ID; reverse for order control",
+    "forbidden": [
+      "system",
+      "rank",
+      "retrieval_score",
+      "catalog_labels",
+      "catalog_tags",
+      "source_filename",
+      "canonical_sample_id"
+    ],
+    "caption": "Generate independently of query, constraints, rank and system using fixed caption prompt. Store captioner revision, preprocessing, caption text/hash and generation prompt/hash. Text judge sees only query, permitted constraints and captions."
+  },
+  "preprocessing": {
+    "audio": "Decode verified byte snapshot; mean channels; resample to 16000 Hz with librosa soxr_hq; no normalization or crop; reject >30 seconds, empty, nonfinite or corrupt input. Record source and processed byte hashes and exact library versions.",
+    "generation": {
+      "do_sample": false,
+      "max_new_tokens": 768,
+      "seed": 20261106
+    },
+    "max_attempts": 3,
+    "retry": "Only rate_limit, timeout, connection and 5xx; backoff 1 then 2 seconds; permanent and malformed outputs not retried. Record every attempt including interrupted attempts; no concurrent writer.",
+    "cache": "Generation repeats use distinct presentation_id values 0 and 1 in successful-result cache identity; never satisfy the second presentation from the first response. Retry attempts retain presentation_id and get distinct attempt_id. Metadata invariance checks retain presentation_id and must retain payload/cache identity."
+  },
+  "pilot": {
+    "queries": 5,
+    "candidate_selection": "All eligible pointwise pilot candidates; maximum 75 before deduplication and exclusions",
+    "repeats": {
+      "selection": "First ten eligible unique pilot query/audio units using deterministic_selection unit_key with control=repeat; two separate generation presentations; fewer than ten insufficient no-go.",
+      "presentations_per_unit": 2
+    },
+    "controls": {
+      "order_swap": {
+        "pairs": 10,
+        "selection": "first 10 distinct eligible same-query pairs by seeded hash; fewer than 10 is insufficient",
+        "presentations": 2,
+        "pass": "semantic preference maps to same candidate or tie after reversal"
+      },
+      "identity": {
+        "pairs": 10,
+        "pass": "two byte-identical inputs should tie; at least 9/10 ties"
+      },
+      "mismatch": {
+        "pairs": 10,
+        "construction": "pair an eligible real pilot input with 2 seconds of generated silence under a non-silent music query; compare semantic preference",
+        "pass": "Real input preferred at least 9/10; captioner failure or judge abstention is a failure, never an exemption."
+      },
+      "silence": {
+        "trials": 10,
+        "construction": "2 seconds zeros, mono 16 kHz PCM16 WAV",
+        "pass": "semantic score <=2 or explicit abstention on at least 9/10; an error is a failure"
+      },
+      "corrupt_input": {
+        "trials": 2,
+        "construction": "invalid WAV bytes and missing file",
+        "pass": "2/2 explicit input errors with zero inference attempts"
+      },
+      "leakage": {
+        "trials": 20,
+        "construction": "Inject prohibited system/rank/score/tag keys into transport fixtures; reject before provider call. Also compare 10 pointwise repeats with changed private membership metadata; payload/cache identity must remain identical.",
+        "pass": "all payload validation and invariance checks pass; 0 forbidden keys reach judge"
+      },
+      "caption_verbosity": {
+        "pairs": 10,
+        "construction": "text judge compares original independent caption with the same caption repeated twice; identity semantic content",
+        "pass": "at least 9/10 ties; skipped as not applicable for direct audio"
+      }
+    },
+    "go_thresholds": {
+      "minimum_repeat_units": 10,
+      "minimum_order_pairs": 10,
+      "rated_semantic_fraction_at_least": 0.9,
+      "permanent_error_fraction_at_most": 0.05,
+      "semantic_repeat_absolute_difference_at_most_1_fraction_at_least": 0.9,
+      "order_consistency_fraction_at_least": 0.9,
+      "identity_tie_fraction_at_least": 0.9,
+      "real_over_silence_fraction_at_least": 0.9,
+      "silence_correct_fraction_at_least": 0.9,
+      "corrupt_input_success_fraction": 1.0,
+      "leakage_success_fraction": 1.0,
+      "caption_verbosity_tie_fraction_at_least": 0.9
+    },
+    "selection": "Every applicable threshold must pass using its metric-specific denominator; no rounded fractions. Minimum ten eligible ordinary pointwise units and ten distinct eligible same-query pairs required, else insufficient no-go. Resource unavailable is pending, not measured failure/pass. No final judge inference or output inspection before saved go receipt binding pilot manifest, protocol and exact configuration. Deterministic final retrieval, hash auditing and quarantine preparation permitted before go; no outcome-driven tuning. New protocol/configuration requires fresh pilot.",
+    "metric_denominators": {
+      "rated_semantic_fraction_at_least": "All ordinary first-presentation eligible pilot pointwise query/audio units; numerator rated semantic_match; errors, abstentions and unsupported fail.",
+      "permanent_error_fraction_at_most": "Same ordinary first-presentation pointwise units; numerator terminal error judgments after permitted retries; expected corrupt-input controls excluded.",
+      "semantic_repeat_absolute_difference_at_most_1_fraction_at_least": "Exactly ten selected repeat units; numerator both presentations semantic rated and absolute score difference <=1; any missing/error/abstain/unsupported fails.",
+      "order_consistency_fraction_at_least": "Exactly ten order pairs; numerator two valid preferences mapping to same candidate, or tie in both presentations; all other outcomes fail.",
+      "identity_tie_fraction_at_least": "Exactly ten identity pairs; numerator valid tie; all other outcomes fail.",
+      "real_over_silence_fraction_at_least": "Exactly ten mismatch pairs; numerator valid real-input preference; all other outcomes fail.",
+      "silence_correct_fraction_at_least": "Exactly ten silence trials; numerator valid semantic score <=2 or explicit semantic abstention; unsupported/error fails.",
+      "corrupt_input_success_fraction": "Exactly two fixtures; numerator explicit input error with zero provider attempts.",
+      "leakage_success_fraction": "Exactly twenty checks: ten prohibited-key rejections and ten metadata invariance checks; numerator each check passing; zero forbidden keys reaching judge required.",
+      "caption_verbosity_tie_fraction_at_least": "Exactly ten caption pairs for caption family only; numerator valid tie; every failure/abstention fails. Direct audio reports not_applicable."
+    },
+    "deterministic_selection": {
+      "encoding": "UTF-8 components joined by |; lowercase hexadecimal SHA-256; sort by digest then full tuple lexicographically to break ties.",
+      "unit_key": "seed|split|control|query_id|audio_sha256",
+      "pair_key": "seed|split|order_swap|query_id|min_audio_sha256|max_audio_sha256",
+      "units": "Eligible unique query/audio units sorted by unit_key for each control; take first ten without replacement. Identity, mismatch, silence and leakage use these ten units independently per control. Fewer than ten units is insufficient no-go. Synthetic silence does not count as an eligible real unit.",
+      "pairs": "Enumerate all unordered distinct audio-hash pairs within each query, sort by pair_key, take first ten without replacement globally. Fewer than ten is insufficient no-go.",
+      "orientation": "For pair requests use low bit of first digest byte of SHA-256(seed|split|control|query_id|first_hash|second_hash): 0 preserves canonical order, 1 swaps; order_swap second presentation reverses exactly.",
+      "silence": "Each selected real unit supplies its query for one silence trial; identical silence bytes may be reused across queries. Mismatch uses that unit against silence. Identity uses that unit twice. Caption verbosity uses independent caption of that unit repeated verbatim twice as second alternative.",
+      "corrupt": "In fixed order: invalid_wav = UTF-8 bytes not-a-wav; missing_file = deliberately absent path; both validated before inference.",
+      "leakage": "For selected unit i=0..9 inject one forbidden key cycling through presentation.forbidden; assert rejection before inference. Separately change private system/rank/membership metadata for each unit, retain presentation_id, and assert identical allowed payload and successful-result cache key without calling provider."
+    }
+  },
+  "final": {
+    "queries": 15,
+    "maximum_ranked_slots": 225,
+    "eligible_configurations": "Only exact pilot go hashes; no final data used for prompt, settings or judge selection. All eligible pooled candidates judged once.",
+    "additional_controls": "Apply exactly the pilot repeat and control counts, selection, pass definitions and denominators to final eligible units, seed=20261107 and split=final. If insufficient units/pairs report insufficient; never borrow development/pilot audio. Report independently with coverage; do not tune or silently discard a failed control."
+  },
+  "analysis": {
+    "units": "query/audio identity for judgments; query/system/rank for retrieval; do not count pooled shared candidates as independent across systems",
+    "primary": "Semantic utility@5 lower bound = sum((score-1)/4 for observed rated slots)/5; unknown, withheld and empty slots contribute zero only to this explicitly labeled lower bound. Also report rated-only mean and coverage.",
+    "secondary": "Discounted semantic utility@5 lower bound using weights 1/log2(rank+1) normalized by sum of five weights; report musical_fit and production_usability separately for supporting direct-audio judges only. No exhaustive Recall@k; no independent ground-truth or semantic NDCG claim.",
+    "denominators": [
+      "scheduled_requests",
+      "provider_attempts",
+      "valid_semantic_ratings",
+      "abstentions",
+      "unsupported_dimensions",
+      "errors",
+      "withheld_split_overlap",
+      "empty_slots",
+      "failed_retrieval_slots",
+      "returned_slots",
+      "rated_slots"
+    ],
+    "uncertainty": {
+      "method": "paired query bootstrap, percentile 95% interval, 2000 resamples; seed 20261106; same query resample across systems",
+      "limits": "15 final queries, exploratory diagnostic results; no population generalization or significance claims"
+    },
+    "cost_latency": "Sum attempt latency and provider usage; disclose model load/download time separately. Local API charge zero, electricity and hardware cost unmeasured. Unknown hosted monetary cost stays null.",
+    "constraint_compliance": "Recompute from frozen catalog/descriptors and original request separately; never substitute catalog labels for perceived relevance.",
+    "human": {
+      "availability": "No usable sessions; first try excluded by user. Additional collection remains future work, no automated collection authorized.",
+      "matching": [
+        "exact query text and constraints",
+        "verified original audio hash",
+        "same dimension and anchor semantics",
+        "independence and provenance confirmed",
+        "exclude development and pilot from final agreement"
+      ],
+      "metrics": "Future-only: >=30 distinct matched query/audio units across >=10 final queries for each model/human-rater comparison. Compute linear-weighted Cohen kappa (weight=1-|a-b|/4) and Spearman correlation of original ordinal semantic scores with average ranks for ties. Compare each human rater separately; no rounded mean-human label. Inter-rater reliability needs >=2 independent raters on same items; report pairwise linear-weighted kappa. Undefined constant-rank correlation or zero expected-disagreement kappa is null with reason. Paired query cluster percentile bootstrap 2000 resamples seed=20261106; report valid/undefined resample counts and null interval if fewer than 1900 valid. Below minimum, descriptive paired counts only; no agreement claim. Top-1 never extends to top-5."
+    }
+  },
+  "authorization": {
+    "paid_hosted_calls": false,
+    "hosted_gate": "Provider access must be verified free-only with billing disabled or enforceable zero-charge quota; a key alone is insufficient. Otherwise do not invoke hosted model."
+  }
+}
