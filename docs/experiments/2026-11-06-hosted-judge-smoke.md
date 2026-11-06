@@ -69,3 +69,37 @@ model-side execution. No returned model version, token usage or cost receipt was
 received. Disabled billing is user-confirmed, not independently measured here.
 Keep TASK-019 blocked and PR #46 draft; retry bounded development smoke when the
 service responds. No pilot or final study ran. No LaTeX changed.
+
+## 503 investigation follow-up
+
+[Sanitized diagnostic observations](artifacts/judge-hosted-smoke-v1.1/503-diagnostic.json):
+
+- No HTTP_PROXY, HTTPS_PROXY or ALL_PROXY configured in the process environment.
+- Authenticated GET of the same model metadata returned HTTP 200 in 0.226 seconds,
+  JSON content, server header `scaffolding on HTTPServer2`.
+- One diagnostic replay of the original audio payload timed out after 30.162
+  seconds. One minimal text-only request to the same model timed out after 20.101
+  seconds. Diagnostic limits differ from the frozen smoke; neither counts as
+  acceptance. No automatic diagnostic retries or other-model requests were made.
+- The production adapter deliberately discarded the original 503 error bodies;
+  only status codes survived. The diagnostic transport attempted to capture
+  sanitized error status/message and server headers, but the generation probes
+  timed out without response bodies. The specific server error reason is unknown.
+
+Inference: model metadata access and general connectivity work; generation is
+unavailable or slow even without audio, so the observed failure is not specific
+to audio preprocessing or judgment JSON parsing. Provider inference capacity or
+service availability is the likely cause, but the account/backend-specific cause
+cannot be established from the retained responses. A transparent network
+intermediary cannot be ruled out solely from absent proxy environment variables.
+The public AI Studio status page exposed no readable incident details through
+this client, so no global outage is asserted.
+
+Google's [API error reference](https://ai.google.dev/gemini-api/docs/api-errors)
+describes 503 as temporary service overload/unavailability; the
+[troubleshooting guide](https://ai.google.dev/gemini-api/docs/troubleshooting)
+recommends exponential backoff for 429/503. This general guidance does not prove
+the exact cause of these particular responses. Preserve terminal failures and
+retry later into a new bounded smoke output directory. Persistent failures warrant
+reviewing AI Studio account callouts and provider support with model/timestamps;
+never send the key. No billing activation or frozen model substitution is implied.

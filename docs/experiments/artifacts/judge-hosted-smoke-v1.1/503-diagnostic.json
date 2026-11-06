@@ -1,0 +1,39 @@
+{
+  "generation_result": {
+    "error": "timeout",
+    "latency_seconds": 30.161672984948382,
+    "state": "failed",
+    "usage": {
+      "provider_attempted": true,
+      "zero_charge_evidence": {
+        "billing_disabled": true,
+        "enforceable_zero_charge_quota": false,
+        "evidence_sha256": "0d058473f491e133b0f1605c1609ca46eef13029a52ed936565bfa9b5516cfb3",
+        "model_id": "gemini-3.8-flash",
+        "provider": "google"
+      }
+    }
+  },
+  "probes": [
+    {
+      "content_type": "application/json; charset=UTF-8",
+      "error": {},
+      "error_reasons": [],
+      "http_status": 200,
+      "probe": "model_metadata_no_generation",
+      "retry_after": null,
+      "seconds": 0.22608521790243685,
+      "server": "scaffolding on HTTPServer2"
+    }
+  ],
+  "scope": "Diagnostic only: original audio payload, 30-second timeout, one attempt; not frozen smoke acceptance.",
+  "minimal_text": {
+    "probe": "minimal_text_same_model",
+    "started_at": "2026-11-06T14:36:33.549576+00:00",
+    "timeout_seconds": 20,
+    "max_attempts": 1,
+    "exception": "ReadTimeout",
+    "seconds": 20.100867758039385
+  },
+  "process_proxy_configuration_present": false
+}

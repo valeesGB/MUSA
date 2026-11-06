@@ -100,3 +100,8 @@ Private evidence is dated and explicitly attributed to that confirmation.
 made three bounded attempts (503, 503, timeout), no judgment; 25 targeted tests
 pass. TASK-019 remains blocked, PR #46 draft and unmerged. Earlier missing-key
 observations above are historical; hosted acceptance is still unmet.
+
+503 investigation: metadata access succeeds (200), original audio and minimal
+text generation time out. See the [diagnostic follow-up](../experiments/2026-11-06-hosted-judge-smoke.md#503-investigation-follow-up).
+Likely inference-service availability/slowness; exact 503 reason unknown because
+original response bodies were not retained. No schema acceptance or model change.

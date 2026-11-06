@@ -248,3 +248,10 @@ pairwise request; 25 targeted tests pass. TASK-019 stays blocked and
 [PR #46](https://github.com/valeesGB/MUSA/pull/46) draft, open and unmerged.
 Next: retry bounded development smoke when service access responds; no pilot/final
 study or paid fallback. Prior missing-credential reports are historical.
+
+503 follow-up: authenticated model metadata returns 200, but original audio and
+minimal text generation probes time out (30s and 20s). No proxy environment is
+configured. [Diagnostics](experiments/2026-11-06-hosted-judge-smoke.md#503-investigation-follow-up)
+support inference-service unavailability/slowness as the likely cause; original
+503 bodies were discarded, so the specific provider reason remains unknown.
+No additional acceptance, pilot or final judging; PR #46 stays draft and blocked.
