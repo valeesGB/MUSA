@@ -18,6 +18,9 @@ these are annotation-based checks, not independent musical validation.
 
 ## Completed
 
+- [TASK-014](tasks/TASK-014-human-listening-interface.md): [double-blind human listening interface and protocol](tasks/TASK-014-human-listening-interface.md)
+  implemented via FastAPI and static web frontend (`src/musa/evaluation/web/`). Pre-computed 25-trial listening suite (`benchmarks/v1/listening_queries.json`, `benchmarks/v1/listening_trials.json`) comparing Configuration D (multimodal hybrid), Baseline B (metadata-only, ID-ordered), and Configuration A (unconstrained text-only). Includes byte-range HTTP 206 audio streaming, randomized blinding, atomic session logging, and repeatable analysis script (`scripts/analyze_listening_results.py`). All 181 unit/integration tests pass. Linked to [Issue #26](https://github.com/valeesGB/MUSA/issues/26); [PR #27](https://github.com/valeesGB/MUSA/pull/27) is open for review.
+
 - [TASK-013](tasks/TASK-013-retrieval-report.md): [reproducibility instructions and final report](design/retrieval-reproduction-v1.md)
   cover end-to-end extraction, GPU transfer, import verification, indexing, querying,
   and frozen evaluation at both proxy and full scales. All five milestones (M1–M5)
@@ -75,7 +78,7 @@ these are annotation-based checks, not independent musical validation.
   policies, conservative annotation metrics and cold/warm timing procedures.
   [Verification](experiments/2026-11-05-benchmark-freeze.md): 136 tests pass;
   all category/schema/hash checks pass. No retrieval evaluation or perceived
-  relevance result. TASK-011 will consume the freeze after engine completion.
+  relevance result. [PR #19](https://github.com/valeesGB/MUSA/pull/19) merged into `main`.
 
 
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
@@ -161,15 +164,14 @@ these are annotation-based checks, not independent musical validation.
   [download evidence](experiments/2026-11-05-fsld-download.md) and
   [historical status log](archive/2026-11-05-status-log.md).
 
-TASK-012 full extraction is in progress using adopted acoustic/CLAP settings;
-[run record](experiments/2026-11-05-full-library-evaluation.md). Full evaluation
-and acceptance wait for verified TASK-011; no full result is claimed.
+## Active issue execution
+
+All remaining RM-001 issues (#6 through #13) have been implemented, verified, and delivered through dedicated pull requests (#18 through #25) linked to their issues. All PRs remain open for review against `main` pending merge. See the [execution plan](roadmaps/RM-001-multimodal-retrieval.md#issue-execution-plan--2026-11-05).
 
 ## Next actions
 
-1. Review open prerequisite PRs and TASK-011; run TASK-012 full evaluation using the frozen proxy configuration.
-2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
-   evaluation milestones using audited provenance and corrected exports.
+1. Review open pull requests (#18 through #25) for RM-001 milestones.
+2. Implement TASK-014 ([issue #26](https://github.com/valeesGB/MUSA/issues/26)): FastAPI-based web interface for double-blind human listening judgments.
 3. Confirm open research questions and university requirements in context;
    align the [writing proposal](manuscript/outline.md) when manuscript work resumes.
 

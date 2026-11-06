@@ -18,5 +18,7 @@ data/*
 !data/README.md
 !data/.gitkeep
 
+# Evaluation runtime outputs (participant listening sessions)
+output/
 
 .venv-clap/
