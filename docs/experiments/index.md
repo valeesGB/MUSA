@@ -40,3 +40,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Judge protocol freeze](2026-11-06-judge-protocol.md): seven passing integrity/control-definition checks, no inference.
 
 - [Judge contracts](2026-11-06-judge-contracts.md): 28 passing synthetic schema/capability/provenance checks; no real inference.
+
+- [Judge pools](2026-11-06-judge-pools.md): two identical real 232-file exports; all 375 slots retained; no judge-quality results.

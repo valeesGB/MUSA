@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-017 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | [TASK-016](TASK-016-judge-protocol.md), [TASK-014](TASK-014-human-listening-interface.md) |
@@ -21,7 +21,7 @@ Create reproducible blinded top-5 pools from audited listening queries and map c
 
 Dependencies: [TASK-016](TASK-016-judge-protocol.md), [TASK-014](TASK-014-human-listening-interface.md). Follow the [confirmed scope](../context.md) and
 [RM-002 requirements and proposed defaults](../roadmaps/RM-002-audio-language-judges.md).
-Planning only as of 2026-11-06; evaluation implementation has not started.
+Pool preparation completed 2026-11-06; no judge inference occurred.
 Use English queries, preserve the frozen retrieval baseline, and keep catalog
 compliance separate from perceived relevance. Human agreement requires validated,
 independent, matched observations; TASK-014 software completion does not establish
@@ -42,15 +42,15 @@ Model versions, sample sizes, budget and thresholds remain TODO until their owni
 
 ## Acceptance criteria
 
-- [ ] All included queries and top-5 A/B/D outputs are traceable to frozen retrieval settings, canonical audio IDs and verified audio hashes.
-- [ ] The audit addresses current top-1 trials, query/constraint validity, duplicate groups, split leakage and absent/corrupt audio.
-- [ ] Judge-facing inputs hide system names, ranks, retrieval scores, catalog tags and identifying filenames; the separate map reconstructs every ranking.
-- [ ] Pool deduplication preserves all system/rank memberships and explicitly counts short, empty and failed result slots.
-- [ ] Human-data availability and exact overlapping query/audio/rubric units are reported; top-1 ratings are never extrapolated to unobserved top-5 items.
+- [x] All included queries and top-5 A/B/D outputs are traceable to frozen retrieval settings, canonical audio IDs and verified audio hashes.
+- [x] The audit addresses current top-1 trials, query/constraint validity, duplicate groups, split leakage and absent/corrupt audio.
+- [x] Judge-facing inputs hide system names, ranks, retrieval scores, catalog tags and identifying filenames; the separate map reconstructs every ranking.
+- [x] Pool deduplication preserves all system/rank memberships and explicitly counts short, empty and failed result slots.
+- [x] Human-data availability and exact overlapping query/audio/rubric units are reported; top-1 ratings are never extrapolated to unobserved top-5 items.
 
 ## Verification evidence
 
-Not started. Required verification: Regenerate pools twice and compare hashes/mappings; validate split/ID/rank completeness and inspect blinded payloads. Audit human overlap without committing participant information.
+[Measured pool preparation](../experiments/2026-11-06-judge-pools.md) and [sanitized receipt](../experiments/artifacts/judge-pools-v1/summary.json): two identical 232-file exports; all 375 slots preserved, 228 opaque ready units, disjoint ready audio bytes across splits, three passing behavioral tests. User-excluded first-try session yields no usable human observations. Required verification: Regenerate pools twice and compare hashes/mappings; validate split/ID/rank completeness and inspect blinded payloads. Audit human overlap without committing participant information.
 Record commands, outcomes, dates and links in registered experiment notes for
 measured runs. Planning/publication checks do not meet implementation acceptance.
 
@@ -72,3 +72,7 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 ## Change history
 
 - 2026-11-06: Registered planning task with unchecked acceptance; no evaluation implementation.
+
+## Delivery
+
+Branch `issue-34-pools`; PR link follows publication. Issue #34 remains open until merge.

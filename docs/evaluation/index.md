@@ -31,3 +31,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 - [Running benchmark v1](running-benchmark-v1.md): verified proxy/full invocation and output/resume semantics.
 - [Proxy results](../experiments/2026-11-05-proxy-evaluation.md): measured automatic comparisons; independent relevance remains unvalidated.
+
+- [Judge pools v1](judge-pools-v1.md): reproducible blinded top-five inputs, private rank map and user-excluded human session; preparation verified.
