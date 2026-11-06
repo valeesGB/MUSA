@@ -73,4 +73,4 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 
 ## Delivery
 
-Dedicated branch `issue-32-judge-survey`; PR link follows publication. Issue remains open until merge.
+Dedicated branch `issue-32-judge-survey`; [PR #42](https://github.com/valeesGB/MUSA/pull/42) is open for review against main, unmerged. Issue remains open until merge.

@@ -222,3 +222,5 @@ against main, unmerged; issue #10 remains open until merge. Branch
 ## RM-002 execution — 2026-11-06
 
 TASK-015 source comparison is complete: [survey](evaluation/judge-survey-v1.md). Local Qwen2-Audio and independent captions plus Qwen2.5 text judging are pilot recommendations; Gemini is conditional on verified free-only access. No paid calls authorized or made. Baseline: `uv run pytest -q`, 181 passed. TASK-016 protocol is next.
+
+Survey delivery: [PR #42](https://github.com/valeesGB/MUSA/pull/42), open for review against main, unmerged, `Closes #32`. Issue #32 remains open. Hosted access inventory found no Gemini/Google API key, project identifier or zero-charge evidence in the process environment and no repository `.env`; no hosted inference can currently run.
