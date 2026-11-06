@@ -48,3 +48,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Structured judge smoke](2026-11-06-structured-judge-smoke.md): four real schema-valid local/caption checks and 58 targeted tests; hosted acceptance pending.
 
 - [Hosted judge smoke](2026-11-06-hosted-judge-smoke.md): user-attested disabled billing; real requests fail with 503, 503 and timeout; no hosted acceptance.
+
+- [Alternative-model diagnostics](2026-11-06-hosted-judge-smoke.md#alternative-model-diagnostics): 2.5 models unavailable to new users; 3.5 Flash-Lite returns a schema-valid development audio judgment; diagnostic only.

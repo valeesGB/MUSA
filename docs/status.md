@@ -255,3 +255,11 @@ configured. [Diagnostics](experiments/2026-11-06-hosted-judge-smoke.md#503-inves
 support inference-service unavailability/slowness as the likely cause; original
 503 bodies were discarded, so the specific provider reason remains unknown.
 No additional acceptance, pilot or final judging; PR #46 stays draft and blocked.
+
+Alternative-model follow-up: [3.5 Flash-Lite diagnostic](experiments/2026-11-06-hosted-judge-smoke.md#alternative-model-diagnostics)
+returns one schema-valid real pointwise audio judgment in 1.813s; 2.5 Flash and
+Flash-Lite reject new users (404). Frozen production model/adapter remain
+unchanged. [Non-Google free/paid candidates](evaluation/hosted-judge-alternatives.md)
+include NVIDIA Nano Omni (free endpoint), Qwen Omni, Voxtral and GPT-Audio-1.5.
+No non-Google or paid calls; TASK-019 stays blocked pending a versioned replacement
+and full acceptance, PR #46 draft/unmerged.

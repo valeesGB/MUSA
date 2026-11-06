@@ -103,3 +103,35 @@ the exact cause of these particular responses. Preserve terminal failures and
 retry later into a new bounded smoke output directory. Persistent failures warrant
 reviewing AI Studio account callouts and provider support with model/timestamps;
 never send the key. No billing activation or frozen model substitution is implied.
+
+## Alternative-model diagnostics
+
+The user authorized other-model diagnostics and expanded the source comparison
+to non-Google and paid products. Paid calls remain unauthorized. The same
+user-confirmed billing-disabled Google project was used for these isolated probes;
+production adapter gates/model selection and the frozen protocol were unchanged.
+[Sanitized observations](artifacts/judge-hosted-smoke-v1.1/alternative-models.json)
+retain exact errors, raw audio judgment, usage and model version.
+
+- Gemini 2.5 Flash-Lite and 2.5 Flash each returned HTTP 404 in under 0.4 seconds.
+  Their error messages say the models are no longer available to new users and
+  recommend 3.5 Flash-Lite and 3.8 Flash respectively. The model-list endpoint
+  still lists them; listing alone does not establish account entitlement.
+- Gemini 3.5 Flash-Lite minimal text returned HTTP 200 in 1.038 seconds.
+- One original development pointwise audio request to 3.5 Flash-Lite returned
+  HTTP 200 / STOP and a strict schema-valid judgment in 1.813 seconds. The
+  original v1.1 natural-language prompt/query/audio were retained; only requested
+  model/revision and thinking level changed (`minimal`), with temperature 0,
+  768 output tokens and a 30-second timeout. No retries, output repair or pairwise
+  probe. This is diagnostic evidence, not production-adapter acceptance or
+  musical-correctness validation.
+- No non-Google inference ran: Mistral, OpenRouter and Hugging Face credential
+  variables were absent. Public model inventories and official sources were
+  inspected read-only; see the [alternatives comparison](../evaluation/hosted-judge-alternatives.md).
+
+These observations show a working alternative and support a model-specific
+availability problem rather than complete API/network failure. They do not
+identify Gemini 3.8's exact server-side reason. A replacement still requires a
+versioned protocol/adapter amendment, model-bound evidence and fresh acceptance
+and pilot; TASK-019 and PR #46 remain blocked/draft. Search for paid options is
+not permission to incur charges. No LaTeX or production implementation changed.

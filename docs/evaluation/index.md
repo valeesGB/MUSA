@@ -35,3 +35,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Judge pools v1](judge-pools-v1.md): reproducible blinded top-five inputs, private rank map and user-excluded human session; preparation verified.
 
 - [Judge protocol v1.1](judge-protocol-v1.1.md): frozen development decoding amendment; v1 preserved, fresh pilot required.
+
+- [Hosted judge alternatives](hosted-judge-alternatives.md): proposed free/paid non-Google candidates with verified source pricing; no adoption or paid calls.

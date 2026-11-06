@@ -105,3 +105,10 @@ observations above are historical; hosted acceptance is still unmet.
 text generation time out. See the [diagnostic follow-up](../experiments/2026-11-06-hosted-judge-smoke.md#503-investigation-follow-up).
 Likely inference-service availability/slowness; exact 503 reason unknown because
 original response bodies were not retained. No schema acceptance or model change.
+
+Alternative-model diagnostics found Gemini 3.5 Flash-Lite working on one real
+pointwise audio judgment; no production adoption. See [evidence](../experiments/2026-11-06-hosted-judge-smoke.md#alternative-model-diagnostics)
+and [non-Google free/paid comparison](../evaluation/hosted-judge-alternatives.md).
+Next option: version the replacement model/adapter and access evidence, then run
+full hosted development acceptance; keep original failures and require a fresh
+pilot. No paid calls authorized merely by researching paid models.

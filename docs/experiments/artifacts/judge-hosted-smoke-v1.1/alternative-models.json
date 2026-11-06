@@ -1,0 +1,116 @@
+{
+  "evidence_sha256": "0d058473f491e133b0f1605c1609ca46eef13029a52ed936565bfa9b5516cfb3",
+  "results": [
+    {
+      "error": {
+        "code": 404,
+        "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/get-started).",
+        "status": "NOT_FOUND"
+      },
+      "http_status": 404,
+      "max_attempts": 1,
+      "model": "gemini-2.5-flash-lite",
+      "probe": "minimal_text",
+      "seconds": 0.30860963789746165,
+      "server": "scaffolding on HTTPServer2",
+      "started_at": "2026-11-06T14:58:53.443117+00:00",
+      "timeout_seconds": 20
+    },
+    {
+      "error": {
+        "code": 404,
+        "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://ai.google.dev/gemini-api/docs/get-started).",
+        "status": "NOT_FOUND"
+      },
+      "http_status": 404,
+      "max_attempts": 1,
+      "model": "gemini-2.5-flash",
+      "probe": "minimal_text",
+      "seconds": 0.2827165189664811,
+      "server": "scaffolding on HTTPServer2",
+      "started_at": "2026-11-06T14:58:53.760439+00:00",
+      "timeout_seconds": 20
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "probe": "minimal_text",
+      "timeout_seconds": 20,
+      "max_attempts": 1,
+      "http_status": 200,
+      "seconds": 1.0380867961794138,
+      "returned_model_version": "gemini-3.5-flash-lite",
+      "usage": {
+        "promptTokenCount": 3,
+        "candidatesTokenCount": 2,
+        "totalTokenCount": 5,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "text": "OK."
+    },
+    {
+      "finish_reason": "STOP",
+      "http_status": 200,
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "musical_fit": {
+              "evidence": "Functions as an acoustic drum break but does not fit the requested dry vintage feel.",
+              "score": 3,
+              "status": "rated"
+            },
+            "production_usability": {
+              "evidence": "Cleanly recorded isolated drum loop, ready for use with minor processing.",
+              "score": 4,
+              "status": "rated"
+            },
+            "semantic_match": {
+              "evidence": "Acoustic drum loop lacks vintage dry aesthetic and crisp snare character.",
+              "score": 2,
+              "status": "rated"
+            }
+          }
+        ],
+        "error": null,
+        "family": "hosted_audio",
+        "mode": "pointwise",
+        "preference": "not_applicable",
+        "presentation_id": "smoke-pointwise",
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0",
+        "status": "ok"
+      },
+      "model": "gemini-3.5-flash-lite",
+      "probe": "development_audio_pointwise",
+      "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"development-smoke-pointwise\",\"presentation_id\":\"smoke-pointwise\",\"family\":\"hosted_audio\",\"mode\":\"pointwise\",\"candidates\":[{\"candidate_id\":\"c-1787b7d60afb5aedb5b2e65a\",\"semantic_match\":{\"status\":\"rated\",\"score\":2,\"evidence\":\"Acoustic drum loop lacks vintage dry aesthetic and crisp snare character.\"},\"musical_fit\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Functions as an acoustic drum break but does not fit the requested dry vintage feel.\"},\"production_usability\":{\"status\":\"rated\",\"score\":4,\"evidence\":\"Cleanly recorded isolated drum loop, ready for use with minor processing.\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}",
+      "returned_model_version": "gemini-3.5-flash-lite",
+      "schema_valid": true,
+      "scope": "Alternative-model diagnostic; thinkingLevel minimal, 768 output tokens, 30s timeout, one attempt. Not frozen-study acceptance.",
+      "seconds": 1.8133857978973538,
+      "usage": {
+        "candidatesTokenCount": 178,
+        "promptTokenCount": 1021,
+        "promptTokensDetails": [
+          {
+            "modality": "AUDIO",
+            "tokenCount": 113
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 908
+          }
+        ],
+        "serviceTier": "standard",
+        "totalTokenCount": 1199
+      }
+    }
+  ],
+  "scope": "User-authorized alternative-model diagnostic; frozen study unchanged. One text request per model, one development audio request only after text success; no retries.",
+  "zero_charge_basis": "User-confirmed disabled billing on same project; official free-tier pricing checked."
+}
