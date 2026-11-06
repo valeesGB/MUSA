@@ -84,3 +84,10 @@ are recorded. No independent relevance or musical-validity claim.
 TASK-009 verified revision remains pending; final evaluation waits for it.
 
 - 2026-11-05: Completed exact frozen real-CLAP proxy evaluation and reusable full runner; acceptance evidence recorded above.
+
+## Pull request review state
+
+[PR #23](https://github.com/valeesGB/MUSA/pull/23) is open against `main`, unmerged,
+with `Closes #11`. Issue #11 remains open until merge. Prerequisite PRs #16–22
+remain unmerged; this branch includes their verified code. Evidence source
+revision remains `09b0deb`; later commits add only evidence and review memory.
