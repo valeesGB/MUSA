@@ -73,3 +73,14 @@ cache/resume identity. TASK-020 owns the subsequent frozen repeat/order-swap,
 negative/identity/leakage controls, abstention/coverage reporting and go/no-go
 decision. No new pilot/final inference or human-agreement claim follows from
 this matrix addition; no paid hosted calls are authorized.
+
+## TASK-019 disposition — 2026-11-06
+
+[V1.2 amendment](judge-protocol-v1.2.md) completes hosted adapter acceptance using
+explicit Gemini 3.5 Flash-Lite/minimal; [real evidence](../experiments/2026-11-06-hosted-judge-v1.2.md).
+Gemini 3.8 failures remain historical. Music Flamingo is excluded from the current
+shortlist; Audio Flamingo 3 retains pointwise evidence but is excluded from
+pairwise and the full current pilot shortlist. Both require versioned remediation
+before reconsideration. The other three pending local candidates are deferred;
+no further weights or inference are required for TASK-019's working three-family
+adapter gate. No reliability adoption or pilot/final authorization is implied.

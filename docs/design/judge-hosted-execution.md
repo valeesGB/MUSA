@@ -2,10 +2,10 @@
 
 ## State
 
-Implemented adapter with offline fake-HTTP verification only. Hosted execution is
-pending verified free-only access and credentials; no real API smoke test or model
-judgments were performed. Test WAV fixtures are intentionally transport fixtures,
-not audio/model validation. No provider quality claim follows from these tests.
+Implemented adapter with real hosted development acceptance under
+[v1.2](../evaluation/judge-protocol-v1.2.md). [Evidence](../experiments/2026-11-06-hosted-judge-v1.2.md)
+records strict pointwise/pairwise output and resume. Earlier 3.8 failures and offline
+fixtures remain historical; no musical reliability or automated billing audit.
 
 ## Updated
 
@@ -22,10 +22,13 @@ not audio/model validation. No provider quality claim follows from these tests.
 `musa.judging.hosted.GeminiAdapter.judge(execution, config)` returns the shared
 `AdapterResult`, including explicit error judgments. The runner owns preprocessing,
 retries and persistence; the adapter makes at most one HTTP request per invocation.
-Use family `hosted_audio`, provider `google`, model `gemini-3.8-flash`, decoding
+Use family `hosted_audio`, provider `google`, explicit v1.2 model
+`gemini-3.5-flash-lite` and `thinking_level=minimal`, decoding
 `do_sample=false,max_new_tokens=768`, and the frozen prompt. The provider-side
 revision is mutable and is recorded from `modelVersion`; requested revision remains
 in the run configuration and must not be represented as immutable weights.
+Historical v1/v1.1 retain 3.8/low; the adapter supports only those two exact
+model/thinking combinations, rejects revision mismatch and never falls back.
 
 `GEMINI_API_KEY` is read at execution time, never logged. Absent credentials produce
 `unavailable_credentials` with `usage.provider_attempted=false`. A key never proves

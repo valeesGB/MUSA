@@ -16,12 +16,19 @@ these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is completed; all milestones M1 through M5 are met with passing tests and verified artifacts. The previous manuscript build report was 32 pages; this work changed no LaTeX and did not rebuild the PDF.
 
-The separate [RM-002](roadmaps/RM-002-audio-language-judges.md) is registered as
-draft with TASK-015–TASK-022 todo. It plans local, hosted and caption-based judges,
-blinded top-5 pools, reliability controls and a frozen retrieval study. No judge
-implementation or evaluation has started. Matched human observations are required
-for agreement claims; the completed listening interface does not establish their
-availability. TASK-015's survey is next.
+[RM-002](roadmaps/RM-002-audio-language-judges.md) is active. TASK-015–018 are
+implemented; [TASK-019](tasks/TASK-019-judge-adapters.md) now meets all adapter
+acceptance criteria: local/caption v1.1 and real hosted v1.2 pointwise/pairwise
+checks. [PR #46](https://github.com/valeesGB/MUSA/pull/46) is ready for review,
+unmerged; issue #36 remains open. [Hosted evidence](experiments/2026-11-06-hosted-judge-v1.2.md)
+records 63 passing targeted tests and model-bound user-attested disabled billing.
+Optional Flamingo candidates have explicit format/pairwise exclusions; other
+pending local candidates are deferred. No paid calls or pilot/final study ran.
+Next: review PR #46; TASK-020 owns later fresh reliability controls. Human/model
+agreement still requires independent matched human data.
+
+Earlier progress entries below retain their historical blocked/review states;
+the current task record and this summary take precedence.
 
 ## Completed
 
@@ -287,3 +294,10 @@ acceptance and the new candidates' development limitations;
 [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) remains unmerged and issue
 #36 open. Next: review versioned format/input remediation before additional
 Flamingo inference; TASK-020 owns later reliability. No paid calls or pilot/final run.
+
+## TASK-019 acceptance completed — 2026-11-06
+
+The [v1.2 hosted replacement](evaluation/judge-protocol-v1.2.md) passes real
+pointwise/pairwise checks and unchanged terminal resume. All task criteria are met;
+PR #46 ready for review, unmerged, issue #36 open. [Evidence](experiments/2026-11-06-hosted-judge-v1.2.md).
+No pilot/final run; musical reliability remains unvalidated.

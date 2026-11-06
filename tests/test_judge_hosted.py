@@ -104,3 +104,41 @@ def test_ambiguous_duplicate_keys_rejected(inputs):
             return SimpleNamespace(status_code=200,json=lambda:data)
     result=GeminiAdapter(transport=DuplicateHTTP(),environ={'GEMINI_API_KEY':'fake'}).judge(execution,config)
     assert result.judgment.error.code=='malformed_output' and result.raw_response
+
+
+def replacement_config(config, path):
+    data = json.loads(path.read_text())
+    data['model_id'] = data['model_revision'] = 'gemini-3.5-flash-lite'
+    path.write_text(json.dumps(data))
+    config.model_id = config.model_revision = data['model_id']
+    config.decoding['thinking_level'] = 'minimal'
+    config.environment['zero_charge_evidence_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def test_v12_explicit_endpoint_thinking_and_model_bound_evidence(inputs):
+    execution, config, path = inputs
+    config.model_id = config.model_revision = 'gemini-3.5-flash-lite'
+    config.decoding['thinking_level'] = 'minimal'
+    http = HTTP()
+    adapter = GeminiAdapter(transport=http, environ={'GEMINI_API_KEY':'fake'})
+    assert adapter.judge(execution, config).judgment.error.code == 'zero_charge_unverified'
+    assert not http.calls
+    replacement_config(config, path)
+    result = adapter.judge(execution, config)
+    assert result.judgment.status == 'ok'
+    assert http.calls[0][0].endswith('/gemini-3.5-flash-lite:generateContent')
+    assert http.calls[0][1]['json']['generationConfig']['thinkingConfig'] == {'thinkingLevel':'minimal'}
+    assert result.usage['zero_charge_evidence']['model_id'] == config.model_id
+
+
+@pytest.mark.parametrize('mutation', ['revision', 'thinking', 'unknown_model'])
+def test_v12_rejects_unbound_settings_without_calls(inputs, mutation):
+    execution, config, path = inputs
+    replacement_config(config, path)
+    if mutation == 'revision': config.model_revision = 'unreviewed-version'
+    elif mutation == 'thinking': config.decoding['thinking_level'] = 'low'
+    else: config.model_id = config.model_revision = 'automatic-fallback'
+    http = HTTP()
+    result = GeminiAdapter(transport=http, environ={'GEMINI_API_KEY':'fake'}).judge(execution, config)
+    assert result.judgment.status == 'error'
+    assert not http.calls

@@ -38,10 +38,13 @@ def build_config(family: str, protocol_dir: Path, *, device: str = 'cuda:0',
     model_id = AUDIO_MODEL if audio else TEXT_MODEL
     revision = AUDIO_REVISION if audio else TEXT_REVISION
     if family == 'hosted_audio':
-        model_id = revision = 'gemini-3.8-flash'
+        model_id = p.get('hosted_model', {}).get('model_id', 'gemini-3.8-flash')
+        revision = p.get('hosted_model', {}).get('model_revision', model_id)
     decoding = dict(p['preprocessing']['generation'])
     if caption_generation or family == 'hosted_audio':
         decoding.pop('format_enforcer', None)
+    if family == 'hosted_audio' and 'hosted_model' in p:
+        decoding['thinking_level'] = p['hosted_model']['thinking_level']
     return RunConfig(family=family, model_id=model_id, model_revision=revision,
         provider='google' if family == 'hosted_audio' else 'local',
         protocol_sha256=sha256_file(protocol_dir / 'protocol.json'),

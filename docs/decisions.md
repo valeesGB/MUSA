@@ -46,6 +46,16 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Complete hosted acceptance with explicit v1.2 replacement:**
+  user authorized proceeding with the completion plan. Select Gemini 3.5
+  Flash-Lite/minimal explicitly, bound to the same project's original disabled-
+  billing attestation through separate private model-specific evidence. Preserve
+  3.8 failures and v1/v1.1. Exclude Music Flamingo from the current shortlist and
+  Audio Flamingo from pairwise/full pilot use because recorded native format/input
+  limitations remain unresolved. This completes adapter acceptance, not judge
+  reliability; require a fresh TASK-020 pilot. [Amendment](evaluation/judge-protocol-v1.2.md)
+  and [real acceptance](experiments/2026-11-06-hosted-judge-v1.2.md).
+
 - **2026-11-06 — Isolate Flamingo development candidates:** test pinned Music
   Flamingo 2601 before Audio Flamingo 3 using a separate locked native runtime
   and `flamingo-development-v1` configuration. Retain v1.1 prompts/grammar and

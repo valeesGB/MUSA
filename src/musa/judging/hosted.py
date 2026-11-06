@@ -22,7 +22,7 @@ def _unique_object(pairs):
 
 
 MODEL = 'gemini-3.8-flash'
-ENDPOINT = f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent'
+SUPPORTED_MODELS = {MODEL: 'low', 'gemini-3.5-flash-lite': 'minimal'}
 
 
 def _error(execution, code, retryable=False, *, usage=None):
@@ -47,7 +47,7 @@ class GeminiAdapter:
                 return None
         except (OSError, ValueError, TypeError):
             return None
-        expected = {'provider': 'google', 'model_id': MODEL, 'model_revision': config.model_revision,
+        expected = {'provider': 'google', 'model_id': config.model_id, 'model_revision': config.model_revision,
                     'project_id': config.environment.get('provider_project_id')}
         if not isinstance(evidence, dict) or not expected['project_id'] or any(evidence.get(k) != v for k,v in expected.items()):
             return None
@@ -57,13 +57,16 @@ class GeminiAdapter:
             return None
         # Never serialize arbitrary evidence, references, paths, project IDs or secrets.
         return {'evidence_sha256': hashlib.sha256(raw).hexdigest(), 'provider': 'google',
-                'model_id': MODEL, 'billing_disabled': evidence.get('billing_disabled') is True,
+                'model_id': config.model_id, 'billing_disabled': evidence.get('billing_disabled') is True,
                 'enforceable_zero_charge_quota': evidence.get('enforceable_zero_charge_quota') is True}
 
     def judge(self, execution: ExecutionInput, config: RunConfig) -> AdapterResult:
-        if execution.request.family != 'hosted_audio' or config.family != 'hosted_audio' or config.provider != 'google' or config.model_id != MODEL:
+        if execution.request.family != 'hosted_audio' or config.family != 'hosted_audio' or config.provider != 'google' or config.model_id not in SUPPORTED_MODELS or config.model_revision != config.model_id:
             return _error(execution, 'unsupported_configuration')
         if config.decoding.get('do_sample') is not False or config.decoding.get('max_new_tokens') != 768:
+            return _error(execution, 'unsupported_decoding')
+        thinking_level = config.decoding.get('thinking_level', 'low')
+        if thinking_level != SUPPORTED_MODELS[config.model_id]:
             return _error(execution, 'unsupported_decoding')
         credential = self.environ.get('GEMINI_API_KEY')
         if not credential or not credential.strip():
@@ -85,12 +88,12 @@ class GeminiAdapter:
         except OSError:
             return _error(execution, 'input_unavailable')
         generation = {'temperature': 0, 'maxOutputTokens': 768, 'responseMimeType': 'application/json',
-                      'thinkingConfig': {'thinkingLevel': 'low'}}
+                      'thinkingConfig': {'thinkingLevel': thinking_level}}
         body = {'systemInstruction': {'parts': [{'text': config.prompt}]},
                 'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': generation}
         usage = {'provider_attempted': True, 'zero_charge_evidence': evidence}
         try:
-            response = self.transport.post(ENDPOINT, headers={'x-goog-api-key': credential, 'Content-Type': 'application/json'},
+            response = self.transport.post(f'https://generativelanguage.googleapis.com/v1beta/models/{config.model_id}:generateContent', headers={'x-goog-api-key': credential, 'Content-Type': 'application/json'},
                                            json=body, timeout=config.timeout_seconds)
         except requests.Timeout:
             return _error(execution, 'timeout', True, usage=usage)

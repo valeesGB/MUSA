@@ -178,13 +178,15 @@ Proposed interfaces to freeze in TASK-018:
 ## Progress and next action
 
 TASK-015–018 are implemented and verified in PRs #42–#45, open and unmerged.
-TASK-019 adapters/runner are implemented; [execution verification](../experiments/2026-11-06-judge-execution.md)
-records initial checks and failures. [V1.1 development remediation](../experiments/2026-11-06-structured-judge-smoke.md) now supplies four real schema-valid local/caption checks and 58 focused tests. Verified free-only hosted access and real hosted smoke remain blocked.
+TASK-019's three-family adapter acceptance is complete: [v1.1 local/caption](../experiments/2026-11-06-structured-judge-smoke.md)
+and [v1.2 hosted](../experiments/2026-11-06-hosted-judge-v1.2.md) real development
+checks, bounded failures, cache invalidation and resume. Optional Flamingo
+limitations/exclusions remain explicit; no reliability claim follows.
 No pilot/final judgments or usable human agreement data exist.
 
-The user now requires one agent and one issue at a time, replacing parallel
-execution. Current scope: issue #36, [draft PR #46](https://github.com/valeesGB/MUSA/pull/46), open and unmerged with acceptance gaps retained.
-Do not infer completion from implemented code or synthetic responses.
+The user requires one agent and one issue at a time. Current issue #36 delivery:
+[PR #46](https://github.com/valeesGB/MUSA/pull/46), ready for review, unmerged;
+issue remains open. Stop after this verified delivery; TASK-020 is later work.
 
 ## Planning verification — 2026-11-06
 

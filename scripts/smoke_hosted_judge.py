@@ -17,10 +17,11 @@ from musa.judging.runner import Runner, atomic_json, prepare_audio
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pool', type=Path, required=True)
-    parser.add_argument('--protocol-dir', type=Path, default=Path('benchmarks/judges/v1.1'))
+    parser.add_argument('--protocol-dir', type=Path, default=Path('benchmarks/judges/v1.2'))
+    parser.add_argument('--evidence', type=Path, help='Explicit model-bound private evidence; overrides environment path')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
-    evidence = Path(os.environ['MUSA_ZERO_CHARGE_EVIDENCE_PATH']).expanduser().resolve()
+    evidence = (args.evidence or Path(os.environ['MUSA_ZERO_CHARGE_EVIDENCE_PATH'])).expanduser().resolve()
     config = build_config('hosted_audio', args.protocol_dir, device='cpu')
     config.environment.update(provider_project_id=os.environ['GOOGLE_CLOUD_PROJECT'],
         zero_charge_evidence_path=str(evidence), zero_charge_evidence_sha256=sha256_file(evidence))
@@ -46,9 +47,11 @@ def main():
             candidates=[JudgeCandidate(candidate_id=c['candidate_id']) for c in chosen])
         assets = [prepare_audio(c['candidate_id'], args.pool.parent / c['audio_ref'],
             c['audio_sha256'], args.output / 'processed') for c in chosen]
-        manifest = runner.run(ExecutionInput(request=request, audio_assets=assets), config, adapter)
+        execution = ExecutionInput(request=request, audio_assets=assets)
+        manifest = runner.run(execution, config, adapter)
+        assert runner.run(execution, config, adapter) == manifest, 'resume changed terminal manifest'
         last = manifest.attempts[-1]
-        result = dict(mode=mode, state=manifest.state, cache_key=manifest.cache_key,
+        result = dict(resume_unchanged=True, mode=mode, state=manifest.state, cache_key=manifest.cache_key,
             attempt_count=len(manifest.attempts), error_code=last.error.code if last.error else None,
             latency_seconds=last.latency_seconds, usage=last.usage,
             manifest_sha256=sha256_file(args.output / 'runs' / f'{manifest.cache_key}.json'))

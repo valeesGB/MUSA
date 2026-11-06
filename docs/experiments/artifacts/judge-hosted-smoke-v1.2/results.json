@@ -1,0 +1,393 @@
+{
+  "access_verification": "Derived model binding from original project-wide user confirmation of Free tier and disabled billing. Not a new account review or automated billing audit. Original and derived private evidence remain outside Git.",
+  "config_sanitized": {
+    "decoding": {
+      "do_sample": false,
+      "max_new_tokens": 768,
+      "seed": 20261106,
+      "thinking_level": "minimal"
+    },
+    "environment": {
+      "device": "cpu",
+      "implementation_sha256": "ffeb76531e287119f3342d5730fcfe5413bde8ae0b42b739c5a8c310fe775b70",
+      "package_lock_sha256": "84724a68a7955445a49487513fae30d54e7cc31f00b65256cff5bce89204e449",
+      "packages": {
+        "accelerate": "1.15.0",
+        "interegular": "0.3.3",
+        "librosa": "0.11.0",
+        "lm-format-enforcer": "0.11.3",
+        "numpy": "2.5.4",
+        "pydantic": "2.14.3",
+        "requests": "2.34.2",
+        "soundfile": "0.14.0",
+        "soxr": "1.1.0",
+        "torch": "2.5.1",
+        "transformers": "4.51.3"
+      },
+      "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+      "python": "3.12.14",
+      "source_files": {
+        "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+        "configuration.py": "b0fe6289a7429dcba2c53cd88e914b7d7e123db117ca14eae7da0e5c51d46ba5",
+        "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+        "flamingo.py": "8cac8025ef5d478c57350560f1f35cdda0b74d27d5c936fca8bc928ad4082052",
+        "flamingo_format.py": "cdb05223c0bf9c58f6d16a9233f7529bdf3a714260f57954629fdb7ae84c33d1",
+        "hosted.py": "4d10460a15bd1f85b518665b5eac8c042d73ce4f45dc262cd3c4d23f6066fa9d",
+        "local.py": "9e03356092dab09fb1c515e03279c552578160b911bf0ea3f5ccd606ff844d73",
+        "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+        "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+        "qwen_runtime.py": "b9690b3ec40c80699af9c5c8cde6eb986244951052919d83c44b90cf1bc917a9",
+        "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+        "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+      },
+      "zero_charge_evidence_sha256": "6c94ca60ce3541c591a3b7a6f5988e9c65c672fdca814b1a788a8d351af3a43f"
+    },
+    "family": "hosted_audio",
+    "max_attempts": 3,
+    "model_id": "gemini-3.5-flash-lite",
+    "model_revision": "gemini-3.5-flash-lite",
+    "preprocessing": {
+      "channels": "arithmetic_mean",
+      "duration_limit_seconds": 30,
+      "long_input": "reject",
+      "normalization": false,
+      "output": "WAV_FLOAT32",
+      "resampler": "soxr_hq",
+      "sample_rate": 16000
+    },
+    "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+    "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+    "protocol_sha256": "7734e164310a762503198a3071bdf50ab2c918fa3f62195db1af20256d2a3fbc",
+    "provider": "google",
+    "retry_backoff": [
+      1.0,
+      2.0
+    ],
+    "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+    "schema_version": "1.0.0",
+    "seed": 20261106,
+    "timeout_seconds": 120.0
+  },
+  "full_private_config_sha256": "41fc28866ae52734e7db811a8459223bae8d08d502e8081d3fd99ab96098bf57",
+  "pool_sha256": "7f365b63fdb05c948ae05c4bcb3fad83db06ae19ba4013b9a23c922631c166c9",
+  "results": [
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "error": null,
+          "judgment": {
+            "candidates": [
+              {
+                "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+                "musical_fit": {
+                  "evidence": "Provides a basic drum loop role but does not match requested stylistic feel.",
+                  "score": 3,
+                  "status": "rated"
+                },
+                "production_usability": {
+                  "evidence": "Usable audio quality as a loop with minor editing.",
+                  "score": 3,
+                  "status": "rated"
+                },
+                "semantic_match": {
+                  "evidence": "Acoustic drum loop lacks vintage dry acoustic aesthetic and crisp snare character requested.",
+                  "score": 2,
+                  "status": "rated"
+                }
+              }
+            ],
+            "error": null,
+            "family": "hosted_audio",
+            "mode": "pointwise",
+            "preference": "not_applicable",
+            "presentation_id": "smoke-pointwise",
+            "request_id": "development-smoke-pointwise",
+            "schema_version": "1.0.0",
+            "status": "ok"
+          },
+          "latency_seconds": 1.5694765679072589,
+          "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"development-smoke-pointwise\",\"presentation_id\":\"smoke-pointwise\",\"family\":\"hosted_audio\",\"mode\":\"pointwise\",\"candidates\":[{\"candidate_id\":\"c-1787b7d60afb5aedb5b2e65a\",\"semantic_match\":{\"status\":\"rated\",\"score\":2,\"evidence\":\"Acoustic drum loop lacks vintage dry acoustic aesthetic and crisp snare character requested.\"},\"musical_fit\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Provides a basic drum loop role but does not match requested stylistic feel.\"},\"production_usability\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Usable audio quality as a loop with minor editing.\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}",
+          "raw_response_ref": null,
+          "raw_response_sha256": "f01f2fec0d73fd330e800f6dc03ff4faa7909135f2f7e92a5a28e791fb8676f5",
+          "status": "ok",
+          "usage": {
+            "http_status": 200,
+            "provider_attempted": true,
+            "provider_usage": {
+              "candidatesTokenCount": 175,
+              "promptTokenCount": 1021,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 908
+                },
+                {
+                  "modality": "AUDIO",
+                  "tokenCount": 113
+                }
+              ],
+              "serviceTier": "standard",
+              "totalTokenCount": 1196
+            },
+            "returned_model_version": "gemini-3.5-flash-lite",
+            "zero_charge_evidence": {
+              "billing_disabled": true,
+              "enforceable_zero_charge_quota": false,
+              "evidence_sha256": "6c94ca60ce3541c591a3b7a6f5988e9c65c672fdca814b1a788a8d351af3a43f",
+              "model_id": "gemini-3.5-flash-lite",
+              "provider": "google"
+            }
+          }
+        }
+      ],
+      "audio_assets": [
+        {
+          "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+          "processed_audio_sha256": "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91",
+          "source_audio_sha256": "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2",
+          "status": "ready"
+        }
+      ],
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "caption": null
+          }
+        ],
+        "family": "hosted_audio",
+        "mode": "pointwise",
+        "presentation_id": "smoke-pointwise",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 90.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "drums",
+          "spectral_centroid_hz": null,
+          "text": "Dry vintage acoustic drum break with crisp snare"
+        },
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0"
+      },
+      "result": {
+        "attempt_count": 1,
+        "cache_key": "f4aaf0a390beb787a7525e1ee75f465e2658a60de876979752328404886bbe06",
+        "error_code": null,
+        "latency_seconds": 1.5694765679072589,
+        "manifest_sha256": "9ec3f603dc91bfbf03b69f865bf974122e57cf78125b3bb8b4a66ecaced6783d",
+        "mode": "pointwise",
+        "resume_unchanged": true,
+        "state": "complete",
+        "usage": {
+          "http_status": 200,
+          "provider_attempted": true,
+          "provider_usage": {
+            "candidatesTokenCount": 175,
+            "promptTokenCount": 1021,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 908
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 113
+              }
+            ],
+            "serviceTier": "standard",
+            "totalTokenCount": 1196
+          },
+          "returned_model_version": "gemini-3.5-flash-lite",
+          "zero_charge_evidence": {
+            "billing_disabled": true,
+            "enforceable_zero_charge_quota": false,
+            "evidence_sha256": "6c94ca60ce3541c591a3b7a6f5988e9c65c672fdca814b1a788a8d351af3a43f",
+            "model_id": "gemini-3.5-flash-lite",
+            "provider": "google"
+          }
+        }
+      }
+    },
+    {
+      "attempts": [
+        {
+          "attempt": 1,
+          "error": null,
+          "judgment": {
+            "candidates": [
+              {
+                "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+                "musical_fit": {
+                  "evidence": "Functions well as a drum loop for the requested role.",
+                  "score": 4,
+                  "status": "rated"
+                },
+                "production_usability": {
+                  "evidence": "Clear mix, ready as an isolated loop.",
+                  "score": 4,
+                  "status": "rated"
+                },
+                "semantic_match": {
+                  "evidence": "Acoustic drums with a vintage feel, though more electronic sound elements present.",
+                  "score": 3,
+                  "status": "rated"
+                }
+              },
+              {
+                "candidate_id": "c-2ff4fd126a67603897aa7773",
+                "musical_fit": {
+                  "evidence": "Incompatible style compared to requested acoustic drum break.",
+                  "score": 1,
+                  "status": "rated"
+                },
+                "production_usability": {
+                  "evidence": "Usable loop quality but wrong genre.",
+                  "score": 3,
+                  "status": "rated"
+                },
+                "semantic_match": {
+                  "evidence": "Electronic beat with synth elements, not a dry vintage acoustic drum break.",
+                  "score": 1,
+                  "status": "rated"
+                }
+              }
+            ],
+            "error": null,
+            "family": "hosted_audio",
+            "mode": "pairwise",
+            "preference": "first",
+            "presentation_id": "smoke-pairwise",
+            "request_id": "development-smoke-pairwise",
+            "schema_version": "1.0.0",
+            "status": "ok"
+          },
+          "latency_seconds": 2.2626445970963687,
+          "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"development-smoke-pairwise\",\"presentation_id\":\"smoke-pairwise\",\"family\":\"hosted_audio\",\"mode\":\"pairwise\",\"candidates\":[{\"candidate_id\":\"c-1787b7d60afb5aedb5b2e65a\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Acoustic drums with a vintage feel, though more electronic sound elements present.\"},\"musical_fit\":{\"status\":\"rated\",\"score\":4,\"evidence\":\"Functions well as a drum loop for the requested role.\"},\"production_usability\":{\"status\":\"rated\",\"score\":4,\"evidence\":\"Clear mix, ready as an isolated loop.\"}},{\"candidate_id\":\"c-2ff4fd126a67603897aa7773\",\"semantic_match\":{\"status\":\"rated\",\"score\":1,\"evidence\":\"Electronic beat with synth elements, not a dry vintage acoustic drum break.\"},\"musical_fit\":{\"status\":\"rated\",\"score\":1,\"evidence\":\"Incompatible style compared to requested acoustic drum break.\"},\"production_usability\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Usable loop quality but wrong genre.\"}}],\"status\":\"ok\",\"preference\":\"first\",\"error\":null}",
+          "raw_response_ref": null,
+          "raw_response_sha256": "3a7c8bf814c7ff6bab3d8e76f8fdd18c4a1b5f0b72201a6919739a2d4a7d9c0f",
+          "status": "ok",
+          "usage": {
+            "http_status": 200,
+            "provider_attempted": true,
+            "provider_usage": {
+              "candidatesTokenCount": 272,
+              "promptTokenCount": 1220,
+              "promptTokensDetails": [
+                {
+                  "modality": "TEXT",
+                  "tokenCount": 967
+                },
+                {
+                  "modality": "AUDIO",
+                  "tokenCount": 253
+                }
+              ],
+              "serviceTier": "standard",
+              "totalTokenCount": 1492
+            },
+            "returned_model_version": "gemini-3.5-flash-lite",
+            "zero_charge_evidence": {
+              "billing_disabled": true,
+              "enforceable_zero_charge_quota": false,
+              "evidence_sha256": "6c94ca60ce3541c591a3b7a6f5988e9c65c672fdca814b1a788a8d351af3a43f",
+              "model_id": "gemini-3.5-flash-lite",
+              "provider": "google"
+            }
+          }
+        }
+      ],
+      "audio_assets": [
+        {
+          "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+          "processed_audio_sha256": "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91",
+          "source_audio_sha256": "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2",
+          "status": "ready"
+        },
+        {
+          "candidate_id": "c-2ff4fd126a67603897aa7773",
+          "processed_audio_sha256": "d2018fd472d8e59daebdbff57d4fb6e8cbac1db908204f1b7e3af9e7a80f1d40",
+          "source_audio_sha256": "4c5b1d9869340949b12a9e842b6e09861aef84b89f58317721e00a91a8a8411f",
+          "status": "ready"
+        }
+      ],
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "caption": null
+          },
+          {
+            "candidate_id": "c-2ff4fd126a67603897aa7773",
+            "caption": null
+          }
+        ],
+        "family": "hosted_audio",
+        "mode": "pairwise",
+        "presentation_id": "smoke-pairwise",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 90.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "drums",
+          "spectral_centroid_hz": null,
+          "text": "Dry vintage acoustic drum break with crisp snare"
+        },
+        "request_id": "development-smoke-pairwise",
+        "schema_version": "1.0.0"
+      },
+      "result": {
+        "attempt_count": 1,
+        "cache_key": "72237b25d8e3faa0e4043e404b9d761f0d2501592c479fc41c8df55a06a5da2c",
+        "error_code": null,
+        "latency_seconds": 2.2626445970963687,
+        "manifest_sha256": "6767b966cce1de44b3183d298c2536d6081ee0bd5dd52ab579f0fd4170f45b45",
+        "mode": "pairwise",
+        "resume_unchanged": true,
+        "state": "complete",
+        "usage": {
+          "http_status": 200,
+          "provider_attempted": true,
+          "provider_usage": {
+            "candidatesTokenCount": 272,
+            "promptTokenCount": 1220,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 967
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 253
+              }
+            ],
+            "serviceTier": "standard",
+            "totalTokenCount": 1492
+          },
+          "returned_model_version": "gemini-3.5-flash-lite",
+          "zero_charge_evidence": {
+            "billing_disabled": true,
+            "enforceable_zero_charge_quota": false,
+            "evidence_sha256": "6c94ca60ce3541c591a3b7a6f5988e9c65c672fdca814b1a788a8d351af3a43f",
+            "model_id": "gemini-3.5-flash-lite",
+            "provider": "google"
+          }
+        }
+      }
+    }
+  ],
+  "split": "development",
+  "state": "recorded development observations"
+}
