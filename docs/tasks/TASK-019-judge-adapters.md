@@ -92,6 +92,17 @@ requires a fresh pilot before any final judgment. Hosted access probe still has
 
 Branch `issue-36-judge-execution`; [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) is open for review against main, unmerged. Issue #36 remains open.
 
+## Expanded local test coverage — 2026-11-06
+
+The user requested five additional local candidates in the
+[self-hosted test matrix](../evaluation/judge-survey-v1.md#self-hosted-test-matrix-extension--2026-11-06):
+Music Flamingo 2601, Audio Flamingo 3 (existing reserve), Qwen3-Omni Thinking,
+Step-Audio-R1 and Nemotron 3 Nano Omni. All are pending runtime/development tests;
+model revisions and access/runtime gaps are explicit. No weights downloaded or
+new inference performed for registration. These rows do not satisfy the existing
+hosted acceptance gap or replace the frozen protocol. TASK-020 owns reliability
+controls after preparation and development acceptance.
+
 ## Hosted access update — 2026-11-06
 
 The user confirmed Free tier and disabled billing for the configured project.

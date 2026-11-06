@@ -37,3 +37,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Judge protocol v1.1](judge-protocol-v1.1.md): frozen development decoding amendment; v1 preserved, fresh pilot required.
 
 - [Hosted judge alternatives](hosted-judge-alternatives.md): proposed free/paid non-Google candidates with verified source pricing; no adoption or paid calls.
+
+- [Self-hosted judge test matrix](judge-survey-v1.md#self-hosted-test-matrix-extension--2026-11-06): five user-requested candidates, pending local resource, format and reliability checks; frozen study unchanged.

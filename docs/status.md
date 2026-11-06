@@ -263,3 +263,13 @@ unchanged. [Non-Google free/paid candidates](evaluation/hosted-judge-alternative
 include NVIDIA Nano Omni (free endpoint), Qwen Omni, Voxtral and GPT-Audio-1.5.
 No non-Google or paid calls; TASK-019 stays blocked pending a versioned replacement
 and full acceptance, PR #46 draft/unmerged.
+
+## Expanded self-hosted test matrix — 2026-11-06
+
+Added the five user-requested candidates to the [test matrix](evaluation/judge-survey-v1.md#self-hosted-test-matrix-extension--2026-11-06):
+Music Flamingo 2601, Audio Flamingo 3, Qwen3-Omni Thinking, Step-Audio-R1 and
+Nemotron 3 Nano Omni. All local tests remain pending; AF3 reuses its existing
+survey identity. The matrix records revision/access/runtime gaps, development
+format/failure/resume checks and later TASK-020 reliability controls. No model
+execution, downloads, paid calls or frozen study changes. TASK-019 remains
+blocked; [PR #46](https://github.com/valeesGB/MUSA/pull/46) draft, open/unmerged.

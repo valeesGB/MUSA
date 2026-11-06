@@ -34,3 +34,40 @@ Verified source comparison and research recommendation, 2026-11-06. No MUSA judg
 The two A6000 GPUs and adequate disk/RAM support testing the first candidates; runtime feasibility is unmeasured. Local monetary API cost is zero; electricity, hardware and time are not quantified. Hosted budget authorized by the user is exactly zero. Documentation pricing does not prove a supplied key cannot incur charges. No hosted smoke call may run without a verified free-only gate.
 
 Do not use CLAP retrieval similarity as an independent judge. Do not adopt speech transcription as sufficient instrumental-music evidence. Caption fluency cannot recover omitted audio properties; do not combine caption and direct-audio production-usability judgments. No candidate is validated for exact BPM/key or human agreement. All final selection depends on the frozen protocol and pilot controls in TASK-016/020; reserve models are not automatic fallbacks.
+
+## Self-hosted test matrix extension — 2026-11-06
+
+The user requested adding the following five models to the test matrix. This
+extends candidate coverage; it does not change the frozen v1/v1.1 model identities,
+prompts, retrieval settings or completed results. All five are **pending local
+tests**. Audio Flamingo 3 was already a survey reserve above; this row makes its
+requested test coverage explicit rather than creating a second candidate.
+
+| Candidate / exact repository | Reason for inclusion | Revision and access preparation | Local development checks | Pilot reliability controls |
+| --- | --- | --- | --- | --- |
+| Music Flamingo 2601 — `nvidia/music-flamingo-2601-hf` | Music-specific captions and QA over instrumentation, timbre, harmony and structure | Immutable revision TODO; NVIDIA noncommercial research terms; compatible isolated Transformers runtime TODO. [Official card](https://huggingface.co/nvidia/music-flamingo-2601-hf) | Pending: load/VRAM, pointwise, pairwise, schema/failure accounting, resume | Pending; first proposed candidate to test because of its music focus |
+| Audio Flamingo 3 — `nvidia/audio-flamingo-3-hf` | General speech, sound and music understanding; existing independent-family reserve | Existing surveyed revision `7d4bae64ee29878af6504ae6f6bb3e40492838ad`; noncommercial research terms and untested runtime documented in the [local source audit](../literature/judge-local-models-2026-11-06.md). [Official card](https://huggingface.co/nvidia/audio-flamingo-3-hf) | Pending: load/VRAM, pointwise, pairwise, schema/failure accounting, resume | Pending; second proposed candidate, with lineage dependence on Music Flamingo recorded |
+| Qwen3-Omni Thinking — `Qwen/Qwen3-Omni-30B-A3B-Thinking` | Audio reasoning with text output; comparison against the existing Qwen2-Audio baseline | Immutable revision TODO; Apache-2.0; memory/attention/runtime audit TODO. [Official card](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Thinking) | Pending: load/VRAM, pointwise, pairwise, schema/failure accounting, resume | Pending; shared Qwen lineage must remain explicit |
+| Step-Audio-R1 — `stepfun-ai/Step-Audio-R1` | Reasoning over speech, environmental sounds and music | Immutable revision TODO; Apache-2.0; gated weight access, custom code and runtime review TODO. [Official card](https://huggingface.co/stepfun-ai/Step-Audio-R1) | Pending: load/VRAM, pointwise, pairwise, schema/failure accounting, resume | Pending; separate model-family comparison |
+| Nemotron 3 Nano Omni — `nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16` | General audio reasoning with music/ambient-sound encoder extensions | Immutable revision, weight-license review and runtime audit TODO; local execution is distinct from the OpenRouter free endpoint. [Official architecture and weight reference](https://docs.nvidia.com/nemotron/nightly/nemotron/omni3/architecture.html) | Pending: load/VRAM, pointwise, pairwise, schema/failure accounting, resume | Pending; NVIDIA/audio-encoder lineage must remain explicit |
+
+Use the existing Qwen2-Audio direct judge and Qwen2-Audio → Qwen2.5 caption pipeline
+as format-verified references, with [actual development evidence](../experiments/2026-11-06-structured-judge-smoke.md).
+Their musical reliability remains unvalidated. The hosted candidates and measured
+diagnostics remain in the [hosted alternatives](hosted-judge-alternatives.md) and
+[hosted smoke record](../experiments/2026-11-06-hosted-judge-smoke.md).
+
+Before executing a new row, pin its weights, review license/input support, lock an
+isolated `uv` runtime and version its adapter/configuration without rewriting the
+frozen bundles. Start with batch size one and short development loops; preserve
+whole audio and explicit unsupported-input failures. Measure actual peak VRAM and
+latency on the two RTX A6000 GPUs; model size does not establish fit and the cards
+do not form a single automatic memory pool. Do not download weights or claim GPU
+acceptance merely from registration.
+
+Development coverage must include schema-valid pointwise and pairwise output,
+exact query/candidate binding, timeout/malformed/missing-audio failures and
+cache/resume identity. TASK-020 owns the subsequent frozen repeat/order-swap,
+negative/identity/leakage controls, abstention/coverage reporting and go/no-go
+decision. No new pilot/final inference or human-agreement claim follows from
+this matrix addition; no paid hosted calls are authorized.
