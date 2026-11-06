@@ -64,8 +64,8 @@ these are annotation-based checks, not independent musical validation.
   diagnostics. [Evidence](experiments/2026-11-05-strict-filters.md): 147 tests pass;
   read-only 400-row proxy checks and impossible requests pass. Ranking integration
   remains TASK-008/009; no musical-quality claim.
-  [PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
-  `main`, unmerged; issue #7 remains open until merge.
+  [PR #29](https://github.com/valeesGB/MUSA/pull/29) is open for review against
+  `issue-6-dense-retrieval`, unmerged; issue #7 remains open until merge.
 
 - [TASK-006](tasks/TASK-006-dense-retrieval.md): resumable frozen CLAP extraction
   and exact cosine search. [Evidence](experiments/2026-11-05-dense-retrieval.md):
@@ -80,7 +80,7 @@ these are annotation-based checks, not independent musical validation.
   policies, conservative annotation metrics and cold/warm timing procedures.
   [Verification](experiments/2026-11-05-benchmark-freeze.md): 136 tests pass;
   all category/schema/hash checks pass. No retrieval evaluation or perceived
-  relevance result. TASK-011 will consume the freeze after engine completion.
+  relevance result. [PR #19](https://github.com/valeesGB/MUSA/pull/19) merged into `main`.
 
 
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
