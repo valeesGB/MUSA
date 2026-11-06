@@ -1,0 +1,140 @@
+{
+  "artifact_sha256": {
+    "manifest.json": "09715790a1eb5f5dd9b8ee296288e606d3dd1fd9526bc02eee8aefdd5f5f658d",
+    "pool.json": "7f365b63fdb05c948ae05c4bcb3fad83db06ae19ba4013b9a23c922631c166c9",
+    "private-map.json": "c98863b66379d37c59cd1fbae3689c443547b1f885b23632d6bfe2a1330fec9e",
+    "summary.json": "496f93de119ac4b9ee693238711f4a1e118a7d05dcef436b6a68d7b6a9cb6c95"
+  },
+  "provenance": {
+    "frozen_retrieval": true,
+    "implementation": {
+      "scripts/prepare_judge_pools.py": "74b7f07283788b32158b0e9e5600e617c3ede2839279659007d6700bf02adc29",
+      "src/musa/evaluation/benchmark.py": "47bc9e7ea9838b4a9e47ed2b4641bae69066b18dd3a4d7ca86bfbe90a6d30871",
+      "src/musa/evaluation/runner.py": "0c547d0c9ddb95ebb5637edef34b8335865830c3913ed6cca9c9489e19e91c8e",
+      "src/musa/judging/pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+      "src/musa/retrieval/clap.py": "654b06bb5092b897e7eeac775a877c9911479e50e7cdd737efb5f27013c7ff7d",
+      "src/musa/retrieval/dense.py": "e2291e64268d17e6975ef3d46c43f01d94993c1d94e18fa925e58b631f448e95",
+      "src/musa/retrieval/engine.py": "311f0a3b24366573e7b4f2e7dfd1f18aa69242ac3bc79f30998be7469232dec1",
+      "src/musa/retrieval/filters.py": "7395f788358c258d16927fa64f9d520daa6c54fecd71878388c0b9b920393f13",
+      "src/musa/retrieval/fusion.py": "58f06f6071021272fe910d34f13e22db8bebfea3f85335bf5dea0bd73518b04e",
+      "src/musa/retrieval/lexical.py": "9653e8869d3386b8eef0c878f0940a0b6095c7c5bbb9d6f3dbca14cfccc55458"
+    },
+    "input_files": {
+      "benchmarks/v1/configurations.json": "6126d8963f85d606b5b12826827f1d7ab50df4fc87da764123a34ee020202960",
+      "benchmarks/v1/listening_queries.json": "11625002aa805efe113ece2c0a36651b61a616967822a2585c6d3fd91a9f49ba",
+      "protocol/caption_prompt.txt": "ab6e7ef260755e3eb9b8fd1031645a5e2c4b0b826c479129cf8933976a6aa27c",
+      "protocol/freeze.json": "58fa5e492cddbe0984fda8121114ae2cfbbd44abbac5e71e94d433c0bdb79115",
+      "protocol/prompt.txt": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+      "protocol/protocol.json": "c968505f1eb99cbe08b480e178e215dacf167f1a148e51cc9213b64a71622eaa",
+      "source/data/processed/full_library_run/imported/acoustics/descriptors.manifest.json": "b35e715f4cbb02d1f947bf2a4b1fda7a509580e89cbebcc67b87af6b16fd37af",
+      "source/data/processed/full_library_run/imported/dense/audio.manifest.json": "87acddf99fb0fc3b09a39d6671ff2a2a96f27e244f282bca69388839980d0f22",
+      "source/data/processed/full_library_run/imported/dense/encoder.json": "03d3341bf1ec917af09353a2ad07a1706cd1a76085731e1d3a668fd1e838b1d2",
+      "source/data/processed/full_library_run/imported/dense/samples.manifest.json": "abaf414f48e244131fcc08db8d2885b1eff372bacd73bbe8ecec2e2b6b2e28ff"
+    },
+    "protocol_sha256": "c968505f1eb99cbe08b480e178e215dacf167f1a148e51cc9213b64a71622eaa"
+  },
+  "summary": {
+    "counts_by_split_system": {
+      "development": {
+        "A": {
+          "input_limit": 6,
+          "ready": 19
+        },
+        "B": {
+          "empty": 5,
+          "input_limit": 1,
+          "ready": 19
+        },
+        "D": {
+          "empty": 5,
+          "input_limit": 5,
+          "ready": 15
+        }
+      },
+      "final": {
+        "A": {
+          "input_limit": 11,
+          "ready": 62,
+          "withheld_split_overlap": 2
+        },
+        "B": {
+          "empty": 14,
+          "input_limit": 3,
+          "ready": 45,
+          "withheld_split_overlap": 13
+        },
+        "D": {
+          "empty": 14,
+          "input_limit": 6,
+          "ready": 53,
+          "withheld_split_overlap": 2
+        }
+      },
+      "pilot": {
+        "A": {
+          "input_limit": 7,
+          "ready": 17,
+          "withheld_split_overlap": 1
+        },
+        "B": {
+          "empty": 6,
+          "input_limit": 4,
+          "ready": 14,
+          "withheld_split_overlap": 1
+        },
+        "D": {
+          "empty": 6,
+          "input_limit": 5,
+          "ready": 13,
+          "withheld_split_overlap": 1
+        }
+      }
+    },
+    "human": {
+      "matched_units": 0,
+      "reason": "Existing first try excluded by user; no participant records read or new human data collected",
+      "state": "unavailable",
+      "usable_sessions": 0
+    },
+    "query_audit": {
+      "category_counts": {
+        "bass-rhythm": 5,
+        "electronic-synth": 5,
+        "harmonic-key": 5,
+        "organic-acoustic": 5,
+        "stylistic-ambient": 5
+      },
+      "inherited_role_limits": "FSLD broad roles do not encode exact instruments; original query constraints preserved",
+      "query_count": 25,
+      "schema_valid": true
+    },
+    "ranked_slots": 375,
+    "ready_units_by_split": {
+      "development": 49,
+      "final": 137,
+      "pilot": 42
+    },
+    "schema_version": "1.0.0",
+    "slot_status_counts": {
+      "empty": 50,
+      "input_limit": 48,
+      "ready": 257,
+      "withheld_split_overlap": 20
+    },
+    "unique_ready_units": 228,
+    "unique_returned_audio": 263
+  },
+  "verification": {
+    "all_375_ranks_complete": true,
+    "all_exported_audio_hashes_valid": true,
+    "compared_files": 232,
+    "exact_regeneration": true,
+    "no_canonical_ids_in_public": true,
+    "public_allowlist_valid": true,
+    "ready_audio_splits_disjoint": true,
+    "source_byte_duplicate_groups": 7,
+    "source_records": 9486,
+    "source_unique_audio_hashes": 9479,
+    "targeted_tests": 3
+  }
+}
