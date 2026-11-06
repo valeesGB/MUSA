@@ -2,7 +2,7 @@
 
 ## State
 
-Updated 2026-11-05. The [knowledge base](README.md) now groups design, datasets,
+Updated 2026-11-06. The [knowledge base](README.md) now groups design, datasets,
 sources, evaluation, experiments and manuscript planning by purpose. Original
 [status](archive/2026-11-05-status-log.md) and
 [decision](archive/2026-11-05-decisions-log.md) logs remain accessible as history.
@@ -16,10 +16,29 @@ these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is completed; all milestones M1 through M5 are met with passing tests and verified artifacts. The previous manuscript build report was 32 pages; this work changed no LaTeX and did not rebuild the PDF.
 
+The separate [RM-002](roadmaps/RM-002-audio-language-judges.md) is registered as
+draft with TASK-015–TASK-022 todo. It plans local, hosted and caption-based judges,
+blinded top-5 pools, reliability controls and a frozen retrieval study. No judge
+implementation or evaluation has started. Matched human observations are required
+for agreement claims; the completed listening interface does not establish their
+availability. TASK-015's survey is next.
+
 ## Completed
 
+- 2026-11-06: Registered draft [RM-002](roadmaps/RM-002-audio-language-judges.md),
+  eight todo task records ([TASK-015–TASK-022](tasks/index.md)),
+  [tracker #31](https://github.com/valeesGB/MUSA/issues/31), task issues #32–#39
+  and five milestones. Added four [seed source summaries](literature/index.md).
+  [Documentation PR #40](https://github.com/valeesGB/MUSA/pull/40) is open for review
+  against main, unmerged, on `docs/rm-002-audio-language-judges` (planning commit
+  `79e7d3c`). Planning verification passed:
+  unique IDs, dependency graph, reciprocal links, eight exact acceptance/deliverable
+  pairs, local Markdown targets and `git diff --check`. GitHub readback confirms
+  nine open unassigned issues with requested labels/milestones and no due dates.
+  No evaluation implementation or research result is implied.
+
 - [TASK-014](tasks/TASK-014-human-listening-interface.md): [double-blind human listening interface and protocol](tasks/TASK-014-human-listening-interface.md)
-  implemented via FastAPI and static web frontend (`src/musa/evaluation/web/`). Pre-computed 25-trial listening suite (`benchmarks/v1/listening_queries.json`, `benchmarks/v1/listening_trials.json`) comparing Configuration D (multimodal hybrid), Baseline B (metadata-only, ID-ordered), and Configuration A (unconstrained text-only). Includes byte-range HTTP 206 audio streaming, randomized blinding, atomic session logging, and repeatable analysis script (`scripts/analyze_listening_results.py`). All 181 unit/integration tests pass. Linked to [Issue #26](https://github.com/valeesGB/MUSA/issues/26); [PR #27](https://github.com/valeesGB/MUSA/pull/27) is open for review.
+  implemented via FastAPI and static web frontend (`src/musa/evaluation/web/`). Pre-computed 25-trial listening suite (`benchmarks/v1/listening_queries.json`, `benchmarks/v1/listening_trials.json`) comparing Configuration D (multimodal hybrid), Baseline B (metadata-only, ID-ordered), and Configuration A (unconstrained text-only). Includes byte-range HTTP 206 audio streaming, randomized blinding, atomic session logging, and repeatable analysis script (`scripts/analyze_listening_results.py`). All 181 unit/integration tests pass. Linked to [Issue #26](https://github.com/valeesGB/MUSA/issues/26); [PR #27](https://github.com/valeesGB/MUSA/pull/27) merged on 2026-11-06; issue #26 is closed.
 
 - [TASK-013](tasks/TASK-013-retrieval-report.md): [reproducibility instructions and final report](design/retrieval-reproduction-v1.md)
   cover end-to-end extraction, GPU transfer, import verification, indexing, querying,
@@ -166,12 +185,17 @@ these are annotation-based checks, not independent musical validation.
 
 ## Active issue execution
 
-All remaining RM-001 issues (#6 through #13) have been implemented, verified, and delivered through dedicated pull requests (#18 through #25) linked to their issues. All PRs remain open for review against `main` pending merge. See the [execution plan](roadmaps/RM-001-multimodal-retrieval.md#issue-execution-plan--2026-11-05).
+Live GitHub readback on 2026-11-06 finds RM-001's tracker/task issues and TASK-014
+issue #26 closed. TASK-014's [PR #27](https://github.com/valeesGB/MUSA/pull/27)
+is merged into main. Earlier review-state entries above are historical snapshots.
+RM-002 is planning only; its issues remain open and implementation is unstarted.
 
 ## Next actions
 
-1. Review open pull requests (#18 through #25) for RM-001 milestones.
-2. Implement TASK-014 ([issue #26](https://github.com/valeesGB/MUSA/issues/26)): FastAPI-based web interface for double-blind human listening judgments.
+1. Begin [TASK-015](tasks/TASK-015-judge-survey.md): compare judge approaches and
+   extend the verified seed literature before freezing RM-002's protocol in TASK-016.
+2. Audit real human-data availability in TASK-017; TASK-014 is implemented and
+   merged, but its current trials contain top-1 per system and do not label top-5 pools.
 3. Confirm open research questions and university requirements in context;
    align the [writing proposal](manuscript/outline.md) when manuscript work resumes.
 
