@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .local import LocalAudioAdapter
 from .protocol import sha256_file
+from .structured import FORMAT, TokenizerSnapshot
 
 MODEL_ID='OpenMOSS-Team/MOSS-Music-8B-Instruct'
 MODEL_REVISION='fce7f8304e96cc2d3398b8106456cbb2ecec3139'
@@ -18,6 +19,7 @@ CODE_HASHES={
 }
 DECODING={'do_sample':False,'max_new_tokens':768,'seed':20261106,
           'output_format':'strict-json-v1','enable_thinking':False}
+STRUCTURED_DECODING=dict(DECODING,format_enforcer=FORMAT)
 
 
 def verified_snapshot():
@@ -75,6 +77,24 @@ class MossRuntime:
         self.model=self.processor=None
         self.load_seconds=None
         self._load_reported=False
+        self._enforcer_tokenizer_data=None
+
+    def _generation_options(self,config,response_regex):
+        """Constrain tokens during generation; never repair model output."""
+        if config.decoding == DECODING:
+            if response_regex is not None:raise ValueError('unconfigured response grammar')
+            return {}
+        if config.decoding != STRUCTURED_DECODING or response_regex is None:
+            raise ValueError('structured profile requires the bound response grammar')
+        from lmformatenforcer import RegexParser
+        from lmformatenforcer.integrations.transformers import (
+            build_token_enforcer_tokenizer_data,build_transformers_prefix_allowed_tokens_fn)
+        if self._enforcer_tokenizer_data is None:
+            size=self.model.get_output_embeddings().weight.shape[0]
+            self._enforcer_tokenizer_data=build_token_enforcer_tokenizer_data(
+                TokenizerSnapshot(self.processor.tokenizer),vocab_size=min(len(self.processor.tokenizer),size))
+        return {'prefix_allowed_tokens_fn':build_transformers_prefix_allowed_tokens_fn(
+            self._enforcer_tokenizer_data,RegexParser(response_regex))}
 
     def _load(self):
         if self.model is not None:return
@@ -105,8 +125,10 @@ class MossRuntime:
             raise ValueError('runtime/config identity mismatch')
         if config.environment.get('device')!='cuda:0' or config.environment.get('custom_code_sha256')!=CODE_HASHES:
             raise ValueError('native resource/code identity mismatch')
-        if config.decoding!=DECODING or config.seed!=20261106 or response_regex is not None:
+        if config.decoding not in (DECODING,STRUCTURED_DECODING) or config.seed!=20261106:
             raise ValueError('unsupported native generation configuration')
+        if bool(config.decoding.get('format_enforcer')) != (response_regex is not None):
+            raise ValueError('response grammar/configuration mismatch')
         if len(audio_paths) not in (1,2):raise ValueError('one or two complete audio candidates required')
         audios=[]
         for path in audio_paths:
@@ -122,12 +144,16 @@ class MossRuntime:
         inputs=inputs.to('cuda:0')
         inputs['audio_data']=inputs['audio_data'].to(torch.bfloat16)
         inputs['audio_input_mask']=inputs['input_ids']==self.processor.audio_token_id
+        format_start=time.monotonic()
+        generation_options=self._generation_options(config,response_regex)
+        format_setup_seconds=time.monotonic()-format_start
         torch.manual_seed(config.seed);torch.cuda.manual_seed_all(config.seed)
         torch.cuda.synchronize(0);torch.cuda.reset_peak_memory_stats(0)
         start=time.monotonic()
         with torch.inference_mode():
             output=self.model.generate(**inputs,do_sample=False,max_new_tokens=768,
-                max_time=config.timeout_seconds,use_cache=True,return_dict_in_generate=False)
+                max_time=config.timeout_seconds,use_cache=True,return_dict_in_generate=False,
+                **generation_options)
         torch.cuda.synchronize(0);elapsed=time.monotonic()-start
         tokens=output[:,inputs['input_ids'].shape[1]:]
         raw=self.processor.batch_decode(tokens,skip_special_tokens=True,
@@ -136,4 +162,4 @@ class MossRuntime:
         return raw,dict(provider_attempted=True,input_tokens=int(inputs['input_ids'].numel()),
             output_tokens=int(tokens.numel()),generation_seconds=elapsed,load_seconds=load,
             peak_vram_bytes=int(torch.cuda.max_memory_allocated(0)),dtype='bfloat16',
-            timeout_exceeded=elapsed>config.timeout_seconds)
+            format_setup_seconds=format_setup_seconds,timeout_exceeded=elapsed>config.timeout_seconds)

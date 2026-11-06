@@ -245,3 +245,18 @@ def test_execution_pacing_floor_and_cli_identity(pilot):
         with pytest.raises(ValueError): validate(config,value)
     config.environment['execution_cli_sha256']='0'*64
     with pytest.raises(ValueError,match='CLI identity'): validate(config,10)
+
+
+def test_unavailable_local_resource_remains_pending(pilot,tmp_path):
+    from musa.judging.contracts import error_judgment
+    _,config,plan=pilot
+    class Unavailable:
+        def judge(self,ex,config):
+            return AdapterResult(judgment=error_judgment(ex.request,'resource_unavailable','No device'),
+                usage={'provider_attempted':False})
+    runner=Runner(tmp_path/'runs')
+    for item in plan['items']:
+        if item['execution']:
+            runner.run(ExecutionInput.model_validate(item['execution']),config,Unavailable())
+    s=summarize(plan,config,tmp_path/'runs')
+    assert s['decision']=='pending' and not s['missing']

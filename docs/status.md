@@ -38,6 +38,8 @@ input is unverified; Step access is pending. 117 judging tests pass, with 29 als
 passing in the isolated MOSS environment. Remediation requires a separate version
 and fresh development/pilot evidence. No model is adopted; TASK-021 stays gated. [PR #49](https://github.com/valeesGB/MUSA/pull/49) is ready for review, open/unmerged against main; issue #48 remains open until merge.
 
+MOSS remediation is now active at the user’s request: v1.5 constrains tokens during generation, preserves prior failures, and requires fresh development acceptance before the unchanged full pilot.
+
 Earlier progress entries below retain their historical blocked/review states;
 the current task record and this summary take precedence.
 

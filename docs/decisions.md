@@ -298,3 +298,11 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   Retain all development failures, require versioned remediation and fresh
   development acceptance before a complete unchanged-threshold pilot.
   [Audit](evaluation/judge-open-candidates-v2.md), [observations](experiments/2026-11-06-open-audio-judges.md).
+
+- **2026-11-06 — MOSS format remediation:** user authorized making MOSS work.
+  V1.5 uses the existing strict generation grammar rather than repairing v1.4
+  outputs, preserves the old lock/profile/evidence, and adds a separately locked
+  format dependency set. Require native single/pair development acceptance and
+  then all unchanged pilot controls. Resource-unavailable local runs remain
+  pending, consistent with the existing resource-aware hosted policy.
+  [Protocol](evaluation/judge-protocol-v1.5.md).

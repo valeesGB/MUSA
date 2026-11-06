@@ -47,3 +47,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Judge protocol v1.3](judge-protocol-v1.3.md): frozen local Qwen3-Omni native-reasoning development override; prior prompts, control counts and thresholds unchanged, fresh pilot required.
 
 - [Judge protocol v1.4](judge-protocol-v1.4.md): pinned official MOSS-Music native code and runtime; development format failures recorded, no pilot admission.
+
+- [Judge protocol v1.5](judge-protocol-v1.5.md): user-authorized MOSS generation-time format remediation; unchanged musical rubric and full pilot gates.

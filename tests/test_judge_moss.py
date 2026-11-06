@@ -44,3 +44,49 @@ def test_wrong_identity_fails_before_model_or_code_loading(tmp_path):
     r=MossRuntime()
     with pytest.raises(ValueError,match='identity'):r.generate_audio('prompt',[ex.audio_assets[0].path],c)
     assert r.model is None
+
+
+def test_structured_profile_rejects_missing_or_unconfigured_grammar():
+    from types import SimpleNamespace
+    from musa.judging.moss import STRUCTURED_DECODING
+    r=MossRuntime()
+    with pytest.raises(ValueError,match='requires'):
+        r._generation_options(SimpleNamespace(decoding=STRUCTURED_DECODING),None)
+    with pytest.raises(ValueError,match='unconfigured'):
+        r._generation_options(SimpleNamespace(decoding=DECODING),'grammar')
+    assert r._generation_options(SimpleNamespace(decoding=DECODING),None)=={}
+
+
+def test_structured_profile_keeps_original_model_prompt_and_gates():
+    import json
+    from musa.judging.moss import STRUCTURED_DECODING
+    p=Path('benchmarks/judges/v1.5');c=build_config('local_audio',p,device='cuda:0')
+    assert c.decoding==STRUCTURED_DECODING
+    assert c.environment['package_lock_sha256']==sha256_file(Path('requirements/moss-structured.lock'))
+    old=json.loads(Path('benchmarks/judges/v1.4/protocol.json').read_text())
+    new=json.loads((p/'protocol.json').read_text())
+    for key in ['pilot','splits','dimensions','systems','top_k','presentation','final','analysis']:
+        assert new[key]==old[key]
+    assert (p/'prompt.txt').read_bytes()==Path('benchmarks/judges/v1.4/prompt.txt').read_bytes()
+
+
+def test_moss_adapter_constrains_generation_without_repairing_outputs(tmp_path):
+    import json,re
+    from musa.judging.moss import MossAdapter,STRUCTURED_DECODING
+    from test_judge_runner import success
+    _,ex,c=setup_input(tmp_path,model_id=MODEL_ID,model_revision=MODEL_REVISION)
+    c=c.model_copy(update={'decoding':STRUCTURED_DECODING})
+    judgment=success(ex).judgment
+    fields=judgment.model_dump(mode='json')
+    raw=json.dumps({k:fields[k] for k in ('schema_version','request_id','presentation_id','family','mode','status','candidates','preference','error')},separators=(',',':'))
+    class Runtime:
+        def generate_audio(self,prompt,paths,config,*,response_regex):
+            assert re.fullmatch(response_regex,raw)
+            return raw,{'provider_attempted':True}
+    a=MossAdapter(Runtime())
+    assert a.judge(ex,c).judgment==judgment
+    raw=raw.replace('"rated"','"supported"')
+    class BadRuntime:
+        def generate_audio(self,*args,**kwargs):return raw,{'provider_attempted':True}
+    result=MossAdapter(BadRuntime()).judge(ex,c)
+    assert result.judgment.error.code=='malformed_output' and result.raw_response==raw

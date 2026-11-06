@@ -231,7 +231,8 @@ def summarize(plan, config, directory):
         if manifest.state not in ('complete', 'failed'):
             missing.append(':'.join(identity))
         if judgment and judgment.error and judgment.error.code in {
-            'unavailable_credentials', 'zero_charge_unverified', 'connection', 'provider_5xx', 'rate_limit'}:
+            'unavailable_credentials', 'zero_charge_unverified', 'connection', 'provider_5xx', 'rate_limit',
+            'resource_unavailable'}:
             unavailable.append(':'.join(identity))
     groups = defaultdict(list)
     for item in plan['items']:

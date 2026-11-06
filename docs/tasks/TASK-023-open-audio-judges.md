@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-023 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | done |
+| Status | in_progress |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | TASK-019, TASK-020 |
@@ -87,3 +87,9 @@ PR delivery is recorded below; issue #48 remains open until merge.
 unmerged against main, with `Closes #48`. Commits `8d78366` and `e8ea297` contain
 the new candidate work; unmerged PR #47 and #42–#46 remain disclosed prerequisites.
 Issue #48 stays open until merge. No new reliable configuration was selected.
+
+## MOSS remediation authorized — 2026-11-06
+
+The user requested making MOSS work. V1.5 adds generation-time schema constraints
+under a separate lock, preserving v1.4 failures and all pilot thresholds. Native
+pointwise/pairwise development checks precede the fresh pilot. No TASK-021.
