@@ -273,3 +273,17 @@ survey identity. The matrix records revision/access/runtime gaps, development
 format/failure/resume checks and later TASK-020 reliability controls. No model
 execution, downloads, paid calls or frozen study changes. TASK-019 remains
 blocked; [PR #46](https://github.com/valeesGB/MUSA/pull/46) draft, open/unmerged.
+
+## Flamingo development update — 2026-11-06
+
+[Music Flamingo 2601 and Audio Flamingo 3](experiments/2026-11-06-flamingo-development.md)
+are pinned and prepared in a separate locked uv environment. Music Flamingo
+uses 15.67 GiB peak allocated VRAM, but its pointwise response truncates into
+invalid JSON. Audio Flamingo 3 produces a schema-valid pointwise judgment in
+14.454 s at 15.64 GiB peak allocated VRAM; both native processors reject pairwise
+multi-clip conversations.
+No candidate adoption or reliability result. TASK-019 remains blocked on hosted
+acceptance and the new candidates' development limitations;
+[draft PR #46](https://github.com/valeesGB/MUSA/pull/46) remains unmerged and issue
+#36 open. Next: review versioned format/input remediation before additional
+Flamingo inference; TASK-020 owns later reliability. No paid calls or pilot/final run.

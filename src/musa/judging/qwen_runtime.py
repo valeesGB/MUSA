@@ -37,6 +37,10 @@ class QwenRuntime:
         self.model,self.processor=model,processor
         self.load_seconds=time.monotonic()-start
 
+    def _format_tools(self):
+        from lmformatenforcer.integrations.transformers import build_token_enforcer_tokenizer_data, build_transformers_prefix_allowed_tokens_fn
+        return build_token_enforcer_tokenizer_data, build_transformers_prefix_allowed_tokens_fn
+
     def _generate(self, inputs, config, response_regex=None):
         import torch
         if config.model_id!=self.model_id or config.model_revision!=self.revision:
@@ -54,8 +58,8 @@ class QwenRuntime:
             if config.decoding.get('format_enforcer') != FORMAT:
                 raise ValueError('unconfigured format enforcement')
             from lmformatenforcer import RegexParser
-            from lmformatenforcer.integrations.transformers import build_token_enforcer_tokenizer_data, build_transformers_prefix_allowed_tokens_fn
-            tokenizer=self.processor.tokenizer if self.model_id==AUDIO_MODEL else self.processor
+            build_token_enforcer_tokenizer_data, build_transformers_prefix_allowed_tokens_fn = self._format_tools()
+            tokenizer=getattr(self.processor, 'tokenizer', self.processor)
             if self._enforcer_tokenizer_data is None:
                 size=self.model.get_output_embeddings().weight.shape[0]
                 self._enforcer_tokenizer_data=build_token_enforcer_tokenizer_data(TokenizerSnapshot(tokenizer),vocab_size=min(len(tokenizer),size))
@@ -73,7 +77,7 @@ class QwenRuntime:
         torch.cuda.synchronize(self.device)
         elapsed=time.monotonic()-start
         tokens=output[:,inputs['input_ids'].shape[1]:]
-        decoder=self.processor.tokenizer if self.model_id==AUDIO_MODEL else self.processor
+        decoder=getattr(self.processor, 'tokenizer', self.processor)
         raw=decoder.batch_decode(tokens,skip_special_tokens=True,clean_up_tokenization_spaces=False)[0]
         load_seconds=0.0 if self._load_reported else self.load_seconds
         self._load_reported=True

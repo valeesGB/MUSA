@@ -29,3 +29,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Judge contracts v1](judge-contracts-v1.md): strict three-family schemas, provenance, payload blinding and cache/resume specification; synthetic validation complete.
 
 - Judge execution: [local](judge-local-execution.md), [hosted](judge-hosted-execution.md), [caption](judge-caption-execution.md); implemented, real smoke acceptance pending.
+
+- [Flamingo development adapter v1](judge-flamingo-development-v1.md): separate pinned native runtime, license review and development-only configuration.

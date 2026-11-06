@@ -50,3 +50,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Hosted judge smoke](2026-11-06-hosted-judge-smoke.md): user-attested disabled billing; real requests fail with 503, 503 and timeout; no hosted acceptance.
 
 - [Alternative-model diagnostics](2026-11-06-hosted-judge-smoke.md#alternative-model-diagnostics): 2.5 models unavailable to new users; 3.5 Flash-Lite returns a schema-valid development audio judgment; diagnostic only.
+
+- [Flamingo development](2026-11-06-flamingo-development.md): pinned Music Flamingo 2601 and Audio Flamingo 3 checks; format/input failures remain explicit, no adoption.

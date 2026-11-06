@@ -123,3 +123,21 @@ and [non-Google free/paid comparison](../evaluation/hosted-judge-alternatives.md
 Next option: version the replacement model/adapter and access evidence, then run
 full hosted development acceptance; keep original failures and require a fresh
 pilot. No paid calls authorized merely by researching paid models.
+
+## Flamingo development execution — 2026-11-06
+
+Prepared Music Flamingo 2601 first, then Audio Flamingo 3, with immutable model
+revisions, reviewed linked academic/research licenses, isolated locked uv runtime
+and a [versioned development adapter](../design/judge-flamingo-development-v1.md).
+[Measured checks](../experiments/2026-11-06-flamingo-development.md) preserve native
+processor and grammar compatibility failures, raw outputs and unchanged terminal
+resume. Music Flamingo fits on one A6000 but its pointwise JSON truncates at the
+frozen output budget. Audio Flamingo 3 passes pointwise schema validation (14.454 s,
+15.64 GiB peak allocated VRAM); both native processors reject two separate clips in one
+conversation. Neither is adopted. Keep the frozen bundles, original Qwen evidence
+and hosted failures unchanged. No pilot/final study or paid calls.
+
+Next action: resolve or explicitly version any proposed format/input remediation
+before further Flamingo acceptance; do not turn two pointwise scores into a
+pairwise preference. Hosted acceptance remains separately unmet. TASK-020 owns
+subsequent reliability controls. PR #46 remains draft/unmerged; issue #36 open.

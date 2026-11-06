@@ -46,6 +46,17 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Isolate Flamingo development candidates:** test pinned Music
+  Flamingo 2601 before Audio Flamingo 3 using a separate locked native runtime
+  and `flamingo-development-v1` configuration. Retain v1.1 prompts/grammar and
+  frozen bundles; use an explicit LMFE core bridge because its upstream
+  Transformers integration imports a removed v4 symbol. Preserve failed attempts,
+  rather than changing output budgets or composing pairwise preferences from
+  separate pointwise scores. Neither candidate is adopted; new input/format
+  remediation needs explicit versioning, and TASK-020 still owns reliability.
+  [Design/source review](design/judge-flamingo-development-v1.md),
+  [measured evidence](experiments/2026-11-06-flamingo-development.md).
+
 - **2026-11-06 — Version structured judgment decoding:** after v1 development
   format failures, adopt generation-time constraints as a separate v1.1 amendment.
   Preserve raw failures and the original frozen bundle; do not repair responses.

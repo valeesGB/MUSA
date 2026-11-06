@@ -22,6 +22,12 @@ def _reject_duplicate_keys(pairs):
 
 
 class LocalAudioAdapter:
+    model_identity = (MODEL_ID, MODEL_REVISION)
+
+    def _create_runtime(self):
+        from .qwen_runtime import QwenRuntime
+        return QwenRuntime(*self.model_identity, self.device)
+
     def __init__(self, runtime=None, device='cuda:0'):
         self.runtime = runtime
         self.device = device
@@ -30,7 +36,7 @@ class LocalAudioAdapter:
         request = execution.request
         if request.family != 'local_audio' or config.family != 'local_audio':
             return AdapterResult(judgment=error_judgment(request,'invalid_configuration','Local audio family required.'),usage={'provider_attempted':False})
-        if (config.model_id, config.model_revision) != (MODEL_ID, MODEL_REVISION):
+        if (config.model_id, config.model_revision) != self.model_identity:
             return AdapterResult(judgment=error_judgment(request,'invalid_configuration','Unsupported local model identity.'),usage={'provider_attempted':False})
         # Revalidate models and allowlists even if a caller used model_construct.
         try:
@@ -50,8 +56,7 @@ class LocalAudioAdapter:
         prompt = config.prompt + '\n\nINPUT JSON:\n' + json.dumps(payload['request'],ensure_ascii=False,sort_keys=True)
         try:
             if self.runtime is None:
-                from .qwen_runtime import QwenRuntime
-                self.runtime = QwenRuntime(MODEL_ID,MODEL_REVISION,self.device)
+                self.runtime = self._create_runtime()
             options={}
             if config.decoding.get('format_enforcer'):
                 from .structured import judgment_pattern
