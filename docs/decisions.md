@@ -287,3 +287,14 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   explicit missing slots, field eligibility and uncertainty, without a required
   performance gain. [Measured proxy evidence](experiments/2026-11-05-proxy-evaluation.md)
   and [frozen scaling record](experiments/artifacts/proxy-evaluation-v1/scaling.json).
+
+- **2026-11-06 — Native open-model development:** pin Qwen3 native reasoning and
+  MOSS official GitHub inference classes in separate v1.3/v1.4 profiles and locks;
+  hash-check MOSS custom source before import, without patching upstream code.
+  Preserve complete raw outputs and strict metadata/schema checks. Failed native
+  formatting is not repaired or treated as a musical-quality result; timeouts and
+  unavailable access do not establish reliability no-go. FIGMA cosine retrieval
+  needs separate calibration; do not substitute it for the frozen anchored judge.
+  Retain all development failures, require versioned remediation and fresh
+  development acceptance before a complete unchanged-threshold pilot.
+  [Audit](evaluation/judge-open-candidates-v2.md), [observations](experiments/2026-11-06-open-audio-judges.md).

@@ -45,3 +45,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Open-weight judge candidates v2](judge-open-candidates-v2.md): pinned Qwen3/MOSS/Step audit, user-requested FIGMA and original NVIDIA runtime assessment; development only, no adoption.
 
 - [Judge protocol v1.3](judge-protocol-v1.3.md): frozen local Qwen3-Omni native-reasoning development override; prior prompts, control counts and thresholds unchanged, fresh pilot required.
+
+- [Judge protocol v1.4](judge-protocol-v1.4.md): pinned official MOSS-Music native code and runtime; development format failures recorded, no pilot admission.

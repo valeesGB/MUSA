@@ -28,11 +28,15 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
-Current follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
-active on `task-023-open-audio-judges`, based on unmerged PR #47. The user authorized
-newer open-weight judge development and requested MOSS-Music, FIGMA and NVIDIA
-Audio Flamingo assessment. Qwen3-Omni is pinned and downloading into an isolated
-runtime; no new model is accepted and final inference remains gated.
+Current follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 has
+completed its scoped development/source assessment on `task-023-open-audio-judges`,
+based on unmerged PR #47. [Evidence](experiments/2026-11-06-open-audio-judges.md):
+Qwen3 pointwise passes but pairwise times out three times; MOSS runs distinct
+single/pair audio inputs but both outputs fail strict schema validation. Neither
+profile is admitted to a new pilot. FIGMA is a retrieval comparator; NVIDIA joint
+input is unverified; Step access is pending. 117 judging tests pass, with 29 also
+passing in the isolated MOSS environment. Remediation requires a separate version
+and fresh development/pilot evidence. No model is adopted; TASK-021 stays gated.
 
 Earlier progress entries below retain their historical blocked/review states;
 the current task record and this summary take precedence.

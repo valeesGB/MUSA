@@ -1,0 +1,567 @@
+{
+  "human_observations": 0,
+  "kind": "development-only",
+  "local_api_charge": 0,
+  "manifests": [
+    {
+      "independent_output_checks": [
+        {
+          "raw_present": true,
+          "strict_output_valid": false
+        }
+      ],
+      "manifest": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "error": {
+              "code": "malformed_output",
+              "message": "Response failed strict JSON or request validation.",
+              "retryable": false
+            },
+            "judgment": {
+              "candidates": [
+                {
+                  "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+                  "musical_fit": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  },
+                  "production_usability": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  },
+                  "semantic_match": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  }
+                },
+                {
+                  "candidate_id": "c-2ff4fd126a67603897aa7773",
+                  "musical_fit": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  },
+                  "production_usability": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  },
+                  "semantic_match": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  }
+                }
+              ],
+              "error": {
+                "code": "malformed_output",
+                "message": "Response failed strict JSON or request validation.",
+                "retryable": false
+              },
+              "family": "local_audio",
+              "mode": "pairwise",
+              "preference": "abstain",
+              "presentation_id": "0",
+              "request_id": "dev-pairwise",
+              "schema_version": "1.0.0",
+              "status": "error"
+            },
+            "latency_seconds": 9.363596173003316,
+            "raw_response": "{\"schema_version\": \"1.0.0\", \"request_id\": \"dev-pairwise\", \"presentation_id\": \"0\", \"family\": \"local_audio\", \"mode\": \"pairwise\", \"candidates\": [{\"candidate_id\": \"c-1787b7d60afb5aedb5b2e65a\", \"semantic_match\": {\"status\": \"supported\", \"score\": 4, \"evidence\": \"Crisp snare and acoustic drum break match vintage drum break description\"}, \"musical_fit\": {\"status\": \"supported\", \"score\": 4, \"evidence\": \"Drum break fits role with 90 BPM tempo and acoustic feel\"}, \"production_usability\": {\"status\": \"supported\", \"score\": 4, \"evidence\": \"Ready as isolated loop with no audible defects\"}}, {\"candidate_id\": \"c-2ff4fd126a67603897aa7773\", \"semantic_match\": {\"status\": \"supported\", \"score\": 1, \"evidence\": \"No drum break or acoustic elements present\"}, \"musical_fit\": {\"status\": \"supported\", \"score\": 1, \"evidence\": \"Incompatible with drum break role\"}, \"production_usability\": {\"status\": \"supported\", \"score\": 1, \"evidence\": \"Severe defects prevent use\"}}, \"status\": \"ok\", \"preference\": \"first\"}",
+            "raw_response_ref": null,
+            "status": "error",
+            "usage": {
+              "dtype": "bfloat16",
+              "generation_seconds": 9.311461677076295,
+              "input_tokens": 1067,
+              "load_seconds": 0.0,
+              "output_tokens": 308,
+              "peak_vram_bytes": 18620152320,
+              "provider_attempted": true,
+              "timeout_exceeded": false
+            }
+          }
+        ],
+        "cache_key": "3eb4a3a6b23cf1103b39c72b7f4d68bf32408c2f8348d3c9fa97023c9fa0f508",
+        "config": {
+          "decoding": {
+            "do_sample": false,
+            "enable_thinking": false,
+            "max_new_tokens": 768,
+            "output_format": "strict-json-v1",
+            "seed": 20261106
+          },
+          "environment": {
+            "attention_implementation": "sdpa",
+            "candidate_runtime": "moss_music",
+            "custom_code_sha256": {
+              "src/__init__.py": "30ebbe136a3e8ce365c84b0119a9ee362b0d2dc2abe7361913dcdb13fdc77bf6",
+              "src/configuration_moss_music.py": "36a11dfefd8c84f8ea12bad493aec0032b234d798d83f9c0c438c9c3954847a9",
+              "src/modeling_moss_music.py": "384a0ac5c27a8ef27b722b88a829954ebf9524f5b2dcc05557fc5c38ffda345e",
+              "src/processing_moss_music.py": "c46df20dff4c4e93490fd12fe44f5ec817b241713a1d53386c3a897ffa9262c2"
+            },
+            "device": "cuda:0",
+            "gpu_devices": [
+              0
+            ],
+            "implementation_sha256": "a359e2d71e11435e2acb462f11a0d4ad0d53183c6d563d5daf0737459ea947fe",
+            "max_memory_per_gpu": "40GiB",
+            "package_lock_sha256": "e0d8b0457c1f6375ce76cd051dd27109cdf5f94303ea3569ce5671c28ce5e086",
+            "packages": {
+              "accelerate": "1.15.0",
+              "huggingface-hub": "0.36.2",
+              "interegular": null,
+              "librosa": "0.11.0",
+              "lm-format-enforcer": null,
+              "numpy": "2.5.4",
+              "pillow": null,
+              "pydantic": "2.14.3",
+              "requests": "2.34.2",
+              "soundfile": "0.14.0",
+              "soxr": "1.1.0",
+              "tokenizers": "0.22.2",
+              "torch": "2.9.1",
+              "torchvision": null,
+              "transformers": "4.57.1"
+            },
+            "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+            "python": "3.12.14",
+            "source_files": {
+              "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+              "configuration.py": "d7694515255afbefc288d9a23f46329777645ad2fa88b1f24d837f93f4fea6d8",
+              "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+              "flamingo.py": "8cac8025ef5d478c57350560f1f35cdda0b74d27d5c936fca8bc928ad4082052",
+              "flamingo_format.py": "cdb05223c0bf9c58f6d16a9233f7529bdf3a714260f57954629fdb7ae84c33d1",
+              "hosted.py": "4d10460a15bd1f85b518665b5eac8c042d73ce4f45dc262cd3c4d23f6066fa9d",
+              "local.py": "76d9d631aa51ece0cf83dc87608cf48cb3175749a4a762065acc62ec8ed66bf4",
+              "moss.py": "4288d02c21cfb28013036479b65caf04a5994eef60f93a52dfc542b94cbf405e",
+              "omni.py": "0294ff244c6c1d7fda68d22d5039f5bafdf7f67762faf304c669aaba0af10809",
+              "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+              "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+              "qwen_runtime.py": "b9690b3ec40c80699af9c5c8cde6eb986244951052919d83c44b90cf1bc917a9",
+              "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+              "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd",
+              "study.py": "d9e9d3cb91fc9129976089088f0e83aeb44cd0042243d1ca9ba0daf6c427d51b"
+            }
+          },
+          "family": "local_audio",
+          "max_attempts": 3,
+          "model_id": "OpenMOSS-Team/MOSS-Music-8B-Instruct",
+          "model_revision": "fce7f8304e96cc2d3398b8106456cbb2ecec3139",
+          "preprocessing": {
+            "channels": "arithmetic_mean",
+            "duration_limit_seconds": 30,
+            "long_input": "reject",
+            "normalization": false,
+            "output": "WAV_FLOAT32",
+            "resampler": "soxr_hq",
+            "sample_rate": 16000
+          },
+          "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+          "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+          "protocol_sha256": "ac85d773d8da19a90d788bae506b9156c4cdd67491af7e9c49956adeeb3861f3",
+          "provider": "local",
+          "retry_backoff": [
+            1.0,
+            2.0
+          ],
+          "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+          "schema_version": "1.0.0",
+          "seed": 20261106,
+          "timeout_seconds": 120.0
+        },
+        "execution": {
+          "audio_assets": [
+            {
+              "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+              "error": null,
+              "processed_audio_sha256": "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91",
+              "source_audio_sha256": "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2",
+              "status": "ready"
+            },
+            {
+              "candidate_id": "c-2ff4fd126a67603897aa7773",
+              "error": null,
+              "processed_audio_sha256": "d2018fd472d8e59daebdbff57d4fb6e8cbac1db908204f1b7e3af9e7a80f1d40",
+              "source_audio_sha256": "4c5b1d9869340949b12a9e842b6e09861aef84b89f58317721e00a91a8a8411f",
+              "status": "ready"
+            }
+          ],
+          "captions": [],
+          "request": {
+            "candidates": [
+              {
+                "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+                "caption": null
+              },
+              {
+                "candidate_id": "c-2ff4fd126a67603897aa7773",
+                "caption": null
+              }
+            ],
+            "family": "local_audio",
+            "mode": "pairwise",
+            "presentation_id": "0",
+            "query": {
+              "bpm": {
+                "half_double": false,
+                "target": 90.0,
+                "tolerance": 0.04
+              },
+              "key": null,
+              "language": "en",
+              "lfer": null,
+              "rms_mean": null,
+              "role": "drums",
+              "spectral_centroid_hz": null,
+              "text": "Dry vintage acoustic drum break with crisp snare"
+            },
+            "request_id": "dev-pairwise",
+            "schema_version": "1.0.0"
+          }
+        },
+        "schema_version": "1.0.0",
+        "state": "failed"
+      },
+      "original_file_sha256": "69dfc33f1ffb0c5cacc9a8d51f56d726ab55017ad788f6cef8a0e9977525487c"
+    },
+    {
+      "independent_output_checks": [
+        {
+          "raw_present": true,
+          "strict_output_valid": false
+        }
+      ],
+      "manifest": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "error": {
+              "code": "malformed_output",
+              "message": "Response failed strict JSON or request validation.",
+              "retryable": false
+            },
+            "judgment": {
+              "candidates": [
+                {
+                  "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+                  "musical_fit": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  },
+                  "production_usability": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  },
+                  "semantic_match": {
+                    "evidence": "Judgment unavailable due to error.",
+                    "score": null,
+                    "status": "abstain"
+                  }
+                }
+              ],
+              "error": {
+                "code": "malformed_output",
+                "message": "Response failed strict JSON or request validation.",
+                "retryable": false
+              },
+              "family": "local_audio",
+              "mode": "pointwise",
+              "preference": "not_applicable",
+              "presentation_id": "0",
+              "request_id": "dev-pointwise",
+              "schema_version": "1.0.0",
+              "status": "error"
+            },
+            "latency_seconds": 12.756815224187449,
+            "raw_response": "{\"schema_version\": \"1.0.0\", \"request_id\": \"dev-pointwise\", \"presentation_id\": \"0\", \"family\": \"local_audio\", \"mode\": \"pointwise\", \"candidates\": [{\"candidate_id\": \"c-1787b7d60afb5aedb5b2e65a\", \"semantic_match\": {\"status\": \"supported\", \"score\": 4, \"evidence\": \"Crisp snare and acoustic drum break match 'dry vintage' and 'drums' role\"}, \"musical_fit\": {\"status\": \"supported\", \"score\": 5, \"evidence\": \"Isolated drum break with steady pulse fits rhythmic foundation role\"}, \"production_usability\": {\"status\": \"supported\", \"score\": 4, \"evidence\": \"Ready loop with no vocals, clean mix, and consistent dynamics\"}]}",
+            "raw_response_ref": null,
+            "status": "error",
+            "usage": {
+              "dtype": "bfloat16",
+              "generation_seconds": 6.410253692883998,
+              "input_tokens": 949,
+              "load_seconds": 4.7961679140571505,
+              "output_tokens": 186,
+              "peak_vram_bytes": 18562645504,
+              "provider_attempted": true,
+              "timeout_exceeded": false
+            }
+          }
+        ],
+        "cache_key": "9080fbe1e54fe2645e980de62bc4b47ee03513e24a39f0bc90990f9208e2b910",
+        "config": {
+          "decoding": {
+            "do_sample": false,
+            "enable_thinking": false,
+            "max_new_tokens": 768,
+            "output_format": "strict-json-v1",
+            "seed": 20261106
+          },
+          "environment": {
+            "attention_implementation": "sdpa",
+            "candidate_runtime": "moss_music",
+            "custom_code_sha256": {
+              "src/__init__.py": "30ebbe136a3e8ce365c84b0119a9ee362b0d2dc2abe7361913dcdb13fdc77bf6",
+              "src/configuration_moss_music.py": "36a11dfefd8c84f8ea12bad493aec0032b234d798d83f9c0c438c9c3954847a9",
+              "src/modeling_moss_music.py": "384a0ac5c27a8ef27b722b88a829954ebf9524f5b2dcc05557fc5c38ffda345e",
+              "src/processing_moss_music.py": "c46df20dff4c4e93490fd12fe44f5ec817b241713a1d53386c3a897ffa9262c2"
+            },
+            "device": "cuda:0",
+            "gpu_devices": [
+              0
+            ],
+            "implementation_sha256": "a359e2d71e11435e2acb462f11a0d4ad0d53183c6d563d5daf0737459ea947fe",
+            "max_memory_per_gpu": "40GiB",
+            "package_lock_sha256": "e0d8b0457c1f6375ce76cd051dd27109cdf5f94303ea3569ce5671c28ce5e086",
+            "packages": {
+              "accelerate": "1.15.0",
+              "huggingface-hub": "0.36.2",
+              "interegular": null,
+              "librosa": "0.11.0",
+              "lm-format-enforcer": null,
+              "numpy": "2.5.4",
+              "pillow": null,
+              "pydantic": "2.14.3",
+              "requests": "2.34.2",
+              "soundfile": "0.14.0",
+              "soxr": "1.1.0",
+              "tokenizers": "0.22.2",
+              "torch": "2.9.1",
+              "torchvision": null,
+              "transformers": "4.57.1"
+            },
+            "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+            "python": "3.12.14",
+            "source_files": {
+              "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+              "configuration.py": "d7694515255afbefc288d9a23f46329777645ad2fa88b1f24d837f93f4fea6d8",
+              "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+              "flamingo.py": "8cac8025ef5d478c57350560f1f35cdda0b74d27d5c936fca8bc928ad4082052",
+              "flamingo_format.py": "cdb05223c0bf9c58f6d16a9233f7529bdf3a714260f57954629fdb7ae84c33d1",
+              "hosted.py": "4d10460a15bd1f85b518665b5eac8c042d73ce4f45dc262cd3c4d23f6066fa9d",
+              "local.py": "76d9d631aa51ece0cf83dc87608cf48cb3175749a4a762065acc62ec8ed66bf4",
+              "moss.py": "4288d02c21cfb28013036479b65caf04a5994eef60f93a52dfc542b94cbf405e",
+              "omni.py": "0294ff244c6c1d7fda68d22d5039f5bafdf7f67762faf304c669aaba0af10809",
+              "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+              "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+              "qwen_runtime.py": "b9690b3ec40c80699af9c5c8cde6eb986244951052919d83c44b90cf1bc917a9",
+              "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+              "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd",
+              "study.py": "d9e9d3cb91fc9129976089088f0e83aeb44cd0042243d1ca9ba0daf6c427d51b"
+            }
+          },
+          "family": "local_audio",
+          "max_attempts": 3,
+          "model_id": "OpenMOSS-Team/MOSS-Music-8B-Instruct",
+          "model_revision": "fce7f8304e96cc2d3398b8106456cbb2ecec3139",
+          "preprocessing": {
+            "channels": "arithmetic_mean",
+            "duration_limit_seconds": 30,
+            "long_input": "reject",
+            "normalization": false,
+            "output": "WAV_FLOAT32",
+            "resampler": "soxr_hq",
+            "sample_rate": 16000
+          },
+          "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+          "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+          "protocol_sha256": "ac85d773d8da19a90d788bae506b9156c4cdd67491af7e9c49956adeeb3861f3",
+          "provider": "local",
+          "retry_backoff": [
+            1.0,
+            2.0
+          ],
+          "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+          "schema_version": "1.0.0",
+          "seed": 20261106,
+          "timeout_seconds": 120.0
+        },
+        "execution": {
+          "audio_assets": [
+            {
+              "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+              "error": null,
+              "processed_audio_sha256": "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91",
+              "source_audio_sha256": "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2",
+              "status": "ready"
+            }
+          ],
+          "captions": [],
+          "request": {
+            "candidates": [
+              {
+                "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+                "caption": null
+              }
+            ],
+            "family": "local_audio",
+            "mode": "pointwise",
+            "presentation_id": "0",
+            "query": {
+              "bpm": {
+                "half_double": false,
+                "target": 90.0,
+                "tolerance": 0.04
+              },
+              "key": null,
+              "language": "en",
+              "lfer": null,
+              "rms_mean": null,
+              "role": "drums",
+              "spectral_centroid_hz": null,
+              "text": "Dry vintage acoustic drum break with crisp snare"
+            },
+            "request_id": "dev-pointwise",
+            "schema_version": "1.0.0"
+          }
+        },
+        "schema_version": "1.0.0",
+        "state": "failed"
+      },
+      "original_file_sha256": "7bc0f8983b38588b2b656ae21a3f88bf8463fa0c00955e4a0d18fb6143fa01f7"
+    }
+  ],
+  "monetary_cost": null,
+  "original_receipt_sha256": "df0c87367f2c70e6b9ae5e35acd80631885a156d602f223f80784dedf7cb6989",
+  "pilot_admitted": false,
+  "receipt": {
+    "config": {
+      "decoding": {
+        "do_sample": false,
+        "enable_thinking": false,
+        "max_new_tokens": 768,
+        "output_format": "strict-json-v1",
+        "seed": 20261106
+      },
+      "environment": {
+        "attention_implementation": "sdpa",
+        "candidate_runtime": "moss_music",
+        "custom_code_sha256": {
+          "src/__init__.py": "30ebbe136a3e8ce365c84b0119a9ee362b0d2dc2abe7361913dcdb13fdc77bf6",
+          "src/configuration_moss_music.py": "36a11dfefd8c84f8ea12bad493aec0032b234d798d83f9c0c438c9c3954847a9",
+          "src/modeling_moss_music.py": "384a0ac5c27a8ef27b722b88a829954ebf9524f5b2dcc05557fc5c38ffda345e",
+          "src/processing_moss_music.py": "c46df20dff4c4e93490fd12fe44f5ec817b241713a1d53386c3a897ffa9262c2"
+        },
+        "device": "cuda:0",
+        "gpu_devices": [
+          0
+        ],
+        "implementation_sha256": "a359e2d71e11435e2acb462f11a0d4ad0d53183c6d563d5daf0737459ea947fe",
+        "max_memory_per_gpu": "40GiB",
+        "package_lock_sha256": "e0d8b0457c1f6375ce76cd051dd27109cdf5f94303ea3569ce5671c28ce5e086",
+        "packages": {
+          "accelerate": "1.15.0",
+          "huggingface-hub": "0.36.2",
+          "interegular": null,
+          "librosa": "0.11.0",
+          "lm-format-enforcer": null,
+          "numpy": "2.5.4",
+          "pillow": null,
+          "pydantic": "2.14.3",
+          "requests": "2.34.2",
+          "soundfile": "0.14.0",
+          "soxr": "1.1.0",
+          "tokenizers": "0.22.2",
+          "torch": "2.9.1",
+          "torchvision": null,
+          "transformers": "4.57.1"
+        },
+        "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+        "python": "3.12.14",
+        "source_files": {
+          "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+          "configuration.py": "d7694515255afbefc288d9a23f46329777645ad2fa88b1f24d837f93f4fea6d8",
+          "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+          "flamingo.py": "8cac8025ef5d478c57350560f1f35cdda0b74d27d5c936fca8bc928ad4082052",
+          "flamingo_format.py": "cdb05223c0bf9c58f6d16a9233f7529bdf3a714260f57954629fdb7ae84c33d1",
+          "hosted.py": "4d10460a15bd1f85b518665b5eac8c042d73ce4f45dc262cd3c4d23f6066fa9d",
+          "local.py": "76d9d631aa51ece0cf83dc87608cf48cb3175749a4a762065acc62ec8ed66bf4",
+          "moss.py": "4288d02c21cfb28013036479b65caf04a5994eef60f93a52dfc542b94cbf405e",
+          "omni.py": "0294ff244c6c1d7fda68d22d5039f5bafdf7f67762faf304c669aaba0af10809",
+          "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+          "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+          "qwen_runtime.py": "b9690b3ec40c80699af9c5c8cde6eb986244951052919d83c44b90cf1bc917a9",
+          "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+          "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd",
+          "study.py": "d9e9d3cb91fc9129976089088f0e83aeb44cd0042243d1ca9ba0daf6c427d51b"
+        }
+      },
+      "family": "local_audio",
+      "max_attempts": 3,
+      "model_id": "OpenMOSS-Team/MOSS-Music-8B-Instruct",
+      "model_revision": "fce7f8304e96cc2d3398b8106456cbb2ecec3139",
+      "preprocessing": {
+        "channels": "arithmetic_mean",
+        "duration_limit_seconds": 30,
+        "long_input": "reject",
+        "normalization": false,
+        "output": "WAV_FLOAT32",
+        "resampler": "soxr_hq",
+        "sample_rate": 16000
+      },
+      "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+      "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+      "protocol_sha256": "ac85d773d8da19a90d788bae506b9156c4cdd67491af7e9c49956adeeb3861f3",
+      "provider": "local",
+      "retry_backoff": [
+        1.0,
+        2.0
+      ],
+      "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+      "schema_version": "1.0.0",
+      "seed": 20261106,
+      "timeout_seconds": 120.0
+    },
+    "pool_sha256": "7f365b63fdb05c948ae05c4bcb3fad83db06ae19ba4013b9a23c922631c166c9",
+    "results": [
+      {
+        "attempts": 1,
+        "error": "malformed_output",
+        "latency_seconds": 12.756815224187449,
+        "manifest_sha256": "7bc0f8983b38588b2b656ae21a3f88bf8463fa0c00955e4a0d18fb6143fa01f7",
+        "mode": "pointwise",
+        "resume_unchanged": true,
+        "state": "failed",
+        "usage": {
+          "dtype": "bfloat16",
+          "generation_seconds": 6.410253692883998,
+          "input_tokens": 949,
+          "load_seconds": 4.7961679140571505,
+          "output_tokens": 186,
+          "peak_vram_bytes": 18562645504,
+          "provider_attempted": true,
+          "timeout_exceeded": false
+        }
+      },
+      {
+        "attempts": 1,
+        "error": "malformed_output",
+        "latency_seconds": 9.363596173003316,
+        "manifest_sha256": "69dfc33f1ffb0c5cacc9a8d51f56d726ab55017ad788f6cef8a0e9977525487c",
+        "mode": "pairwise",
+        "resume_unchanged": true,
+        "state": "failed",
+        "usage": {
+          "dtype": "bfloat16",
+          "generation_seconds": 9.311461677076295,
+          "input_tokens": 1067,
+          "load_seconds": 0.0,
+          "output_tokens": 308,
+          "peak_vram_bytes": 18620152320,
+          "provider_attempted": true,
+          "timeout_exceeded": false
+        }
+      }
+    ],
+    "split": "development"
+  },
+  "sha256": "615f890492fd6302b84702607431c343576d8638f5872df055c664dffb01386b"
+}

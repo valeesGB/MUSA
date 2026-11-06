@@ -45,7 +45,9 @@ def build_config(family: str, protocol_dir: Path, *, device: str = 'cuda:0',
         model_id, revision = local['model_id'], local['model_revision']
         env.update(candidate_runtime=local['runtime'], gpu_devices=local['gpu_devices'],
             attention_implementation='sdpa', max_memory_per_gpu='40GiB',
-            package_lock_sha256=sha256_file(repository / 'requirements/omni.lock'))
+            package_lock_sha256=sha256_file(repository / 'requirements' / local.get('package_lock','omni.lock')))
+    if local and 'custom_code_sha256' in local:
+        env['custom_code_sha256']=local['custom_code_sha256']
     decoding = dict(local['generation'] if local else p['preprocessing']['generation'])
     if caption_generation or family == 'hosted_audio':
         decoding.pop('format_enforcer', None)

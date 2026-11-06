@@ -57,6 +57,9 @@ def main():
         if config.environment.get('candidate_runtime') == 'qwen3_omni_moe':
             from musa.judging.omni import OmniAdapter
             adapter=OmniAdapter(device=a.device)
+        elif config.environment.get('candidate_runtime') == 'moss_music':
+            from musa.judging.moss import MossAdapter
+            adapter=MossAdapter(device=a.device)
         else:
             adapter=LocalAudioAdapter(QwenRuntime(config.model_id,config.model_revision,a.device))
     elif config.family=='caption_text':

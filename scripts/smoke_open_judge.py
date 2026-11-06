@@ -17,18 +17,25 @@ def main():
     p.add_argument('--pool',type=Path,default=Path('output/judges/v1/pools/pool.json'))
     p.add_argument('--protocol',type=Path,default=Path('benchmarks/judges/v1.3'))
     p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--device',default='cuda:0,1')
     a=p.parse_args()
     protocol=load_protocol(a.protocol)
-    config=build_config('local_audio',a.protocol,device='cuda:0,1')
+    config=build_config('local_audio',a.protocol,device=a.device)
     config_path=a.output/'config.json'
     if config_path.exists() and RunConfig.model_validate_json(config_path.read_text())!=config:
         raise ValueError('refusing to overwrite a stale development configuration; use a new output directory')
     atomic_json(config_path,config.model_dump(mode='json'))
-    validate_runtime_config(config,a.protocol,device='cuda:0,1')
+    validate_runtime_config(config,a.protocol,device=a.device)
     pool=json.loads(a.pool.read_text());query_id=protocol['splits']['development'][0]
     entries=sorted((e for e in pool['candidates'] if e['split']=='development' and e['query_id']==query_id),key=lambda e:e['candidate_id'])
     if len(entries)<2:raise ValueError('need two eligible development candidates')
-    runner=Runner(a.output/'runs');adapter=OmniAdapter(device='cuda:0,1');results=[]
+    runner=Runner(a.output/'runs')
+    if config.environment.get('candidate_runtime') == 'moss_music':
+        from musa.judging.moss import MossAdapter
+        adapter=MossAdapter(device=a.device)
+    else:
+        adapter=OmniAdapter(device=a.device)
+    results=[]
     for mode,count in [('pointwise',1),('pairwise',2)]:
         chosen=entries[:count]
         if any(e['query']!=chosen[0]['query'] for e in chosen):raise ValueError('query mismatch')

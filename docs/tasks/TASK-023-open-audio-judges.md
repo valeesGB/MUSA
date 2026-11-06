@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-023 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | in_progress |
+| Status | done |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | TASK-019, TASK-020 |
@@ -43,25 +43,34 @@ selection, corpus/splits and controls unchanged for a fresh eligible-candidate p
 
 ## Acceptance criteria
 
-- [ ] Exact identities, access/license/resource audit and runtime lock recorded.
-- [ ] Native pointwise/pairwise acceptance or explicit input/resource blockers recorded.
-- [ ] Strict output/channel binding, malformed/missing input, timeout and cache/resume verified.
-- [ ] Eligible candidates receive fresh frozen controls and exact gate evidence; unavailable candidates stay pending.
-- [ ] Experiment, task/registry, roadmap/status and PR delivery record outcomes and limitations.
+- [x] Exact identities, access/license/resource audit and runtime lock recorded.
+- [x] Native pointwise/pairwise acceptance or explicit input/resource blockers recorded.
+- [x] Strict output/channel binding, malformed/missing input, timeout and cache/resume verified.
+- [x] Eligible candidates receive fresh frozen controls and exact gate evidence; unavailable candidates stay pending.
+- [x] Experiment, task/registry, roadmap/status and PR delivery record outcomes and limitations.
 
 ## Verification evidence
 
-Initial source/resource audit: two free RTX A6000 GPUs (~48 GiB each), 224 GiB
-available host RAM and ~1 TiB disk free. Pinned Qwen3-Omni weight files total
-63,440,997,640 bytes, requiring explicit multi-GPU sharding for BF16. Isolated
-`requirements/omni.lock` initially matches the tested native Transformers 5.6.0 /
-Torch 2.6.0 dependency set; actual generation acceptance is pending.
+[Dated experiment and sanitized raw evidence](../experiments/2026-11-06-open-audio-judges.md)
+record exact source/weight/lock identities, real native generations, all failures
+and terminal resume. Qwen pointwise passes, but all three pairwise attempts exceed
+180 seconds. MOSS accepts separate audio arrays and runs on one GPU, but both
+responses fail strict schema validation. Neither profile is admitted to a pilot;
+these development blockers do not establish musical unreliability.
+
+117 focused judging tests pass; 29 also pass in the isolated MOSS environment.
+Independent raw parsing and manifest/receipt/config seals verify the published
+artifacts. FIGMA is a retrieval comparator, NVIDIA joint input remains unverified,
+and Step access remains pending. Earlier pilot evidence remains unchanged.
 
 ## Blockers and next action
 
-- No Qwen download/access blocker. Model quality and actual allocation are untested.
-- Step-Audio-R1 is gated; do not accept third-party identity-sharing terms automatically.
-- Next: Qwen native development checks, then music-specialized candidate assessment.
+This scoped development/source-assessment deliverable is complete with explicit
+blockers, not a reliable judge selection. Proposed follow-up: separately version
+MOSS constrained output or Qwen runtime/deadline remediation; verify development
+again before a fresh full pilot. Step needs access; NVIDIA needs verified native
+joint input. No final inference or TASK-021 execution is authorized by this result.
+PR delivery is recorded below; issue #48 remains open until merge.
 
 ## Related files and memory
 
