@@ -8,6 +8,7 @@
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | GitHub issue | [#26](https://github.com/valeesGB/MUSA/issues/26) |
+| GitHub PR | [#27](https://github.com/valeesGB/MUSA/pull/27) |
 | GitHub labels | `area:evaluation`, `documentation` |
 | Dependencies | [TASK-009](TASK-009-engine-cli.md), [TASK-011](TASK-011-proxy-evaluation.md), [TASK-012](TASK-012-full-library-evaluation.md) |
 
