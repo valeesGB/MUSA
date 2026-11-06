@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-002 |
-| Status | draft |
+| Status | active |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | GitHub tracker | [#31](https://github.com/valeesGB/MUSA/issues/31) |
@@ -216,3 +216,7 @@ Planning verification supplies no implementation acceptance or musical-quality e
 - 2026-11-06: Created draft RM-002, registered TASK-015–TASK-022 and organized the
   tracker/milestones at user request. Added verified seed source notes; all
   implementation criteria remain unchecked. RM-001's historical scope is preserved.
+
+## Execution adopted — 2026-11-06
+
+The follow-on user request authorizes execution, superseding the planning-only restriction above. Planning PR #40 is merged. TASK-015 source survey is complete; [matrix](../evaluation/judge-survey-v1.md). No paid hosted calls. Existing first-try human session is excluded by the user; completion still requires independent matched human evidence. Task-specific delivery links follow in owning records.

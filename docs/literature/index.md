@@ -22,6 +22,7 @@ Earlier notes retain their own verification dates.
 | [AudioJudge](audiojudge.md) | Speech-judge methodology, positional/verbosity bias and transfer limits | Verified publisher metadata/abstract; music transfer unvalidated |
 | [CLAIR-A](clair-a.md) | Caption-string judging and limits of adaptation to retrieval | Verified metadata/abstract and official repository; no MUSA evaluation |
 | [Gemini audio understanding](gemini-audio-understanding.md) | Hosted audio-input capability and access/version questions | Official indexed documentation checked; live fetch limited, recheck before implementation |
+| [Local judge survey](judge-local-models-2026-11-06.md), [hosted](judge-hosted-models-2026-11-06.md), [caption](judge-caption-models-2026-11-06.md) | Pinned models, primary sources, licensing, input/resources/cost | Verified 2026-11-06; recommendations, no MUSA results |
 
 ## Related records
 

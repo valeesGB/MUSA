@@ -36,7 +36,7 @@
   [RM-002](roadmaps/RM-002-audio-language-judges.md) studies local, hosted and
   caption-based audio-language judges using audited listening queries and blinded
   top-5 pools. Register the draft roadmap and TASK-015–TASK-022 now; implementation
-  remains unstarted. Survey, protocol freeze, contracts, resumable execution,
+  is authorized by the follow-on execution request. Survey, protocol freeze, contracts, resumable execution,
   reliability controls, human/model comparison and reporting are planned.
   Human agreement requires validated independent matched human data; TASK-014's
   completed interface and top-1 trials do not establish data availability or top-5
@@ -66,3 +66,7 @@ and [dataset specification](datasets/fsld.md). The [catalog audit](experiments/2
 traces the older 9,455 count to published sources; the discrepancy relative to
 9,486 archive files remains unresolved. Field eligibility supports annotation-based
 checks and does not establish independently validated musical correctness.
+
+## RM-002 execution requirements — 2026-11-06
+
+The user authorized execution with GPT-6.1 Sol low-reasoning subagents, preserving frozen retrieval settings and forbidding paid hosted calls. Audit existing human sessions before planning collection. The user explicitly excluded the existing first-try session; it supplies no study evidence. Human agreement and roadmap completion remain pending until usable independent matched human observations exist.

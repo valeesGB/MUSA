@@ -197,7 +197,7 @@ availability. TASK-015's survey is next.
 Live GitHub readback on 2026-11-06 finds RM-001's tracker/task issues and TASK-014
 issue #26 closed. TASK-014's [PR #27](https://github.com/valeesGB/MUSA/pull/27)
 is merged into main. Earlier review-state entries above are historical snapshots.
-RM-002 is planning only; its issues remain open and implementation is unstarted.
+RM-002 execution is authorized. TASK-015 survey is complete; issues remain open pending reviewed PRs. The user excluded the existing first-try human session; no usable human ratings are currently available.
 
 ## Next actions
 
@@ -218,3 +218,7 @@ been established by this reorganization.
 TASK-010 publication: [PR #19](https://github.com/valeesGB/MUSA/pull/19) is open
 against main, unmerged; issue #10 remains open until merge. Branch
 `issue-10-benchmark`, implementation commit `8d3d51d`.
+
+## RM-002 execution — 2026-11-06
+
+TASK-015 source comparison is complete: [survey](evaluation/judge-survey-v1.md). Local Qwen2-Audio and independent captions plus Qwen2.5 text judging are pilot recommendations; Gemini is conditional on verified free-only access. No paid calls authorized or made. Baseline: `uv run pytest -q`, 181 passed. TASK-016 protocol is next.

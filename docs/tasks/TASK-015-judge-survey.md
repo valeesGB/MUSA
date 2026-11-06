@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-015 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | none |
@@ -21,7 +21,7 @@ Produce a traceable comparison and justified shortlist of judge approaches for m
 
 Dependencies: none. Follow the [confirmed scope](../context.md) and
 [RM-002 requirements and proposed defaults](../roadmaps/RM-002-audio-language-judges.md).
-Planning only as of 2026-11-06; evaluation implementation has not started.
+Survey completed on 2026-11-06; pilot recommendations are not measured adoption.
 Use English queries, preserve the frozen retrieval baseline, and keep catalog
 compliance separate from perceived relevance. Human agreement requires validated,
 independent, matched observations; TASK-014 software completion does not establish
@@ -41,14 +41,14 @@ Model versions, sample sizes, budget and thresholds remain TODO until their owni
 
 ## Acceptance criteria
 
-- [ ] The survey covers local direct-audio, hosted direct-audio and caption-based text judging with verified primary links.
-- [ ] The matrix records music/non-speech support evidence, input limits, version pinning, licensing/access, hardware and cost assumptions for each candidate.
-- [ ] A justified pilot shortlist and explicit exclusions are documented; missing evidence is marked TODO rather than inferred as validation.
-- [ ] Source notes are registered and separate published findings from proposed MUSA use and unmeasured performance.
+- [x] The survey covers local direct-audio, hosted direct-audio and caption-based text judging with verified primary links.
+- [x] The matrix records music/non-speech support evidence, input limits, version pinning, licensing/access, hardware and cost assumptions for each candidate.
+- [x] A justified pilot shortlist and explicit exclusions are documented; missing evidence is marked TODO rather than inferred as validation.
+- [x] Source notes are registered and separate published findings from proposed MUSA use and unmeasured performance.
 
 ## Verification evidence
 
-Not started. Required verification: Read every cited primary source and check metadata/links; audit family coverage and the shortlist against the comparison matrix. Record access dates and unresolved claims.
+Completed source audit: [matrix](../evaluation/judge-survey-v1.md) and three registered family notes. All primary links, exact known revisions, limits, licenses and unresolved claims reviewed; `git diff --check` passed. Baseline `uv run pytest -q`: 181 passed. No inference was run. Required verification: Read every cited primary source and check metadata/links; audit family coverage and the shortlist against the comparison matrix. Record access dates and unresolved claims.
 Record commands, outcomes, dates and links in registered experiment notes for
 measured runs. Planning/publication checks do not meet implementation acceptance.
 
@@ -70,3 +70,7 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 ## Change history
 
 - 2026-11-06: Registered planning task with unchecked acceptance; no evaluation implementation.
+
+## Delivery
+
+Dedicated branch `issue-32-judge-survey`; PR link follows publication. Issue remains open until merge.
