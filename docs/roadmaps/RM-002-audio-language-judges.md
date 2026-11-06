@@ -182,13 +182,17 @@ TASK-019's three-family adapter acceptance is complete: [v1.1 local/caption](../
 and [v1.2 hosted](../experiments/2026-11-06-hosted-judge-v1.2.md) real development
 checks, bounded failures, cache invalidation and resume. Optional Flamingo
 limitations/exclusions remain explicit; no reliability claim follows.
-No pilot/final judgments or usable human agreement data exist.
+Pilot judgments are now recorded in TASK-020; no final judgments or usable human agreement data exist.
 
-The user requires one agent and one issue at a time. Current issue #37:
-TASK-020 implementation is in [draft PR #47](https://github.com/valeesGB/MUSA/pull/47),
-based on PR #46 head with prerequisite PRs #42–#46 unmerged. Sequential v1.2
-pilot runs are active; gates and final shortlist remain pending. Stop before
-TASK-021; no final inference or human data collection is authorized here.
+The user requires one agent and one issue at a time. TASK-020's current frozen
+pilot/selection deliverable is complete in [PR #47](https://github.com/valeesGB/MUSA/pull/47),
+open and unmerged with prerequisite PRs #42–#46. [Measured evidence](../experiments/2026-11-06-judge-reliability-pilot.md)
+records local/caption no-go and two fully attempted hosted configurations that
+remain pending under resource-availability handling. The eligible shortlist is
+empty; every exact receipt blocks final inference. This does not establish hosted
+reliability or satisfy M4/final-study/human-agreement completion. No usable human
+observations. Review the PR; any remediation requires a versioned change and fresh
+full pilot. Stop before TASK-021; no final inference or new human collection ran.
 
 ## Planning verification — 2026-11-06
 

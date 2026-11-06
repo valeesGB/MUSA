@@ -2,7 +2,11 @@
 
 ## State
 
-Local and caption/text pilots complete: independently verified no-go decisions. The initial hosted attempt is pending after bounded HTTP 429 failures; its remaining trials are resuming with pacing. A fresh hosted configuration records a ten-second pacing floor and execution CLI identity; no quality settings or thresholds change.
+Recorded observations; frozen pilot complete with an empty eligible shortlist and
+no-go for final inference. Local/caption configurations have measured no-go
+results. Both hosted attempts remain operationally pending, not measured no-go
+classifications, under the frozen resource-availability rule. All scheduled trials
+have terminal records; no configuration has a go receipt.
 
 ## Updated
 
@@ -12,7 +16,9 @@ Local and caption/text pilots complete: independently verified no-go decisions. 
 
 [TASK-020](../tasks/TASK-020-judge-pilot.md), [RM-002](../roadmaps/RM-002-audio-language-judges.md),
 [protocol v1.2](../evaluation/judge-protocol-v1.2.md),
-[adapter acceptance](2026-11-06-hosted-judge-v1.2.md).
+[adapter acceptance](2026-11-06-hosted-judge-v1.2.md),
+[PR #47](https://github.com/valeesGB/MUSA/pull/47),
+[complete generated tables](artifacts/judge-reliability-pilot-v1.2/summary.md).
 
 ## Question and reproducibility context
 
@@ -122,40 +128,129 @@ It is analysis evidence, not an executable private go receipt. Exact receipt
 validation replays the original saved pilot evidence. Verification uses a writable
 Numba cache (`NUMBA_CACHE_DIR=/tmp/musa-numba`) when sandboxed.
 
+### Hosted paced configuration
+
+After preserving the initial pending attempt, configure a fresh pilot:
+
+```sh
+uv run --no-sync --env-file .env python scripts/configure_judge.py \
+  --family hosted_audio --device cpu --protocol benchmarks/judges/v1.2 \
+  --zero-charge-evidence /home/giacolees/.config/musa/hosted-zero-charge-evidence-v1.2.json \
+  --minimum-request-interval-seconds 10 \
+  --output output/judges/v1.2/pilot/hosted-paced/config.json
+uv run --no-sync python scripts/prepare_judge_pilot.py --device cpu \
+  --pool-dir output/judges/v1/pools --protocol benchmarks/judges/v1.2 \
+  --config output/judges/v1.2/pilot/hosted-paced/config.json \
+  --output output/judges/v1.2/pilot/hosted-paced/plan.json
+```
+
+Use the same hosted first-presentation/restart/full-run/summary commands with
+`hosted-paced` in place of `hosted`. Pacing is a floor enforced from configuration,
+not a caller preference; its clock persists across process restarts. The source
+modules remain frozen at `a540056`; the execution CLI is bound independently by
+its recorded SHA-256 at `ba5c762`. Original retry budgets and terminal manifests
+are never reset. The new configuration invalidates caches and reruns all 102
+presentations. This is one resource-recovery attempt, not iterative quality tuning.
+
 ## Outputs and observations
 
-Local completion: 102/102 distinct judge presentations, zero missing work and
-zero terminal errors. Independent verification reparsed all 102 raw responses and
-recomputed all nine applicable gates. No-go: order 0/10, identity 0/10,
-real-over-silence 6/10 and silence 0/10. Coverage 42/42, errors 0/42, repeats
-10/10, corruption 2/2 and leakage 20/20 pass. Caption verbosity is not applicable.
-[Sanitized local evidence](artifacts/judge-reliability-pilot-v1.2/local.json).
+The [generated report](artifacts/judge-reliability-pilot-v1.2/summary.md) contains
+every numerator, denominator, unrounded comparison threshold/result, exact
+configuration/plan/protocol/pool hashes, latency, loading, usage, costs and coverage.
+Regenerate it without private account fields:
 
-Caption/text completion: 112/112 distinct presentations and 43 independently
-generated captions, zero caption failures or missing work. Both original-run and
-offline sanitized-bundle verification reparse all 112 raw responses and reproduce
-all ten gates. No-go: coverage 10/42, repeats 4/10, order 3/10 and mismatch 1/10.
-[Sanitized caption evidence](artifacts/judge-reliability-pilot-v1.2/caption.json).
+```sh
+uv run --no-sync python scripts/report_judge_pilot.py \
+  docs/experiments/artifacts/judge-reliability-pilot-v1.2/local.json \
+  docs/experiments/artifacts/judge-reliability-pilot-v1.2/caption.json \
+  docs/experiments/artifacts/judge-reliability-pilot-v1.2/hosted-initial.json \
+  docs/experiments/artifacts/judge-reliability-pilot-v1.2/hosted-paced.json \
+  --output docs/experiments/artifacts/judge-reliability-pilot-v1.2/summary.md
+```
 
-Hosted resource recovery: the initial unpaced attempt encountered HTTP 429. Each
-trial retains its original maximum of three attempts; no failed terminal entry is
-reset. The user explicitly requested continued work. Remaining presentations resume
-at ten-second gaps, with the interrupted presentation using its remaining attempt
-budget. Its resource failures keep that attempt pending, regardless of quality
-counters. A separate fresh pilot uses a new configuration hash with
-`minimum_request_interval_seconds=10` and `execution_cli_sha256`; CLI validates
-its own hash and persists a pacing clock across restarts. Same protocol v1.2,
-model/revision, prompts, decoding, pool, controls and thresholds. This changes
-operational availability handling only; no quality outcome motivates a prompt or
-threshold change. Preserve both attempts and report them independently.
+- **Local — no-go:** 102/102 distinct presentations, zero errors/missing work.
+  Order 0/10, identity 0/10, real-over-silence 6/10 and silence 0/10 fail.
+  All 42 ordinary scores are 3; all 40 pairwise outputs prefer first. Repeat
+  stability alone does not demonstrate usefulness.
+- **Caption/text — no-go:** 112/112 distinct presentations, 43 independent captions,
+  zero generation failures/missing work. Coverage 10/42, repeats 4/10, order 3/10
+  and mismatch 1/10 fail. Identity and verbosity each pass at 9/10. There are 47
+  overall abstentions; complete caption records/provenance are retained.
+- **Hosted initial — pending:** all 102 presentations have terminal records, 84
+  successful and 18 failed. Terminal failures: ten rate limits, two server errors,
+  six malformed responses. The interrupted presentation resumed within its original
+  three-attempt budget; one reserved attempt has unknown provider/usage accounting.
+  All exhausted terminal budgets remain unchanged. Initial interruption summary/
+  receipt snapshots remain in `hosted/quota-interruption-{summary,receipt}.json`.
+- **Hosted paced — pending:** a fresh exact configuration reran all 102
+  presentations: 94 successful, eight failed (one server error and seven malformed
+  responses), no missing work or terminal 429. Coverage 40/42, ordinary errors
+  2/42, repeat stability 9/10 and identity 9/10 pass their numeric gates; order
+  4/10, mismatch 4/10 and silence 5/10 fail. Resource failures retain precedence
+  in the overall pending decision; do not relabel this a measured hosted no-go.
+  Every HTTP-200 response reports `gemini-3.5-flash-lite`; underlying provider
+  weight/version drift cannot be independently audited.
 
-TODO: Final hosted measured gates and aggregate comparison.
-73 focused judging checks pass, including ten study checks; exact reversal, failed caption raw-usage preservation, raw-response recomputation, receipt tampering and final isolation are covered. A sandbox preflight could not write the existing
-librosa/Numba cache and produced input failures before inference; its plan is
-preserved in `local-sandbox-preflight`. Early implementation/interrupt development
-runs remain in `local-development-first`, `local-interruption-development` and `local-order-identity-development`, `local-silence-cache-development` and `captioner-silence-cache-development`. Deterministic code review caught the need to preserve opaque candidate IDs across exact reversal; the corrected planner was refrozen before the complete pilot.
-They are excluded from pilot decisions. A later cache audit found silence units sharing a query could reuse a generation; the planner now binds each silence trial to its selected real unit and both planning and analysis reject any duplicate generation cache key. Synthetic end-to-end checks require one actual generation/manifest for every scheduled request. All affected families/configurations are refrozen and rerun; no prompt, decoding or threshold settings were tuned. The complete frozen pilot starts only
-with the finalized implementation/configurations; no settings were tuned on outputs.
+All four configurations pass corruption 2/2 and leakage 20/20, with zero provider
+attempts for those checks. Each has exactly ten repeat units and ten order pairs,
+meeting both minimum-ten requirements. No threshold is compared after rounding.
+All 75 ranked slots are retained: 44 ready memberships (42 units), 12 empty,
+16 over-limit and three overlap-withheld. Original pool artifact/audio hashes,
+source query/configuration hashes and disjoint split ownership are unchanged.
+The hosted recovery changes only pacing and CLI identity; all 102 inference
+inputs match the initial hosted plan after removing runtime locators.
+
+### Verification
+
+```sh
+NUMBA_CACHE_DIR=/tmp/musa-numba uv run --no-sync pytest \
+  tests/test_judge_study.py tests/test_judge_runner.py \
+  tests/test_judge_configuration.py tests/test_judge_caption.py \
+  tests/test_judge_hosted.py tests/test_judge_local.py \
+  tests/test_judge_structured.py tests/test_judge_protocol.py -q
+```
+
+74 focused checks pass, including eleven study checks: deterministic selection
+independent of pool serialization, unique generation keys, exact reversal with
+stable opaque IDs, identical-input handling, caption failures/verbosity provenance,
+leakage rejection, exact threshold boundaries, receipt tampering, interruption/
+resume, final isolation and execution pacing/CLI identity. Real first-presentation
+process restart reused completed work; ten repeats per configuration were separate
+generations. The pacing clock persisted across hosted process restart.
+
+Independent verification of both original saved runs and sanitized bundles
+reparsed 392 schema-valid raw responses, confirmed all 13 malformed responses fail
+the strict contract, and recounted all 37 applicable gate comparisons. All four
+actual non-go receipts reject final inference before any provider call. Credentials,
+project identifier and runtime-locator checks pass for the sanitized artifacts.
+No model/prompt/decoding/rubric/retrieval/threshold settings were tuned on outcomes.
+
+Implementation preflights are preserved separately and excluded from all pilot
+metrics: `local-sandbox-preflight`, `local-development-first`,
+`local-interruption-development`, `local-order-identity-development`,
+`local-silence-cache-development` and `captioner-silence-cache-development` under
+`output/judges/v1.2/pilot`. Sandbox cache restrictions initially prevented
+resampling. Deterministic review corrected exact candidate-ID reversal and silence
+cache separation; both planning and analysis now reject duplicate generation keys.
+Affected runtime identities were refrozen and full pilots rerun. These changes
+correct execution accounting, not quality settings.
+
+### Decision and proposed remediation
+
+The eligible shortlist is empty: **no-go for TASK-021/final inference**. This is
+the completed current pilot/selection deliverable, not a claim that hosted
+reliability is fully measured or that every candidate was rejected on quality.
+Both hosted identities remain pending and have no authorization receipt. Prior
+bounded failures and the full paced recovery attempt remain independently visible.
+
+Do not repair responses, tune on these pilot queries, increase exhausted retry
+budgets, switch to paid resources or start final inference. Any subsequent
+remediation must be separately versioned, developed only on the development split
+and followed by a fresh full pilot. Proposed work: investigate local constant-score/
+position behavior; improve caption information and text-judge abstention handling;
+and resolve exact-model free-resource availability/strict hosted output failures.
+None of those proposals is implemented or presumed to succeed here. Optional
+Flamingo remains excluded and other pending candidates deferred.
 
 ## Interpretation and limits
 

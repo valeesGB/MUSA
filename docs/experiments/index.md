@@ -55,4 +55,4 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [Hosted v1.2 acceptance](2026-11-06-hosted-judge-v1.2.md): two real strict hosted pointwise/pairwise judgments, unchanged resume and 63 targeted tests; no reliability claim.
 
-- [Judge reliability pilot](2026-11-06-judge-reliability-pilot.md): sequential v1.2 frozen controls and exact-configuration gates; execution in progress.
+- [Judge reliability pilot](2026-11-06-judge-reliability-pilot.md): completed v1.2 frozen pilot: local/caption no-go, hosted attempts resource-aware pending, empty eligible shortlist; 74 tests and offline reproducible evidence.

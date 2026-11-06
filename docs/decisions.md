@@ -46,6 +46,28 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Empty pilot shortlist / no final inference:** current local and
+  caption configurations fail predeclared reliability controls. Initial and fresh
+  paced hosted configurations retain resource-aware pending decisions, with all
+  trials and errors preserved; no exact configuration has a go receipt. Freeze an
+  empty eligible shortlist and stop before TASK-021. The pilot/negative selection
+  deliverable is complete; hosted reliability and roadmap/human-study completion
+  remain unresolved. Any remediation must be separately versioned, developed only
+  on development data and followed by a fresh full pilot. Do not tune on these
+  outcomes, reset retry budgets, repair outputs or silently adopt another model.
+  [Experiment and exact evidence](experiments/2026-11-06-judge-reliability-pilot.md).
+
+- **2026-11-06 — Hosted pilot resource recovery:** retain the initial hosted
+  attempt and all exhausted retry budgets. After the user's continued-work
+  instruction, finish its remaining trials with pacing, then run one fresh v1.2
+  configuration with a ten-second presentation floor and exact execution CLI hash.
+  The pacing clock survives restart. Model/revision, prompts, decoding, controls,
+  all 102 inference inputs, pool and thresholds remain unchanged. This addresses
+  observed HTTP 429 availability without tuning on quality outcomes. Server
+  failures remain pending under the frozen availability handling; no paid calls,
+  response repair, retry-budget reset or final inference is authorized.
+  [Pilot evidence and commands](experiments/2026-11-06-judge-reliability-pilot.md).
+
 - **2026-11-06 — Exact-configuration pilot gates:** execute all protocol v1.2
   controls on the existing eligible pilot pool without changing retrieval or
   thresholds. Save raw responses, independent caption provenance and complete

@@ -14,6 +14,16 @@ from musa.judging.runner import Runner, prepare_audio
 from musa.judging.study import verify_seal
 
 
+def parse_raw(raw, request):
+    def unique(pairs):
+        result={}
+        for key,value in pairs:
+            if key in result: raise ValueError('duplicate JSON key')
+            result[key]=value
+        return result
+    return JudgeJudgment.model_validate(json.loads(raw,object_pairs_hook=unique)).validate_for(request)
+
+
 def verify(base, artifact=False):
     if artifact:
         bundle=json.loads(base.read_text())
@@ -41,6 +51,7 @@ def verify(base, artifact=False):
         return ExecutionInput.model_validate(value)
     groups = defaultdict(list)
     raw_checked = 0
+    malformed_confirmed = 0
     for item in plan['items']:
         ex = restore_execution(item['execution'])
         judgment = None
@@ -56,9 +67,16 @@ def verify(base, artifact=False):
                 assert manifest.execution == ex and manifest.config == config
             for attempt in manifest.attempts:
                 if attempt.status == 'ok':
-                    parsed = JudgeJudgment.model_validate_json(attempt.raw_response).validate_for(ex.request)
+                    parsed = parse_raw(attempt.raw_response,ex.request)
                     assert parsed == attempt.judgment
                     raw_checked += 1
+                elif attempt.raw_response is not None and attempt.error and attempt.error.code in ('malformed_output','malformed_response'):
+                    try:
+                        parse_raw(attempt.raw_response,ex.request)
+                    except ValueError:
+                        malformed_confirmed+=1
+                    else:
+                        raise AssertionError('response marked malformed validates independently')
             judgment = manifest.attempts[-1].judgment
         groups[item['control']].append((item, ex, judgment))
     def score(row):
@@ -120,7 +138,7 @@ def verify(base, artifact=False):
         passed=Fraction(n,d)<=t if name=='permanent_error_fraction_at_most' else Fraction(n,d)>=t
         assert passed==m['passed'],name
     print(json.dumps(dict(family=config.family,raw_responses_checked=raw_checked,
-        gates_recomputed=len(counts),decision=summary['decision'])))
+        malformed_responses_confirmed=malformed_confirmed,gates_recomputed=len(counts),decision=summary['decision'])))
 
 
 if __name__=='__main__':

@@ -16,16 +16,17 @@ these are annotation-based checks, not independent musical validation.
 
 [RM-001](roadmaps/RM-001-multimodal-retrieval.md) is completed; all milestones M1 through M5 are met with passing tests and verified artifacts. The previous manuscript build report was 32 pages; this work changed no LaTeX and did not rebuild the PDF.
 
-[RM-002](roadmaps/RM-002-audio-language-judges.md) is active. TASK-015–018 are
-implemented; [TASK-019](tasks/TASK-019-judge-adapters.md) now meets all adapter
-acceptance criteria: local/caption v1.1 and real hosted v1.2 pointwise/pairwise
-checks. [PR #46](https://github.com/valeesGB/MUSA/pull/46) is ready for review,
-unmerged; issue #36 remains open. [Hosted evidence](experiments/2026-11-06-hosted-judge-v1.2.md)
-records 63 passing targeted tests and model-bound user-attested disabled billing.
-Optional Flamingo candidates have explicit format/pairwise exclusions; other
-pending local candidates are deferred. No paid calls or final study ran.
-TASK-020 is now in progress on `issue-37-judge-reliability`: deterministic planning/analysis and focused checks pass; fresh v1.2 family runs are sequential in [draft PR #47](https://github.com/valeesGB/MUSA/pull/47). Pilot decisions pending; stop before TASK-021. Human/model
-agreement still requires independent matched human data.
+[RM-002](roadmaps/RM-002-audio-language-judges.md) is active. TASK-015–020's current
+implementation/pilot deliverables are complete; PRs #42–#47 are open and unmerged.
+[TASK-020 evidence](experiments/2026-11-06-judge-reliability-pilot.md) records local
+and caption/text no-go, plus original and fresh paced hosted attempts that remain
+resource-aware pending. All trials/controls are recorded with no missing work;
+74 tests pass and independent raw/bundle analysis reproduces every gate. The
+eligible shortlist is empty: no-go for final inference, all exact receipts block.
+[PR #47](https://github.com/valeesGB/MUSA/pull/47) is open for review, unmerged;
+issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remains
+pending, and zero usable human observations support no agreement claim. No paid
+calls, final study, retrieval changes or human collection occurred.
 
 Earlier progress entries below retain their historical blocked/review states;
 the current task record and this summary take precedence.
@@ -208,11 +209,11 @@ RM-002 execution is authorized. TASK-015 survey is complete; issues remain open 
 
 ## Next actions
 
-1. Review TASK-015–018 PRs #42–#45; implementations are complete, PRs unmerged.
-2. TASK-019: review the draft adapters/runner PR and resolve the remaining hosted access/smoke
-   acceptance gap before proceeding to the pilot. No paid calls authorized.
-3. Work one issue at a time with one agent, targeted checks and concise output,
-   as requested on 2026-11-06. Do not resume parallel roadmap execution.
+1. Review unmerged prerequisite PRs #42–#46 and pilot/evidence PR #47.
+2. Keep TASK-021 gated off: no exact configuration has a pilot go receipt.
+3. Any later remediation uses a separately versioned change, development-only
+   work and a fresh full pilot; retain hosted availability as pending. Continue
+   one agent/one issue at a time and collect no human data under this task.
 
 ## Blockers and limits
 
