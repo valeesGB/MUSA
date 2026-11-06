@@ -74,4 +74,4 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 
 ## Delivery
 
-Branch `issue-33-protocol`; PR link follows publication. Issue #33 remains open until merge.
+Branch `issue-33-protocol`; [PR #43](https://github.com/valeesGB/MUSA/pull/43) is open for review against main, unmerged. Issue #33 remains open until merge.

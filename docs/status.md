@@ -226,3 +226,5 @@ TASK-015 source comparison is complete: [survey](evaluation/judge-survey-v1.md).
 Survey delivery: [PR #42](https://github.com/valeesGB/MUSA/pull/42), open for review against main, unmerged, `Closes #32`. Issue #32 remains open. Hosted access inventory found no Gemini/Google API key, project identifier or zero-charge evidence in the process environment and no repository `.env`; no hosted inference can currently run.
 
 TASK-016 protocol v1 is frozen before inference; [verification](experiments/2026-11-06-judge-protocol.md), seven passing tests. TASK-017 pools and TASK-018 contracts are active in isolated worktrees. Final judgments remain gated by the pilot.
+
+Protocol delivery: [PR #43](https://github.com/valeesGB/MUSA/pull/43), open for review against main, unmerged, `Closes #33`; depends on #42. Issues remain open until merge.
