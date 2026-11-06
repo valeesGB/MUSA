@@ -7,6 +7,7 @@ import hashlib
 import io
 import json
 import os
+import struct
 from pathlib import Path
 import tempfile
 import time
@@ -68,9 +69,12 @@ def prepare_audio(candidate_id: str, source: Path, expected_sha256: str | None,
         mono = samples.mean(axis=1)
         if rate != 16000:
             mono = librosa.resample(mono, orig_sr=rate, target_sr=16000, res_type='soxr_hq')
-        output = io.BytesIO()
-        sf.write(output, mono.astype('float32'), 16000, format='WAV', subtype='FLOAT')
-        data = output.getvalue()
+        # libsndfile's FLOAT writer adds a PEAK chunk with wall-clock time.
+        # A minimal IEEE-float RIFF envelope keeps identical waveforms byte-stable.
+        pcm = mono.astype('<f4').tobytes()
+        data = (b'RIFF' + struct.pack('<I', 36 + len(pcm)) + b'WAVEfmt '
+                + struct.pack('<IHHIIHH', 16, 3, 1, 16000, 64000, 4, 32)
+                + b'data' + struct.pack('<I', len(pcm)) + pcm)
         processed_hash = hashlib.sha256(data).hexdigest()
         target = processed_dir / f'{processed_hash}.wav'
         target.parent.mkdir(parents=True, exist_ok=True)

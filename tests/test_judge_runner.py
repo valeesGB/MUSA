@@ -125,6 +125,9 @@ def test_preprocessing_mean_resample_no_crop_and_source_rehash(tmp_path):
     sha = hashlib.sha256(source.read_bytes()).hexdigest()
     asset = prepare_audio('opaque',source,sha,tmp_path / 'processed')
     data, rate = sf.read(asset.path)
+    assert b'PEAK' not in Path(asset.path).read_bytes()[:80]
+    again = prepare_audio('opaque',source,sha,tmp_path / 'processed')
+    assert again.processed_audio_sha256 == asset.processed_audio_sha256
     assert rate == 16000 and data.ndim == 1 and len(data) == 16000
     assert data[100:-100].mean() == pytest.approx(.4,abs=1e-4)
     assert prepare_audio('opaque',source,'a'*64,tmp_path / 'processed').status == 'error'
