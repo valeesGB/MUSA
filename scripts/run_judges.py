@@ -54,7 +54,11 @@ def main():
     if config.family=='local_audio':
         from musa.judging.local import LocalAudioAdapter
         from musa.judging.qwen_runtime import QwenRuntime
-        adapter=LocalAudioAdapter(QwenRuntime(config.model_id,config.model_revision,a.device))
+        if config.environment.get('candidate_runtime') == 'qwen3_omni_moe':
+            from musa.judging.omni import OmniAdapter
+            adapter=OmniAdapter(device=a.device)
+        else:
+            adapter=LocalAudioAdapter(QwenRuntime(config.model_id,config.model_revision,a.device))
     elif config.family=='caption_text':
         from musa.judging.caption import TextCaptionAdapter
         from musa.judging.qwen_runtime import QwenRuntime

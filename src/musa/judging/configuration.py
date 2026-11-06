@@ -21,7 +21,7 @@ def build_config(family: str, protocol_dir: Path, *, device: str = 'cuda:0',
     prompt_file = 'caption_prompt.txt' if caption_generation else 'prompt.txt'
     prompt = (protocol_dir / prompt_file).read_text()
     packages = {}
-    for name in ('torch','transformers','accelerate','librosa','soundfile','numpy','pydantic','requests','soxr','lm-format-enforcer','interegular'):
+    for name in ('torch','transformers','accelerate','librosa','soundfile','numpy','pydantic','requests','soxr','lm-format-enforcer','interegular','torchvision','pillow','huggingface-hub','tokenizers'):
         try:
             packages[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
@@ -40,7 +40,13 @@ def build_config(family: str, protocol_dir: Path, *, device: str = 'cuda:0',
     if family == 'hosted_audio':
         model_id = p.get('hosted_model', {}).get('model_id', 'gemini-3.8-flash')
         revision = p.get('hosted_model', {}).get('model_revision', model_id)
-    decoding = dict(p['preprocessing']['generation'])
+    local = p.get('local_model') if family == 'local_audio' and not caption_generation else None
+    if local:
+        model_id, revision = local['model_id'], local['model_revision']
+        env.update(candidate_runtime=local['runtime'], gpu_devices=local['gpu_devices'],
+            attention_implementation='sdpa', max_memory_per_gpu='40GiB',
+            package_lock_sha256=sha256_file(repository / 'requirements/omni.lock'))
+    decoding = dict(local['generation'] if local else p['preprocessing']['generation'])
     if caption_generation or family == 'hosted_audio':
         decoding.pop('format_enforcer', None)
     if family == 'hosted_audio' and 'hosted_model' in p:
@@ -52,7 +58,7 @@ def build_config(family: str, protocol_dir: Path, *, device: str = 'cuda:0',
         preprocessing={'sample_rate':16000,'channels':'arithmetic_mean','duration_limit_seconds':30,
                        'long_input':'reject','resampler':'soxr_hq','normalization':False,'output':'WAV_FLOAT32'},
         decoding=decoding, environment=env, seed=p['seed'],
-        timeout_seconds=120.0, max_attempts=p['preprocessing']['max_attempts'], retry_backoff=[1.0,2.0])
+        timeout_seconds=float(local['timeout_seconds']) if local else 120.0, max_attempts=p['preprocessing']['max_attempts'], retry_backoff=[1.0,2.0])
 
 
 def validate_runtime_config(config: RunConfig, protocol_dir: Path, *, device: str,

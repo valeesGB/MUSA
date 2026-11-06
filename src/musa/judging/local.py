@@ -32,6 +32,10 @@ class LocalAudioAdapter:
         self.runtime = runtime
         self.device = device
 
+    def parse_response(self, raw, request):
+        json.loads(raw,object_pairs_hook=_reject_duplicate_keys)
+        return JudgeJudgment.model_validate_json(raw).validate_for(request)
+
     def judge(self, execution: ExecutionInput, config: RunConfig) -> AdapterResult:
         request = execution.request
         if request.family != 'local_audio' or config.family != 'local_audio':
@@ -73,8 +77,7 @@ class LocalAudioAdapter:
             return AdapterResult(judgment=error_judgment(request,'timeout','Local generation exceeded its deadline.',retryable=True),raw_response=raw,usage=usage)
         try:
             # Reject ambiguous duplicate keys before strict model validation.
-            json.loads(raw,object_pairs_hook=_reject_duplicate_keys)
-            judgment = JudgeJudgment.model_validate_json(raw).validate_for(request)
+            judgment = self.parse_response(raw,request)
         except (ValueError,TypeError):
             return AdapterResult(judgment=error_judgment(request,'malformed_output','Response failed strict JSON or request validation.'),raw_response=raw,usage=usage)
         return AdapterResult(judgment=judgment,raw_response=raw,usage=usage)

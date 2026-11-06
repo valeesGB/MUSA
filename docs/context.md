@@ -76,3 +76,11 @@ The user authorized execution with GPT-6.1 Sol low-reasoning subagents, preservi
 The user replaced parallel roadmap execution with one agent working on one issue
 at a time, concise output and targeted checks. Subagents require a new explicit
 request. The [task registry](tasks/index.md) and [status](status.md) own the active issue; stop after its verified delivery or a concrete blocker. TASK-020 execution is authorized; stop before TASK-021. No paid hosted calls remain authorized.
+
+## Open-model follow-up — 2026-11-06
+
+The user authorized [TASK-023](tasks/TASK-023-open-audio-judges.md): newer local
+open-weight judge development, starting with Qwen3-Omni Thinking, and assessment
+of MOSS-Music, FIGMA and NVIDIA Audio Flamingo. Step-Audio-R1 remains a candidate.
+Keep the prior pilot intact, require a fresh candidate-specific reliability pilot,
+and stop before TASK-021. No paid calls or new human collection authorized.

@@ -28,6 +28,12 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
+Current follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
+active on `task-023-open-audio-judges`, based on unmerged PR #47. The user authorized
+newer open-weight judge development and requested MOSS-Music, FIGMA and NVIDIA
+Audio Flamingo assessment. Qwen3-Omni is pinned and downloading into an isolated
+runtime; no new model is accepted and final inference remains gated.
+
 Earlier progress entries below retain their historical blocked/review states;
 the current task record and this summary take precedence.
 

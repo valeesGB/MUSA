@@ -1,0 +1,2 @@
+-r flamingo.lock
+torchvision==0.21.0

@@ -41,3 +41,7 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Self-hosted judge test matrix](judge-survey-v1.md#self-hosted-test-matrix-extension--2026-11-06): five user-requested candidates, pending local resource, format and reliability checks; frozen study unchanged.
 
 - [Judge protocol v1.2](judge-protocol-v1.2.md): explicit 3.5 Flash-Lite hosted replacement and optional Flamingo exclusions; frozen development amendment, fresh pilot required.
+
+- [Open-weight judge candidates v2](judge-open-candidates-v2.md): pinned Qwen3/MOSS/Step audit, user-requested FIGMA and original NVIDIA runtime assessment; development only, no adoption.
+
+- [Judge protocol v1.3](judge-protocol-v1.3.md): frozen local Qwen3-Omni native-reasoning development override; prior prompts, control counts and thresholds unchanged, fresh pilot required.

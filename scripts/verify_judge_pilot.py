@@ -14,7 +14,12 @@ from musa.judging.runner import Runner, prepare_audio
 from musa.judging.study import verify_seal
 
 
-def parse_raw(raw, request):
+def parse_raw(raw, request, output_format=None):
+    if output_format == 'optional-native-think-then-strict-json-v1':
+        if raw.strip().startswith('<think>'):
+            if raw.count('<think>') != 1 or raw.count('</think>') != 1:
+                raise ValueError('ambiguous native reasoning channel')
+            raw=raw.split('</think>',1)[1].strip()
     def unique(pairs):
         result={}
         for key,value in pairs:
@@ -67,12 +72,12 @@ def verify(base, artifact=False):
                 assert manifest.execution == ex and manifest.config == config
             for attempt in manifest.attempts:
                 if attempt.status == 'ok':
-                    parsed = parse_raw(attempt.raw_response,ex.request)
+                    parsed = parse_raw(attempt.raw_response,ex.request,config.decoding.get('output_format'))
                     assert parsed == attempt.judgment
                     raw_checked += 1
                 elif attempt.raw_response is not None and attempt.error and attempt.error.code in ('malformed_output','malformed_response'):
                     try:
-                        parse_raw(attempt.raw_response,ex.request)
+                        parse_raw(attempt.raw_response,ex.request,config.decoding.get('output_format'))
                     except ValueError:
                         malformed_confirmed+=1
                     else:

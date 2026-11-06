@@ -228,3 +228,11 @@ Planning verification supplies no implementation acceptance or musical-quality e
 ## Execution adopted — 2026-11-06
 
 The follow-on user request authorizes execution, superseding the planning-only restriction above. Planning PR #40 is merged. TASK-015 source survey is complete; [matrix](../evaluation/judge-survey-v1.md). No paid hosted calls. Existing first-try human session is excluded by the user; completion still requires independent matched human evidence. Task-specific delivery links follow in owning records.
+
+## Open-model follow-up — 2026-11-06
+
+[TASK-023](../tasks/TASK-023-open-audio-judges.md), [issue #48](https://github.com/valeesGB/MUSA/issues/48),
+is authorized after the empty pilot shortlist. Develop Qwen3-Omni Thinking first;
+assess Step-Audio-R1 and the user-requested MOSS-Music, FIGMA and NVIDIA Audio
+Flamingo sources. Require native development acceptance before a fresh unchanged-
+threshold pilot. Preserve earlier outcomes. No TASK-021/final or human collection.

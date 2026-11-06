@@ -6,4 +6,4 @@ IDs are permanent. Allocate the next unused number; retain completed and superse
 | ID | Title | Status | Updated | Record | Next task |
 | --- | --- | --- | --- | --- | --- |
 | RM-001 | MUSA multimodal music-library retrieval | completed | 2026-11-05 | [Roadmap](RM-001-multimodal-retrieval.md) · [Tracker #1](https://github.com/valeesGB/MUSA/issues/1) | All milestones M1–M5 completed |
-| RM-002 | Audio-language judges for retrieval evaluation | active | 2026-11-06 | [Roadmap](RM-002-audio-language-judges.md) · [Tracker #31](https://github.com/valeesGB/MUSA/issues/31) · [Planning PR #40](https://github.com/valeesGB/MUSA/pull/40) (merged) | TASK-020 complete: empty shortlist/no-go; hosted pending. PR #47 open, unmerged; TASK-021 gated off, no go receipt |
+| RM-002 | Audio-language judges for retrieval evaluation | active | 2026-11-06 | [Roadmap](RM-002-audio-language-judges.md) · [Tracker #31](https://github.com/valeesGB/MUSA/issues/31) · [Planning PR #40](https://github.com/valeesGB/MUSA/pull/40) (merged) | TASK-023 active: newer open-weight candidate development, issue #48; prior pilot/no-go preserved, TASK-021 gated off |
