@@ -110,6 +110,7 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   RRF k=60 on all eligible ranks including zero lexical scores. Established
   defaults avoid evaluation tuning; canonical ties ensure repeatability. Missing
   dense coverage fails explicitly. [Exact policy and primary references](design/lexical-fusion-v1.md).
+
 - **2026-11-05 — Benchmark v1:** adopt balanced 14-request development and
   14-request evaluation suites as small diagnostic probes, fixed numeric acoustic
   thresholds without adjective-validity claims, full-candidate RRF60, and ID-only

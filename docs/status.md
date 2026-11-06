@@ -33,10 +33,9 @@ this work changed no LaTeX and did not rebuild the PDF.
   completes all five ablations on 400 loops, 70 consistent outcomes and 2,450 timed
   retrieval samples with zero failures. All 175 tests pass. Original-request
   joint compliance at k=5 is A 13/60, B 42/60, C 36/60, D 42/60 and D-no-BM25 42/60;
-  fixed denominators retain empty/absent slots. Annotation checks remain descriptive,
+  [PR #23](https://github.com/valeesGB/MUSA/pull/23) is open for review, unmerged;
+  issue #11 remains open until merge. Fixed denominators retain empty/absent slots. Annotation checks remain descriptive,
   not independent validity or semantic relevance. Full scaling is frozen; TASK-012 next.
-
-
 - [TASK-009](tasks/TASK-009-engine-cli.md): reusable strict Python engine and JSON
   CLI verified with 161 tests and real 400-loop CPU examples. [Evidence](experiments/2026-11-05-engine-cli.md)
   records exact Python/CLI Response equality, strict constrained retrieval and
@@ -48,18 +47,17 @@ this work changed no LaTeX and did not rebuild the PDF.
 - [TASK-008](tasks/TASK-008-bm25-fusion.md): exact catalog BM25 and complete
   eligible equal-weight RRF ranks; [verification](experiments/2026-11-05-bm25-fusion.md)
   records 158 passing tests and deterministic real-proxy traces. TASK-009 next.
-  [PR #21](https://github.com/valeesGB/MUSA/pull/21) is open for review against
-  `main`, unmerged; issue #8 remains open until merge.
+  [PR #21](https://github.com/valeesGB/MUSA/pull/21) is open for review, unmerged;
+  issue #8 remains open until merge.
   No semantic-quality or benchmark-performance claim.
-
 
 - [TASK-007](tasks/TASK-007-strict-filters.md): strict catalog/acoustic eligibility
   with annotated-first tempo, explicit half/double, exact keys and complete
   diagnostics. [Evidence](experiments/2026-11-05-strict-filters.md): 147 tests pass;
   read-only 400-row proxy checks and impossible requests pass. Ranking integration
   remains TASK-008/009; no musical-quality claim.
-  [PR #18](https://github.com/valeesGB/MUSA/pull/18) is open for review against
-  `main`, unmerged; issue #7 remains open until merge.
+  [PR #29](https://github.com/valeesGB/MUSA/pull/29) is open for review, unmerged;
+  issue #7 remains open until merge.
 
 - [TASK-006](tasks/TASK-006-dense-retrieval.md): resumable frozen CLAP extraction
   and exact cosine search. [Evidence](experiments/2026-11-05-dense-retrieval.md):
