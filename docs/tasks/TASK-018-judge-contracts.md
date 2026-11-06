@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-018 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | [TASK-016](TASK-016-judge-protocol.md) |
@@ -21,7 +21,7 @@ Specify one versioned contract for heterogeneous judge inputs, validated outputs
 
 Dependencies: [TASK-016](TASK-016-judge-protocol.md). Follow the [confirmed scope](../context.md) and
 [RM-002 requirements and proposed defaults](../roadmaps/RM-002-audio-language-judges.md).
-Planning only as of 2026-11-06; evaluation implementation has not started.
+Contract implementation completed 2026-11-06; real adapter execution remains TASK-019.
 Use English queries, preserve the frozen retrieval baseline, and keep catalog
 compliance separate from perceived relevance. Human agreement requires validated,
 independent, matched observations; TASK-014 software completion does not establish
@@ -42,15 +42,15 @@ Model versions, sample sizes, budget and thresholds remain TODO until their owni
 
 ## Acceptance criteria
 
-- [ ] Schemas validate requests, judgments and run manifests for all three judge families, including caption provenance.
-- [ ] Judgments represent bounded scores, ties, abstentions, unsupported dimensions, malformed responses and provider/input failures without fabricating scores.
-- [ ] Manifests bind input/audio hashes, protocol/prompt/rubric hashes, model/provider revision, preprocessing, decoding, environment and seeds where supported.
-- [ ] Cache identity and resumable state prevent reuse across changed audio, captions, models or prompts and preserve failed-attempt accounting.
-- [ ] Fixtures cover valid output, schema/range errors, missing audio, unsupported capability and blinded/unblinded separation.
+- [x] Schemas validate requests, judgments and run manifests for all three judge families, including caption provenance.
+- [x] Judgments represent bounded scores, ties, abstentions, unsupported dimensions, malformed responses and provider/input failures without fabricating scores.
+- [x] Manifests bind input/audio hashes, protocol/prompt/rubric hashes, model/provider revision, preprocessing, decoding, environment and seeds where supported.
+- [x] Cache identity and resumable state prevent reuse across changed audio, captions, models or prompts and preserve failed-attempt accounting.
+- [x] Fixtures cover valid output, schema/range errors, missing audio, unsupported capability and blinded/unblinded separation.
 
 ## Verification evidence
 
-Not started. Required verification: Validate schema fixtures and trace synthetic requests through each family contract; review cache invalidation and failure-state invariants before adapter implementation.
+[Synthetic verification](../experiments/2026-11-06-judge-contracts.md): 28 passing targeted tests across three families, schemas/fixtures, caption source/transform provenance, exact request/order binding, no-score failures and behavior-bound cache identities. Atomic execution/resume is TASK-019. Required verification: Validate schema fixtures and trace synthetic requests through each family contract; review cache invalidation and failure-state invariants before adapter implementation.
 Record commands, outcomes, dates and links in registered experiment notes for
 measured runs. Planning/publication checks do not meet implementation acceptance.
 
@@ -72,3 +72,7 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 ## Change history
 
 - 2026-11-06: Registered planning task with unchecked acceptance; no evaluation implementation.
+
+## Delivery
+
+Branch `issue-35-contracts`; PR link follows publication. Issue #35 remains open until merge.

@@ -38,3 +38,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
 
 - [Judge protocol freeze](2026-11-06-judge-protocol.md): seven passing integrity/control-definition checks, no inference.
+
+- [Judge contracts](2026-11-06-judge-contracts.md): 28 passing synthetic schema/capability/provenance checks; no real inference.

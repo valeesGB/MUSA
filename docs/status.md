@@ -228,3 +228,5 @@ Survey delivery: [PR #42](https://github.com/valeesGB/MUSA/pull/42), open for re
 TASK-016 protocol v1 is frozen before inference; [verification](experiments/2026-11-06-judge-protocol.md), seven passing tests. TASK-017 pools and TASK-018 contracts are active in isolated worktrees. Final judgments remain gated by the pilot.
 
 Protocol delivery: [PR #43](https://github.com/valeesGB/MUSA/pull/43), open for review against main, unmerged, `Closes #33`; depends on #42. Issues remain open until merge.
+
+TASK-018 contracts complete: [verification](experiments/2026-11-06-judge-contracts.md), 28 tests passed. Atomic runner, adapters and real smoke evidence remain TASK-019; hosted smoke has no credentials or verified free-only access.
