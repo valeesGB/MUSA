@@ -13,6 +13,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Dense retrieval](2026-11-05-dense-retrieval.md) | Real 400-loop GPU extraction, resume/cache reuse and copied CPU exact search | Recorded TASK-006 acceptance; no semantic relevance claim |
 | [CLAP GPU acceptance](2026-11-05-clap-gpu-validation.md) | Two GPU runs, both-GPU readiness, portable CPU checks | Recorded acceptance; encoder settings adopted |
 | [CLAP validation](2026-11-05-clap-validation.md) | Candidate environment, CPU smoke and portable checks | Recorded CPU development checks; final acceptance in GPU record |
 | [Acoustic descriptors](2026-11-05-acoustic-descriptors.md) | Two complete proxy passes, cache and numerical verification | Recorded observations; no musical accuracy claim |
@@ -27,3 +28,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 [task registry](../tasks/index.md), [experiment template](../templates/experiment.md).
 
 - [Strict filter verification](2026-11-05-strict-filters.md): recorded observations; 147 tests and read-only proxy constraint checks.
+- [Benchmark freeze verification](2026-11-05-benchmark-freeze.md): 28 validated
+  requests, executable ablations/metric helpers and hash lock; no retrieval results.

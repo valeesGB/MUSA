@@ -1,0 +1,38 @@
+{
+  "agreement": {
+    "passed": true,
+    "max_absolute_difference": 1.30385160446167e-07,
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "repeat_identical": true,
+  "hits": [
+    {
+      "sample_id": "fsld:169880",
+      "audio_path": "data/raw/fsld/proxy/audio/169880.wav",
+      "score": 0.4945625941763823
+    },
+    {
+      "sample_id": "fsld:128493",
+      "audio_path": "data/raw/fsld/proxy/audio/128493.wav",
+      "score": 0.4800354305832488
+    },
+    {
+      "sample_id": "fsld:239076",
+      "audio_path": "data/raw/fsld/proxy/audio/239076.wav",
+      "score": 0.47301614185039803
+    },
+    {
+      "sample_id": "fsld:362755",
+      "audio_path": "data/raw/fsld/proxy/audio/362755.wav",
+      "score": 0.4718828366653771
+    },
+    {
+      "sample_id": "fsld:192571",
+      "audio_path": "data/raw/fsld/proxy/audio/192571.wav",
+      "score": 0.4708002077557798
+    }
+  ],
+  "matrix_sha256": "9b641222b007b0655fab0a801f084c36d3137709556939c0b548c4be4542cae7",
+  "configuration_sha256": "5518d8402fca17d85ff9b22e15cbc0022b91cc6b03c0a6be76643236d0def74d"
+}

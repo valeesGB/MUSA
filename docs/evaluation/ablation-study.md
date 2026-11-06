@@ -1,5 +1,7 @@
 # Studio di Ablazione del Modulo RAG Multimodale (MUSA)
 
+Current operational definitions are frozen in [benchmark v1](../../benchmarks/v1/protocol.md); the historical proposals below do not override them.
+
 ## State
 
 Planned comparisons, not executed experiments. The A–D architecture comparisons

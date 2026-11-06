@@ -97,6 +97,23 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   Preserve the existing configuration hash/tag; this changes adoption state,
   not numerical settings. Semantic quality and crop/fusion quality remain unmeasured.
 
+- **2026-11-05 — Benchmark v1:** adopt balanced 14-request development and
+  14-request evaluation suites as small diagnostic probes, fixed numeric acoustic
+  thresholds without adjective-validity claims, full-candidate RRF60, and ID-only
+  constraint-only baseline ordering. Fixed-slot denominators expose abstention and
+  failures; conditional annotation agreement remains separately coverage-qualified.
+  Freeze content hashes before final comparisons, with separate process-cold and
+  warm encoding/retrieval timing. [Protocol/rationale](../benchmarks/v1/protocol.md),
+  [verification](experiments/2026-11-05-benchmark-freeze.md).
+
+- **2026-11-05 — Dense extraction and exact ranking:** retain frozen CLAP settings;
+  bind resumable state to ordered sample records/config/tokenizer and use verified
+  audio-hash/config cache entries with integrity receipts. This prevents accidental
+  stale reuse while preserving work across interruption. Rank all eligible unit
+  vectors by float64 dot product, then canonical ID; validate returned paths.
+  [Design](design/dense-retrieval-v1.md), [proxy acceptance](experiments/2026-11-05-dense-retrieval.md).
+  No semantic-quality conclusion follows.
+
 ## Data and provenance
 
 - Use FSLD first; secondary datasets remain deferred. The historical 200–500

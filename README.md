@@ -22,7 +22,7 @@ archive, audio, and catalog integrity checks. The [catalog audit](docs/experimen
 annotation provenance, separate key corrections and conservative per-field
 evaluation eligibility; musical correctness remains independently unvalidated.
 
-Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). Retrieval is planned, not yet implemented or evaluated. The
+Cached CPU acoustic descriptors are implemented and [verified on all 400 proxy loops](docs/experiments/2026-11-05-acoustic-descriptors.md). [Resumable CLAP extraction and exact dense retrieval](docs/experiments/2026-11-05-dense-retrieval.md) are verified on all 400 proxy loops; hybrid retrieval and evaluation remain planned. The
 [retrieval roadmap](docs/roadmaps/RM-001-multimodal-retrieval.md) proceeds through:
 
 1. Audit catalog annotations and define query/result contracts.

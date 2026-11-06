@@ -12,6 +12,7 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Dense retrieval v1](dense-retrieval-v1.md) | Resumable extraction, portable import and exact cosine API | Implemented; evidence in TASK-006 |
 | [CLAP encoder v1](clap-candidate-v1.md) | Pinned encoder, deterministic preprocessing and portable compatibility protocol | Adopted; GPU/CPU compatibility verified |
 | [Acoustic descriptors v1](acoustic-descriptors-v1.md) | CPU preprocessing, measurements, cache and batch artifacts | Confirmed baseline |
 | [Retrieval contracts v1](retrieval-contracts-v1.md) | Queries, responses, provenance and portable extraction validation | Confirmed interface; verified under TASK-003 |
