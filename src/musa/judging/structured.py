@@ -69,3 +69,32 @@ class TokenizerSnapshot:
         self.eos_token_id = tokenizer.eos_token_id
         self.encode = tokenizer.encode
         self.decode = tokenizer.decode
+
+
+def build_tokenizer_data(tokenizer, *, vocab_size):
+    """LMFE public-core bridge, independent of moved Transformers tokenizer imports.
+
+    Use LMFE's contextual zero-prefix decoding convention for word-start tokens
+    and trim incomplete byte suffixes when decoding generation histories.
+    """
+    from lmformatenforcer import TokenEnforcerTokenizerData
+    zero = tokenizer.encode('0')[-1]
+    tokens = []
+    for index in range(vocab_size):
+        if index in tokenizer.all_special_ids:
+            continue
+        contextual = tokenizer.decode([zero, index])[1:]
+        plain = tokenizer.decode([index])
+        tokens.append((index, contextual, len(contextual) > len(plain)))
+    def decode(ids):
+        return tokenizer.decode(ids).rstrip('\ufffd')
+    return TokenEnforcerTokenizerData(tokens, decode, tokenizer.eos_token_id, False, vocab_size)
+
+
+def build_prefix_constraint(tokenizer_data, parser):
+    """Return the native Transformers prefix callback using LMFE's public core."""
+    from lmformatenforcer import TokenEnforcer
+    enforcer = TokenEnforcer(tokenizer_data, parser)
+    def allowed(batch_id, ids):
+        return enforcer.get_allowed_tokens(ids.tolist()).allowed_tokens
+    return allowed

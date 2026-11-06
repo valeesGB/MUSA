@@ -56,7 +56,7 @@ def test_actual_character_parser_accepts_complete_pairwise_json():
 
 def test_vocabulary_setup_reads_special_ids_once():
     pytest.importorskip('lmformatenforcer')
-    from lmformatenforcer.integrations.transformers import build_token_enforcer_tokenizer_data
+    from musa.judging.structured import build_tokenizer_data
     from musa.judging.structured import TokenizerSnapshot
     class TinyTokenizer:
         reads=0
@@ -68,7 +68,7 @@ def test_vocabulary_setup_reads_special_ids_once():
         def encode(self,text): return [0]
         def decode(self,ids): return ''.join('0abcdef!'[i] for i in ids)
     tokenizer=TinyTokenizer()
-    data=build_token_enforcer_tokenizer_data(TokenizerSnapshot(tokenizer),vocab_size=8)
+    data=build_tokenizer_data(TokenizerSnapshot(tokenizer),vocab_size=8)
     assert tokenizer.reads==1 and data.eos_token_id==7
 
 
@@ -82,3 +82,19 @@ def test_decoding_amendment_preserves_frozen_rubrics_splits_and_prompts():
         assert old[key]==new[key]
     for name in ('prompt.txt','caption_prompt.txt'):
         assert (root/'v1'/name).read_bytes()==(root/'v1.1'/name).read_bytes()
+
+
+def test_public_core_prefix_bridge_enforces_tokens_and_eos():
+    lmfe=pytest.importorskip('lmformatenforcer')
+    from types import SimpleNamespace
+    from musa.judging.structured import TokenizerSnapshot,build_tokenizer_data,build_prefix_constraint
+    class TinyTokenizer:
+        all_special_ids=[7]
+        eos_token_id=7
+        def encode(self,text):return [0]
+        def decode(self,ids):return ''.join('0{}abcd!'[i] for i in ids)
+    data=build_tokenizer_data(TokenizerSnapshot(TinyTokenizer()),vocab_size=8)
+    fn=build_prefix_constraint(data,lmfe.RegexParser(r'\{\}'))
+    assert fn(0,SimpleNamespace(tolist=lambda:[7]))==[1]
+    assert fn(0,SimpleNamespace(tolist=lambda:[7,1]))==[2]
+    assert fn(0,SimpleNamespace(tolist=lambda:[7,1,2]))==[7]

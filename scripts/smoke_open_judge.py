@@ -33,6 +33,9 @@ def main():
     if config.environment.get('candidate_runtime') == 'moss_music':
         from musa.judging.moss import MossAdapter
         adapter=MossAdapter(device=a.device)
+    elif config.environment.get('candidate_runtime') == 'qwen3_omni_instruct':
+        from musa.judging.omni import InstructOmniAdapter
+        adapter=InstructOmniAdapter(device=a.device)
     else:
         adapter=OmniAdapter(device=a.device)
     results=[]

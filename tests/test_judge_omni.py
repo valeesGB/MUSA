@@ -53,3 +53,43 @@ def test_runtime_rejects_identity_or_grammar_before_loading(tmp_path):
     with pytest.raises(ValueError,match='identity'):
         runtime.generate_audio('prompt',[ex.audio_assets[0].path],config)
     assert runtime.model is None
+
+
+def test_instruct_profile_preserves_task_and_has_distinct_identity():
+    from musa.judging.omni import INSTRUCT_MODEL_ID,INSTRUCT_MODEL_REVISION,INSTRUCT_DECODING
+    p=Path('benchmarks/judges/v1.6');c=build_config('local_audio',p,device='cuda:0,1')
+    assert (c.model_id,c.model_revision)==(INSTRUCT_MODEL_ID,INSTRUCT_MODEL_REVISION)
+    assert c.decoding==INSTRUCT_DECODING and c.timeout_seconds==180
+    old=json.loads(Path('benchmarks/judges/v1.5/protocol.json').read_text())
+    new=json.loads((p/'protocol.json').read_text())
+    for key in ['pilot','splits','dimensions','systems','top_k','presentation','final','analysis']:
+        assert old[key]==new[key]
+    assert (p/'prompt.txt').read_bytes()==Path('benchmarks/judges/v1.5/prompt.txt').read_bytes()
+    validate_runtime_config(c,p,device='cuda:0,1')
+
+
+def test_instruct_requires_configured_grammar_before_loading():
+    from musa.judging.omni import InstructOmniRuntime
+    c=build_config('local_audio',Path('benchmarks/judges/v1.6'),device='cuda:0,1')
+    r=InstructOmniRuntime()
+    assert r.enable_thinking is False
+    with pytest.raises(ValueError,match='bound response grammar'):
+        r.generate_audio('prompt',[],c)
+    assert r.model is None
+
+
+def test_instruct_strict_output_and_no_native_channel_repair(tmp_path):
+    from musa.judging.omni import InstructOmniAdapter,INSTRUCT_MODEL_ID,INSTRUCT_MODEL_REVISION,INSTRUCT_DECODING
+    _,ex,c=setup_input(tmp_path,model_id=INSTRUCT_MODEL_ID,model_revision=INSTRUCT_MODEL_REVISION)
+    c=c.model_copy(update={'decoding':INSTRUCT_DECODING})
+    expected=success(ex).judgment
+    class Runtime:
+        raw=expected.model_dump_json()
+        def generate_audio(self,*args,response_regex=None,**kwargs):
+            assert response_regex is not None
+            return self.raw,{'provider_attempted':True}
+    r=Runtime();a=InstructOmniAdapter(r)
+    assert a.judge(ex,c).judgment==expected
+    r.raw='<think>x</think>'+expected.model_dump_json()
+    result=a.judge(ex,c)
+    assert result.judgment.error.code=='malformed_output' and result.raw_response==r.raw

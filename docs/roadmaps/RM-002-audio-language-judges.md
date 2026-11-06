@@ -245,3 +245,10 @@ MOSS remediation update: user-authorized v1.5 fixes schema compliance, but the f
 102-generation pilot is reliability no-go. TASK-023's extended deliverable is
 complete; [evidence](../experiments/2026-11-06-moss-structured-judge.md). PR #49
 remains ready/open/unmerged and issue #48 open. TASK-021 remains gated.
+
+## Sequential Qwen / simpler-task follow-up — 2026-11-06
+
+User authorized [TASK-024](../tasks/TASK-024-qwen-simple-judges.md), issue #50:
+test Qwen3-Omni Instruct on the existing task first, then implement/test a separate
+simpler single-audio relevance contract. Preserve negative results, require fresh
+validation for the new target, and keep final inference and human collection off.

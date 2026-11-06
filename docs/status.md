@@ -28,7 +28,13 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
-Current follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
+Active work: [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch
+`task-024-qwen-simple-judges` from PR #49. Test pinned Qwen3-Omni Instruct on the
+existing task first, then implement/test a separately versioned simpler relevance
+contract. Weight download and existing-task adapter checks are active. Prior
+no-go outcomes below remain unchanged; TASK-021 stays gated.
+
+Previous follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
 complete with [MOSS remediation evidence](experiments/2026-11-06-moss-structured-judge.md).
 V1.5 generation-time constraints fix native output: 102/102 pilot responses valid,
 zero terminal errors or missing work. The complete frozen pilot is reliability
@@ -316,3 +322,11 @@ The [v1.2 hosted replacement](evaluation/judge-protocol-v1.2.md) passes real
 pointwise/pairwise checks and unchanged terminal resume. All task criteria are met;
 PR #46 ready for review, unmerged, issue #36 open. [Evidence](experiments/2026-11-06-hosted-judge-v1.2.md).
 No pilot/final run; musical reliability remains unvalidated.
+
+## Active TASK-024 — 2026-11-06
+
+User authorized Qwen3-Omni Instruct testing first, then simpler semantic-only
+judging. [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch
+`task-024-qwen-simple-judges` from unmerged PR #49. Exact public weights pinned;
+download and existing-task native adapter development active. No new reliability
+claim, final inference, paid calls or human collection.

@@ -313,3 +313,10 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   versioned development profile and fresh complete pilot. Working structured
   generation is insufficient to authorize final relevance inference.
   [Measured evidence](experiments/2026-11-06-moss-structured-judge.md).
+
+- **2026-11-06 — Qwen first, then simplify:** the user specifies this order for
+  TASK-024. Test native non-thinking Qwen3-Omni Instruct with the existing rubric
+  and generation grammar before implementing a new semantic-only contract. Keep
+  previous no-go outcomes immutable; the new task cannot inherit a final go from
+  schema compliance or from reinterpreted old scores.
+  [Task](tasks/TASK-024-qwen-simple-judges.md), [v1.6](evaluation/judge-protocol-v1.6.md).

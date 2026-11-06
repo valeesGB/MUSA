@@ -1,4 +1,4 @@
-"""Pinned native Qwen3-Omni Thinking input/output and explicit BF16 GPU sharding."""
+"""Pinned native Qwen3-Omni text generation and explicit BF16 GPU sharding."""
 from __future__ import annotations
 
 import time
@@ -10,6 +10,10 @@ from .local import LocalAudioAdapter
 MODEL_ID = 'Qwen/Qwen3-Omni-30B-A3B-Thinking'
 MODEL_REVISION = '2f443cfc4c54b14a815c0e2bb9a9d6cbcd9a748b'
 OUTPUT_FORMAT = 'optional-native-think-then-strict-json-v1'
+INSTRUCT_MODEL_ID = 'Qwen/Qwen3-Omni-30B-A3B-Instruct'
+INSTRUCT_MODEL_REVISION = '26291f793822fb6be9555850f06dfe95f2d7e695'
+INSTRUCT_DECODING = dict(do_sample=False,max_new_tokens=768,seed=20261106,
+    output_format='strict-json-v1',format_enforcer='lm-format-enforcer-regex-v1')
 
 
 def final_channel(raw: str) -> str:
@@ -35,10 +39,15 @@ class OmniAdapter(LocalAudioAdapter):
 
 
 class OmniRuntime:
+    model_identity = (MODEL_ID,MODEL_REVISION)
+    enable_thinking = True
+    expected_decoding = dict(do_sample=False,max_new_tokens=4096,seed=20261106,output_format=OUTPUT_FORMAT)
+
     def __init__(self):
         self.model = self.processor = None
         self.load_seconds = None
         self._load_reported = False
+        self._enforcer_tokenizer_data = None
 
     def _load(self, config):
         if self.model is not None:
@@ -53,14 +62,16 @@ class OmniRuntime:
                 raise OSError('insufficient free GPU memory for pinned sharding policy')
         start = time.monotonic()
         processor = Qwen3OmniMoeProcessor.from_pretrained(
-            MODEL_ID, revision=MODEL_REVISION, local_files_only=True, trust_remote_code=False)
+            self.model_identity[0], revision=self.model_identity[1], local_files_only=True, trust_remote_code=False)
         if processor.feature_extractor.sampling_rate != 16000:
             raise ValueError('unexpected native processor sample rate')
         model = Qwen3OmniMoeForConditionalGeneration.from_pretrained(
-            MODEL_ID, revision=MODEL_REVISION, local_files_only=True, trust_remote_code=False,
+            self.model_identity[0], revision=self.model_identity[1], local_files_only=True, trust_remote_code=False,
             dtype=torch.bfloat16, attn_implementation='sdpa', device_map='balanced',
             max_memory={0: '40GiB', 1: '40GiB'},
         ).eval()
+        if not self.enable_thinking:
+            model.disable_talker()
         if model.has_talker:
             raise ValueError('Thinking checkpoint unexpectedly contains talker')
         locations = set(model.hf_device_map.values())
@@ -75,15 +86,16 @@ class OmniRuntime:
         import numpy as np
         import soundfile as sf
         import torch
-        if (config.model_id, config.model_revision) != (MODEL_ID, MODEL_REVISION):
+        if (config.model_id, config.model_revision) != self.model_identity:
             raise ValueError('runtime/config identity mismatch')
         if config.environment.get('device') != 'cuda:0,1':
             raise ValueError('explicit two-GPU device identity required')
-        if config.decoding != {'do_sample':False, 'max_new_tokens':4096,
-                'seed':20261106, 'output_format':OUTPUT_FORMAT} or config.seed != 20261106:
+        if config.decoding != self.expected_decoding or config.seed != 20261106:
             raise ValueError('unsupported native generation configuration')
-        if response_regex is not None:
+        if self.enable_thinking and response_regex is not None:
             raise ValueError('native Thinking profile does not constrain reasoning with a JSON grammar')
+        if not self.enable_thinking and response_regex is None:
+            raise ValueError('Instruct profile requires its bound response grammar')
         if len(audio_paths) not in (1, 2):
             raise ValueError('one or two complete candidate waveforms required')
         audios, content = [], []
@@ -97,12 +109,24 @@ class OmniRuntime:
         content.append({'type':'text','text':prompt})
         self._load(config)
         text = self.processor.apply_chat_template([{'role':'user','content':content}],
-            add_generation_prompt=True, tokenize=False, enable_thinking=True)
+            add_generation_prompt=True, tokenize=False, enable_thinking=self.enable_thinking)
         inputs = self.processor(text=text, audio=audios, sampling_rate=16000,
             truncation=False, return_tensors='pt', padding=True)
         if inputs['feature_attention_mask'].shape[0] != len(audios):
             raise ValueError('native processor changed candidate audio count')
         inputs = inputs.to('cuda:0').to(torch.bfloat16)
+        format_start=time.monotonic()
+        options={}
+        if response_regex is not None:
+            from .structured import TokenizerSnapshot,build_tokenizer_data,build_prefix_constraint
+            from lmformatenforcer import RegexParser
+            if self._enforcer_tokenizer_data is None:
+                size=self.model.thinker.get_output_embeddings().weight.shape[0]
+                self._enforcer_tokenizer_data=build_tokenizer_data(
+                    TokenizerSnapshot(self.processor.tokenizer),vocab_size=min(len(self.processor.tokenizer),size))
+            options['thinker_prefix_allowed_tokens_fn']=build_prefix_constraint(
+                self._enforcer_tokenizer_data,RegexParser(response_regex))
+        format_setup_seconds=time.monotonic()-format_start
         torch.manual_seed(config.seed)
         torch.cuda.manual_seed_all(config.seed)
         for d in (0, 1):
@@ -111,8 +135,9 @@ class OmniRuntime:
         start = time.monotonic()
         with torch.inference_mode():
             output = self.model.generate(**inputs, return_audio=False,
-                thinker_do_sample=False, thinker_return_dict_in_generate=False, thinker_max_new_tokens=4096,
-                thinker_max_time=config.timeout_seconds)
+                thinker_do_sample=False, thinker_return_dict_in_generate=False,
+                thinker_max_new_tokens=config.decoding['max_new_tokens'],
+                thinker_max_time=config.timeout_seconds,**options)
         for d in (0, 1):
             torch.cuda.synchronize(d)
         elapsed = time.monotonic() - start
@@ -125,4 +150,17 @@ class OmniRuntime:
             output_tokens=int(tokens.numel()), generation_seconds=elapsed, load_seconds=load,
             peak_vram_bytes={str(d):int(torch.cuda.max_memory_allocated(d)) for d in (0,1)},
             device_map={k:str(v) for k,v in self.model.hf_device_map.items()}, dtype='bfloat16',
-            native_response_sha256=text_sha256(raw), timeout_exceeded=elapsed>config.timeout_seconds)
+            native_response_sha256=text_sha256(raw), format_setup_seconds=format_setup_seconds,
+            timeout_exceeded=elapsed>config.timeout_seconds)
+
+
+class InstructOmniRuntime(OmniRuntime):
+    model_identity=(INSTRUCT_MODEL_ID,INSTRUCT_MODEL_REVISION)
+    enable_thinking=False
+    expected_decoding=INSTRUCT_DECODING
+
+
+class InstructOmniAdapter(LocalAudioAdapter):
+    model_identity=(INSTRUCT_MODEL_ID,INSTRUCT_MODEL_REVISION)
+
+    def _create_runtime(self):return InstructOmniRuntime()

@@ -12,11 +12,13 @@ from musa.judging.runner import atomic_json
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--candidate',choices=['qwen3-omni','moss-music'],default='qwen3-omni')
+    p.add_argument('--candidate',choices=['qwen3-omni','qwen3-omni-instruct','moss-music'],default='qwen3-omni')
     p.add_argument('--output',type=Path,required=True)
     a=p.parse_args()
     from huggingface_hub import HfApi,snapshot_download
     model,revision=MODEL_ID,MODEL_REVISION
+    if a.candidate=='qwen3-omni-instruct':
+        from musa.judging.omni import INSTRUCT_MODEL_ID as model,INSTRUCT_MODEL_REVISION as revision
     if a.candidate=='moss-music':
         from musa.judging.moss import MODEL_ID as model,MODEL_REVISION as revision,CODE_HASHES,SOURCE_REVISION
         import requests

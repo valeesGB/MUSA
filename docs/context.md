@@ -84,3 +84,10 @@ open-weight judge development, starting with Qwen3-Omni Thinking, and assessment
 of MOSS-Music, FIGMA and NVIDIA Audio Flamingo. Step-Audio-R1 remains a candidate.
 Keep the prior pilot intact, require a fresh candidate-specific reliability pilot,
 and stop before TASK-021. No paid calls or new human collection authorized.
+
+## Sequential judge follow-up — 2026-11-06
+
+User authorized [TASK-024](tasks/TASK-024-qwen-simple-judges.md): test Qwen3-Omni
+Instruct first, then simplify the task. A narrower relevance-only contract is a
+new evaluation target; earlier no-go results remain unchanged. No final inference,
+new human collection or paid calls authorized.
