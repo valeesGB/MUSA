@@ -16,7 +16,7 @@ Run in progress. No configuration has a go decision yet.
 
 ## Question and reproducibility context
 
-Measure all frozen reliability gates before any final inference. Branch
+Measure all frozen reliability gates before any final inference. Implementation revision `09fb9c8` (later changes record evidence only). Branch
 `issue-37-judge-reliability` starts at PR #46 head
 `c6d3fd4ef79ddb6f435443b826c958fd4bf3a4d8`; prerequisite PRs #42–#46 are
 unmerged. This change targets main and carries those dependencies.
@@ -75,11 +75,11 @@ and run with `uv run --no-sync --env-file .env` and `--device cpu`.
 ## Outputs and observations
 
 TODO: Final measured gates, sanitized artifact and independent recomputation.
-Focused judging checks pass (final count recorded below when verification completes). A sandbox preflight could not write the existing
+73 focused judging checks pass, including ten study checks; exact reversal, failed caption raw-usage preservation, raw-response recomputation, receipt tampering and final isolation are covered. A sandbox preflight could not write the existing
 librosa/Numba cache and produced input failures before inference; its plan is
 preserved in `local-sandbox-preflight`. Early implementation/interrupt development
-runs remain in `local-development-first`, `local-interruption-development` and `local-order-identity-development`. Deterministic code review caught the need to preserve opaque candidate IDs across exact reversal; the corrected planner was refrozen before the complete pilot.
-They are excluded from pilot decisions. The complete frozen pilot starts only
+runs remain in `local-development-first`, `local-interruption-development` and `local-order-identity-development`, `local-silence-cache-development` and `captioner-silence-cache-development`. Deterministic code review caught the need to preserve opaque candidate IDs across exact reversal; the corrected planner was refrozen before the complete pilot.
+They are excluded from pilot decisions. A later cache audit found silence units sharing a query could reuse a generation; the planner now binds each silence trial to its selected real unit and both planning and analysis reject any duplicate generation cache key. Synthetic end-to-end checks require one actual generation/manifest for every scheduled request. All affected families/configurations are refrozen and rerun; no prompt, decoding or threshold settings were tuned. The complete frozen pilot starts only
 with the finalized implementation/configurations; no settings were tuned on outputs.
 
 ## Interpretation and limits

@@ -50,7 +50,9 @@ Use protocol v1.2 and PR #46’s accepted adapters, with all frozen counts and t
 
 ## Verification evidence
 
-Implementation: 69 focused judging checks pass, including six study checks. Pilot results pending. Required verification: Recompute pilot/control summaries from saved judgments, inspect failures and check selection against frozen thresholds. Verify final-split isolation and any human matching.
+Implementation commit `09fb9c8`; [draft PR #47](https://github.com/valeesGB/MUSA/pull/47) targets main and includes prerequisite PRs #42–#46. Issue #37 stays open; no merge authorized.
+
+Implementation: 73 focused judging checks pass, including ten study checks. Pilot results pending. Required verification: Recompute pilot/control summaries from saved judgments, inspect failures and check selection against frozen thresholds. Verify final-split isolation and any human matching.
 Record commands, outcomes, dates and links in registered experiment notes for
 measured runs. Planning/publication checks do not meet implementation acceptance.
 

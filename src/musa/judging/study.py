@@ -71,7 +71,8 @@ def prepare_pilot(pool_dir: Path, protocol_dir: Path, config: RunConfig,
             e['query_id'], e['audio_sha256']), e['query_id'], e['audio_sha256']))[:10]
 
     def add(control, e, candidates, presentation='0', group=None, reverse=False, verbosity=False):
-        group = group or digest([control, e['query_id'], *[c['audio_sha256'] for c in candidates]])[:24]
+        group = group or digest([control, e['query_id'], *[c['audio_sha256'] for c in candidates],
+            *([e['audio_sha256']] if control == 'silence' else [])])[:24]
         unit_id = control + '-' + group
         cs, aa, pp = [], [], []
         missing = []
@@ -158,6 +159,10 @@ def prepare_pilot(pool_dir: Path, protocol_dir: Path, config: RunConfig,
             items.append(dict(unit_id=f'leakage-{kind}-{i}', control='leakage', kind=kind,
                 forbidden_key=protocol['presentation']['forbidden'][i % len(protocol['presentation']['forbidden'])],
                 execution=None, reference=ordinary['unit_id']))
+    keys = [cache_key(ExecutionInput.model_validate(i['execution']), config)
+            for i in items if i['execution'] is not None]
+    if len(keys) != len(set(keys)):
+        raise ValueError('scheduled generation cache collision')
     private = json.loads((pool_dir / 'private-map.json').read_text())
     slots = [s for s in private['slots'] if s['split'] == 'pilot']
     coverage = {system: dict(Counter(s['status'] for s in slots if s['system'] == system))
@@ -196,6 +201,10 @@ def summarize(plan, config, directory):
     protocol_dir = Path(plan['protocol_dir'])
     if load_protocol(protocol_dir) != plan['protocol'] or sha256_file(protocol_dir / 'protocol.json') != config.protocol_sha256:
         raise ValueError('frozen protocol changed')
+    keys = [cache_key(ExecutionInput.model_validate(i['execution']), config)
+            for i in plan['items'] if i['execution'] is not None]
+    if len(keys) != len(set(keys)):
+        raise ValueError('scheduled generation cache collision')
     results, manifests, evidence = {}, {}, {}
     missing, unavailable = [], []
     for item in plan['items']:

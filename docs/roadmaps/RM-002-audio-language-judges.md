@@ -184,9 +184,11 @@ checks, bounded failures, cache invalidation and resume. Optional Flamingo
 limitations/exclusions remain explicit; no reliability claim follows.
 No pilot/final judgments or usable human agreement data exist.
 
-The user requires one agent and one issue at a time. Current issue #36 delivery:
-[PR #46](https://github.com/valeesGB/MUSA/pull/46), ready for review, unmerged;
-issue remains open. Stop after this verified delivery; TASK-020 is later work.
+The user requires one agent and one issue at a time. Current issue #37:
+TASK-020 implementation is in [draft PR #47](https://github.com/valeesGB/MUSA/pull/47),
+based on PR #46 head with prerequisite PRs #42–#46 unmerged. Sequential v1.2
+pilot runs are active; gates and final shortlist remain pending. Stop before
+TASK-021; no final inference or human data collection is authorized here.
 
 ## Planning verification — 2026-11-06
 

@@ -75,5 +75,4 @@ The user authorized execution with GPT-6.1 Sol low-reasoning subagents, preservi
 
 The user replaced parallel roadmap execution with one agent working on one issue
 at a time, concise output and targeted checks. Subagents require a new explicit
-request. The current scoped issue is #36; stop after verified delivery or a
-concrete blocker. No paid hosted calls remain authorized.
+request. The [task registry](tasks/index.md) and [status](status.md) own the active issue; stop after its verified delivery or a concrete blocker. TASK-020 execution is authorized; stop before TASK-021. No paid hosted calls remain authorized.

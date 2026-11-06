@@ -44,6 +44,9 @@ def test_deterministic_counts_repeat_reverse_identity_isolation(pilot, tmp_path)
     assert prepare_pilot(pool_dir, Path('benchmarks/judges/v1.2'), config, tmp_path/'prepared') == plan
     assert Counter(i['control'] for i in plan['items']) == dict(ordinary=12, repeat=10,
         order_swap=20, identity=10, mismatch=10, silence=10, corrupt_input=2, leakage=20)
+    keys = [cache_key(ExecutionInput.model_validate(i['execution']), config)
+            for i in plan['items'] if i['execution']]
+    assert len(keys) == len(set(keys))
     for item in plan['items']:
         if not item['execution']:
             continue
@@ -95,6 +98,8 @@ def test_saved_recomputation_receipt_tamper_and_resume(pilot, tmp_path):
             assert runner.run(ex, config, Perfect()) == first
     summary = summarize(plan, config, directory)
     assert summary['decision'] == 'go'
+    assert summary['provider_attempts'] == summary['scheduled_requests'] == 72
+    assert len(list(directory.glob('*.json'))) == 72
     assert all(c['passed'] for c in summary['deterministic_checks'])
     path = tmp_path/'plan.json'
     atomic_json(path,plan)
@@ -107,6 +112,9 @@ def test_saved_recomputation_receipt_tamper_and_resume(pilot, tmp_path):
     validate_go_receipt(receipt,config,pool)
     receipt['summary']['decision']='no-go'
     with pytest.raises(ValueError):
+        validate_go_receipt(receipt,config,pool)
+    receipt=sealed({k:v for k,v in receipt.items() if k!='sha256'})
+    with pytest.raises(ValueError,match='evidence changed'):
         validate_go_receipt(receipt,config,pool)
     file = next(directory.glob('*.json'))
     file.write_text('{}')
@@ -178,3 +186,44 @@ def test_failed_caption_mapping_preserves_raw_attempt_usage(pilot,tmp_path):
     failed=helper(asset,config,SimpleNamespace(directory=tmp_path),ValueError())
     assert failed['state']=='failed' and failed['usage']['input_tokens']==12
     assert failed['attempts'][0]['raw_response']=='truncated'
+
+
+def test_caption_verbosity_preserves_captioner_and_repeats_exact_text(pilot,tmp_path):
+    from musa.judging.contracts import text_sha256
+    from musa.judging.study import captioner_signature
+    pool_dir,_,direct=pilot
+    protocol=Path('benchmarks/judges/v1.2')
+    captioner=build_config('local_audio',protocol,device='cpu',caption_generation=True)
+    config=build_config('caption_text',protocol,device='cpu')
+    records={}
+    for item in direct['items']:
+        if not item['execution']: continue
+        for asset in item['execution']['audio_assets']:
+            caption='A warm bass loop.'
+            provenance=dict(candidate_id='original',source_audio_sha256=asset['source_audio_sha256'],
+                processed_audio_sha256=asset['processed_audio_sha256'],caption_sha256=text_sha256(caption),
+                generation_model_id=captioner.model_id,generation_model_revision=captioner.model_revision,
+                generation_prompt=captioner.prompt,generation_prompt_sha256=captioner.prompt_sha256,
+                preprocessing=captioner.preprocessing,decoding=captioner.decoding,
+                environment=captioner.environment,seed=captioner.seed)
+            records[asset['source_audio_sha256']]=dict(caption=caption,provenance=provenance)
+    plan=prepare_pilot(pool_dir,protocol,config,tmp_path/'caption-plan',records)
+    assert plan['captioner_signature']==captioner_signature(next(iter(records.values()))['provenance'])
+    controls=[i for i in plan['items'] if i['control']=='caption_verbosity']
+    assert len(controls)==10
+    for item in controls:
+        ex=ExecutionInput.model_validate(item['execution'])
+        assert sorted(p.transformation for p in ex.captions)==['identity','repeat_twice']
+        assert sorted(c.caption for c in ex.request.candidates)==['A warm bass loop.','A warm bass loop.\nA warm bass loop.']
+
+
+def test_selection_is_independent_of_pool_serialization_order(pilot,tmp_path):
+    pool_dir,config,original=pilot
+    pool=json.loads((pool_dir/'pool.json').read_text())
+    pool['candidates'].reverse()
+    atomic_json(pool_dir/'pool.json',pool)
+    manifest=json.loads((pool_dir/'manifest.json').read_text())
+    manifest['artifacts']['pool.json']=sha256_file(pool_dir/'pool.json')
+    atomic_json(pool_dir/'manifest.json',manifest)
+    changed=prepare_pilot(pool_dir,Path('benchmarks/judges/v1.2'),config,tmp_path/'prepared')
+    assert changed['items']==original['items']
