@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-020 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | in_progress |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | [TASK-017](TASK-017-judge-pools.md), [TASK-019](TASK-019-judge-adapters.md) |
@@ -21,12 +21,12 @@ Measure pilot reliability and select or reject judges using the frozen criteria 
 
 Dependencies: [TASK-017](TASK-017-judge-pools.md), [TASK-019](TASK-019-judge-adapters.md). Follow the [confirmed scope](../context.md) and
 [RM-002 requirements and proposed defaults](../roadmaps/RM-002-audio-language-judges.md).
-Planning only as of 2026-11-06; evaluation implementation has not started.
+Execution authorized on 2026-11-06; deterministic pilot implementation is complete and the frozen sequential run is active.
 Use English queries, preserve the frozen retrieval baseline, and keep catalog
 compliance separate from perceived relevance. Human agreement requires validated,
 independent, matched observations; TASK-014 software completion does not establish
 human-data availability. Keep credentials and private participant data out of Git.
-Model versions, sample sizes, budget and thresholds remain TODO until their owning tasks resolve them.
+Use protocol v1.2 and PR #46’s accepted adapters, with all frozen counts and thresholds unchanged.
 
 ## Implementation steps
 
@@ -50,7 +50,7 @@ Model versions, sample sizes, budget and thresholds remain TODO until their owni
 
 ## Verification evidence
 
-Not started. Required verification: Recompute pilot/control summaries from saved judgments, inspect failures and check selection against frozen thresholds. Verify final-split isolation and any human matching.
+Implementation: 69 focused judging checks pass, including six study checks. Pilot results pending. Required verification: Recompute pilot/control summaries from saved judgments, inspect failures and check selection against frozen thresholds. Verify final-split isolation and any human matching.
 Record commands, outcomes, dates and links in registered experiment notes for
 measured runs. Planning/publication checks do not meet implementation acceptance.
 
@@ -59,7 +59,7 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 - Blockers: no planning blocker; execution depends on the prerequisites above.
   Human-comparison completion additionally requires usable matched human data;
   resource/access availability must be established before judge runs.
-- Next action: After TASK-017 and TASK-019, execute the pilot and evaluate the predefined go/no-go criteria.
+- Next action: Complete sequential family runs, independently recompute gates and publish the scoped PR. Stop before TASK-021.
 
 ## Related files and memory
 

@@ -24,7 +24,7 @@ unmerged; issue #36 remains open. [Hosted evidence](experiments/2026-11-06-hoste
 records 63 passing targeted tests and model-bound user-attested disabled billing.
 Optional Flamingo candidates have explicit format/pairwise exclusions; other
 pending local candidates are deferred. No paid calls or pilot/final study ran.
-Next: review PR #46; TASK-020 owns later fresh reliability controls. Human/model
+TASK-020 is now in progress on `issue-37-judge-reliability`: deterministic planning/analysis and 69 focused checks pass; fresh v1.2 family runs are sequential. Pilot decisions pending; stop before TASK-021. Human/model
 agreement still requires independent matched human data.
 
 Earlier progress entries below retain their historical blocked/review states;

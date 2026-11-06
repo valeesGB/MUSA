@@ -46,6 +46,17 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Exact-configuration pilot gates:** execute all protocol v1.2
+  controls on the existing eligible pilot pool without changing retrieval or
+  thresholds. Save raw responses, independent caption provenance and complete
+  trial denominators. Repeats require distinct generations; reversed pairs retain
+  the same opaque candidate identities. Final inference and final captioning must
+  replay an evidence-bound go receipt for the exact config/protocol/pool/captioner.
+  Missing work or unavailable resources remain pending; completed failures require
+  a separately versioned remediation and fresh pilot. This prevents adapter
+  formatting acceptance from being treated as reliability evidence.
+  [Pilot record](experiments/2026-11-06-judge-reliability-pilot.md).
+
 - **2026-11-06 — Complete hosted acceptance with explicit v1.2 replacement:**
   user authorized proceeding with the completion plan. Select Gemini 3.5
   Flash-Lite/minimal explicitly, bound to the same project's original disabled-

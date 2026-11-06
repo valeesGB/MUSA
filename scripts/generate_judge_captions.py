@@ -21,6 +21,23 @@ def caption_config(protocol_dir: Path,root: Path,device: str) -> RunConfig:
     return build_config('local_audio',protocol_dir,caption_generation=True,repository=root,device=device)
 
 
+def failed_caption_record(asset, config, cache, exc):
+    """Keep failed generation attempts and their observed usage in the mapping."""
+    identity = dict(source_audio_sha256=asset.source_audio_sha256,
+                    processed_audio_sha256=asset.processed_audio_sha256,
+                    config=config.model_dump(mode='json'))
+    path = cache.directory / (digest(identity) + '.json')
+    attempts = []
+    if path.exists():
+        envelope = json.loads(path.read_text())
+        if digest(envelope['record']) != envelope['sha256']:
+            raise ValueError('corrupt failed caption evidence')
+        attempts = envelope['record'].get('attempts', [])
+    usage = {name: sum(a.get('usage', {}).get(name, 0) for a in attempts)
+             for name in ('input_tokens', 'output_tokens', 'generation_seconds', 'load_seconds')}
+    return dict(state='failed', error=type(exc).__name__, attempts=attempts, usage=usage)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pool',type=Path,required=True)
@@ -64,8 +81,11 @@ def main():
         if not source.is_relative_to(args.audio_root.resolve()):
             raise ValueError('pool audio path escapes root')
         asset=prepare_audio(entry['candidate_id'],source,source_hash,args.output/'processed')
-        caption,provenance,usage=cache.generate(asset,config,retry_interrupted=args.retry_interrupted)
-        output[source_hash]={'caption':caption,'provenance':provenance.model_dump(mode='json'),'usage':usage}
+        try:
+            caption,provenance,usage=cache.generate(asset,config,retry_interrupted=args.retry_interrupted)
+            output[source_hash]={'caption':caption,'provenance':provenance.model_dump(mode='json'),'usage':usage}
+        except Exception as exc:
+            output[source_hash]=failed_caption_record(asset,config,cache,exc)
         atomic_json(mapping,output)
     # Silence is fixed protocol input, independent of all retrieval/pilot outcomes.
     import numpy as np
@@ -75,8 +95,11 @@ def main():
     sf.write(silence,np.zeros(32000,dtype='int16'),16000,subtype='PCM_16')
     silence_hash=hashlib.sha256(silence.read_bytes()).hexdigest()
     asset=prepare_audio('silence',silence,silence_hash,args.output/'processed')
-    caption,provenance,usage=cache.generate(asset,config,retry_interrupted=args.retry_interrupted)
-    output[silence_hash]={'caption':caption,'provenance':provenance.model_dump(mode='json'),'usage':usage,'control':'silence'}
+    try:
+        caption,provenance,usage=cache.generate(asset,config,retry_interrupted=args.retry_interrupted)
+        output[silence_hash]={'caption':caption,'provenance':provenance.model_dump(mode='json'),'usage':usage,'control':'silence'}
+    except Exception as exc:
+        output[silence_hash]={**failed_caption_record(asset,config,cache,exc),'control':'silence'}
     atomic_json(mapping,output)
     print(json.dumps({'split':args.split,'caption_count':len(output),'mapping':str(mapping)}))
 

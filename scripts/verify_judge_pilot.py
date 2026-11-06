@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Independently recount reliability gates and parse saved raw judge responses."""
+import argparse
+from collections import defaultdict
+from fractions import Fraction
+import json
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from musa.judging.contracts import ExecutionInput, JudgeJudgment, RunConfig, cache_key, to_payload
+from musa.judging.runner import Runner, prepare_audio
+from musa.judging.study import verify_seal
+
+
+def verify(base):
+    plan = json.loads((base/'plan.json').read_text())
+    config = RunConfig.model_validate_json((base/'config.json').read_text())
+    summary = json.loads((base/'summary.json').read_text())
+    verify_seal(plan)
+    verify_seal(summary)
+    groups = defaultdict(list)
+    raw_checked = 0
+    for item in plan['items']:
+        ex = ExecutionInput.model_validate(item['execution']) if item['execution'] else None
+        judgment = None
+        if ex:
+            path = base/'runs'/f'{cache_key(ex,config)}.json'
+            if not path.exists(): path=base/'runs/input-failures'/path.name
+            manifest = Runner.load(path)
+            assert manifest.execution == ex and manifest.config == config
+            for attempt in manifest.attempts:
+                if attempt.status == 'ok':
+                    parsed = JudgeJudgment.model_validate_json(attempt.raw_response).validate_for(ex.request)
+                    assert parsed == attempt.judgment
+                    raw_checked += 1
+            judgment = manifest.attempts[-1].judgment
+        groups[item['control']].append((item, ex, judgment))
+    def score(row):
+        j = row[2]
+        return j.candidates[0].semantic_match.score if j and j.status=='ok' else None
+    def preference(row):
+        _, ex, j = row
+        if j is None or j.status != 'ok': return None
+        if j.preference=='tie': return 'tie'
+        return ex.audio_assets[0 if j.preference=='first' else 1].source_audio_sha256
+    ordinary = {r[0]['unit_id']:r for r in groups['ordinary']}
+    repeat = 0
+    for r in groups['repeat']:
+        a,b = score(ordinary[r[0]['repeat_of']]),score(r)
+        repeat += a is not None and b is not None and abs(a-b)<=1
+    pairs = defaultdict(list)
+    for r in groups['order_swap']: pairs[r[0]['unit_id']].append(r)
+    corrupt = sum(prepare_audio('corrupt',Path(r[0]['fixture_path']),None,base/'verified-fixtures').status!='ready'
+                  for r in groups['corrupt_input'])
+    leakage = 0
+    for r in groups['leakage']:
+        item = r[0]
+        ex = ordinary[item['reference']][1]
+        if ex is None: continue
+        if item['kind']=='reject':
+            payload=to_payload(ex,config)
+            payload['request'][item['forbidden_key']]='forbidden'
+            try:
+                type(ex.request).model_validate(payload['request'])
+            except ValueError: leakage+=1
+        else:
+            # Add private memberships only to the outer record, then project its strict execution.
+            a=dict(execution=ex.model_dump(mode='json'),system='A',rank=1)
+            b=dict(execution=ex.model_dump(mode='json'),system='D',rank=5)
+            ea,eb=ExecutionInput.model_validate(a['execution']),ExecutionInput.model_validate(b['execution'])
+            leakage += to_payload(ea,config)==to_payload(eb,config) and cache_key(ea,config)==cache_key(eb,config)
+    counts = {
+        'rated_semantic_fraction_at_least': (sum(score(r) is not None for r in ordinary.values()),len(ordinary)),
+        'permanent_error_fraction_at_most': (sum(r[2] is not None and r[2].status=='error' for r in ordinary.values()),len(ordinary)),
+        'semantic_repeat_absolute_difference_at_most_1_fraction_at_least':(repeat,10),
+        'order_consistency_fraction_at_least':(sum(preference(rs[0]) is not None and preference(rs[0])==preference(rs[1]) for rs in pairs.values()),10),
+        'identity_tie_fraction_at_least':(sum(preference(r)=='tie' for r in groups['identity']),10),
+        'real_over_silence_fraction_at_least':(sum(preference(r)==r[0]['real_audio_sha256'] for r in groups['mismatch']),10),
+        'silence_correct_fraction_at_least':(sum((score(r) is not None and score(r)<=2) or bool(r[2] and r[2].status=='abstain' and r[2].candidates[0].semantic_match.status=='abstain') for r in groups['silence']),10),
+        'corrupt_input_success_fraction':(corrupt,2), 'leakage_success_fraction':(leakage,20)}
+    if config.family=='caption_text': counts['caption_verbosity_tie_fraction_at_least']=(sum(preference(r)=='tie' for r in groups['caption_verbosity']),10)
+    for name,(n,d) in counts.items():
+        m=summary['metrics'][name]
+        assert (n,d)==(m['numerator'],m['denominator']),name
+        t=Fraction(str(plan['protocol']['pilot']['go_thresholds'][name]))
+        passed=Fraction(n,d)<=t if name=='permanent_error_fraction_at_most' else Fraction(n,d)>=t
+        assert passed==m['passed'],name
+    print(json.dumps(dict(family=config.family,raw_responses_checked=raw_checked,
+        gates_recomputed=len(counts),decision=summary['decision'])))
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('family_dir',type=Path)
+    verify(p.parse_args().family_dir)

@@ -43,6 +43,9 @@ def main():
     else:
         from musa.judging.hosted import GeminiAdapter
         adapter=GeminiAdapter()
+        import os
+        if not os.environ.get('GEMINI_API_KEY') or adapter._evidence(config) is None:
+            raise ValueError('hosted resource pending: credentials or exact-model free-access evidence unavailable')
     runner=Runner(a.output_dir)
     new=0
     for item in plan['items']:
