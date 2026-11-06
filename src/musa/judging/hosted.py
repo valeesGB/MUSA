@@ -93,6 +93,7 @@ class GeminiAdapter:
         if response.status_code != 200:
             code = 'rate_limit' if response.status_code == 429 else ('provider_5xx' if 500 <= response.status_code <= 599 else 'provider_http_error')
             return _error(execution, code, response.status_code == 429 or 500 <= response.status_code <= 599, usage=usage)
+        text = None
         try:
             data = response.json()
             if isinstance(data.get('usageMetadata'), dict):
@@ -104,5 +105,7 @@ class GeminiAdapter:
             text = ''.join(p['text'] for p in candidates[0]['content']['parts'] if 'text' in p and not p.get('thought'))
             judgment = JudgeJudgment.model_validate_json(text).validate_for(execution.request)
         except (ValueError, KeyError, TypeError, AttributeError):
-            return _error(execution, 'malformed_output', usage=usage)
+            failed = _error(execution, 'malformed_output', usage=usage)
+            failed.raw_response = text
+            return failed
         return AdapterResult(judgment=judgment, raw_response=text, usage=usage)

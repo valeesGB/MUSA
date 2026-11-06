@@ -75,4 +75,4 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 
 ## Delivery
 
-Branch `issue-35-contracts`; PR link follows publication. Issue #35 remains open until merge.
+Branch `issue-35-contracts`; [PR #44](https://github.com/valeesGB/MUSA/pull/44) is open for review against main, unmerged. Issue #35 remains open until merge.

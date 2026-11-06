@@ -75,4 +75,4 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 
 ## Delivery
 
-Branch `issue-34-pools`; PR link follows publication. Issue #34 remains open until merge.
+Branch `issue-34-pools`; [PR #45](https://github.com/valeesGB/MUSA/pull/45) is open for review against main, unmerged. Issue #34 remains open until merge.
