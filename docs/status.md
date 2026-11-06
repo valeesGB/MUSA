@@ -25,6 +25,13 @@ availability. TASK-015's survey is next.
 
 ## Completed
 
+- 2026-11-06: Transferred the existing environment-management changes from
+  `issue-26-listening-interface` onto current main: uv agent instructions,
+  `uv.lock`, web dependencies in `requirements/clap.lock`, and pytest's repository-root
+  import path. `uv lock --check --offline` and `uv run --no-sync pytest tests -q`
+  pass (181 tests, two warnings); `git diff --check` is clean. No application
+  implementation or evaluation settings changed.
+
 - 2026-11-06: Registered draft [RM-002](roadmaps/RM-002-audio-language-judges.md),
   eight todo task records ([TASK-015–TASK-022](tasks/index.md)),
   [tracker #31](https://github.com/valeesGB/MUSA/issues/31), task issues #32–#39

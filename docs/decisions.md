@@ -9,6 +9,12 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Project and memory
 
+- **2026-11-06 — Python environment management:** retain the existing branch's
+  uv instructions and lockfiles when synchronizing with main. Use uv for environment
+  management and running checks; include the listening server's web dependencies
+  in the CLAP lockfile and the repository root in pytest's import path. This
+  preserves the user's local setup changes; application behavior is unchanged.
+
 - Use MUSA — “Multimodal Understanding and Sound Arrangement”: user-approved name.
   [2026-11-02 entry](archive/2026-11-05-decisions-log.md#2026-11-02--project-name).
 - Separate implementation (`src/`), manuscript (`thesis/`) and memory (`docs/`)
