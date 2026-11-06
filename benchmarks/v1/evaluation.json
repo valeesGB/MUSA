@@ -1,0 +1,160 @@
+{
+  "version": "1.0.0",
+  "split": "evaluation",
+  "queries": [
+    {
+      "id": "evaluation-01",
+      "category": "role-only",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "role": "keys"
+      }
+    },
+    {
+      "id": "evaluation-02",
+      "category": "role-only",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "role": "lead"
+      }
+    },
+    {
+      "id": "evaluation-03",
+      "category": "semantic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Bright funk keyboard chords"
+      }
+    },
+    {
+      "id": "evaluation-04",
+      "category": "semantic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Airy sustained synthesizer melody"
+      }
+    },
+    {
+      "id": "evaluation-05",
+      "category": "BPM",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "bpm": {
+          "target": 125
+        }
+      }
+    },
+    {
+      "id": "evaluation-06",
+      "category": "BPM",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "bpm": {
+          "target": 135,
+          "half_double": true
+        }
+      }
+    },
+    {
+      "id": "evaluation-07",
+      "category": "key",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "key": "Dm"
+      }
+    },
+    {
+      "id": "evaluation-08",
+      "category": "key",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "key": "F#"
+      }
+    },
+    {
+      "id": "evaluation-09",
+      "category": "acoustic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "lfer": {
+          "lower": 0.55
+        }
+      }
+    },
+    {
+      "id": "evaluation-10",
+      "category": "acoustic",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "spectral_centroid_hz": {
+          "upper": 2200
+        }
+      }
+    },
+    {
+      "id": "evaluation-11",
+      "category": "combined",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "text": "Bright funk keyboard chords",
+        "role": "keys",
+        "bpm": {
+          "target": 125
+        },
+        "key": "Dm",
+        "lfer": {
+          "lower": 0.5
+        }
+      }
+    },
+    {
+      "id": "evaluation-12",
+      "category": "combined",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "role": "keys",
+        "rms_mean": {
+          "lower": 0.02
+        },
+        "spectral_centroid_hz": {
+          "lower": 700
+        }
+      }
+    },
+    {
+      "id": "evaluation-13",
+      "category": "impossible",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "bpm": {
+          "target": 2000000000.0,
+          "tolerance": 0
+        }
+      }
+    },
+    {
+      "id": "evaluation-14",
+      "category": "impossible",
+      "query": {
+        "language": "en",
+        "top_k": 5,
+        "spectral_centroid_hz": {
+          "lower": 2000000000.0
+        }
+      }
+    }
+  ]
+}
