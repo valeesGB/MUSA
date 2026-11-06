@@ -27,3 +27,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Engine and JSON CLI v1](engine-cli-v1.md): public API, validated inputs, strict ranking and failure behavior (implemented).
 
 - [Judge contracts v1](judge-contracts-v1.md): strict three-family schemas, provenance, payload blinding and cache/resume specification; synthetic validation complete.
+
+- Judge execution: [local](judge-local-execution.md), [hosted](judge-hosted-execution.md), [caption](judge-caption-execution.md); implemented, real smoke acceptance pending.

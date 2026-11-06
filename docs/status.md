@@ -201,12 +201,11 @@ RM-002 execution is authorized. TASK-015 survey is complete; issues remain open 
 
 ## Next actions
 
-1. Begin [TASK-015](tasks/TASK-015-judge-survey.md): compare judge approaches and
-   extend the verified seed literature before freezing RM-002's protocol in TASK-016.
-2. Audit real human-data availability in TASK-017; TASK-014 is implemented and
-   merged, but its current trials contain top-1 per system and do not label top-5 pools.
-3. Confirm open research questions and university requirements in context;
-   align the [writing proposal](manuscript/outline.md) when manuscript work resumes.
+1. Review TASK-015–018 PRs #42–#45; implementations are complete, PRs unmerged.
+2. TASK-019: review the draft adapters/runner PR and resolve the real smoke
+   acceptance gaps before proceeding to the pilot. No paid calls authorized.
+3. Work one issue at a time with one agent, targeted checks and concise output,
+   as requested on 2026-11-06. Do not resume parallel roadmap execution.
 
 ## Blockers and limits
 
@@ -232,3 +231,5 @@ Protocol delivery: [PR #43](https://github.com/valeesGB/MUSA/pull/43), open for 
 TASK-018 contracts complete: [verification](experiments/2026-11-06-judge-contracts.md), 28 tests passed. Atomic runner, adapters and real smoke evidence remain TASK-019; hosted smoke has no credentials or verified free-only access.
 
 TASK-017 pools complete: [preparation evidence](experiments/2026-11-06-judge-pools.md). Two exports match byte-for-byte; 375 slots include 257 ready memberships, 50 empty, 48 over-limit and 20 overlap-withheld. Deduplicated ready units: 49 development, 42 pilot, 137 final. No missing/corrupt sources or retrieval failures observed. No usable human observations. TASK-018 delivered in [PR #44](https://github.com/valeesGB/MUSA/pull/44), open for review and unmerged.
+
+TASK-019 is implemented but blocked: [execution evidence](experiments/2026-11-06-judge-execution.md), 39 targeted tests pass. Local/caption real smoke judgments are malformed; hosted credentials/free-only evidence are unavailable. No pilot/final inference ran. Dedicated branch `issue-36-judge-execution`; draft PR publication follows. User preference now supersedes parallel execution: one agent and one issue at a time, stop at verified delivery or a concrete blocker.

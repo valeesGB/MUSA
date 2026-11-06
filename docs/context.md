@@ -70,3 +70,10 @@ checks and does not establish independently validated musical correctness.
 ## RM-002 execution requirements — 2026-11-06
 
 The user authorized execution with GPT-6.1 Sol low-reasoning subagents, preserving frozen retrieval settings and forbidding paid hosted calls. Audit existing human sessions before planning collection. The user explicitly excluded the existing first-try session; it supplies no study evidence. Human agreement and roadmap completion remain pending until usable independent matched human observations exist.
+
+## Execution preference — 2026-11-06
+
+The user replaced parallel roadmap execution with one agent working on one issue
+at a time, concise output and targeted checks. Subagents require a new explicit
+request. The current scoped issue is #36; stop after verified delivery or a
+concrete blocker. No paid hosted calls remain authorized.

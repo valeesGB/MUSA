@@ -1,0 +1,134 @@
+{
+  "config": {
+    "decoding": {
+      "do_sample": false,
+      "max_new_tokens": 768,
+      "seed": 20261106
+    },
+    "environment": {
+      "device": "cuda:1",
+      "implementation_sha256": "42424ddc45469ad5001c88d4f85455fe3c54eff1d4b53898714a7f2b63927435",
+      "package_lock_sha256": "b5fd4be6c100dd412ee9a009efdc62fb470520b4271faec2e72a73c5c629976b",
+      "packages": {
+        "accelerate": "1.15.0",
+        "librosa": "0.11.0",
+        "numpy": "2.5.4",
+        "pydantic": "2.14.3",
+        "requests": "2.34.2",
+        "soundfile": "0.14.0",
+        "soxr": "1.1.0",
+        "torch": "2.5.1",
+        "transformers": "4.51.3"
+      },
+      "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+      "python": "3.12.14",
+      "source_files": {
+        "configuration.py": "ef530168bd177a787ae8d8e82d1b19bc42107d71aa1f2b6916d533132266dd3d",
+        "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+        "local.py": "0734d183344e85178460c94ff0c638c53770d1d6766f1b9a054f0d3765a544a8",
+        "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+        "qwen_runtime.py": "4df765ca7990fde48db261db22881bd724e79ec8aaaeab2d221cc14bf8c48bae",
+        "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2"
+      }
+    },
+    "family": "local_audio",
+    "max_attempts": 3,
+    "model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+    "model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+    "preprocessing": {
+      "channels": "arithmetic_mean",
+      "duration_limit_seconds": 30,
+      "long_input": "reject",
+      "normalization": false,
+      "output": "WAV_FLOAT32",
+      "resampler": "soxr_hq",
+      "sample_rate": 16000
+    },
+    "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+    "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+    "protocol_sha256": "c968505f1eb99cbe08b480e178e215dacf167f1a148e51cc9213b64a71622eaa",
+    "provider": "local",
+    "retry_backoff": [
+      1.0,
+      2.0
+    ],
+    "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+    "schema_version": "1.0.0",
+    "seed": 20261106,
+    "timeout_seconds": 120.0
+  },
+  "pool_sha256": "7f365b63fdb05c948ae05c4bcb3fad83db06ae19ba4013b9a23c922631c166c9",
+  "results": [
+    {
+      "attempt_count": 1,
+      "cache_key": "63a5c3139e4e2f3e8ce4a0410aa39423e966740ab66ff0141892d9cd1698a317",
+      "candidate_ids": [
+        "c-1787b7d60afb5aedb5b2e65a"
+      ],
+      "error_code": "malformed_output",
+      "latency_seconds": 29.743446851847693,
+      "manifest_sha256": "227b7cf5f42d5b6860293b70faa7390e66d3900d95b4914d8af62c963cf7298d",
+      "mode": "pointwise",
+      "processed_audio_sha256": [
+        "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91"
+      ],
+      "query_id": "listen-01",
+      "raw_response_sha256": "c7ab35a484f96d56df739f91c60566119f89d304177ec45b1772fe96a9868384",
+      "source_audio_sha256": [
+        "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2"
+      ],
+      "state": "failed",
+      "status": "error",
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "generation_seconds": 23.098568027140573,
+        "input_tokens": 1008,
+        "load_seconds": 4.348663603886962,
+        "output_tokens": 768,
+        "peak_vram_bytes": 17754467328,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "cache_key": "b1afe57eaf370d7aa9e45ad9a656f257971798c9714f9324a1468bc2d6628358",
+      "candidate_ids": [
+        "c-1787b7d60afb5aedb5b2e65a",
+        "c-2ff4fd126a67603897aa7773"
+      ],
+      "error_code": "malformed_output",
+      "latency_seconds": 4.9468694038223475,
+      "manifest_sha256": "651fa1617308eac89f7b7686f345213772805a1a592a101e73c092d87340fadc",
+      "mode": "pairwise",
+      "processed_audio_sha256": [
+        "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91",
+        "d2018fd472d8e59daebdbff57d4fb6e8cbac1db908204f1b7e3af9e7a80f1d40"
+      ],
+      "query_id": "listen-01",
+      "raw_response_sha256": "4bb6ce0ae0188dcd778a00835c35ee4ad1f7d2d886724663ed573d4b68e8aa28",
+      "source_audio_sha256": [
+        "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2",
+        "4c5b1d9869340949b12a9e842b6e09861aef84b89f58317721e00a91a8a8411f"
+      ],
+      "state": "failed",
+      "status": "error",
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "generation_seconds": 4.922241013031453,
+        "input_tokens": 1200,
+        "load_seconds": 4.348663603886962,
+        "output_tokens": 160,
+        "peak_vram_bytes": 17849103872,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scope": "One pointwise and one pairwise frozen smoke; no prompt changes or pilot/final judging.",
+  "split": "development",
+  "state": "recorded observations"
+}

@@ -1,0 +1,118 @@
+{
+  "responses": [
+    {
+      "implementation_sha256": "42424ddc45469ad5001c88d4f85455fe3c54eff1d4b53898714a7f2b63927435",
+      "model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+      "model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+      "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+      "raw_response": "{'schema_version': '1.0.0', 'request_id': 'development-smoke-pointwise', 'presentation_id': 'smoke-pointwise', 'family': 'local_audio', 'mode': 'pointwise', 'candidates': [{'candidate_id': 'c-1787b7d60afb5aedb5b2e65a', 'caption': null}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e65b', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e65c', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e65d', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e65e', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e65f', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e660', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e661', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e662', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e663', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e664', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e665', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e666', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e667', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e668', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e669', 'caption': 'A dry acoustic drum break with a crisp snare.'}, {'candidate_id': 'c-1787b7d60afb5aedb5b2e66",
+      "raw_response_sha256": "c7ab35a484f96d56df739f91c60566119f89d304177ec45b1772fe96a9868384",
+      "recorded_error": "malformed_output",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "caption": null
+          }
+        ],
+        "family": "local_audio",
+        "mode": "pointwise",
+        "presentation_id": "smoke-pointwise",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 90.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "drums",
+          "spectral_centroid_hz": null,
+          "text": "Dry vintage acoustic drum break with crisp snare"
+        },
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0"
+      }
+    },
+    {
+      "implementation_sha256": "42424ddc45469ad5001c88d4f85455fe3c54eff1d4b53898714a7f2b63927435",
+      "model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+      "model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+      "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+      "raw_response": "{'schema_version': '1.0.0', 'request_id': 'development-smoke-pairwise', 'presentation_id': 'smoke-pairwise', 'family': 'local_audio', 'mode': 'pairwise', 'candidates': [{'candidate_id': 'c-1787b7d60afb5aedb5b2e65a', 'caption': 'A dry vintage acoustic drum break with crisp snare'}, {'candidate_id': 'c-2ff4fd126a67603897aa7773', 'caption': 'A dry vintage acoustic drum break with crisp snare'}], 'status': 'ok', 'preference': 'not_applicable', 'error': null}",
+      "raw_response_sha256": "4bb6ce0ae0188dcd778a00835c35ee4ad1f7d2d886724663ed573d4b68e8aa28",
+      "recorded_error": "malformed_output",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "caption": null
+          },
+          {
+            "candidate_id": "c-2ff4fd126a67603897aa7773",
+            "caption": null
+          }
+        ],
+        "family": "local_audio",
+        "mode": "pairwise",
+        "presentation_id": "smoke-pairwise",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 90.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "drums",
+          "spectral_centroid_hz": null,
+          "text": "Dry vintage acoustic drum break with crisp snare"
+        },
+        "request_id": "development-smoke-pairwise",
+        "schema_version": "1.0.0"
+      }
+    },
+    {
+      "implementation_sha256": "0e6bbf51fce563f2980239d122e8d9576daaaac022e2fa6fd8c6c741938608c5",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+      "raw_response": "{\n  \"schema_version\": \"1.0.0\",\n  \"request_id\": \"smoke-caption-development\",\n  \"presentation_id\": \"smoke-caption-development-1\",\n  \"family\": \"caption_text\",\n  \"mode\": \"pointwise\",\n  \"candidates\": [\n    {\n      \"candidate_id\": \"c-c7c56f755c418a653a13bd3f\",\n      \"semantic_match\": {\n        \"status\": \"abstain\",\n        \"score\": null,\n        \"evidence\": \"\"\n      },\n      \"musical_fit\": {\n        \"status\": \"abstain\",\n        \"score\": null,\n        \"evidence\": \"\"\n      },\n      \"production_usability\": {\n        \"status\": \"abstain\",\n        \"score\": null,\n        \"evidence\": \"\"\n      }\n    }\n  ],\n  \"status\": \"abstain\",\n  \"preference\": \"not_applicable\",\n  \"error\": null\n}",
+      "raw_response_sha256": "07f38408b6585357f828b40b3c17cc1c20e2c7b11cdba6d39aa95d731e627df0",
+      "recorded_error": "malformed_response",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f",
+            "caption": "The audio contains an electronic instrument with a crisp, repetitive sound that resembles a video game sound. It has a steady rhythm and a bright quality with distortion. The music is in the key of F minor, with a time signature of 2/4 and a tempo of 59.0 beats per minute. There are no other musical elements present, and the recording quality is average without any noticeable noise or artifacts."
+          }
+        ],
+        "family": "caption_text",
+        "mode": "pointwise",
+        "presentation_id": "smoke-caption-development-1",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 128.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "bass",
+          "spectral_centroid_hz": null,
+          "text": "Acid 303 squelch bassline with resonance cutoff"
+        },
+        "request_id": "smoke-caption-development",
+        "schema_version": "1.0.0"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "state": "Real development outputs; no valid ratings"
+}

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from musa.judging.configuration import build_config
+from musa.judging.configuration import validate_runtime_config
 from musa.judging.contracts import ExecutionInput, RunConfig, digest
 from musa.judging.runner import Runner
 
@@ -26,16 +26,7 @@ def main():
         raise ValueError('study plan integrity mismatch')
     if plan['config_sha256']!=digest(config.model_dump(mode='json')):
         raise ValueError('study plan configuration mismatch')
-    current=build_config(config.family,a.protocol,device=a.device)
-    # Account-specific hosted gate evidence may be added to the environment. Other
-    # behavior/source/package settings must still equal the recorded runtime.
-    for k,v in current.model_dump(mode='json').items():
-        if k=='environment':
-            for name,value in v.items():
-                if config.environment.get(name)!=value:
-                    raise ValueError(f'runtime environment changed: {name}')
-        elif getattr(config,k)!=getattr(current,k):
-            raise ValueError(f'runtime configuration changed: {k}')
+    validate_runtime_config(config,a.protocol,device=a.device)
     if plan['split']=='final':
         if not a.go_receipt:
             p.error('final judging requires a verified pilot go receipt')

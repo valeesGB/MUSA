@@ -47,3 +47,18 @@ def build_config(family: str, protocol_dir: Path, *, device: str = 'cuda:0',
                        'long_input':'reject','resampler':'soxr_hq','normalization':False,'output':'WAV_FLOAT32'},
         decoding=p['preprocessing']['generation'], environment=env, seed=p['seed'],
         timeout_seconds=120.0, max_attempts=p['preprocessing']['max_attempts'], retry_backoff=[1.0,2.0])
+
+
+def validate_runtime_config(config: RunConfig, protocol_dir: Path, *, device: str,
+                            caption_generation: bool = False) -> None:
+    """Reject stale source, environment or settings before cached inference work."""
+    current = build_config(config.family, protocol_dir, device=device,
+                           caption_generation=caption_generation)
+    for name in type(current).model_fields:
+        expected, recorded = getattr(current, name), getattr(config, name)
+        if name == 'environment':
+            # Hosted access evidence is additional account-specific configuration.
+            if any(recorded.get(k) != v for k, v in expected.items()):
+                raise ValueError('runtime environment changed')
+        elif expected != recorded:
+            raise ValueError(f'runtime configuration changed: {name}')

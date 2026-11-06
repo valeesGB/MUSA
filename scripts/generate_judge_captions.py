@@ -4,7 +4,10 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 
 from musa.judging.caption import CaptionCache
 from musa.judging.contracts import RunConfig,digest,text_sha256
@@ -13,9 +16,9 @@ from musa.judging.qwen_runtime import AUDIO_MODEL,AUDIO_REVISION,QwenRuntime
 from musa.judging.runner import atomic_json,prepare_audio
 
 
-def caption_config(protocol_dir: Path,root: Path) -> RunConfig:
+def caption_config(protocol_dir: Path,root: Path,device: str) -> RunConfig:
     from musa.judging.configuration import build_config
-    return build_config('caption_text',protocol_dir,caption_generation=True,repository=root)
+    return build_config('local_audio',protocol_dir,caption_generation=True,repository=root,device=device)
 
 
 def main():
@@ -33,9 +36,11 @@ def main():
     parser.add_argument('--go-receipt',type=Path)
     args=parser.parse_args()
     root=Path(__file__).resolve().parents[1]
-    config=RunConfig.model_validate_json(args.config.read_text()) if args.config else caption_config(args.protocol,root)
+    config=RunConfig.model_validate_json(args.config.read_text()) if args.config else caption_config(args.protocol,root,args.device)
     if config.model_id!=AUDIO_MODEL or config.model_revision!=AUDIO_REVISION or config.prompt!=(args.protocol/'caption_prompt.txt').read_text():
         raise ValueError('caption generation configuration must use pinned model and frozen independent prompt')
+    from musa.judging.configuration import validate_runtime_config
+    validate_runtime_config(config,args.protocol,device=args.device,caption_generation=True)
     runtime=QwenRuntime(AUDIO_MODEL,AUDIO_REVISION,args.device)
     cache=CaptionCache(args.output/'caption-cache',runtime)
     pool=json.loads(args.pool.read_text())

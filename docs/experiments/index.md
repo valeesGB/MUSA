@@ -42,3 +42,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Judge contracts](2026-11-06-judge-contracts.md): 28 passing synthetic schema/capability/provenance checks; no real inference.
 
 - [Judge pools](2026-11-06-judge-pools.md): two identical real 232-file exports; all 375 slots retained; no judge-quality results.
+
+- [Judge execution](2026-11-06-judge-execution.md): 39 focused checks; [local](2026-11-06-local-judge-smoke.md) and [caption](2026-11-06-caption-adapter-smoke.md) development failures retained; hosted access unavailable.

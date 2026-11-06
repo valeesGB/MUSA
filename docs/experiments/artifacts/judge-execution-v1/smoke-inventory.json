@@ -1,0 +1,88 @@
+{
+  "hosted_inference_completed": false,
+  "paid_calls": 0,
+  "runs": [
+    {
+      "attempt_count": 1,
+      "error_code": "unavailable_credentials",
+      "family": "hosted_audio",
+      "latency_seconds": 0.002850811928510666,
+      "path": "output/judges/v1/hosted-access-probe/runs/f26930aa1c20ec99d341e53bc3bd46da4cab8e6a2d525ce3cda03cfa912a5297.json",
+      "provider_attempts": 0,
+      "raw_response_sha256": null,
+      "sha256": "bdf0c52cf958859831ea2afb6b91bd070cdf8a4a5c400d7c6bfaa33703e8ec31",
+      "state": "failed",
+      "usage": {
+        "provider_attempted": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "error_code": "malformed_output",
+      "family": "local_audio",
+      "latency_seconds": 29.743446851847693,
+      "path": "output/judges/v1/local-development-smoke/runs/63a5c3139e4e2f3e8ce4a0410aa39423e966740ab66ff0141892d9cd1698a317.json",
+      "provider_attempts": 1,
+      "raw_response_sha256": "c7ab35a484f96d56df739f91c60566119f89d304177ec45b1772fe96a9868384",
+      "sha256": "227b7cf5f42d5b6860293b70faa7390e66d3900d95b4914d8af62c963cf7298d",
+      "state": "failed",
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "generation_seconds": 23.098568027140573,
+        "input_tokens": 1008,
+        "load_seconds": 4.348663603886962,
+        "output_tokens": 768,
+        "peak_vram_bytes": 17754467328,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "error_code": "malformed_output",
+      "family": "local_audio",
+      "latency_seconds": 4.9468694038223475,
+      "path": "output/judges/v1/local-development-smoke/runs/b1afe57eaf370d7aa9e45ad9a656f257971798c9714f9324a1468bc2d6628358.json",
+      "provider_attempts": 1,
+      "raw_response_sha256": "4bb6ce0ae0188dcd778a00835c35ee4ad1f7d2d886724663ed573d4b68e8aa28",
+      "sha256": "651fa1617308eac89f7b7686f345213772805a1a592a101e73c092d87340fadc",
+      "state": "failed",
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "generation_seconds": 4.922241013031453,
+        "input_tokens": 1200,
+        "load_seconds": 4.348663603886962,
+        "output_tokens": 160,
+        "peak_vram_bytes": 17849103872,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "error_code": "malformed_response",
+      "family": "caption_text",
+      "latency_seconds": 11.890001895837486,
+      "path": "output/judges/v1/smoke-caption/text-judge/692a018a0ef5a482a1b06a041d01a6d9ef606bdced4d4fe0697d6dbca98d7b56.json",
+      "provider_attempts": 1,
+      "raw_response_sha256": "07f38408b6585357f828b40b3c17cc1c20e2c7b11cdba6d39aa95d731e627df0",
+      "sha256": "96f5bf6ce18722d48c3358e04b376094f21fc3a811a110db69f0b235ff675156",
+      "state": "failed",
+      "usage": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "generation_seconds": 6.103327397024259,
+        "input_tokens": 983,
+        "load_seconds": 2.9306866589467973,
+        "output_tokens": 211,
+        "peak_vram_bytes": 15484364288,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scope": "Development smoke and hosted access probe; not pilot reliability"
+}

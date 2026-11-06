@@ -177,14 +177,15 @@ Proposed interfaces to freeze in TASK-018:
 
 ## Progress and next action
 
-- Evidence: planning records, registries and GitHub organization only; no judge
-  implementation, pilot, human-data collection or final evaluation has started.
-- Publication: [PR #40](https://github.com/valeesGB/MUSA/pull/40) is open for review
-  against main, unmerged. Planning commit: `79e7d3c`; publication metadata follows
-  on the same documentation branch. No closing references link implementation issues.
-- Blockers: none for planning. Execution must resolve access/resources and protocol
-  choices; usable matched human data are required for study-completion agreement claims.
-- Next action: [TASK-015](../tasks/TASK-015-judge-survey.md), the comparative survey.
+TASK-015–018 are implemented and verified in PRs #42–#45, open and unmerged.
+TASK-019 adapters/runner are implemented; [execution verification](../experiments/2026-11-06-judge-execution.md)
+records 39 passing focused tests and real development failures. Schema-valid
+local/caption smoke acceptance and verified free-only hosted access remain blocked.
+No pilot/final judgments or usable human agreement data exist.
+
+The user now requires one agent and one issue at a time, replacing parallel
+execution. Current scope: issue #36, draft delivery with acceptance gaps retained.
+Do not infer completion from implemented code or synthetic responses.
 
 ## Planning verification — 2026-11-06
 
