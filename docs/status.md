@@ -237,3 +237,14 @@ TASK-019 is implemented but blocked: [execution evidence](experiments/2026-11-06
 ## Latest issue #36 update — 2026-11-06
 
 Local/caption format failures are resolved through [versioned generation-time constraints](evaluation/judge-protocol-v1.1.md). [Four real development checks](experiments/2026-11-06-structured-judge-smoke.md) are schema-valid; 58 focused tests pass. One caption case abstains pointwise but rates an identical pair, so usefulness/consistency remain unvalidated. Prior failures and the v1 freeze are preserved. TASK-019 and [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) remain blocked on verified free-only hosted access and real hosted smoke. No paid calls or pilot/final inference.
+
+## Hosted access follow-up — 2026-11-06
+
+Credentials are available through ignored `.env`; the user confirmed Free tier
+and disabled billing, recorded as a dated user attestation in private evidence.
+[Hosted smoke](experiments/2026-11-06-hosted-judge-smoke.md) passed the evidence
+gate but failed after two HTTP 503 responses and one timeout. No judgment or
+pairwise request; 25 targeted tests pass. TASK-019 stays blocked and
+[PR #46](https://github.com/valeesGB/MUSA/pull/46) draft, open and unmerged.
+Next: retry bounded development smoke when service access responds; no pilot/final
+study or paid fallback. Prior missing-credential reports are historical.

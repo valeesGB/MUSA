@@ -1,0 +1,218 @@
+{
+  "state": "recorded observations",
+  "split": "development",
+  "provider": "google",
+  "model_id": "gemini-3.8-flash",
+  "model_revision": "gemini-3.8-flash",
+  "protocol_sha256": "a8c2e06ef7ea41e4a9ff8f436224613b52391f01578a5317d8468f728317254d",
+  "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+  "pool_sha256": "7f365b63fdb05c948ae05c4bcb3fad83db06ae19ba4013b9a23c922631c166c9",
+  "source_files": {
+    "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+    "configuration.py": "b65aad4552f545157f107347562a3da44d477e77781f7bf1ab6d83efa841cba8",
+    "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+    "hosted.py": "40c6d770958b84c560b1f4a3e3f131491ea374ccb691e3ad71d50f60ed0950c4",
+    "local.py": "1aad6883f7599af3b65f16787c71d4fadca2a98e4413736da1a9a3aa4f4e081e",
+    "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+    "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+    "qwen_runtime.py": "3740e313adb89f77bc54fe46d7cc2df5196c7a773893f3ae425af1f7de1c3af7",
+    "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+    "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+  },
+  "access_verification": "User attestation in conversation: checked Free tier and billing disabled. Not an automated provider audit.",
+  "results": [
+    {
+      "attempt_count": 3,
+      "cache_key": "fda567f45145caa6b41146b4c66801e6371165371ef54cdcdff7e5ce93721b42",
+      "error_code": "timeout",
+      "latency_seconds": 120.25062154605985,
+      "manifest_sha256": "fefa3f9fe4fdef281af31238e7d3414848cd06be7dbea097a471d54af871ad49",
+      "mode": "pointwise",
+      "state": "failed",
+      "usage": {
+        "provider_attempted": true,
+        "zero_charge_evidence": {
+          "billing_disabled": true,
+          "enforceable_zero_charge_quota": false,
+          "evidence_sha256": "0d058473f491e133b0f1605c1609ca46eef13029a52ed936565bfa9b5516cfb3",
+          "model_id": "gemini-3.8-flash",
+          "provider": "google"
+        }
+      }
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "error": {
+        "code": "provider_5xx",
+        "message": "provider_5xx",
+        "retryable": true
+      },
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "musical_fit": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            },
+            "production_usability": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            },
+            "semantic_match": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            }
+          }
+        ],
+        "error": {
+          "code": "provider_5xx",
+          "message": "provider_5xx",
+          "retryable": true
+        },
+        "family": "hosted_audio",
+        "mode": "pointwise",
+        "preference": "not_applicable",
+        "presentation_id": "smoke-pointwise",
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0",
+        "status": "error"
+      },
+      "latency_seconds": 65.80442837416194,
+      "raw_response": null,
+      "raw_response_ref": null,
+      "status": "error",
+      "usage": {
+        "http_status": 503,
+        "provider_attempted": true,
+        "zero_charge_evidence": {
+          "billing_disabled": true,
+          "enforceable_zero_charge_quota": false,
+          "evidence_sha256": "0d058473f491e133b0f1605c1609ca46eef13029a52ed936565bfa9b5516cfb3",
+          "model_id": "gemini-3.8-flash",
+          "provider": "google"
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "error": {
+        "code": "provider_5xx",
+        "message": "provider_5xx",
+        "retryable": true
+      },
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "musical_fit": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            },
+            "production_usability": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            },
+            "semantic_match": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            }
+          }
+        ],
+        "error": {
+          "code": "provider_5xx",
+          "message": "provider_5xx",
+          "retryable": true
+        },
+        "family": "hosted_audio",
+        "mode": "pointwise",
+        "preference": "not_applicable",
+        "presentation_id": "smoke-pointwise",
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0",
+        "status": "error"
+      },
+      "latency_seconds": 7.217268947977573,
+      "raw_response": null,
+      "raw_response_ref": null,
+      "status": "error",
+      "usage": {
+        "http_status": 503,
+        "provider_attempted": true,
+        "zero_charge_evidence": {
+          "billing_disabled": true,
+          "enforceable_zero_charge_quota": false,
+          "evidence_sha256": "0d058473f491e133b0f1605c1609ca46eef13029a52ed936565bfa9b5516cfb3",
+          "model_id": "gemini-3.8-flash",
+          "provider": "google"
+        }
+      }
+    },
+    {
+      "attempt": 3,
+      "error": {
+        "code": "timeout",
+        "message": "timeout",
+        "retryable": true
+      },
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "musical_fit": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            },
+            "production_usability": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            },
+            "semantic_match": {
+              "evidence": "Judgment unavailable due to error.",
+              "score": null,
+              "status": "abstain"
+            }
+          }
+        ],
+        "error": {
+          "code": "timeout",
+          "message": "timeout",
+          "retryable": true
+        },
+        "family": "hosted_audio",
+        "mode": "pointwise",
+        "preference": "not_applicable",
+        "presentation_id": "smoke-pointwise",
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0",
+        "status": "error"
+      },
+      "latency_seconds": 120.25062154605985,
+      "raw_response": null,
+      "raw_response_ref": null,
+      "status": "error",
+      "usage": {
+        "provider_attempted": true,
+        "zero_charge_evidence": {
+          "billing_disabled": true,
+          "enforceable_zero_charge_quota": false,
+          "evidence_sha256": "0d058473f491e133b0f1605c1609ca46eef13029a52ed936565bfa9b5516cfb3",
+          "model_id": "gemini-3.8-flash",
+          "provider": "google"
+        }
+      }
+    }
+  ],
+  "pairwise": "not attempted after pointwise failure",
+  "cost": "No provider cost receipt; zero-charge enforcement based on user-confirmed disabled billing, not measured billing usage."
+}

@@ -78,3 +78,13 @@ passes 15 tests covering no-call credential/charge gates, evidence hash binding,
 blinded payload, model-version provenance, sanitized failures and retry classes.
 These tests use injected fake transport exclusively; real account entitlement,
 regional use conditions, API compatibility and audio scoring remain unverified.
+
+## Real smoke follow-up — 2026-11-06
+
+The [bounded smoke command](../experiments/2026-11-06-hosted-judge-smoke.md)
+loads ignored `.env` explicitly with `uv run --env-file .env`. It reads
+`MUSA_ZERO_CHARGE_EVIDENCE_PATH` and `GOOGLE_CLOUD_PROJECT`, binds the evidence
+hash into configuration, and uses only `GEMINI_API_KEY` for authentication.
+The user confirmed disabled billing; the evidence gate passed. Real requests
+failed with HTTP 503 twice and a timeout; model/schema acceptance is unverified.
+The initial offline-only state above is historical.

@@ -46,3 +46,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Judge execution](2026-11-06-judge-execution.md): 39 focused checks; [local](2026-11-06-local-judge-smoke.md) and [caption](2026-11-06-caption-adapter-smoke.md) development failures retained; hosted access unavailable.
 
 - [Structured judge smoke](2026-11-06-structured-judge-smoke.md): four real schema-valid local/caption checks and 58 targeted tests; hosted acceptance pending.
+
+- [Hosted judge smoke](2026-11-06-hosted-judge-smoke.md): user-attested disabled billing; real requests fail with 503, 503 and timeout; no hosted acceptance.

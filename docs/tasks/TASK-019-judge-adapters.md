@@ -65,8 +65,11 @@ requires a fresh pilot before any final judgment. Hosted access probe still has
 
 ## Blockers and next action
 
-- Remaining acceptance blocker: credentials and verified free-only hosted access,
-  followed by a real schema-valid hosted smoke. No paid calls authorized.
+- Account setup now supplies credentials and user-attested disabled billing.
+  [Real hosted smoke](../experiments/2026-11-06-hosted-judge-smoke.md) passed the
+  evidence gate but failed with two HTTP 503 responses and a timeout; no hosted
+  judgment exists. Retry bounded development smoke when the service responds.
+  No paid calls authorized.
 - Local/caption syntax is resolved; consistency and musical usefulness are
   unvalidated. The saved caption case abstains pointwise but rates an identical
   pair; preserve that behavior for TASK-020 controls.
@@ -88,3 +91,12 @@ requires a fresh pilot before any final judgment. Hosted access probe still has
 ## Delivery
 
 Branch `issue-36-judge-execution`; [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) is open for review against main, unmerged. Issue #36 remains open.
+
+## Hosted access update — 2026-11-06
+
+The user confirmed Free tier and disabled billing for the configured project.
+Private evidence is dated and explicitly attributed to that confirmation.
+[Hosted development smoke](../experiments/2026-11-06-hosted-judge-smoke.md)
+made three bounded attempts (503, 503, timeout), no judgment; 25 targeted tests
+pass. TASK-019 remains blocked, PR #46 draft and unmerged. Earlier missing-key
+observations above are historical; hosted acceptance is still unmet.
