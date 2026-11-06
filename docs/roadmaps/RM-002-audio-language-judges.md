@@ -7,7 +7,7 @@
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | GitHub tracker | [#31](https://github.com/valeesGB/MUSA/issues/31) |
-| Documentation PR | TODO: documentation PR after publication |
+| Documentation PR | [#40](https://github.com/valeesGB/MUSA/pull/40) — open for review, unmerged |
 | Supersedes | none |
 | Replaced by | none |
 
@@ -179,7 +179,9 @@ Proposed interfaces to freeze in TASK-018:
 
 - Evidence: planning records, registries and GitHub organization only; no judge
   implementation, pilot, human-data collection or final evaluation has started.
-- Publication: TODO: documentation PR after publication.
+- Publication: [PR #40](https://github.com/valeesGB/MUSA/pull/40) is open for review
+  against main, unmerged. Planning commit: `79e7d3c`; publication metadata follows
+  on the same documentation branch. No closing references link implementation issues.
 - Blockers: none for planning. Execution must resolve access/resources and protocol
   choices; usable matched human data are required for study-completion agreement claims.
 - Next action: [TASK-015](../tasks/TASK-015-judge-survey.md), the comparative survey.

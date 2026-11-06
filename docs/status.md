@@ -29,7 +29,9 @@ availability. TASK-015's survey is next.
   eight todo task records ([TASK-015–TASK-022](tasks/index.md)),
   [tracker #31](https://github.com/valeesGB/MUSA/issues/31), task issues #32–#39
   and five milestones. Added four [seed source summaries](literature/index.md).
-  Publication: TODO after documentation PR. Planning verification passed:
+  [Documentation PR #40](https://github.com/valeesGB/MUSA/pull/40) is open for review
+  against main, unmerged, on `docs/rm-002-audio-language-judges` (planning commit
+  `79e7d3c`). Planning verification passed:
   unique IDs, dependency graph, reciprocal links, eight exact acceptance/deliverable
   pairs, local Markdown targets and `git diff --check`. GitHub readback confirms
   nine open unassigned issues with requested labels/milestones and no due dates.
