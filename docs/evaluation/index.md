@@ -22,6 +22,8 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 | [Judge-evaluation roadmap](../roadmaps/RM-002-audio-language-judges.md) | Survey, frozen protocol, blinded top-5 pools, adapters, reliability and human/model comparison | Draft; TASK-015–TASK-022 todo; no judge selected or evaluated |
 | [Judge survey v1](judge-survey-v1.md) | Three-family comparison and justified pilot shortlist | Source-verified recommendation; runtime unmeasured |
 
+| [Judge protocol v1](judge-protocol-v1.md) | Frozen rubrics, split quarantine, controls, thresholds and analysis | Frozen before inference, 2026-11-06 |
+
 ## Related records
 
 [Knowledge base](../README.md), [RM-001](../roadmaps/RM-001-multimodal-retrieval.md),

@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-016 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-06 |
 | Updated | 2026-11-06 |
 | Dependencies | [TASK-015](TASK-015-judge-survey.md) |
@@ -21,7 +21,7 @@ Freeze a versioned development/pilot/final protocol before final judge outputs a
 
 Dependencies: [TASK-015](TASK-015-judge-survey.md). Follow the [confirmed scope](../context.md) and
 [RM-002 requirements and proposed defaults](../roadmaps/RM-002-audio-language-judges.md).
-Planning only as of 2026-11-06; evaluation implementation has not started.
+Protocol frozen on 2026-11-06 before any judge inference.
 Use English queries, preserve the frozen retrieval baseline, and keep catalog
 compliance separate from perceived relevance. Human agreement requires validated,
 independent, matched observations; TASK-014 software completion does not establish
@@ -41,15 +41,15 @@ Model versions, sample sizes, budget and thresholds remain TODO until their owni
 
 ## Acceptance criteria
 
-- [ ] Anchored semantic-fit, musical-constraint-fit and production-usability rubrics define score ranges, ties, abstentions and unsupported dimensions.
-- [ ] Development/pilot/final splits and duplicate-group leakage rules are specified; tuning on final judgments is prohibited.
-- [ ] Repeat, order-swap, identity, mismatched-audio, silence/corrupt-input and metadata-leakage controls have predefined interpretation and reliability thresholds.
-- [ ] Analysis specifies units, denominators, missingness, uncertainty, agreement/correlation and retrieval aggregation without assuming exhaustive relevance labels.
-- [ ] A dated version/hash freeze and human-data prerequisite are recorded before final execution; model-only results cannot establish human agreement.
+- [x] Anchored semantic-fit, musical-constraint-fit and production-usability rubrics define score ranges, ties, abstentions and unsupported dimensions.
+- [x] Development/pilot/final splits and duplicate-group leakage rules are specified; tuning on final judgments is prohibited.
+- [x] Repeat, order-swap, identity, mismatched-audio, silence/corrupt-input and metadata-leakage controls have predefined interpretation and reliability thresholds.
+- [x] Analysis specifies units, denominators, missingness, uncertainty, agreement/correlation and retrieval aggregation without assuming exhaustive relevance labels.
+- [x] A dated version/hash freeze and human-data prerequisite are recorded before final execution; model-only results cannot establish human agreement.
 
 ## Verification evidence
 
-Not started. Required verification: Validate the protocol specification and walk through synthetic ties, empty rankings, failures and split overlap. Review the hash freeze and ensure all analysis/selection choices precede final execution.
+[Protocol](../evaluation/judge-protocol-v1.md), immutable bundle and seven passing tests establish split/hash/capability/threshold validation. Synthetic interpretation: ties are preferences without invented pointwise scores; an empty ranking retains five unknown slots and utility lower bound zero; errors remain in scheduled denominators. Freeze SHA-256: `58fa5e492cddbe0984fda8121114ae2cfbbd44abbac5e71e94d433c0bdb79115`. Required verification: Validate the protocol specification and walk through synthetic ties, empty rankings, failures and split overlap. Review the hash freeze and ensure all analysis/selection choices precede final execution.
 Record commands, outcomes, dates and links in registered experiment notes for
 measured runs. Planning/publication checks do not meet implementation acceptance.
 
@@ -71,3 +71,7 @@ measured runs. Planning/publication checks do not meet implementation acceptance
 ## Change history
 
 - 2026-11-06: Registered planning task with unchecked acceptance; no evaluation implementation.
+
+## Delivery
+
+Branch `issue-33-protocol`; PR link follows publication. Issue #33 remains open until merge.

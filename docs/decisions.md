@@ -46,6 +46,9 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Freeze RM-002 protocol v1:** use source-motivated Qwen2-Audio and independent Qwen captions/Qwen2.5 text candidates for a pilot, with Gemini conditional on free-only access. Freeze five development, five pilot and fifteen final queries, byte-hash ownership quarantine, anchored rubrics and all control denominators before inference. Reused audio stays in private retrieval maps but is withheld from later split judgments. This prevents score leakage while exposing coverage loss. No final configuration is adopted until every applicable pilot gate passes. [Protocol](evaluation/judge-protocol-v1.md) owns exact rules.
+
+
 - **2026-11-06 — Register a separate judge-evaluation roadmap:** user requested
   [RM-002](roadmaps/RM-002-audio-language-judges.md) and eight task issues covering
   local, hosted and caption-based judges. Preserve RM-001's historical first-deliverable

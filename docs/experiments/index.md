@@ -36,3 +36,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [Engine/CLI verification](2026-11-05-engine-cli.md): 161 tests and exact real CPU Python/CLI equality (recorded observations).
 - [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
+
+- [Judge protocol freeze](2026-11-06-judge-protocol.md): seven passing integrity/control-definition checks, no inference.
