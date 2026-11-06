@@ -58,3 +58,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Judge reliability pilot](2026-11-06-judge-reliability-pilot.md): completed v1.2 frozen pilot: local/caption no-go, hosted attempts resource-aware pending, empty eligible shortlist; 74 tests and offline reproducible evidence.
 
 - [Open-weight judge follow-up](2026-11-06-open-audio-judges.md): real Qwen3/MOSS development, strict output and timeout blockers, user-requested FIGMA/NVIDIA source assessment; no new pilot admission.
+
+- [MOSS constrained judge](2026-11-06-moss-structured-judge.md): v1.5 native development acceptance and fresh unchanged-threshold pilot; running, final decision pending.

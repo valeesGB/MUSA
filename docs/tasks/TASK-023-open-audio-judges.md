@@ -93,3 +93,8 @@ Issue #48 stays open until merge. No new reliable configuration was selected.
 The user requested making MOSS work. V1.5 adds generation-time schema constraints
 under a separate lock, preserving v1.4 failures and all pilot thresholds. Native
 pointwise/pairwise development checks precede the fresh pilot. No TASK-021.
+
+[Remediation experiment](../experiments/2026-11-06-moss-structured-judge.md): native
+pointwise/pairwise now pass with generation-time constraints. 121 judging tests
+pass. Implementation/configuration frozen at `bc57bbf`; fresh full pilot running.
+Earlier development conclusions above remain historical and are not erased.
