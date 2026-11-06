@@ -230,3 +230,5 @@ TASK-016 protocol v1 is frozen before inference; [verification](experiments/2026
 Protocol delivery: [PR #43](https://github.com/valeesGB/MUSA/pull/43), open for review against main, unmerged, `Closes #33`; depends on #42. Issues remain open until merge.
 
 TASK-018 contracts complete: [verification](experiments/2026-11-06-judge-contracts.md), 28 tests passed. Atomic runner, adapters and real smoke evidence remain TASK-019; hosted smoke has no credentials or verified free-only access.
+
+TASK-017 pools complete: [preparation evidence](experiments/2026-11-06-judge-pools.md). Two exports match byte-for-byte; 375 slots include 257 ready memberships, 50 empty, 48 over-limit and 20 overlap-withheld. Deduplicated ready units: 49 development, 42 pilot, 137 final. No missing/corrupt sources or retrieval failures observed. No usable human observations. TASK-018 delivered in [PR #44](https://github.com/valeesGB/MUSA/pull/44), open for review and unmerged.
