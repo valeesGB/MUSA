@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "rrf_constant": 60,
+  "configurations": {
+    "A": {
+      "constraints": [],
+      "ranking": "dense"
+    },
+    "B": {
+      "constraints": [
+        "role",
+        "bpm",
+        "key",
+        "lfer",
+        "spectral_centroid_hz",
+        "rms_mean"
+      ],
+      "ranking": "id"
+    },
+    "C": {
+      "constraints": [
+        "role",
+        "bpm",
+        "key"
+      ],
+      "ranking": "rrf"
+    },
+    "D": {
+      "constraints": [
+        "role",
+        "bpm",
+        "key",
+        "lfer",
+        "spectral_centroid_hz",
+        "rms_mean"
+      ],
+      "ranking": "rrf"
+    },
+    "D-no-BM25": {
+      "constraints": [
+        "role",
+        "bpm",
+        "key",
+        "lfer",
+        "spectral_centroid_hz",
+        "rms_mean"
+      ],
+      "ranking": "dense"
+    }
+  }
+}

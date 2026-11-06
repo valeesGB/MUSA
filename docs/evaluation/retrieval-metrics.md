@@ -1,5 +1,7 @@
 # Metriche di Valutazione del Modulo RAG Multimodale (MUSA)
 
+Current operational definitions are frozen in [benchmark v1](../../benchmarks/v1/protocol.md); the historical proposals below do not override them.
+
 ## State
 
 Metric definitions and historical evaluation proposals from 2026-11-04; no results.
