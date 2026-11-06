@@ -29,6 +29,13 @@ this work changed no LaTeX and did not rebuild the PDF.
   `main`, unmerged; issue #6 remains open until merge.
   No semantic-quality or full-library result.
 
+- [TASK-010](tasks/TASK-010-benchmark-protocol.md): benchmark v1 frozen with
+  separate 14-request development/evaluation sets, executable A–D/D-no-BM25
+  policies, conservative annotation metrics and cold/warm timing procedures.
+  [Verification](experiments/2026-11-05-benchmark-freeze.md): 136 tests pass;
+  all category/schema/hash checks pass. No retrieval evaluation or perceived
+  relevance result. TASK-011 will consume the freeze after engine completion.
+
 - [TASK-005](tasks/TASK-005-clap-validation.md): pinned CLAP encoder settings
   adopted after [GPU acceptance](experiments/2026-11-05-clap-gpu-validation.md).
   Both RTX A6000 GPUs pass allocation/computation; two GPU exports agree exactly;
@@ -124,6 +131,9 @@ this work changed no LaTeX and did not rebuild the PDF.
 
 No dataset download or audit blockers. The published 9,455 versus distributed
 9,486 discrepancy remains unexplained. Annotation agreement and integrity checks
-do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); the [CLAP settings](design/clap-candidate-v1.md) are frozen; benchmark choices
-remain open. No stylistic relevance or retrieval performance claims have
+do not independently establish musical ground truth. Acoustic settings are frozen in [descriptors v1](design/acoustic-descriptors-v1.md); the [CLAP settings](design/clap-candidate-v1.md) are frozen; benchmark v1 is frozen in [the protocol](../benchmarks/v1/protocol.md). No stylistic relevance or retrieval performance claims have
 been established by this reorganization.
+
+TASK-010 publication: [PR #19](https://github.com/valeesGB/MUSA/pull/19) is open
+against main, unmerged; issue #10 remains open until merge. Branch
+`issue-10-benchmark`, implementation commit `8d3d51d`.

@@ -13,6 +13,7 @@ automatic-only scope takes precedence over the broader historical proposals.
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Frozen benchmark v1](../../benchmarks/v1/protocol.md) | Queries, executable ablations, metrics, latency and hash freeze | Frozen; no retrieval results |
 | [Retrieval metrics](retrieval-metrics.md) | Constraint, annotation-based relevance and latency definitions; historical extensions | Proposal; semantic targets unvalidated, final aggregation TODO |
 | [Ablation study](ablation-study.md) | A–D configurations, historical queries/predictions, current benchmark constraints | Planned; numerical matrix is hypothetical, broader DAW scope superseded |
 

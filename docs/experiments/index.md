@@ -26,3 +26,6 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 [Knowledge base](../README.md), [evaluation proposals](../evaluation/index.md),
 [task registry](../tasks/index.md), [experiment template](../templates/experiment.md).
+
+- [Benchmark freeze verification](2026-11-05-benchmark-freeze.md): 28 validated
+  requests, executable ablations/metric helpers and hash lock; no retrieval results.
