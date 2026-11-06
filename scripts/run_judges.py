@@ -2,12 +2,28 @@
 """Run/resume a preserved study plan, enforcing final go and frozen identities."""
 import argparse
 import json
+import math
+import time
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from musa.judging.configuration import validate_runtime_config
 from musa.judging.contracts import ExecutionInput, RunConfig, digest
-from musa.judging.runner import Runner
+from musa.judging.runner import Runner, atomic_json
+
+
+def validate_execution_policy(config, requested_interval):
+    """Enforce the recorded pacing floor and optional exact execution CLI identity."""
+    recorded = config.environment.get('minimum_request_interval_seconds', 0)
+    for value in (recorded, requested_interval):
+        if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
+            raise ValueError('request interval must be finite and nonnegative')
+    expected_cli = config.environment.get('execution_cli_sha256')
+    if expected_cli:
+        from musa.judging.protocol import sha256_file
+        if sha256_file(Path(__file__)) != expected_cli:
+            raise ValueError('execution CLI identity changed')
+    return max(recorded, requested_interval)
 
 
 def main():
@@ -19,6 +35,8 @@ def main():
     p.add_argument('--device',default='cuda:0')
     p.add_argument('--go-receipt',type=Path)
     p.add_argument('--max-new',type=int)
+    p.add_argument('--request-interval-seconds',type=float,default=0,
+        help='Minimum spacing between presentation starts; cannot lower a recorded configuration floor')
     a=p.parse_args()
     plan=json.loads(a.plan.read_text())
     config=RunConfig.model_validate_json(a.config.read_text())
@@ -27,6 +45,7 @@ def main():
     if plan['config_sha256']!=digest(config.model_dump(mode='json')):
         raise ValueError('study plan configuration mismatch')
     validate_runtime_config(config,a.protocol,device=a.device)
+    interval=validate_execution_policy(config,a.request_interval_seconds)
     if plan['split']=='final':
         if not a.go_receipt:
             p.error('final judging requires a verified pilot go receipt')
@@ -56,6 +75,16 @@ def main():
         cached=(a.output_dir/f'{cache_key(execution,config)}.json').is_file()
         if a.max_new is not None and not cached and new>=a.max_new:
             break
+        path=a.output_dir/f'{cache_key(execution,config)}.json'
+        terminal=cached and Runner.load(path).state in ('complete','failed')
+        if interval and not terminal:
+            clock=a.output_dir/'.presentation-clock'
+            if clock.exists():
+                last=json.loads(clock.read_text())['started_unix_seconds']
+                if type(last) not in (int,float) or not math.isfinite(last):
+                    raise ValueError('invalid presentation pacing clock')
+                time.sleep(max(0,interval-(time.time()-last)))
+            atomic_json(clock,{'started_unix_seconds':time.time()})
         manifest=runner.run(execution,config,adapter)
         new+=not cached
         print(json.dumps({'unit_id':item['unit_id'],'control':item['control'],'state':manifest.state,

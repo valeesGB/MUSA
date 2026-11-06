@@ -6,28 +6,54 @@ from fractions import Fraction
 import json
 from pathlib import Path
 import sys
+import hashlib
+from types import SimpleNamespace
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
-from musa.judging.contracts import ExecutionInput, JudgeJudgment, RunConfig, cache_key, to_payload
+from musa.judging.contracts import ExecutionInput, JudgeJudgment, RunConfig, AttemptRecord, cache_key, to_payload
 from musa.judging.runner import Runner, prepare_audio
 from musa.judging.study import verify_seal
 
 
-def verify(base):
-    plan = json.loads((base/'plan.json').read_text())
-    config = RunConfig.model_validate_json((base/'config.json').read_text())
-    summary = json.loads((base/'summary.json').read_text())
-    verify_seal(plan)
-    verify_seal(summary)
+def verify(base, artifact=False):
+    if artifact:
+        bundle=json.loads(base.read_text())
+        verify_seal(bundle)
+        plan,summary=bundle['plan'],bundle['summary']
+        config=RunConfig.model_validate(bundle['config'])
+        assert plan['sha256']==bundle['original_plan_sha256']
+        assert plan['config_sha256']==summary['config_sha256']
+        archived={}
+        for m in bundle['manifests'].values():
+            ex=m['execution']
+            archived[(ex['request']['request_id'],ex['request']['presentation_id'])]=m
+    else:
+        plan = json.loads((base/'plan.json').read_text())
+        config = RunConfig.model_validate_json((base/'config.json').read_text())
+        summary = json.loads((base/'summary.json').read_text())
+        verify_seal(plan)
+        verify_seal(summary)
+    def restore_execution(value):
+        if not value: return None
+        value=json.loads(json.dumps(value))
+        if artifact:
+            for asset in value['audio_assets']:
+                asset['path']='analysis-only' if asset['status']=='ready' else None
+        return ExecutionInput.model_validate(value)
     groups = defaultdict(list)
     raw_checked = 0
     for item in plan['items']:
-        ex = ExecutionInput.model_validate(item['execution']) if item['execution'] else None
+        ex = restore_execution(item['execution'])
         judgment = None
         if ex:
-            path = base/'runs'/f'{cache_key(ex,config)}.json'
-            if not path.exists(): path=base/'runs/input-failures'/path.name
-            manifest = Runner.load(path)
-            assert manifest.execution == ex and manifest.config == config
+            if artifact:
+                m=archived[(ex.request.request_id,ex.request.presentation_id)]
+                assert restore_execution(m['execution'])==ex
+                manifest=SimpleNamespace(attempts=[AttemptRecord.model_validate(a) for a in m['attempts']])
+            else:
+                path = base/'runs'/f'{cache_key(ex,config)}.json'
+                if not path.exists(): path=base/'runs/input-failures'/path.name
+                manifest = Runner.load(path)
+                assert manifest.execution == ex and manifest.config == config
             for attempt in manifest.attempts:
                 if attempt.status == 'ok':
                     parsed = JudgeJudgment.model_validate_json(attempt.raw_response).validate_for(ex.request)
@@ -50,8 +76,16 @@ def verify(base):
         repeat += a is not None and b is not None and abs(a-b)<=1
     pairs = defaultdict(list)
     for r in groups['order_swap']: pairs[r[0]['unit_id']].append(r)
-    corrupt = sum(prepare_audio('corrupt',Path(r[0]['fixture_path']),None,base/'verified-fixtures').status!='ready'
-                  for r in groups['corrupt_input'])
+    if artifact:
+        corrupt=0
+        for r in groups['corrupt_input']:
+            fixture=r[0]['fixture']
+            expected=(fixture['status']=='error' and fixture['source_audio_sha256']==hashlib.sha256(b'not-a-wav').hexdigest()) if r[0]['unit_id']=='invalid_wav' else (fixture['status']=='missing' and fixture['error']=='missing_audio')
+            corrupt+=expected
+        assert all(c['provider_attempts']==0 for c in summary['deterministic_checks'])
+    else:
+        corrupt = sum(prepare_audio('corrupt',Path(r[0]['fixture_path']),None,base/'verified-fixtures').status!='ready'
+                      for r in groups['corrupt_input'])
     leakage = 0
     for r in groups['leakage']:
         item = r[0]
@@ -91,5 +125,7 @@ def verify(base):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('family_dir',type=Path)
-    verify(p.parse_args().family_dir)
+    p.add_argument('family_dir',type=Path,help='Original family directory or sanitized bundle JSON with --artifact')
+    p.add_argument('--artifact',action='store_true',help='Recount a sanitized bundle without private paths/account evidence')
+    a=p.parse_args()
+    verify(a.family_dir,a.artifact)

@@ -108,6 +108,10 @@ def test_saved_recomputation_receipt_tamper_and_resume(pilot, tmp_path):
     import runpy
     runpy.run_path('scripts/verify_judge_pilot.py')['verify'](tmp_path)
     receipt = make_receipt(summary,path,config,directory)
+    atomic_json(tmp_path/'receipt.json',receipt)
+    bundle=tmp_path/'export.json'
+    runpy.run_path('scripts/export_judge_pilot.py')['export'](tmp_path,bundle)
+    runpy.run_path('scripts/verify_judge_pilot.py')['verify'](bundle,artifact=True)
     pool = json.loads((pool_dir/'pool.json').read_text())
     validate_go_receipt(receipt,config,pool)
     receipt['summary']['decision']='no-go'
@@ -227,3 +231,17 @@ def test_selection_is_independent_of_pool_serialization_order(pilot,tmp_path):
     atomic_json(pool_dir/'manifest.json',manifest)
     changed=prepare_pilot(pool_dir,Path('benchmarks/judges/v1.2'),config,tmp_path/'prepared')
     assert changed['items']==original['items']
+
+
+def test_execution_pacing_floor_and_cli_identity(pilot):
+    import runpy
+    _,config,_=pilot
+    validate=runpy.run_path('scripts/run_judges.py')['validate_execution_policy']
+    config.environment['minimum_request_interval_seconds']=10
+    config.environment['execution_cli_sha256']=sha256_file(Path('scripts/run_judges.py'))
+    assert validate(config,0)==10
+    assert validate(config,12)==12
+    for value in (-1,float('nan'),float('inf')):
+        with pytest.raises(ValueError): validate(config,value)
+    config.environment['execution_cli_sha256']='0'*64
+    with pytest.raises(ValueError,match='CLI identity'): validate(config,10)

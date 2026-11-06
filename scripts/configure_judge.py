@@ -14,12 +14,20 @@ def main():
     p.add_argument('--protocol',type=Path,default=Path('benchmarks/judges/v1'))
     p.add_argument('--device',default='cuda:0')
     p.add_argument('--caption-generation',action='store_true')
+    p.add_argument('--minimum-request-interval-seconds', type=float, help='Record a hosted presentation pacing floor and exact execution CLI identity')
     p.add_argument('--zero-charge-evidence', type=Path, help='Existing exact-model private free-access evidence for hosted configuration')
     p.add_argument('--output',type=Path,required=True)
     a=p.parse_args()
     if a.caption_generation and a.family!='local_audio':
         p.error('caption generation config must use local_audio')
     config=build_config(a.family,a.protocol,device=a.device,caption_generation=a.caption_generation)
+    if a.minimum_request_interval_seconds is not None:
+        import math
+        from musa.judging.protocol import sha256_file
+        if a.family != 'hosted_audio' or not math.isfinite(a.minimum_request_interval_seconds) or a.minimum_request_interval_seconds < 0:
+            p.error('hosted request interval must be finite and nonnegative')
+        config.environment.update(minimum_request_interval_seconds=a.minimum_request_interval_seconds,
+            execution_cli_sha256=sha256_file(Path(__file__).with_name('run_judges.py')))
     if a.zero_charge_evidence:
         if a.family != 'hosted_audio':
             p.error('free-access evidence applies only to hosted_audio')
