@@ -169,9 +169,8 @@ All remaining RM-001 issues (#6 through #13) have been implemented, verified, an
 
 ## Next actions
 
-1. Review open prerequisite PRs and TASK-011; run TASK-012 full evaluation using the frozen proxy configuration.
-2. Follow RM-001's feature, dense retrieval, hybrid retrieval and automatic
-   evaluation milestones using audited provenance and corrected exports.
+1. Review open pull requests (#18 through #25) for RM-001 milestones.
+2. Implement TASK-014 ([issue #26](https://github.com/valeesGB/MUSA/issues/26)): FastAPI-based web interface for double-blind human listening judgments.
 3. Confirm open research questions and university requirements in context;
    align the [writing proposal](manuscript/outline.md) when manuscript work resumes.
 
