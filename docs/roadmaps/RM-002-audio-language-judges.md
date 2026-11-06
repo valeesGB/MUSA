@@ -184,7 +184,7 @@ local/caption smoke acceptance and verified free-only hosted access remain block
 No pilot/final judgments or usable human agreement data exist.
 
 The user now requires one agent and one issue at a time, replacing parallel
-execution. Current scope: issue #36, draft delivery with acceptance gaps retained.
+execution. Current scope: issue #36, [draft PR #46](https://github.com/valeesGB/MUSA/pull/46), open and unmerged with acceptance gaps retained.
 Do not infer completion from implemented code or synthetic responses.
 
 ## Planning verification — 2026-11-06

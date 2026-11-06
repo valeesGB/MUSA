@@ -22,3 +22,6 @@ data/*
 output/
 
 .venv-clap/
+
+# Optional isolated judge runtime
+.venv-judges/

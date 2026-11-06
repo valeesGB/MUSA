@@ -84,4 +84,4 @@ and zero provider attempts. No pilot/final inference or paid calls.
 
 ## Delivery
 
-Branch `issue-36-judge-execution`; draft PR link follows publication. Issue #36 remains open.
+Branch `issue-36-judge-execution`; [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) is open for review against main, unmerged. Issue #36 remains open.
