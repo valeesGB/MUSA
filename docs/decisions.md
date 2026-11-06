@@ -46,6 +46,16 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
 
 ## Retrieval scope and evaluation
 
+- **2026-11-06 — Version structured judgment decoding:** after v1 development
+  format failures, adopt generation-time constraints as a separate v1.1 amendment.
+  Preserve raw failures and the original frozen bundle; do not repair responses.
+  Bind new decoding/dependency/source identities into caches. Grammar controls
+  syntax/capabilities; the model still chooses scores, evidence and abstention.
+  This resolves local format checks, not reliability. Require a fresh pilot.
+  [Amendment](evaluation/judge-protocol-v1.1.md) and
+  [measured development checks](experiments/2026-11-06-structured-judge-smoke.md).
+
+
 - **2026-11-06 — Freeze RM-002 protocol v1:** use source-motivated Qwen2-Audio and independent Qwen captions/Qwen2.5 text candidates for a pilot, with Gemini conditional on free-only access. Freeze five development, five pilot and fifteen final queries, byte-hash ownership quarantine, anchored rubrics and all control denominators before inference. Reused audio stays in private retrieval maps but is withheld from later split judgments. This prevents score leakage while exposing coverage loss. No final configuration is adopted until every applicable pilot gate passes. [Protocol](evaluation/judge-protocol-v1.md) owns exact rules.
 
 

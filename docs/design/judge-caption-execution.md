@@ -112,3 +112,7 @@ explicit timeout errors, raw-response retention and frozen runtime identities.
 No paid API or hosted endpoint was invoked. Final generation requires a saved go
 receipt for the exact text judge and captioner settings; absence of a receipt leaves
 final execution blocked.
+
+## Development format remediation
+
+[Protocol v1.1](../evaluation/judge-protocol-v1.1.md) adds generation-time grammar filtering; scores/evidence/abstentions remain model-selected and raw output still passes strict validation. [Real development checks](../experiments/2026-11-06-structured-judge-smoke.md) now pass for both local families. The v1 failures remain recorded; no reliability or final-study acceptance is implied.

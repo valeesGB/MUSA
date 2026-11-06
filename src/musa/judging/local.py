@@ -52,7 +52,11 @@ class LocalAudioAdapter:
             if self.runtime is None:
                 from .qwen_runtime import QwenRuntime
                 self.runtime = QwenRuntime(MODEL_ID,MODEL_REVISION,self.device)
-            raw, usage = self.runtime.generate_audio(prompt,paths,config)
+            options={}
+            if config.decoding.get('format_enforcer'):
+                from .structured import judgment_pattern
+                options['response_regex']=judgment_pattern(execution.request)
+            raw, usage = self.runtime.generate_audio(prompt,paths,config,**options)
         except (ImportError, OSError) as exc:
             return AdapterResult(judgment=error_judgment(request,'resource_unavailable',type(exc).__name__),usage={'provider_attempted':False})
         except Exception as exc:

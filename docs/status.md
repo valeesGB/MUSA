@@ -202,8 +202,8 @@ RM-002 execution is authorized. TASK-015 survey is complete; issues remain open 
 ## Next actions
 
 1. Review TASK-015–018 PRs #42–#45; implementations are complete, PRs unmerged.
-2. TASK-019: review the draft adapters/runner PR and resolve the real smoke
-   acceptance gaps before proceeding to the pilot. No paid calls authorized.
+2. TASK-019: review the draft adapters/runner PR and resolve the remaining hosted access/smoke
+   acceptance gap before proceeding to the pilot. No paid calls authorized.
 3. Work one issue at a time with one agent, targeted checks and concise output,
    as requested on 2026-11-06. Do not resume parallel roadmap execution.
 
@@ -233,3 +233,7 @@ TASK-018 contracts complete: [verification](experiments/2026-11-06-judge-contrac
 TASK-017 pools complete: [preparation evidence](experiments/2026-11-06-judge-pools.md). Two exports match byte-for-byte; 375 slots include 257 ready memberships, 50 empty, 48 over-limit and 20 overlap-withheld. Deduplicated ready units: 49 development, 42 pilot, 137 final. No missing/corrupt sources or retrieval failures observed. No usable human observations. TASK-018 delivered in [PR #44](https://github.com/valeesGB/MUSA/pull/44), open for review and unmerged.
 
 TASK-019 is implemented but blocked: [execution evidence](experiments/2026-11-06-judge-execution.md), 39 targeted tests pass. Local/caption real smoke judgments are malformed; hosted credentials/free-only evidence are unavailable. No pilot/final inference ran. Dedicated branch `issue-36-judge-execution`; [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) is open against main, unmerged; issue #36 remains open. User preference now supersedes parallel execution: one agent and one issue at a time, stop at verified delivery or a concrete blocker.
+
+## Latest issue #36 update — 2026-11-06
+
+Local/caption format failures are resolved through [versioned generation-time constraints](evaluation/judge-protocol-v1.1.md). [Four real development checks](experiments/2026-11-06-structured-judge-smoke.md) are schema-valid; 58 focused tests pass. One caption case abstains pointwise but rates an identical pair, so usefulness/consistency remain unvalidated. Prior failures and the v1 freeze are preserved. TASK-019 and [draft PR #46](https://github.com/valeesGB/MUSA/pull/46) remain blocked on verified free-only hosted access and real hosted smoke. No paid calls or pilot/final inference.

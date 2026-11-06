@@ -17,7 +17,11 @@ class TextCaptionAdapter:
             raise ValueError('caption adapter requires caption_text')
         payload=to_payload(execution,config)
         prompt=config.prompt+'\n\nINPUT JSON:\n'+json.dumps(payload['request'],ensure_ascii=False,sort_keys=True)
-        raw,usage=self.runtime.generate_text(prompt,config)
+        options={}
+        if config.decoding.get('format_enforcer'):
+            from .structured import judgment_pattern
+            options['response_regex']=judgment_pattern(execution.request)
+        raw,usage=self.runtime.generate_text(prompt,config,**options)
         if usage.get('timeout_exceeded'):
             return AdapterResult(judgment=error_judgment(execution.request,'timeout','Generation exceeded configured time',True),raw_response=raw,usage=usage)
         try:

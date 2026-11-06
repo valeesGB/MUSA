@@ -21,7 +21,7 @@ Implement the specified judge families and a resumable runner without starting t
 
 Dependencies: [TASK-018](TASK-018-judge-contracts.md). Follow the [confirmed scope](../context.md) and
 [RM-002 requirements and proposed defaults](../roadmaps/RM-002-audio-language-judges.md).
-Adapters and runner implemented 2026-11-06; successful real smoke acceptance remains blocked.
+Adapters and runner implemented 2026-11-06; local/caption format acceptance now passes; hosted real smoke remains blocked.
 Use English queries, preserve the frozen retrieval baseline, and keep catalog
 compliance separate from perceived relevance. Human agreement requires validated,
 independent, matched observations; TASK-014 software completion does not establish
@@ -50,25 +50,28 @@ Model revisions and protocol settings are frozen in TASK-015/016. No paid hosted
 
 ## Verification evidence
 
-[Execution verification](../experiments/2026-11-06-judge-execution.md) records
-39 passing targeted tests, strict parsing and raw preservation, bounded retries,
-atomic interruption/resume, cache invalidation, deterministic waveform serialization
-and current-runtime validation. [Local smoke](../experiments/2026-11-06-local-judge-smoke.md)
-and [caption smoke](../experiments/2026-11-06-caption-adapter-smoke.md) are real
-bounded development runs with explicit malformed judgments, not successful
-schema-valid acceptance. The hosted access probe records `unavailable_credentials`
-and zero provider attempts. No pilot/final inference or paid calls.
+[Amended development smoke](../experiments/2026-11-06-structured-judge-smoke.md):
+58 focused tests pass. All four real local/caption pointwise/pairwise requests
+produce strict schema-valid judgments under versioned generation-time constraints;
+one caption request explicitly abstains. Complete unmodified responses and exact
+provenance are preserved. This resolves local/caption format acceptance only.
+
+Initial [execution checks](../experiments/2026-11-06-judge-execution.md),
+[local failures](../experiments/2026-11-06-local-judge-smoke.md) and
+[caption failures](../experiments/2026-11-06-caption-adapter-smoke.md) remain as
+historical evidence. V1 prompts/protocol were not rewritten: [v1.1 amendment](../evaluation/judge-protocol-v1.1.md)
+requires a fresh pilot before any final judgment. Hosted access probe still has
+`unavailable_credentials`, zero provider attempts and no real hosted acceptance.
 
 ## Blockers and next action
 
-- Local pointwise/pairwise and caption text smoke responses fail the frozen schema;
-  no valid ratings were fabricated. These candidates do not yet meet real-smoke acceptance.
-- Hosted inference lacks credentials and verified free-only access. Offline HTTP
-  fixtures are not a substitute for real hosted smoke.
-- Next action: review the draft implementation PR. Any prompt/configuration
-  remediation needs separately recorded development work and a fresh pilot under
-  the protocol rules; keep final judging gated. Do not mark TASK-019 done or issue
-  #36 closed while these criteria remain pending.
+- Remaining acceptance blocker: credentials and verified free-only hosted access,
+  followed by a real schema-valid hosted smoke. No paid calls authorized.
+- Local/caption syntax is resolved; consistency and musical usefulness are
+  unvalidated. The saved caption case abstains pointwise but rates an identical
+  pair; preserve that behavior for TASK-020 controls.
+- Keep PR #46 draft and issue #36 open. Do not infer full task completion from
+  two working families or start final judging without the required fresh pilot.
 
 ## Related files and memory
 

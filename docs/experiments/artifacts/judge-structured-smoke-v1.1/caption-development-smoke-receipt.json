@@ -1,0 +1,119 @@
+{
+  "config": {
+    "decoding": {
+      "do_sample": false,
+      "format_enforcer": "lm-format-enforcer-regex-v1",
+      "max_new_tokens": 768,
+      "seed": 20261106
+    },
+    "environment": {
+      "device": "cuda:1",
+      "implementation_sha256": "6bba7460e9edb7d4240bc2a11c2ce5ee746c07d8d532b51816892eb9a77239de",
+      "package_lock_sha256": "84724a68a7955445a49487513fae30d54e7cc31f00b65256cff5bce89204e449",
+      "packages": {
+        "accelerate": "1.15.0",
+        "interegular": "0.3.3",
+        "librosa": "0.11.0",
+        "lm-format-enforcer": "0.11.3",
+        "numpy": "2.5.4",
+        "pydantic": "2.14.3",
+        "requests": "2.34.2",
+        "soundfile": "0.14.0",
+        "soxr": "1.1.0",
+        "torch": "2.5.1",
+        "transformers": "4.51.3"
+      },
+      "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+      "python": "3.12.14",
+      "source_files": {
+        "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+        "configuration.py": "b65aad4552f545157f107347562a3da44d477e77781f7bf1ab6d83efa841cba8",
+        "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+        "hosted.py": "40c6d770958b84c560b1f4a3e3f131491ea374ccb691e3ad71d50f60ed0950c4",
+        "local.py": "1aad6883f7599af3b65f16787c71d4fadca2a98e4413736da1a9a3aa4f4e081e",
+        "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+        "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+        "qwen_runtime.py": "3740e313adb89f77bc54fe46d7cc2df5196c7a773893f3ae425af1f7de1c3af7",
+        "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+        "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+      }
+    },
+    "family": "caption_text",
+    "max_attempts": 3,
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "preprocessing": {
+      "channels": "arithmetic_mean",
+      "duration_limit_seconds": 30,
+      "long_input": "reject",
+      "normalization": false,
+      "output": "WAV_FLOAT32",
+      "resampler": "soxr_hq",
+      "sample_rate": 16000
+    },
+    "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+    "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+    "protocol_sha256": "a8c2e06ef7ea41e4a9ff8f436224613b52391f01578a5317d8468f728317254d",
+    "provider": "local",
+    "retry_backoff": [
+      1.0,
+      2.0
+    ],
+    "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+    "schema_version": "1.0.0",
+    "seed": 20261106,
+    "timeout_seconds": 120.0
+  },
+  "original_manifest_sha256": "96f5bf6ce18722d48c3358e04b376094f21fc3a811a110db69f0b235ff675156",
+  "results": [
+    {
+      "attempt_count": 1,
+      "cache_key": "f5e30fa618e8d7ec8852c675f4b87a22d8230b62669ebfb76e0d2d0ddd79b74c",
+      "error_code": null,
+      "latency_seconds": 20.206486576003954,
+      "manifest_sha256": "b12a9e87c804f2bf7394c8c7b3bc63d3464f7111bddf4dcac131747f45d92140",
+      "mode": "pointwise",
+      "raw_response_sha256": "8c4ae7a4b5dddfd99379adcff68dc76bfc50b9324cbf74ed25b9f6928b4b3bf2",
+      "state": "complete",
+      "status": "abstain",
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "format_setup_seconds": 3.326590877957642,
+        "generation_seconds": 11.017577894963324,
+        "input_tokens": 980,
+        "load_seconds": 2.9182838019914925,
+        "output_tokens": 151,
+        "peak_vram_bytes": 15484190208,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "cache_key": "1c266695e8b2f8e650b6dc5ef57a50af72aec85e4c0a2fba0dc318ed62f86849",
+      "error_code": null,
+      "latency_seconds": 22.225349141983315,
+      "manifest_sha256": "c61426d57b4a31a5095ebe5aafa9a1a5c922220dde9795b5ab54c1fea109c581",
+      "mode": "pairwise",
+      "raw_response_sha256": "7bee0886798b4f9df4f65cc7c0e4589429425cc7d451d438dfac2246dc8aa39c",
+      "state": "complete",
+      "status": "ok",
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "format_setup_seconds": 1.7043660308700055,
+        "generation_seconds": 20.499464516993612,
+        "input_tokens": 1101,
+        "load_seconds": 0.0,
+        "output_tokens": 241,
+        "peak_vram_bytes": 15530486272,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scope": "Preserved independent caption and identity pair; format smoke only, not reliability.",
+  "split": "development"
+}

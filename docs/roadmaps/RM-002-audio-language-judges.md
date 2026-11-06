@@ -179,8 +179,7 @@ Proposed interfaces to freeze in TASK-018:
 
 TASK-015–018 are implemented and verified in PRs #42–#45, open and unmerged.
 TASK-019 adapters/runner are implemented; [execution verification](../experiments/2026-11-06-judge-execution.md)
-records 39 passing focused tests and real development failures. Schema-valid
-local/caption smoke acceptance and verified free-only hosted access remain blocked.
+records initial checks and failures. [V1.1 development remediation](../experiments/2026-11-06-structured-judge-smoke.md) now supplies four real schema-valid local/caption checks and 58 focused tests. Verified free-only hosted access and real hosted smoke remain blocked.
 No pilot/final judgments or usable human agreement data exist.
 
 The user now requires one agent and one issue at a time, replacing parallel

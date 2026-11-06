@@ -1,0 +1,789 @@
+{
+  "earlier_development_runs": [
+    {
+      "attempt_status": "interrupted",
+      "error_code": "interrupted",
+      "manifest_sha256": "d5a3c3a1d2216355d624ca7251c9f5797b25d2a78078585da7cced7ae98e3ba2",
+      "path": "output/judges/v1.1/local-development-smoke-interrupted-grammar-init/runs/b78f1f18148fea697a184cfd42a14181d4a964edc9caba428c1a4a15a51b480e.json",
+      "provider_attempted": null,
+      "scope": "Earlier implementation setup/replay; excluded from final integrated smoke table",
+      "state": "running"
+    },
+    {
+      "attempt_status": "interrupted",
+      "error_code": "interrupted",
+      "manifest_sha256": "17c805dc37579f240cde24df3520bd38567b746b7b214cbb9fbb3d56e2c2acce",
+      "path": "output/judges/v1.1/local-development-smoke-interrupted-tokenizer-init/runs/9fafe3e951dd2faa727cbb66dae83f987f2ddcdf147698504ea34669147ef62d.json",
+      "provider_attempted": null,
+      "scope": "Earlier implementation setup/replay; excluded from final integrated smoke table",
+      "state": "running"
+    },
+    {
+      "attempt_status": "ok",
+      "error_code": null,
+      "manifest_sha256": "a364fa034fbf7cf353427835d2a41f5622bd157d4ed2b5dcf035e42fecfdc733",
+      "path": "output/judges/v1.1/caption-development-smoke-before-tokenizer-optimization/runs/368d7ec45c91db1bd628e50ae42704612151c898a3b6ffb01134b7332363fec3.json",
+      "provider_attempted": true,
+      "scope": "Earlier implementation setup/replay; excluded from final integrated smoke table",
+      "state": "complete"
+    },
+    {
+      "attempt_status": "ok",
+      "error_code": null,
+      "manifest_sha256": "caef151b68efc35f884097b4e744f70983006757328dacc6fca3a08efc550f0c",
+      "path": "output/judges/v1.1/caption-development-smoke-before-tokenizer-optimization/runs/0d7cc2e222caf2a3d8257475fdee929cce616517e3641032b3abdc59c149e67c.json",
+      "provider_attempted": true,
+      "scope": "Earlier implementation setup/replay; excluded from final integrated smoke table",
+      "state": "complete"
+    }
+  ],
+  "hosted_smoke": "pending verified free-only access",
+  "paid_calls": 0,
+  "records": [
+    {
+      "attempt_count": 1,
+      "caption_provenance": [],
+      "config": {
+        "decoding": {
+          "do_sample": false,
+          "format_enforcer": "lm-format-enforcer-regex-v1",
+          "max_new_tokens": 768,
+          "seed": 20261106
+        },
+        "environment": {
+          "device": "cuda:0",
+          "implementation_sha256": "6bba7460e9edb7d4240bc2a11c2ce5ee746c07d8d532b51816892eb9a77239de",
+          "package_lock_sha256": "84724a68a7955445a49487513fae30d54e7cc31f00b65256cff5bce89204e449",
+          "packages": {
+            "accelerate": "1.15.0",
+            "interegular": "0.3.3",
+            "librosa": "0.11.0",
+            "lm-format-enforcer": "0.11.3",
+            "numpy": "2.5.4",
+            "pydantic": "2.14.3",
+            "requests": "2.34.2",
+            "soundfile": "0.14.0",
+            "soxr": "1.1.0",
+            "torch": "2.5.1",
+            "transformers": "4.51.3"
+          },
+          "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+          "python": "3.12.14",
+          "source_files": {
+            "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+            "configuration.py": "b65aad4552f545157f107347562a3da44d477e77781f7bf1ab6d83efa841cba8",
+            "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+            "hosted.py": "40c6d770958b84c560b1f4a3e3f131491ea374ccb691e3ad71d50f60ed0950c4",
+            "local.py": "1aad6883f7599af3b65f16787c71d4fadca2a98e4413736da1a9a3aa4f4e081e",
+            "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+            "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+            "qwen_runtime.py": "3740e313adb89f77bc54fe46d7cc2df5196c7a773893f3ae425af1f7de1c3af7",
+            "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+            "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+          }
+        },
+        "family": "local_audio",
+        "max_attempts": 3,
+        "model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+        "model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+        "preprocessing": {
+          "channels": "arithmetic_mean",
+          "duration_limit_seconds": 30,
+          "long_input": "reject",
+          "normalization": false,
+          "output": "WAV_FLOAT32",
+          "resampler": "soxr_hq",
+          "sample_rate": 16000
+        },
+        "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+        "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+        "protocol_sha256": "a8c2e06ef7ea41e4a9ff8f436224613b52391f01578a5317d8468f728317254d",
+        "provider": "local",
+        "retry_backoff": [
+          1.0,
+          2.0
+        ],
+        "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+        "schema_version": "1.0.0",
+        "seed": 20261106,
+        "timeout_seconds": 120.0
+      },
+      "family": "local_audio",
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "musical_fit": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "production_usability": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "semantic_match": {
+              "evidence": "Partial timbre match",
+              "score": 3,
+              "status": "rated"
+            }
+          },
+          {
+            "candidate_id": "c-2ff4fd126a67603897aa7773",
+            "musical_fit": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "production_usability": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "semantic_match": {
+              "evidence": "Partial timbre match",
+              "score": 3,
+              "status": "rated"
+            }
+          }
+        ],
+        "error": null,
+        "family": "local_audio",
+        "mode": "pairwise",
+        "preference": "first",
+        "presentation_id": "smoke-pairwise",
+        "request_id": "development-smoke-pairwise",
+        "schema_version": "1.0.0",
+        "status": "ok"
+      },
+      "latency_seconds": 20.589621725026518,
+      "manifest_sha256": "4ee3f07bf30f8e769493dd00044549d4ac298ba0defd0b07669d2d695d67b745",
+      "path": "output/judges/v1.1/local-development-smoke/runs/143aae37a8ef76936f91660af8968449a65074fdb89b3120af674ee882621521.json",
+      "processed_audio_sha256": [
+        "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91",
+        "d2018fd472d8e59daebdbff57d4fb6e8cbac1db908204f1b7e3af9e7a80f1d40"
+      ],
+      "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"development-smoke-pairwise\",\"presentation_id\":\"smoke-pairwise\",\"family\":\"local_audio\",\"mode\":\"pairwise\",\"status\":\"ok\",\"candidates\":[{\"candidate_id\":\"c-1787b7d60afb5aedb5b2e65a\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}},{\"candidate_id\":\"c-2ff4fd126a67603897aa7773\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"preference\":\"first\",\"error\":null}",
+      "raw_response_sha256": "950c5b7fbcdbce3a8a0320dc38c25bcc1470546e912c9a9770676f8f7a0fe219",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "caption": null
+          },
+          {
+            "candidate_id": "c-2ff4fd126a67603897aa7773",
+            "caption": null
+          }
+        ],
+        "family": "local_audio",
+        "mode": "pairwise",
+        "presentation_id": "smoke-pairwise",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 90.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "drums",
+          "spectral_centroid_hz": null,
+          "text": "Dry vintage acoustic drum break with crisp snare"
+        },
+        "request_id": "development-smoke-pairwise",
+        "schema_version": "1.0.0"
+      },
+      "source_audio_sha256": [
+        "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2",
+        "4c5b1d9869340949b12a9e842b6e09861aef84b89f58317721e00a91a8a8411f"
+      ],
+      "usage": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "format_setup_seconds": 4.945762533927336,
+        "generation_seconds": 15.606692600995302,
+        "input_tokens": 1200,
+        "load_seconds": 0.0,
+        "output_tokens": 234,
+        "peak_vram_bytes": 17848776192,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "caption_provenance": [],
+      "config": {
+        "decoding": {
+          "do_sample": false,
+          "format_enforcer": "lm-format-enforcer-regex-v1",
+          "max_new_tokens": 768,
+          "seed": 20261106
+        },
+        "environment": {
+          "device": "cuda:0",
+          "implementation_sha256": "6bba7460e9edb7d4240bc2a11c2ce5ee746c07d8d532b51816892eb9a77239de",
+          "package_lock_sha256": "84724a68a7955445a49487513fae30d54e7cc31f00b65256cff5bce89204e449",
+          "packages": {
+            "accelerate": "1.15.0",
+            "interegular": "0.3.3",
+            "librosa": "0.11.0",
+            "lm-format-enforcer": "0.11.3",
+            "numpy": "2.5.4",
+            "pydantic": "2.14.3",
+            "requests": "2.34.2",
+            "soundfile": "0.14.0",
+            "soxr": "1.1.0",
+            "torch": "2.5.1",
+            "transformers": "4.51.3"
+          },
+          "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+          "python": "3.12.14",
+          "source_files": {
+            "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+            "configuration.py": "b65aad4552f545157f107347562a3da44d477e77781f7bf1ab6d83efa841cba8",
+            "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+            "hosted.py": "40c6d770958b84c560b1f4a3e3f131491ea374ccb691e3ad71d50f60ed0950c4",
+            "local.py": "1aad6883f7599af3b65f16787c71d4fadca2a98e4413736da1a9a3aa4f4e081e",
+            "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+            "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+            "qwen_runtime.py": "3740e313adb89f77bc54fe46d7cc2df5196c7a773893f3ae425af1f7de1c3af7",
+            "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+            "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+          }
+        },
+        "family": "local_audio",
+        "max_attempts": 3,
+        "model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+        "model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+        "preprocessing": {
+          "channels": "arithmetic_mean",
+          "duration_limit_seconds": 30,
+          "long_input": "reject",
+          "normalization": false,
+          "output": "WAV_FLOAT32",
+          "resampler": "soxr_hq",
+          "sample_rate": 16000
+        },
+        "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+        "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+        "protocol_sha256": "a8c2e06ef7ea41e4a9ff8f436224613b52391f01578a5317d8468f728317254d",
+        "provider": "local",
+        "retry_backoff": [
+          1.0,
+          2.0
+        ],
+        "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+        "schema_version": "1.0.0",
+        "seed": 20261106,
+        "timeout_seconds": 120.0
+      },
+      "family": "local_audio",
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "musical_fit": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "production_usability": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "semantic_match": {
+              "evidence": "Partial timbre match",
+              "score": 3,
+              "status": "rated"
+            }
+          }
+        ],
+        "error": null,
+        "family": "local_audio",
+        "mode": "pointwise",
+        "preference": "not_applicable",
+        "presentation_id": "smoke-pointwise",
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0",
+        "status": "ok"
+      },
+      "latency_seconds": 20.01890554698184,
+      "manifest_sha256": "e9103bd68d0a15f21ac252c5718e9b85f895baa07751e12d5be1c1f5bddae6a1",
+      "path": "output/judges/v1.1/local-development-smoke/runs/9b23fc4a58bb86c99b7a6a377f5812e07ab92363bbe048fef137acf492132df9.json",
+      "processed_audio_sha256": [
+        "92ee5abaabbe76df6e083327e9effa17fcc11787cbedad38ab336dda8bb69e91"
+      ],
+      "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"development-smoke-pointwise\",\"presentation_id\":\"smoke-pointwise\",\"family\":\"local_audio\",\"mode\":\"pointwise\",\"status\":\"ok\",\"candidates\":[{\"candidate_id\":\"c-1787b7d60afb5aedb5b2e65a\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"preference\":\"not_applicable\",\"error\":null}",
+      "raw_response_sha256": "747f242f6231f4d906ae1761355c5dbf3f7890f33f3190781506df753eb4519b",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-1787b7d60afb5aedb5b2e65a",
+            "caption": null
+          }
+        ],
+        "family": "local_audio",
+        "mode": "pointwise",
+        "presentation_id": "smoke-pointwise",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 90.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "drums",
+          "spectral_centroid_hz": null,
+          "text": "Dry vintage acoustic drum break with crisp snare"
+        },
+        "request_id": "development-smoke-pointwise",
+        "schema_version": "1.0.0"
+      },
+      "source_audio_sha256": [
+        "2fe7165b955dbc0b990f328102a06f33b061925a85c191c6235c9948dab2f5f2"
+      ],
+      "usage": {
+        "device": "cuda:0",
+        "dtype": "bfloat16",
+        "format_setup_seconds": 4.196361399022862,
+        "generation_seconds": 9.145127770025283,
+        "input_tokens": 1008,
+        "load_seconds": 4.285347522003576,
+        "output_tokens": 149,
+        "peak_vram_bytes": 17675603968,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "caption_provenance": [
+        {
+          "candidate_id": "c-c7c56f755c418a653a13bd3f",
+          "caption_sha256": "62abd3d4ff02e8d7be660a98599cb89c42452c128ae2b9401f03e668e97da233",
+          "decoding": {
+            "do_sample": false,
+            "max_new_tokens": 768,
+            "seed": 20261106
+          },
+          "environment": {
+            "implementation_sha256": "08fd00e3600e3f53d29d2d3eaf5dde130b95e24b4ecd10707d71af6414d7001b",
+            "package_lock_sha256": "22bc6b890dfccc7a59863a8464c22683e40bbb92d3d724e5c8288bbc83970274"
+          },
+          "generation_model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+          "generation_model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+          "generation_prompt": "Describe only audible contents of this isolated audio loop in concise English: instruments or sound sources, audible role, rhythm/feel, timbre, texture and obvious recording defects. Describe silence as silence. State uncertainty; do not guess exact BPM/key or provenance. You receive no retrieval query, constraints, catalog tags, rank or system identity. Do not assess relevance to any request. Return a caption only.\n",
+          "generation_prompt_sha256": "ab6e7ef260755e3eb9b8fd1031645a5e2c4b0b826c479129cf8933976a6aa27c",
+          "original_caption_sha256": null,
+          "preprocessing": {
+            "crop": false,
+            "maximum_seconds": 30,
+            "mono": "mean",
+            "normalization": false,
+            "resample": "soxr_hq",
+            "sample_rate": 16000
+          },
+          "processed_audio_sha256": "af87b97e5eedc75ed71914150340a8807b027bf57ef8a983afe73dad5fec2b7d",
+          "seed": 20261106,
+          "source_audio_sha256": "088067c65ede9ff3ce5c4829334105cd60f99b2d431f820c8ba0ddb0c09aaac6",
+          "source_caption": null,
+          "transformation": "identity"
+        },
+        {
+          "candidate_id": "c-c7c56f755c418a653a13bd3f-second",
+          "caption_sha256": "62abd3d4ff02e8d7be660a98599cb89c42452c128ae2b9401f03e668e97da233",
+          "decoding": {
+            "do_sample": false,
+            "max_new_tokens": 768,
+            "seed": 20261106
+          },
+          "environment": {
+            "implementation_sha256": "08fd00e3600e3f53d29d2d3eaf5dde130b95e24b4ecd10707d71af6414d7001b",
+            "package_lock_sha256": "22bc6b890dfccc7a59863a8464c22683e40bbb92d3d724e5c8288bbc83970274"
+          },
+          "generation_model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+          "generation_model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+          "generation_prompt": "Describe only audible contents of this isolated audio loop in concise English: instruments or sound sources, audible role, rhythm/feel, timbre, texture and obvious recording defects. Describe silence as silence. State uncertainty; do not guess exact BPM/key or provenance. You receive no retrieval query, constraints, catalog tags, rank or system identity. Do not assess relevance to any request. Return a caption only.\n",
+          "generation_prompt_sha256": "ab6e7ef260755e3eb9b8fd1031645a5e2c4b0b826c479129cf8933976a6aa27c",
+          "original_caption_sha256": null,
+          "preprocessing": {
+            "crop": false,
+            "maximum_seconds": 30,
+            "mono": "mean",
+            "normalization": false,
+            "resample": "soxr_hq",
+            "sample_rate": 16000
+          },
+          "processed_audio_sha256": "af87b97e5eedc75ed71914150340a8807b027bf57ef8a983afe73dad5fec2b7d",
+          "seed": 20261106,
+          "source_audio_sha256": "088067c65ede9ff3ce5c4829334105cd60f99b2d431f820c8ba0ddb0c09aaac6",
+          "source_caption": null,
+          "transformation": "identity"
+        }
+      ],
+      "config": {
+        "decoding": {
+          "do_sample": false,
+          "format_enforcer": "lm-format-enforcer-regex-v1",
+          "max_new_tokens": 768,
+          "seed": 20261106
+        },
+        "environment": {
+          "device": "cuda:1",
+          "implementation_sha256": "6bba7460e9edb7d4240bc2a11c2ce5ee746c07d8d532b51816892eb9a77239de",
+          "package_lock_sha256": "84724a68a7955445a49487513fae30d54e7cc31f00b65256cff5bce89204e449",
+          "packages": {
+            "accelerate": "1.15.0",
+            "interegular": "0.3.3",
+            "librosa": "0.11.0",
+            "lm-format-enforcer": "0.11.3",
+            "numpy": "2.5.4",
+            "pydantic": "2.14.3",
+            "requests": "2.34.2",
+            "soundfile": "0.14.0",
+            "soxr": "1.1.0",
+            "torch": "2.5.1",
+            "transformers": "4.51.3"
+          },
+          "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+          "python": "3.12.14",
+          "source_files": {
+            "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+            "configuration.py": "b65aad4552f545157f107347562a3da44d477e77781f7bf1ab6d83efa841cba8",
+            "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+            "hosted.py": "40c6d770958b84c560b1f4a3e3f131491ea374ccb691e3ad71d50f60ed0950c4",
+            "local.py": "1aad6883f7599af3b65f16787c71d4fadca2a98e4413736da1a9a3aa4f4e081e",
+            "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+            "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+            "qwen_runtime.py": "3740e313adb89f77bc54fe46d7cc2df5196c7a773893f3ae425af1f7de1c3af7",
+            "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+            "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+          }
+        },
+        "family": "caption_text",
+        "max_attempts": 3,
+        "model_id": "Qwen/Qwen2.5-7B-Instruct",
+        "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "preprocessing": {
+          "channels": "arithmetic_mean",
+          "duration_limit_seconds": 30,
+          "long_input": "reject",
+          "normalization": false,
+          "output": "WAV_FLOAT32",
+          "resampler": "soxr_hq",
+          "sample_rate": 16000
+        },
+        "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+        "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+        "protocol_sha256": "a8c2e06ef7ea41e4a9ff8f436224613b52391f01578a5317d8468f728317254d",
+        "provider": "local",
+        "retry_backoff": [
+          1.0,
+          2.0
+        ],
+        "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+        "schema_version": "1.0.0",
+        "seed": 20261106,
+        "timeout_seconds": 120.0
+      },
+      "family": "caption_text",
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f",
+            "musical_fit": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "production_usability": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "semantic_match": {
+              "evidence": "No acid 303 squelch or resonance cutoff",
+              "score": 1,
+              "status": "rated"
+            }
+          },
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f-second",
+            "musical_fit": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "production_usability": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "semantic_match": {
+              "evidence": "No acid 303 squelch or resonance cutoff",
+              "score": 1,
+              "status": "rated"
+            }
+          }
+        ],
+        "error": null,
+        "family": "caption_text",
+        "mode": "pairwise",
+        "preference": "tie",
+        "presentation_id": "0",
+        "request_id": "structured-caption-smoke-pairwise",
+        "schema_version": "1.0.0",
+        "status": "ok"
+      },
+      "latency_seconds": 22.225349141983315,
+      "manifest_sha256": "c61426d57b4a31a5095ebe5aafa9a1a5c922220dde9795b5ab54c1fea109c581",
+      "path": "output/judges/v1.1/caption-development-smoke/runs/1c266695e8b2f8e650b6dc5ef57a50af72aec85e4c0a2fba0dc318ed62f86849.json",
+      "processed_audio_sha256": [
+        "af87b97e5eedc75ed71914150340a8807b027bf57ef8a983afe73dad5fec2b7d",
+        "af87b97e5eedc75ed71914150340a8807b027bf57ef8a983afe73dad5fec2b7d"
+      ],
+      "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"structured-caption-smoke-pairwise\",\"presentation_id\":\"0\",\"family\":\"caption_text\",\"mode\":\"pairwise\",\"status\":\"ok\",\"candidates\":[{\"candidate_id\":\"c-c7c56f755c418a653a13bd3f\",\"semantic_match\":{\"status\":\"rated\",\"score\":1,\"evidence\":\"No acid 303 squelch or resonance cutoff\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}},{\"candidate_id\":\"c-c7c56f755c418a653a13bd3f-second\",\"semantic_match\":{\"status\":\"rated\",\"score\":1,\"evidence\":\"No acid 303 squelch or resonance cutoff\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"preference\":\"tie\",\"error\":null}",
+      "raw_response_sha256": "7bee0886798b4f9df4f65cc7c0e4589429425cc7d451d438dfac2246dc8aa39c",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f",
+            "caption": "The audio contains an electronic instrument with a crisp, repetitive sound that resembles a video game sound. It has a steady rhythm and a bright quality with distortion. The music is in the key of F minor, with a time signature of 2/4 and a tempo of 59.0 beats per minute. There are no other musical elements present, and the recording quality is average without any noticeable noise or artifacts."
+          },
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f-second",
+            "caption": "The audio contains an electronic instrument with a crisp, repetitive sound that resembles a video game sound. It has a steady rhythm and a bright quality with distortion. The music is in the key of F minor, with a time signature of 2/4 and a tempo of 59.0 beats per minute. There are no other musical elements present, and the recording quality is average without any noticeable noise or artifacts."
+          }
+        ],
+        "family": "caption_text",
+        "mode": "pairwise",
+        "presentation_id": "0",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 128.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "bass",
+          "spectral_centroid_hz": null,
+          "text": "Acid 303 squelch bassline with resonance cutoff"
+        },
+        "request_id": "structured-caption-smoke-pairwise",
+        "schema_version": "1.0.0"
+      },
+      "source_audio_sha256": [
+        "088067c65ede9ff3ce5c4829334105cd60f99b2d431f820c8ba0ddb0c09aaac6",
+        "088067c65ede9ff3ce5c4829334105cd60f99b2d431f820c8ba0ddb0c09aaac6"
+      ],
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "format_setup_seconds": 1.7043660308700055,
+        "generation_seconds": 20.499464516993612,
+        "input_tokens": 1101,
+        "load_seconds": 0.0,
+        "output_tokens": 241,
+        "peak_vram_bytes": 15530486272,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    },
+    {
+      "attempt_count": 1,
+      "caption_provenance": [
+        {
+          "candidate_id": "c-c7c56f755c418a653a13bd3f",
+          "caption_sha256": "62abd3d4ff02e8d7be660a98599cb89c42452c128ae2b9401f03e668e97da233",
+          "decoding": {
+            "do_sample": false,
+            "max_new_tokens": 768,
+            "seed": 20261106
+          },
+          "environment": {
+            "implementation_sha256": "08fd00e3600e3f53d29d2d3eaf5dde130b95e24b4ecd10707d71af6414d7001b",
+            "package_lock_sha256": "22bc6b890dfccc7a59863a8464c22683e40bbb92d3d724e5c8288bbc83970274"
+          },
+          "generation_model_id": "Qwen/Qwen2-Audio-7B-Instruct",
+          "generation_model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+          "generation_prompt": "Describe only audible contents of this isolated audio loop in concise English: instruments or sound sources, audible role, rhythm/feel, timbre, texture and obvious recording defects. Describe silence as silence. State uncertainty; do not guess exact BPM/key or provenance. You receive no retrieval query, constraints, catalog tags, rank or system identity. Do not assess relevance to any request. Return a caption only.\n",
+          "generation_prompt_sha256": "ab6e7ef260755e3eb9b8fd1031645a5e2c4b0b826c479129cf8933976a6aa27c",
+          "original_caption_sha256": null,
+          "preprocessing": {
+            "crop": false,
+            "maximum_seconds": 30,
+            "mono": "mean",
+            "normalization": false,
+            "resample": "soxr_hq",
+            "sample_rate": 16000
+          },
+          "processed_audio_sha256": "af87b97e5eedc75ed71914150340a8807b027bf57ef8a983afe73dad5fec2b7d",
+          "seed": 20261106,
+          "source_audio_sha256": "088067c65ede9ff3ce5c4829334105cd60f99b2d431f820c8ba0ddb0c09aaac6",
+          "source_caption": null,
+          "transformation": "identity"
+        }
+      ],
+      "config": {
+        "decoding": {
+          "do_sample": false,
+          "format_enforcer": "lm-format-enforcer-regex-v1",
+          "max_new_tokens": 768,
+          "seed": 20261106
+        },
+        "environment": {
+          "device": "cuda:1",
+          "implementation_sha256": "6bba7460e9edb7d4240bc2a11c2ce5ee746c07d8d532b51816892eb9a77239de",
+          "package_lock_sha256": "84724a68a7955445a49487513fae30d54e7cc31f00b65256cff5bce89204e449",
+          "packages": {
+            "accelerate": "1.15.0",
+            "interegular": "0.3.3",
+            "librosa": "0.11.0",
+            "lm-format-enforcer": "0.11.3",
+            "numpy": "2.5.4",
+            "pydantic": "2.14.3",
+            "requests": "2.34.2",
+            "soundfile": "0.14.0",
+            "soxr": "1.1.0",
+            "torch": "2.5.1",
+            "transformers": "4.51.3"
+          },
+          "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+          "python": "3.12.14",
+          "source_files": {
+            "caption.py": "e20aeff754cd727a104d7c67bc1ea7fadeb23f8b1045663ee268919c0e9a75c7",
+            "configuration.py": "b65aad4552f545157f107347562a3da44d477e77781f7bf1ab6d83efa841cba8",
+            "contracts.py": "45d29d24ddd68a83b7678b99a2db5766e2f2c34afe0f1a4aecb5ca0e7e989b5a",
+            "hosted.py": "40c6d770958b84c560b1f4a3e3f131491ea374ccb691e3ad71d50f60ed0950c4",
+            "local.py": "1aad6883f7599af3b65f16787c71d4fadca2a98e4413736da1a9a3aa4f4e081e",
+            "pools.py": "5f93b9327177017c83d7ef579fbc1cb34a7483ff1c6a686228e35342c27f9870",
+            "protocol.py": "9e18fa5aa2c6a556f9129d66653e920ceba855acc68be2eeb4e3e7f9b3bd8d58",
+            "qwen_runtime.py": "3740e313adb89f77bc54fe46d7cc2df5196c7a773893f3ae425af1f7de1c3af7",
+            "runner.py": "55173e19d636a2ba704fb7dd33c3982953aa2d0175630ea297bf29c1394f51c2",
+            "structured.py": "7922cb2b93197569ec07d1ac1c5a2fbbc632d28a4aa93f46eeb7950660d05bdd"
+          }
+        },
+        "family": "caption_text",
+        "max_attempts": 3,
+        "model_id": "Qwen/Qwen2.5-7B-Instruct",
+        "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+        "preprocessing": {
+          "channels": "arithmetic_mean",
+          "duration_limit_seconds": 30,
+          "long_input": "reject",
+          "normalization": false,
+          "output": "WAV_FLOAT32",
+          "resampler": "soxr_hq",
+          "sample_rate": 16000
+        },
+        "prompt": "You assess isolated music loops for an English retrieval request. Use only the supplied query, permitted constraints, and opaque audio or independently generated captions. Ignore exact numerical BPM/key/descriptor compliance; do not infer catalog labels, system identity, rank or score. Semantic match follows protocol.json anchors. Direct audio may assess requested audible role/feel and isolated production usability. Captions support semantic_match only: musical_fit and production_usability MUST be unsupported with null scores. If no descriptive audible attributes are requested, semantic_match is unsupported/null. Never invent evidence omitted from captions. Use abstain/null when evidence is insufficient, rather than a middle score. Rated scores are strict integers 1..5. Unsupported and abstain scores are null. In pairwise mode rate both candidates on all dimensions and choose semantic preference only, using first/second/tie/abstain; prefer tie when evidence cannot distinguish. Pointwise preference is not_applicable. Rubric anchors:\nsemantic_match: 1=Unrelated or contradicts the requested sound; 2=Weak overlap with major requested sound attributes absent; 3=Partial match with material differences; 4=Strong match with minor audible differences; 5=Very close match to the requested sound.\nmusical_fit: 1=Clear audible incompatibility with requested musical role or feel; 2=Mostly incompatible; 3=Partly compatible or mixed evidence; 4=Mostly compatible; 5=Clearly compatible in audible musical role and feel.\nproduction_usability: 1=Severe audible defects prevent use; 2=Substantial cleanup likely; 3=Usable with editing; 4=Minor editing likely; 5=Audibly ready as an isolated loop for the stated request.\nReturn JSON only. Copy schema_version (1.0.0), request_id, presentation_id, family and mode exactly from the request. Preserve all candidate IDs in request order; include all three rating dimensions for each, in either mode. Normal outputs have error:null. Overall status ok requires at least one rated dimension; overall abstain permits no rated dimensions. If semantic evidence is absent, abstain on the whole request, with no rated dimensions. Pointwise preference is not_applicable; pairwise preference is first, second or tie for ok, abstain otherwise. Every rating has status, score, evidence; evidence is a brief concrete string. Example shape (replace IDs/metadata/ratings; repeat candidate object for second candidate in pairwise):\n{\"schema_version\":\"1.0.0\",\"request_id\":\"COPY\",\"presentation_id\":\"COPY\",\"family\":\"COPY\",\"mode\":\"COPY\",\"candidates\":[{\"candidate_id\":\"COPY\",\"semantic_match\":{\"status\":\"rated\",\"score\":3,\"evidence\":\"Partial timbre match\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"status\":\"ok\",\"preference\":\"not_applicable\",\"error\":null}\nFor errors, status is error, no dimension may be rated, and error is {\"code\":\"brief_code\",\"message\":\"brief explanation\",\"retryable\":false}; preference is abstain for pairwise and not_applicable for pointwise. Never invent missing metadata or candidates.\nEvidence must be at most 20 whitespace-separated words per dimension. Return a single JSON object without Markdown fences or surrounding prose.\n",
+        "prompt_sha256": "f2894c6f31e6731ae5abef7f7919354ad48a52ca9adea4492dd03c968631c68b",
+        "protocol_sha256": "a8c2e06ef7ea41e4a9ff8f436224613b52391f01578a5317d8468f728317254d",
+        "provider": "local",
+        "retry_backoff": [
+          1.0,
+          2.0
+        ],
+        "rubric_sha256": "ad71dbb7f966985d680a56952a933dec675c263cac2f68e6ee82e84ef4e74246",
+        "schema_version": "1.0.0",
+        "seed": 20261106,
+        "timeout_seconds": 120.0
+      },
+      "family": "caption_text",
+      "judgment": {
+        "candidates": [
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f",
+            "musical_fit": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "production_usability": {
+              "evidence": "Caption-only evidence",
+              "score": null,
+              "status": "unsupported"
+            },
+            "semantic_match": {
+              "evidence": "No acid 303 squelch bassline evidence",
+              "score": null,
+              "status": "abstain"
+            }
+          }
+        ],
+        "error": null,
+        "family": "caption_text",
+        "mode": "pointwise",
+        "preference": "not_applicable",
+        "presentation_id": "0",
+        "request_id": "structured-caption-smoke-pointwise",
+        "schema_version": "1.0.0",
+        "status": "abstain"
+      },
+      "latency_seconds": 20.206486576003954,
+      "manifest_sha256": "b12a9e87c804f2bf7394c8c7b3bc63d3464f7111bddf4dcac131747f45d92140",
+      "path": "output/judges/v1.1/caption-development-smoke/runs/f5e30fa618e8d7ec8852c675f4b87a22d8230b62669ebfb76e0d2d0ddd79b74c.json",
+      "processed_audio_sha256": [
+        "af87b97e5eedc75ed71914150340a8807b027bf57ef8a983afe73dad5fec2b7d"
+      ],
+      "raw_response": "{\"schema_version\":\"1.0.0\",\"request_id\":\"structured-caption-smoke-pointwise\",\"presentation_id\":\"0\",\"family\":\"caption_text\",\"mode\":\"pointwise\",\"status\":\"abstain\",\"candidates\":[{\"candidate_id\":\"c-c7c56f755c418a653a13bd3f\",\"semantic_match\":{\"status\":\"abstain\",\"score\":null,\"evidence\":\"No acid 303 squelch bassline evidence\"},\"musical_fit\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"},\"production_usability\":{\"status\":\"unsupported\",\"score\":null,\"evidence\":\"Caption-only evidence\"}}],\"preference\":\"not_applicable\",\"error\":null}",
+      "raw_response_sha256": "8c4ae7a4b5dddfd99379adcff68dc76bfc50b9324cbf74ed25b9f6928b4b3bf2",
+      "request": {
+        "candidates": [
+          {
+            "candidate_id": "c-c7c56f755c418a653a13bd3f",
+            "caption": "The audio contains an electronic instrument with a crisp, repetitive sound that resembles a video game sound. It has a steady rhythm and a bright quality with distortion. The music is in the key of F minor, with a time signature of 2/4 and a tempo of 59.0 beats per minute. There are no other musical elements present, and the recording quality is average without any noticeable noise or artifacts."
+          }
+        ],
+        "family": "caption_text",
+        "mode": "pointwise",
+        "presentation_id": "0",
+        "query": {
+          "bpm": {
+            "half_double": false,
+            "target": 128.0,
+            "tolerance": 0.04
+          },
+          "key": null,
+          "language": "en",
+          "lfer": null,
+          "rms_mean": null,
+          "role": "bass",
+          "spectral_centroid_hz": null,
+          "text": "Acid 303 squelch bassline with resonance cutoff"
+        },
+        "request_id": "structured-caption-smoke-pointwise",
+        "schema_version": "1.0.0"
+      },
+      "source_audio_sha256": [
+        "088067c65ede9ff3ce5c4829334105cd60f99b2d431f820c8ba0ddb0c09aaac6"
+      ],
+      "usage": {
+        "device": "cuda:1",
+        "dtype": "bfloat16",
+        "format_setup_seconds": 3.326590877957642,
+        "generation_seconds": 11.017577894963324,
+        "input_tokens": 980,
+        "load_seconds": 2.9182838019914925,
+        "output_tokens": 151,
+        "peak_vram_bytes": 15484190208,
+        "provider_attempted": true,
+        "timeout_exceeded": false
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scope": "Four real development format checks; not pilot reliability or final evaluation"
+}
