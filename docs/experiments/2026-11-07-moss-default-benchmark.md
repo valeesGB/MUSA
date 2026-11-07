@@ -2,8 +2,8 @@
 
 ## State
 
-Operational default and two-GPU deployment verified; full exploratory benchmark
-running. No preference result yet. Prior failures remain unchanged, final data
+Completed exploratory benchmark: MOSS favors A under the frozen rule.
+Operational default and two-GPU deployment verified. Prior failures remain unchanged, final data
 quarantined, no human semantic accuracy claim.
 
 ## Updated
@@ -34,7 +34,7 @@ CUDA device before loading; all model parameters must reside on that card.
 ## Inputs, scope and frozen aggregation
 
 Source public pool identity `95e63883fc9cae0c2b335cd82341af35037b495beb1f4304162bf5b0e776f4cd`.
-All150 ranked slots remain:97 ready memberships,28 input-limit,22 empty and3
+All 150 ranked slots remain:97 ready memberships,28 input-limit,22 empty and3
 split-overlap withheld slots. Deduplicate to91 query/audio judgments. Add ten
 cross-GPU duplicates, one per query, on the opposite device:101 presentations.
 Rank/system/membership never enter model prompts; one label serves every ranked
@@ -69,7 +69,7 @@ per-device generation/load sums measure work, not parallel elapsed duration.
 
 ## Verified deployment and observations
 
-All144 focused judging tests pass, covering defaults/legacy gates, device binding,
+All 144 focused judging tests pass, covering defaults/legacy gates, device binding,
 slot denominators, duplicates, exclusions, ties/partial tie-breaks, scheduling,
 cache/resume, source/protocol/label tampering, final/metadata isolation and
 independent raw aggregation. Original pool/audio/private-map hashes verify on
@@ -83,8 +83,51 @@ hashes and device-specific config identities. A live nvidia-smi snapshot confirm
 both replicas resident concurrently (18,389 /18,073 MiB used).
 
 Full run resumes those two completed presentations; no retry budgets reset.
-Final raw evidence, preference, device consistency, coverage and resource totals:
-TODO after completion and independent recount.
+All 101 presentations complete with valid labels, zero errors, missing work or
+insufficient-evidence labels. Cross-device labels agree 10/10 (required >= 9/10).
+Independent raw-response aggregation reproduces all 150 ranked slots and preference A.
+
+| Configuration | Strong / fixed slots | Strong / assessed | No match | Unassessed | Unique / shared query wins |
+| --- | --- | --- | --- | --- | --- |
+| A: unconstrained dense | 20/50 | 20/36 | 16 | 14 | 5 / 5 |
+| B: constraint-only, ID ordered | 7/50 | 7/33 | 26 | 17 | 0 / 4 |
+| D: constrained dense + BM25 fusion | 12/50 | 12/28 | 16 | 22 | 0 / 4 |
+
+No partial labels occurred. Shared wins include all-zero ties. Detailed per-query
+labels and device resources are in the [generated report](artifacts/default-moss-benchmark-v2.1/summary.md).
+
+| Configuration | Ready | Input limit | Empty | Split overlap withheld | Fixed slots |
+| --- | --- | --- | --- | --- | --- |
+| A | 36 | 13 | 0 | 1 | 50 |
+| B | 33 | 5 | 11 | 1 | 50 |
+| D | 28 | 10 | 11 | 1 | 50 |
+| Total | 97 | 28 | 22 | 3 | 150 |
+
+The two workers generate 53 and 48 responses. Parallel full-resume worker phase:
+520.7888763649389 seconds; separate two-presentation preflight: 25.06393684190698
+seconds. These exclude controller preparation/audit before process launch.
+Each GPU peaks at 18,397,383,680 allocated bytes. Generation totals are
+508.799 / 453.572 seconds; model loading is separate (11.083 / 10.973 seconds,
+two cold starts per GPU). Input/output tokens total 34,701 / 3,666. API charge
+is zero; total monetary cost is null because hardware/electricity are unmeasured.
+
+Terminal resume exits successfully in 1.1676463799085468 worker-phase seconds,
+changes none of the 101 manifest file hashes, preserves both preflight records,
+and reproduces the saved summary exactly. No additional generation occurs.
+
+Sanitized, sealed evidence: [raw benchmark](artifacts/default-moss-benchmark-v2.1/benchmark.json),
+[verification](artifacts/default-moss-benchmark-v2.1/verification.json),
+[deployment phases](artifacts/default-moss-benchmark-v2.1/deployment.json),
+and [concurrent device snapshot](artifacts/default-moss-benchmark-v2.1/device-snapshot.csv).
+
+```sh
+uv run --no-sync python scripts/run_judges.py summarize --artifact docs/experiments/artifacts/default-moss-benchmark-v2.1/benchmark.json --report docs/experiments/artifacts/default-moss-benchmark-v2.1/summary.md
+uv run --no-sync python scripts/run_judges.py verify docs/experiments/artifacts/default-moss-benchmark-v2.1/benchmark.json
+uv run --no-sync python scripts/run_judges.py run
+```
+
+Delivery: [PR #53](https://github.com/valeesGB/MUSA/pull/53), ready for review,
+open and unmerged; issue #52 remains open until merge.
 
 ## Limits
 

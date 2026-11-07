@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-025 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | in_progress |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-07 |
 | Dependencies | TASK-024 |
@@ -20,7 +20,7 @@ not a validated final study or human comparison.
 ## Scope and constraints
 
 Based on unmerged PR #51 (`0789952`), preserving #49/#47/#42–#46 prerequisites.
-Keep original retrieval, pool and split policies. Assess all150 ranked slots from
+Keep original retrieval, pool and split policies. Assess all 150 ranked slots from
 ten development/pilot queries; final queries remain quarantined and TASK-021
 stays gated. Previous failures remain factual; operational selection does not
 turn a diagnostic failure into a reliability go. No paid calls, new human data,
@@ -41,16 +41,23 @@ excluded-session access or merge. One agent; two model worker processes.
 
 - [x] Simpler/MOSS defaults exposed; explicit legacy plans keep their final gates.
 - [x] Both GPU replicas execute with pinned, verified device-specific identities.
-- [x] All150 slots and deduplicated requests are accounted for without final leakage.
-- [ ] Cross-device consistency and independent aggregation/resume checks complete.
-- [ ] Experiment, memory, registries and unmerged PR contain evidence and preference.
+- [x] All 150 slots and deduplicated requests are accounted for without final leakage.
+- [x] Cross-device consistency and independent aggregation/resume checks complete.
+- [x] Experiment, memory, registries and unmerged PR contain evidence and preference.
 
-## Evidence and next action
+## Acceptance evidence and delivery
 
-Existing pool: development49 + pilot42 unique units, 97 ready ranked memberships,
-28 input-limit slots,22 empty slots and3 withheld-overlap slots. Prepare91 ordinary
-judgments plus10 cross-device checks. Implementation and focused tests are active;
-no new benchmark result yet. Final model preference is exploratory and conditional
-on observed eligible outputs, not human musical accuracy.
+[Completed experiment](../experiments/2026-11-07-moss-default-benchmark.md):
+all 101 presentations valid, zero missing/errors, cross-device consistency 10/10.
+All 150 slots retained; 91 ordinary query/audio units and ten device controls.
+MOSS favors A: 20/50 strong labels, versus D 12/50 and B 7/50. A wins five
+queries uniquely and shares five ties. This is semantic preference, not human
+accuracy or exact BPM/key compliance; retrieval defaults remain unchanged.
 
-[Native deployment evidence](../experiments/2026-11-07-moss-default-benchmark.md): both GPU replicas pass one-presentation acceptance with actual device binding and ~17GiB peak allocation.144 judging tests pass. Full101-presentation benchmark running on frozen source425825b.
+144 focused judging tests pass. Independent raw recount, saved-summary equality,
+checkpoint reuse and terminal resume verify all 101 immutable manifests. Source
+frozen at `425825b`; no tuning after results. Both native GPU replicas complete.
+
+[PR #53](https://github.com/valeesGB/MUSA/pull/53) is ready for review, open and
+unmerged against main, `Closes #52`; issue #52 stays open until merge. Unmerged
+PR #51/#49/#47/#42–#46 prerequisites are disclosed. TASK-021 remains gated.

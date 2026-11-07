@@ -1,0 +1,67 @@
+{
+  "config_sha256": {
+    "cuda:0": "9ffc5d11c4335a00b1edbe9154f1473e7e3b497b53dc012004775a097356900d",
+    "cuda:1": "8c985165f33a1cef5aa0bcfee7a0d54dda42cf1475408b9441df7ad77117bda5"
+  },
+  "full_worker_phase": {
+    "devices": [
+      "cuda:0",
+      "cuda:1"
+    ],
+    "exit_codes": [
+      0,
+      0
+    ],
+    "placement": "two independent replicas",
+    "wall_seconds": 520.7888763649389
+  },
+  "plan_sha256": "5839a64d333fe99ecbd4153aec3751e18637761bd4d3a22e6fffef7e04ec5b63",
+  "preflight": {
+    "all_parameters_placement_asserted_before_generation": true,
+    "deployment": {
+      "devices": [
+        "cuda:0",
+        "cuda:1"
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "placement": "two independent replicas",
+      "wall_seconds": 25.06393684190698
+    },
+    "sha256": "8d9f7a8eb30c31bc60b2a9a3641ccb17fc1f639c9096243282044a894a23fec1",
+    "workers": {
+      "cuda:0": {
+        "config_sha256": "9ffc5d11c4335a00b1edbe9154f1473e7e3b497b53dc012004775a097356900d",
+        "device": "cuda:0",
+        "device_name": "NVIDIA RTX A6000",
+        "file_sha256": "e1537eb0768d57b22cd3ee3cc4664d263d9272143b4caf1ccab2b2ae8c9ff076",
+        "manifest_name": "5d4c308877869d3150ff4311f30294dcd232986ac7046e2566b9edf8eb12677d.json",
+        "peak_vram_bytes": 18313444352
+      },
+      "cuda:1": {
+        "config_sha256": "8c985165f33a1cef5aa0bcfee7a0d54dda42cf1475408b9441df7ad77117bda5",
+        "device": "cuda:1",
+        "device_name": "NVIDIA RTX A6000",
+        "file_sha256": "e0091158d4fa92e3ec619424508b0aea6440546e354255a892a1fb131dfd6e3c",
+        "manifest_name": "a77951612ab29e7f284f735f107568d866276b0fa9e3c49cfe18429deadfac2f.json",
+        "peak_vram_bytes": 18294217216
+      }
+    }
+  },
+  "sha256": "c930c0d690e239838edae6b4c5ea3f863286dd64080b1ce2bf2eba11d9fbcf4a",
+  "terminal_resume_phase": {
+    "devices": [
+      "cuda:0",
+      "cuda:1"
+    ],
+    "exit_codes": [
+      0,
+      0
+    ],
+    "placement": "two independent replicas",
+    "wall_seconds": 1.1676463799085468
+  },
+  "timing_scope": "parallel worker phases, excluding controller preparation/audit before process launch"
+}

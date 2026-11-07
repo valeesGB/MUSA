@@ -265,3 +265,11 @@ User-authorized [TASK-025](../tasks/TASK-025-moss-default-benchmark.md) makes th
 simpler task/MOSS operational defaults, deploys one replica per GPU and compares
 A/B/D over ten development/pilot queries. Preserve final quarantine and all
 no-go/diagnostic evidence; model preference is exploratory. TASK-021 stays gated.
+
+## TASK-025 delivery — 2026-11-07
+
+[Default MOSS benchmark](../experiments/2026-11-07-moss-default-benchmark.md)
+completes both GPU replicas and the exploratory A/B/D comparison; MOSS favors A.
+Independent recount/resume verify all 101 presentations; 144 judging tests pass.
+[PR #53](https://github.com/valeesGB/MUSA/pull/53) is ready, open/unmerged with
+prerequisite PRs preserved. Prior failures and TASK-021/final gates remain.

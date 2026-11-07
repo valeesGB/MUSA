@@ -28,11 +28,17 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
-Active work: [TASK-025](tasks/TASK-025-moss-default-benchmark.md), issue #52,
-branch `task-025-moss-default-benchmark` from unmerged PR #51. User selects simpler
-MOSS as operational default and two-GPU replicas to benchmark A/B/D over ten
-non-final queries. Defaults/device binding/aggregation are implemented; tests and
-native deployment follow. Prior failures remain unchanged; final study gated.
+[TASK-025](tasks/TASK-025-moss-default-benchmark.md) is complete: simpler MOSS
+is the operational default, with one native replica on each GPU. The
+[exploratory A/B/D benchmark](experiments/2026-11-07-moss-default-benchmark.md)
+favors A (20/50 strong labels), then D (12/50), B (7/50). All 101 presentations
+are valid; cross-device labels agree 10/10; all 150 slots and exclusions remain.
+144 judging tests pass; independent raw recount and immutable terminal resume
+verify the result. [PR #53](https://github.com/valeesGB/MUSA/pull/53) is ready,
+open/unmerged against main; issue #52 stays open until merge. Unmerged PR #51
+and its prerequisites are preserved. Prior diagnostic failures remain unchanged;
+no human accuracy, exact BPM/key or final-inference claim. Retrieval default stays
+unchanged; final queries and TASK-021 remain gated.
 
 [TASK-024](tasks/TASK-024-qwen-simple-judges.md) is complete in the requested
 order. [Qwen Instruct existing-task evidence](experiments/2026-11-06-qwen-instruct-existing-task.md)

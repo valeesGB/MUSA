@@ -1,0 +1,3 @@
+index, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, NVIDIA RTX A6000, 18389 MiB, 49140 MiB, 5 %
+1, NVIDIA RTX A6000, 18073 MiB, 49140 MiB, 0 %

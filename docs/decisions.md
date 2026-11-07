@@ -344,3 +344,11 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   unassessed/excluded coverage. Keep final data quarantined and earlier failures
   intact: this is exploratory operational use, not reliability/human validation.
   [TASK-025](tasks/TASK-025-moss-default-benchmark.md).
+
+## Semantic preference does not select retrieval defaults — 2026-11-07
+
+The [TASK-025 benchmark](experiments/2026-11-07-moss-default-benchmark.md)
+reports MOSS's frozen semantic-label preference. Keep retrieval defaults and
+exact BPM/key evaluation unchanged: this small non-final comparison has unequal
+eligible coverage and no human ground truth. Operational evaluator selection
+does not reverse earlier diagnostic failures or authorize final inference.
