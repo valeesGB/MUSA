@@ -220,3 +220,14 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   explicit missing slots, field eligibility and uncertainty, without a required
   performance gain. [Measured proxy evidence](experiments/2026-11-05-proxy-evaluation.md)
   and [frozen scaling record](experiments/artifacts/proxy-evaluation-v1/scaling.json).
+
+## Separate synthetic benchmark planning — 2026-11-07
+
+Register [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) as draft with nine todo tasks.
+The user chooses automatic silver-label screening first and listening preparation
+for later; independent classifier reference validation must precede protocol freeze.
+This avoids treating generator requests or classifier agreement as ground truth.
+Publish planning without closing execution issues. No generator, threshold,
+instrument matrix or runtime is adopted by registration; those remain proposals.
+Preserve earlier studies and final gates. Use a branch from main to keep this PR
+documentation-only; audit unmerged FIGMA prerequisites before later integration.
