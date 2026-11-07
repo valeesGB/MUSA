@@ -1,0 +1,27 @@
+{
+  "version": "classifier-feasibility-v1",
+  "seed": "musa-task-027-v1",
+  "development_per_class": 5,
+  "heldout_minimum_per_class": 5,
+  "reference": "https://zenodo.org/records/1290750",
+  "development_archive": "IRMAS-TrainingData.zip",
+  "heldout_archive": "IRMAS-TestingData-Part1.zip",
+  "threshold_grid": [0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "threshold_selection": "maximum development F1; ties prefer higher threshold",
+  "aggregation": "mean Essentia patch scores; native PANNs clip scores",
+  "reference_labels": {
+    "cel": ["cello", "Cello"],
+    "cla": ["clarinet", "Clarinet"],
+    "flu": ["flute", "Flute"],
+    "gac": ["acousticguitar", "Acoustic guitar"],
+    "gel": ["electricguitar", "Electric guitar"],
+    "org": ["organ", "Organ"],
+    "pia": ["piano", "Piano"],
+    "sax": ["saxophone", "Saxophone"],
+    "tru": ["trumpet", "Trumpet"],
+    "vio": ["violin", "Violin, fiddle"],
+    "voi": ["voice", "Singing"]
+  },
+  "decision": "No adoption of the proposed six-target screen without independent reference coverage for each target and appropriate presence/absence labels. IRMAS diagnostics cannot alone certify exclusivity, strings sections, bass, drums or synthesizer. Preserve no-go even if diagnostic precision is high.",
+  "scope": "Bounded diagnostic, not a statistically powered classifier benchmark. No generator or retrieval execution. No production thresholds frozen."
+}
