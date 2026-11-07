@@ -8,7 +8,7 @@ Earlier notes retain their own verification dates.
 
 ## Updated
 
-2026-11-06.
+2026-11-07.
 
 ## Notes
 
@@ -22,6 +22,10 @@ Earlier notes retain their own verification dates.
 | [AudioJudge](audiojudge.md) | Speech-judge methodology, positional/verbosity bias and transfer limits | Verified publisher metadata/abstract; music transfer unvalidated |
 | [CLAIR-A](clair-a.md) | Caption-string judging and limits of adaptation to retrieval | Verified metadata/abstract and official repository; no MUSA evaluation |
 | [Gemini audio understanding](gemini-audio-understanding.md) | Hosted audio-input capability and access/version questions | Official indexed documentation checked; live fetch limited, recheck before implementation |
+
+| [Essentia instrument tagging](essentia-instrument-tagging.md) | Vocabulary, inference, licensing and limits | Verified source survey; diagnostic only |
+| [PANNs instrument tagging](panns-instrument-tagging.md) | AudioSet vocabulary, Cnn14, licensing and short-clip limits | Verified source survey; diagnostic only |
+| [IRMAS references](irmas-reference.md) | Human annotation provenance and reference-domain limitations | Verified source summary |
 
 ## Related records
 

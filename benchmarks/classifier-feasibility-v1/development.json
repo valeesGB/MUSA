@@ -1,0 +1,772 @@
+[
+  {
+    "id": "0d65e41d542d3e1ac3da",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cel/[cel][cla]0083__2.wav",
+    "labels": [
+      "cel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/0d65e41d542d3e1ac3da.wav",
+    "sha256": "d73af0e80820b2b990b2d10fe481c0ba0b559c8454060a51a238ae9e636d8d0e",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "7938402f1ae5eb422ed9",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cel/[cel][pop_roc]0062__1.wav",
+    "labels": [
+      "cel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/7938402f1ae5eb422ed9.wav",
+    "sha256": "d78b14908edb5d30585e1d1c2db5077785e1e4d63f73aba17e72637860d78dc2",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "eb95737d23f523e62884",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cel/074__[cel][nod][cla]0037__1.wav",
+    "labels": [
+      "cel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/eb95737d23f523e62884.wav",
+    "sha256": "eb76aa8b19a4bd6d5fdf714a4fa189cbd9cf7da2956fbbe1da6296495c57c491",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "85dac50d4bfb5bf33424",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cel/[cel][cla]0148__1.wav",
+    "labels": [
+      "cel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/85dac50d4bfb5bf33424.wav",
+    "sha256": "c7e14317aabd0733745ea2be4bb7c46de9e37e932f61e1a213a7f30819cb9c51",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "fb4ab853c7f179cc9054",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cel/061__[cel][nod][cla]0032__2.wav",
+    "labels": [
+      "cel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/fb4ab853c7f179cc9054.wav",
+    "sha256": "5af9b25c1a167465942a44801944a62e73dcc47de88b9e61b575791935a80e91",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "65be602f5d2e6a4a3fdf",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cla/[cla][pop_roc]0298__3.wav",
+    "labels": [
+      "cla"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/65be602f5d2e6a4a3fdf.wav",
+    "sha256": "907b722e4c584633cc28bdb6a149438b0ed3a0060099f510e20edb843b4735a5",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "d7bc7cf4c62425efc363",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cla/[cla][cla]0152__3.wav",
+    "labels": [
+      "cla"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/d7bc7cf4c62425efc363.wav",
+    "sha256": "6fe67857b60e70e384d2cbb068329b0a9a8ec93ef9714049b0ff3114a26f8730",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "93257818496d32abed44",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cla/[cla][cla]0265__1.wav",
+    "labels": [
+      "cla"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/93257818496d32abed44.wav",
+    "sha256": "1ab0d4736a87b95f6410add4b8569f7df06c50beb051f60e227c4ddaa3caf72e",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "1a5148a719b85d3411f6",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cla/[cla][pop_roc]0294__2.wav",
+    "labels": [
+      "cla"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/1a5148a719b85d3411f6.wav",
+    "sha256": "4546aa6364d792343fabb7cb7fca0201b03786b4a023357bf35923c5c312f698",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "8ae68a9880e2574af7eb",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/cla/[cla][pop_roc]0310__1.wav",
+    "labels": [
+      "cla"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/8ae68a9880e2574af7eb.wav",
+    "sha256": "dd525f457d0ce0a56ecf812c847aeac9a097f0fe9656cc39cb2fd0b656dc6dec",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "2f5121493330efef191f",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/flu/[flu][pop_roc]0479__1.wav",
+    "labels": [
+      "flu"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/2f5121493330efef191f.wav",
+    "sha256": "360ce057e65a772239f4454ff8f4dfa4a2494894e0b095df1114bf8db33566ed",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "d7ea4443c9a766a03149",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/flu/058__[flu][nod][jaz_blu]0775__3.wav",
+    "labels": [
+      "flu"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/d7ea4443c9a766a03149.wav",
+    "sha256": "8739240fd2a750f4d4a681537883b6fe4f95f779c397915c6274c9b8d77e768c",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "6589d50e2a6730ccd5ad",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/flu/[flu][jaz_blu]0404__1.wav",
+    "labels": [
+      "flu"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/6589d50e2a6730ccd5ad.wav",
+    "sha256": "c4fcb55a0709448813f0d15fa89f2d7191b79234680c61d46fe682eeb1760e36",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "ed8fb33ef02b6c2894de",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/flu/[flu][pop_roc]0392__2.wav",
+    "labels": [
+      "flu"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/ed8fb33ef02b6c2894de.wav",
+    "sha256": "dedca98c15f44ed0f799fefd8285bab25f8f7c6b63b7f9b94434326aea886903",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "40159aaefd3488b3f5a9",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/flu/[flu][cla]0386__3.wav",
+    "labels": [
+      "flu"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/40159aaefd3488b3f5a9.wav",
+    "sha256": "0931515135088bcc0316b502e701b8e8601abd35def12701d8bbf6a05886fc43",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "27bdfb2bfb75b86f3419",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gac/[gac][jaz_blu]0549__2.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/27bdfb2bfb75b86f3419.wav",
+    "sha256": "73f8d7917a8ad7ab4ebd8af55b79b68b800b25dfcb276a7f53e672d2cdd7d024",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "7e3bd48139c64c77a835",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gac/[gac][jaz_blu]0587__2.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/7e3bd48139c64c77a835.wav",
+    "sha256": "f1f8a0e7d2f49555877a541e502257a19a280a98426a677c4eba76b20bfe5b39",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "fb16cbe3ce2eda8168d2",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gac/[gac][pop_roc]0726__2.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/fb16cbe3ce2eda8168d2.wav",
+    "sha256": "3c844da784b4572e3a1d11bfec4e4a9067e71cbe54bd4647ca4d606bea51f3cb",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "9082f2e8e8a91a317b93",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gac/[gac][pop_roc]0694__1.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/9082f2e8e8a91a317b93.wav",
+    "sha256": "cdda8aaf37d90adcff26597e0b127af92c01bb9bd62e7c850db2dffd41a6e8c8",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "8ff988372767e1c90927",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gac/[gac][jaz_blu]0532__2.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/8ff988372767e1c90927.wav",
+    "sha256": "57649ad3660e37c434aab4adf38801fc1da44da88947eae554d86717e324d802",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "d79e8964920b6f395828",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gel/[gel][pop_roc]0922__3.wav",
+    "labels": [
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/d79e8964920b6f395828.wav",
+    "sha256": "df8d31bcd43a619292a60d2a4c618d0a96ea22e1a0dacfdab7d3ca2c751b323f",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "6c0627b611b4fd3537c9",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gel/171__[gel][dru][jaz_blu]0815__3.wav",
+    "labels": [
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/6c0627b611b4fd3537c9.wav",
+    "sha256": "c4899e5cc32ab72989a982f98aeaf6b8c6a89391ca36ea5f4904527049447329",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "406f5383423ad5c3a15d",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gel/[gel][pop_roc]1018__2.wav",
+    "labels": [
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/406f5383423ad5c3a15d.wav",
+    "sha256": "8e44506536a5e52893f08676aa0ef242ba36b596d8eb74220c1832ca5287985c",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "bc656dcdb86dc048cae0",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gel/191__[gel][dru][jaz_blu]0799__2.wav",
+    "labels": [
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/bc656dcdb86dc048cae0.wav",
+    "sha256": "1df81f22c7fd41cef3f9cbc51df0a3a2f0bd12c6ff31ba4ee8da4c963dd25c2a",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "8ec7347b9742212044eb",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/gel/004__[gel][dru][pop_roc]0941__1.wav",
+    "labels": [
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/8ec7347b9742212044eb.wav",
+    "sha256": "c4469aa9ebff29122a1abc9c24cb6a75fd87aa730f578c02e50e1ff5c131586b",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "c072bec8e0dbad1e348d",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/org/[org][jaz_blu]1107__2.wav",
+    "labels": [
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/c072bec8e0dbad1e348d.wav",
+    "sha256": "8e8f3c28092c501a84848f607e20341bb92a71dd1be9609cd8ca135910f40a05",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "e10e1e473c2b48f9985f",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/org/[org][pop_roc]1150__1.wav",
+    "labels": [
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/e10e1e473c2b48f9985f.wav",
+    "sha256": "13e581b7020bffad0044e0cbb7ef569eaab23bb1be9a4d0de2922e4b4412ab9c",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "64e1696dd0b487b3e259",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/org/[org][pop_roc]1136__1.wav",
+    "labels": [
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/64e1696dd0b487b3e259.wav",
+    "sha256": "6d0d081c03985cd1d1a9157611941b01145915934d73f223acb9071c71e8036d",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "776329bc26e83b2c4ab6",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/org/[org][jaz_blu]1277__3.wav",
+    "labels": [
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/776329bc26e83b2c4ab6.wav",
+    "sha256": "479f5fc11d255f3f4751ec50d9865069c86bf3410cba294035a450c0799900b8",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "8acc2284aba9f49a17b1",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/org/[org][jaz_blu]1097__3.wav",
+    "labels": [
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/8acc2284aba9f49a17b1.wav",
+    "sha256": "4fd7db5e0304f19208b61cf845d3214209eb5d56428d5606ac9bac2fad954a2a",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "2d92633157cf8a1aa82e",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/pia/[pia][cla]1307__2.wav",
+    "labels": [
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/2d92633157cf8a1aa82e.wav",
+    "sha256": "615a057c301c94b1a32c6a2ee4f4965a22a0a3a0f208d48a2a7f44eb8552bf6b",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "775d6419b4fa7368b612",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/pia/[pia][jaz_blu]1527__1.wav",
+    "labels": [
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/775d6419b4fa7368b612.wav",
+    "sha256": "40528b6a46c8c72ff24d1b16cfac002f29aaac4f322f5c7d17c2a08f57ad70e8",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "b020363bfb8e8b5f0cc5",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/pia/[pia][pop_roc]1344__3.wav",
+    "labels": [
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/b020363bfb8e8b5f0cc5.wav",
+    "sha256": "e21177fd04ed1feae0eab8e7519651cc26e5b309c94ba331387be1ffc7889a68",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "7340954d25c91f8eaaa2",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/pia/[pia][pop_roc]1377__2.wav",
+    "labels": [
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/7340954d25c91f8eaaa2.wav",
+    "sha256": "6958780eb683b00a70acd30cc65fe03afbb3388f19bea1fdbfadfec4d6bc1cb2",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "af2d5fa6e59799b2602d",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/pia/152__[pia][dru][pop_roc]1440__3.wav",
+    "labels": [
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/af2d5fa6e59799b2602d.wav",
+    "sha256": "301ba1011e7c4686420fb56c620306f52abfc49fcce17fbcb00f7a3eaf3b740c",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "aafb52f067a8d7ff3297",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/sax/[sax][jaz_blu]1777__1.wav",
+    "labels": [
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/aafb52f067a8d7ff3297.wav",
+    "sha256": "59ab6a541721e7f932718391da2f60098f8211839719a6531e4908f827884f0a",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "2133e23365036a8340e3",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/sax/[sax][cla]1698__3.wav",
+    "labels": [
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/2133e23365036a8340e3.wav",
+    "sha256": "41657c2df81d0727bbfe1fb234f8288d5c24718d74e64886c030adfadc952016",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "0e1951365ce2d17f15ef",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/sax/[sax][cla]1593__3.wav",
+    "labels": [
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/0e1951365ce2d17f15ef.wav",
+    "sha256": "72f778ec1fd36735a6e8139a5f7bc26da9d372a0d9e61dc50b390108e38a7ab0",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "092d6f9117ba6fa7c08c",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/sax/[sax][pop_roc]1627__1.wav",
+    "labels": [
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/092d6f9117ba6fa7c08c.wav",
+    "sha256": "dd9558f52ff12c354d3cae17346dd74e011b42d96ceeb75ec5945292090465f2",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "1d57a37127a9efea0f61",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/sax/159__[sax][dru][cla]1669__2.wav",
+    "labels": [
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/1d57a37127a9efea0f61.wav",
+    "sha256": "b04ff068d350dacaa6a8689275e46294d2d3fa43d32dac8a9680d75a5ebc86c9",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "2cb6e2ae2adafadbba49",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/tru/[tru][cla]1894__2.wav",
+    "labels": [
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/2cb6e2ae2adafadbba49.wav",
+    "sha256": "27b72cb8915273969290e55c8dc6f9a15c97494b8b2bdf6c26df2b77199c0306",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "7f312e662edd8218917a",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/tru/[tru][pop_roc]2068__2.wav",
+    "labels": [
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/7f312e662edd8218917a.wav",
+    "sha256": "63a7682489ba8a02f9d5758a4802876a5bec5c1f61178fe5e78de51abaa1781a",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "c2fb0fe2be94cbf9769d",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/tru/[tru][pop_roc]2035__1.wav",
+    "labels": [
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/c2fb0fe2be94cbf9769d.wav",
+    "sha256": "99b11cd70f4d820420c831d09722db327c845464a40c6c9754df21a74fc8774f",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "5922a24edf379261df83",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/tru/[tru][pop_roc]1900__1.wav",
+    "labels": [
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/5922a24edf379261df83.wav",
+    "sha256": "661b4791afc1492a0b602e528781e8dba604277777de2e503f2b03c5facc90f7",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "d26dbcf41ca47c5d845f",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/tru/[tru][pop_roc]1895__1.wav",
+    "labels": [
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/d26dbcf41ca47c5d845f.wav",
+    "sha256": "535201778d1caba97f8f737c4c8407677b08d364ebb3d66261be4d1a1f78f859",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "aa348a87c9c9c77e82c7",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/vio/[vio][cla]2095__2.wav",
+    "labels": [
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/aa348a87c9c9c77e82c7.wav",
+    "sha256": "d420672108249148699d52e16280fc9ff97320a963d2141d7bdac43942d7024e",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "94b59438da266379b351",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/vio/[vio][cla]2257__3.wav",
+    "labels": [
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/94b59438da266379b351.wav",
+    "sha256": "b9afe4cbb76503f56d11b718c8f0d865aec95e1fd85ef1b5dade74424c91db90",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "cb230a51e0940507eb3b",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/vio/174__[vio][nod][cla]2157__3.wav",
+    "labels": [
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/cb230a51e0940507eb3b.wav",
+    "sha256": "2bc5f2851464cb420054e5438e6b272d0d60c6b73660aaa3894f8e36405923ab",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "0c47e9f55c43d5337f2b",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/vio/110__[vio][nod][cla]2210__3.wav",
+    "labels": [
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/0c47e9f55c43d5337f2b.wav",
+    "sha256": "558adf01ec60587a6f9abba7c2a08b76982a52a50f66691447e18c8e15a80373",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "1e0139dc381c4a360a34",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/vio/[vio][pop_roc]2204__1.wav",
+    "labels": [
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/1e0139dc381c4a360a34.wav",
+    "sha256": "4207ddad63bc59f1048f53ecef4f78107b1e4670c0841e4b7d775374514b2c60",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "101960e908a0998c1ec6",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/voi/045__[voi][dru][cou_fol]2401__2.wav",
+    "labels": [
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/101960e908a0998c1ec6.wav",
+    "sha256": "04fc64a96988dbf25494ff58e55a1afed6445ddaaba7ad651b51f5623073c4a3",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "3359c1d74f387040b7b1",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/voi/059__[voi][nod][cou_fol]2447__1.wav",
+    "labels": [
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/3359c1d74f387040b7b1.wav",
+    "sha256": "e74354107f35b0f6efe714f3e230223914a52e02d484a458a836af4e3842362c",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "29e1377b5e79896f5a8d",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/voi/005__[voi][dru][pop_roc]2316__3.wav",
+    "labels": [
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/29e1377b5e79896f5a8d.wav",
+    "sha256": "94bbfb15f169506eaeb9cb94ccef206f33ba3ed24d075dfc9940a9d332e38039",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "333186897127add78cb2",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/voi/264__[voi][nod][cou_fol]2435__2.wav",
+    "labels": [
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/333186897127add78cb2.wav",
+    "sha256": "862973629d942251372d125fa063a170387dea797d063d42c4b751488dfaee09",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "id": "5e1e9c370affcbb23ecb",
+    "split": "development",
+    "archive": "IRMAS-TrainingData.zip",
+    "member": "IRMAS-TrainingData/voi/[voi][pop_roc]2339__1.wav",
+    "labels": [
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/5e1e9c370affcbb23ecb.wav",
+    "sha256": "6cc55edb1655739b11e06ac39170cb1e553cd325d7ca6781a42be74ce1f611bb",
+    "duration": 2.9999773242630385,
+    "sample_rate": 44100,
+    "channels": 2
+  }
+]

@@ -231,3 +231,13 @@ Publish planning without closing execution issues. No generator, threshold,
 instrument matrix or runtime is adopted by registration; those remain proposals.
 Preserve earlier studies and final gates. Use a branch from main to keep this PR
 documentation-only; audit unmerged FIGMA prerequisites before later integration.
+
+## Classifier feasibility gate — 2026-11-07
+
+TASK-027 completes via **no-go** for adopting the six-target screen. Retain all
+original targets and negative evidence; no production target or screening threshold
+is frozen. Rationale: [independent reference diagnostics](experiments/2026-11-07-classifier-feasibility.md)
+show missing target coverage, non-exhaustive annotation semantics, small held-out
+support and poor transfer for some classes. TASK-028 must explicitly stop or specify
+new independently labeled coverage and acceptance evidence before any adoption.
+This decision does not assert general classifier failure or alter retrieval defaults.

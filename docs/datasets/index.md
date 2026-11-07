@@ -8,7 +8,7 @@ musical correctness remains independently unvalidated.
 
 ## Updated
 
-2026-11-05.
+2026-11-07.
 
 ## Notes
 
@@ -16,6 +16,8 @@ musical correctness remains independently unvalidated.
 | --- | --- | --- |
 | [FSLD](fsld.md) | Primary library, annotation questions and proposed catalog fields | Audited provenance/policy; historical count discrepancy unresolved |
 | [Alternatives](alternatives.md) | MedleyDB, MusicCaps, SDD and historical priority table | Deferred; source claims need verification before reuse |
+
+| [IRMAS feasibility references](irmas-feasibility.md) | Independent development/held-out inventories and label semantics | Recorded TASK-027 subset; incomplete target coverage |
 
 ## Related records
 

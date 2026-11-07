@@ -1,0 +1,529 @@
+[
+  {
+    "id": "cb9129ac0b5a843d178b",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Good Vibrations-21.wav",
+    "labels": [
+      "gel",
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/cb9129ac0b5a843d178b.wav",
+    "sha256": "dc2f6e3b31f05d5c6df0f69db57c93dd617cf9ee71e9fc9c8a298e543ca1ad5a",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Good Vibrations-21.txt",
+    "annotation_sha256": "e564378f97fd2c564ef4fc948e50c1ce4d5c23a6887a0095888bd6a9af44d5f5"
+  },
+  {
+    "id": "e1920598186f2fdf2690",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Julian Bream - Albeniz- Mallorca, Opus 202-6.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/e1920598186f2fdf2690.wav",
+    "sha256": "2000be53ccd32a31a153c3838da9f40a6471ee7066c0646437e204d40f034fb2",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Julian Bream - Albeniz- Mallorca, Opus 202-6.txt",
+    "annotation_sha256": "e561995c719ee3810447a0fd2441f4e50d7b851f04e9586dfe97c9e858bcfe1c"
+  },
+  {
+    "id": "2ef5deb9323d17a9d978",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/02 - And The Body Will Die-14.wav",
+    "labels": [
+      "gel",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/2ef5deb9323d17a9d978.wav",
+    "sha256": "5ca7d40ad5ef38acb3f40bd608f99ea3d35ad5c5b94d0e6afd9437f21ce48855",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/02 - And The Body Will Die-14.txt",
+    "annotation_sha256": "43bbdd2d890ed53fa5f1345a1128530a071baf49f4c42f5246e37c4605746e21"
+  },
+  {
+    "id": "dbe6054f9ad3856df510",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - Da Duh Dah-18.wav",
+    "labels": [
+      "pia",
+      "sax",
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/dbe6054f9ad3856df510.wav",
+    "sha256": "1a4b449b5baf9cf0f473dd98f05c0a870ee606f11532302149fedce911be4b02",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - Da Duh Dah-18.txt",
+    "annotation_sha256": "6ee659b986acb04b7e70b93748d37ac73b734ad1b46c4b21c34b291d98a16414"
+  },
+  {
+    "id": "78251b9e9069d1360cac",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Volunteered Slavery-19.wav",
+    "labels": [
+      "pia",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/78251b9e9069d1360cac.wav",
+    "sha256": "6ac2ecc9e4e8b4ad3875246e9bedd0056d6be19cb3956fde54262dd70406692a",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Volunteered Slavery-19.txt",
+    "annotation_sha256": "c4e8c7e08d46955906a424fee4097c43f02e2e41d9a89e8feed699699a542e37"
+  },
+  {
+    "id": "b79beb65fa7530b8f6b5",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01-ode_to_the_sun-ar-11.wav",
+    "labels": [
+      "gel",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/b79beb65fa7530b8f6b5.wav",
+    "sha256": "ad2bd9728b75cf77e3ec299b8797d2d895a968cf855408da915efc6e3d28bf51",
+    "duration": 13.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01-ode_to_the_sun-ar-11.txt",
+    "annotation_sha256": "43bbdd2d890ed53fa5f1345a1128530a071baf49f4c42f5246e37c4605746e21"
+  },
+  {
+    "id": "97fe0760e54474e1ab54",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/00 - yazoo - dont go-4.wav",
+    "labels": [
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/97fe0760e54474e1ab54.wav",
+    "sha256": "04e603ae44c62dc1f6bf7246ec529f8393a920baa0d7a7afc1716bfed6dfd94a",
+    "duration": 6.6,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/00 - yazoo - dont go-4.txt",
+    "annotation_sha256": "8bf1b2ee89b647a802988426edf993a4792e278aa9bebfb2adf020aaf98e4af4"
+  },
+  {
+    "id": "1cd735cb33d2c08acf2e",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 the other side of the crash_over-17.wav",
+    "labels": [
+      "gel",
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/1cd735cb33d2c08acf2e.wav",
+    "sha256": "b8342fa7587f01b9573cad74506886c3554bf4a2142a718303fe4d4737cc34c5",
+    "duration": 6.5,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 the other side of the crash_over-17.txt",
+    "annotation_sha256": "72cda66fc0588e3bdfcadc8155477f1345beca09faa93d880c4e33ca93a0ce12"
+  },
+  {
+    "id": "dd35c91a12775b89c3a1",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - So What-10.wav",
+    "labels": [
+      "pia",
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/dd35c91a12775b89c3a1.wav",
+    "sha256": "7964ea78127534e8aa8b36b7129acaeef14283df408c99098a8b0b5b101a25fc",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - So What-10.txt",
+    "annotation_sha256": "a3e1147e4d422a6844b1e93fcc76294de1bf6665c646bb20609d2a9de2e1af8c"
+  },
+  {
+    "id": "da3676d3b6d8a7eed90b",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01. Caravan-6.wav",
+    "labels": [
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/da3676d3b6d8a7eed90b.wav",
+    "sha256": "02d47236bf505a20d09b02fed961e947a36a829bdb96dd79522d960a7daf7c5a",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01. Caravan-6.txt",
+    "annotation_sha256": "79bbea41775825ee8dce22a21d9087a10310155ac228ff1e6721e95c623f6715"
+  },
+  {
+    "id": "4f78e26ab6173132fa89",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Don't Get Around Much Anymore-3.wav",
+    "labels": [
+      "pia",
+      "sax",
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/4f78e26ab6173132fa89.wav",
+    "sha256": "bdff40ba1c58e1803fa0a071a0fcf8c37c5a90dc1376e7d13ac39e8df4564b63",
+    "duration": 12.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Don't Get Around Much Anymore-3.txt",
+    "annotation_sha256": "6ee659b986acb04b7e70b93748d37ac73b734ad1b46c4b21c34b291d98a16414"
+  },
+  {
+    "id": "afde38c07ca736743f3f",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Chuck Mangione_Feels So Good_Feels So Good-8.wav",
+    "labels": [
+      "gel",
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/afde38c07ca736743f3f.wav",
+    "sha256": "82393989c19f319293cd3cf7fb8534b852ef180a40c445faa91254a4c24f7eb8",
+    "duration": 18.8,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Chuck Mangione_Feels So Good_Feels So Good-8.txt",
+    "annotation_sha256": "5ab832564e88ac2007050a5b6620df90faafe7cea5327324fd679795a488dbc5"
+  },
+  {
+    "id": "73aa79afe7a260444ca4",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Booker T. Jones - Pound It Out-13.wav",
+    "labels": [
+      "gel",
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/73aa79afe7a260444ca4.wav",
+    "sha256": "67d1b1508c3d91fae903a254e5e7c173f0de03f437fb66a0c92eb54331edaa59",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Booker T. Jones - Pound It Out-13.txt",
+    "annotation_sha256": "e564378f97fd2c564ef4fc948e50c1ce4d5c23a6887a0095888bd6a9af44d5f5"
+  },
+  {
+    "id": "4fef5bdf911f392bee62",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Emily-19.wav",
+    "labels": [
+      "cel",
+      "vio",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/4fef5bdf911f392bee62.wav",
+    "sha256": "928af6050a58a672688122f7f20be4dd9be2a34d897f8d2ca916497e1d504c7e",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Emily-19.txt",
+    "annotation_sha256": "de4f1fa38d81b631175bd26fa5f26749259946d94b344344de61853849317971"
+  },
+  {
+    "id": "72c18343dc856a80e7ae",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01. In The Crease-20.wav",
+    "labels": [
+      "pia",
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/72c18343dc856a80e7ae.wav",
+    "sha256": "d4df445688d42815862b76ceb176e17c4cda015e6fd728a4af33b77f7b57d8d9",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01. In The Crease-20.txt",
+    "annotation_sha256": "263822f2e2b2a37a49420bcb2c2e8e7f2492572f5e76f110b4b9a35ec0d7a726"
+  },
+  {
+    "id": "985e08974f4a05da76cc",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - Canto das tre\u2560\u00e9s rac\u2560\u00baas-4.wav",
+    "labels": [
+      "gac",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/985e08974f4a05da76cc.wav",
+    "sha256": "5d5fd34592012393b95fe49b7c8e994140e9cf526f6f8b5394328cadfbfb1153",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - Canto das tre\u2560\u00e9s rac\u2560\u00baas-4.txt",
+    "annotation_sha256": "3480207af1d1c9a9e2a82264e3ec657b6c990ba424cbdffad6db8313be2420be"
+  },
+  {
+    "id": "b13c71c093a3988d876f",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01. Another World-13.wav",
+    "labels": [
+      "org",
+      "pia",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/b13c71c093a3988d876f.wav",
+    "sha256": "70b4446ec6ff48cfc2f0f9e23518419e2fe5efc75e07e2e53cf81d5fd88fb1da",
+    "duration": 6.6,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01. Another World-13.txt",
+    "annotation_sha256": "affd5a5a324060bad56816e177a5702974a19166dc0f5fe8aa4f449007ff9958"
+  },
+  {
+    "id": "d083bf69441679ff2605",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/1.1_Stranger On The Shore-2.wav",
+    "labels": [
+      "cla"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/d083bf69441679ff2605.wav",
+    "sha256": "be10f3bc950290b52f790514c8dd6903a47d0f7fbfd48afe891458f7fd520132",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/1.1_Stranger On The Shore-2.txt",
+    "annotation_sha256": "be316c29b88e574dfaa8eeb8973188663098c19bc88b3e39cd03bb41f2a3ff71"
+  },
+  {
+    "id": "0af7fd18bad24a3f4183",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/1 - Hank's Other Bag-5.wav",
+    "labels": [
+      "pia",
+      "sax",
+      "tru"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/0af7fd18bad24a3f4183.wav",
+    "sha256": "7fa1fcf21f585ce92728bcc8f8d67293d5acb789b6ce2ea1d1fba766202cfa83",
+    "duration": 7.5,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/1 - Hank's Other Bag-5.txt",
+    "annotation_sha256": "6ee659b986acb04b7e70b93748d37ac73b734ad1b46c4b21c34b291d98a16414"
+  },
+  {
+    "id": "b59fdaae162b34c3c7c6",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - Roadgame-18.wav",
+    "labels": [
+      "pia",
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/b59fdaae162b34c3c7c6.wav",
+    "sha256": "1c9e2d6a9e30d41bb441a3d4b919b98ed335f632b8ef2d087343aba740f50e21",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - Roadgame-18.txt",
+    "annotation_sha256": "263822f2e2b2a37a49420bcb2c2e8e7f2492572f5e76f110b4b9a35ec0d7a726"
+  },
+  {
+    "id": "3996bf2bff8ff183f398",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01. Trouble (No. 2)-7.wav",
+    "labels": [
+      "gel",
+      "org",
+      "sax"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/3996bf2bff8ff183f398.wav",
+    "sha256": "836a33bd9f1c4b664ee84884d8bc33259f82fba77d51d54db027ad116cf077d8",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01. Trouble (No. 2)-7.txt",
+    "annotation_sha256": "43ea5e3fac33957c32dbcd5bc15ae8a95cab33bb2806baab03d0faf6cd42ff56"
+  },
+  {
+    "id": "a70b3d392b7e4bc4731f",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - Orchids in the Moonlight-5.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/a70b3d392b7e4bc4731f.wav",
+    "sha256": "8158c876918acdedf225c2b0aeee6b02b5bbc15ff76d4076372542ad1fa582cd",
+    "duration": 6.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - Orchids in the Moonlight-5.txt",
+    "annotation_sha256": "e561995c719ee3810447a0fd2441f4e50d7b851f04e9586dfe97c9e858bcfe1c"
+  },
+  {
+    "id": "7e373d46e65e149fe3fc",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01) Bert Jansch - Avocet-7.wav",
+    "labels": [
+      "gac",
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/7e373d46e65e149fe3fc.wav",
+    "sha256": "b56a348240f859a34b99e62aaa0046473550adaf5e4ceaa43f570f2861fc3e77",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01) Bert Jansch - Avocet-7.txt",
+    "annotation_sha256": "a7a9a3aba357ce4301326644c6a63ebbceb97763f1d9aac0fddae3d226badf69"
+  },
+  {
+    "id": "4ca77468c44ac8b8f8ee",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01. Flight Time-13.wav",
+    "labels": [
+      "flu",
+      "gel",
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/4ca77468c44ac8b8f8ee.wav",
+    "sha256": "3e3faf2741bbc9f032f779fa3014f147686737cdf79c2e11b0fec65c8df14050",
+    "duration": 16.3,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01. Flight Time-13.txt",
+    "annotation_sha256": "0574bc97e0396530b27bd6845626f0c93d9444c1cd23774054da5114165c9ab2"
+  },
+  {
+    "id": "db124b5a0f9ede989c46",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 Start Making Noise-1.wav",
+    "labels": [
+      "gac"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/db124b5a0f9ede989c46.wav",
+    "sha256": "b6d041e8b2471c4c2f91b3d85393cbae0a623bf4cbbffd9dac9671f5570e8923",
+    "duration": 11.9,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 Start Making Noise-1.txt",
+    "annotation_sha256": "e561995c719ee3810447a0fd2441f4e50d7b851f04e9586dfe97c9e858bcfe1c"
+  },
+  {
+    "id": "89bbc1f8a6c76d55a61f",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/02 - Bo-Do-20.wav",
+    "labels": [
+      "flu",
+      "pia"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/89bbc1f8a6c76d55a61f.wav",
+    "sha256": "09236c4f38a1a32c8a81ef9ee7a7a95789f47a70627cf31a5cf85e92fc022306",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/02 - Bo-Do-20.txt",
+    "annotation_sha256": "006bd112d32d9a93c5ab9c0cb76a86da6412451be231abd5bc0d799cf412c15a"
+  },
+  {
+    "id": "943bb7cf6bc48dbb7a0c",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - La leyenda del tiempo-11.wav",
+    "labels": [
+      "gac",
+      "org"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/943bb7cf6bc48dbb7a0c.wav",
+    "sha256": "788a3ec50cc0a928746ff11d813f4114fa820bab6343a03139455a6b0898f6fa",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - La leyenda del tiempo-11.txt",
+    "annotation_sha256": "385cb2a0342e7197792e60fd1bfa4be3b2ced38c0d5d6c1b4a754253e7a52699"
+  },
+  {
+    "id": "74314cbb8aae1858d336",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01) Jeff Beck - Hi-Ho Silver Lining-2.wav",
+    "labels": [
+      "gel",
+      "vio",
+      "voi"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/74314cbb8aae1858d336.wav",
+    "sha256": "c471a19192977e3b905a52efff71a46390c9131438500b9eea832c3af8b90474",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01) Jeff Beck - Hi-Ho Silver Lining-2.txt",
+    "annotation_sha256": "ff9b632057ba7f3d763f9c54408df6fdf03ac115c1e93019c7325d6629905f6d"
+  },
+  {
+    "id": "7f561221739893a6a24c",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - Hilary Hahnn_BWV 1042 - I. AllegroA-15.wav",
+    "labels": [
+      "vio"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/7f561221739893a6a24c.wav",
+    "sha256": "2c28870cfbe53cb0c5af53394e627b7e3df03d14573e3ad86d5f38f77dd9c876",
+    "duration": 13.2,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - Hilary Hahnn_BWV 1042 - I. AllegroA-15.txt",
+    "annotation_sha256": "ac2468a193d314e36d8df91c46ae7b164f26afbb091f59599a0a5f9f36c7ad88"
+  },
+  {
+    "id": "25ee720b6b48fe29237e",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 - Airdrop-4.wav",
+    "labels": [
+      "cel",
+      "gel"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/25ee720b6b48fe29237e.wav",
+    "sha256": "8a676b0bb951e445f58daf4de0e32777fd9dd7eb631d8581ff56eadc3c4bbde6",
+    "duration": 20.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 - Airdrop-4.txt",
+    "annotation_sha256": "576a5087dadd5d3969c9abd6deb3fb6e6d77e89e07ac593a07de198a21aec144"
+  },
+  {
+    "id": "5a433a3d4bfac00ca1d8",
+    "split": "heldout",
+    "archive": "IRMAS-TestingData-Part1.zip",
+    "member": "IRMAS-TestingData-Part1/Part1/01 El Patufet-3.wav",
+    "labels": [
+      "flu"
+    ],
+    "path": "data/raw/classifier-feasibility/audio/5a433a3d4bfac00ca1d8.wav",
+    "sha256": "02f2bf81884a3ba0f93a46174b87da5892e312567c49d75f6bcee97568953fee",
+    "duration": 8.3,
+    "sample_rate": 44100,
+    "channels": 2,
+    "annotation_member": "IRMAS-TestingData-Part1/Part1/01 El Patufet-3.txt",
+    "annotation_sha256": "697ff9004514817ef241b614d5a90652fe1b6ff9ef0a5d147a1bc7ac6016daec"
+  }
+]

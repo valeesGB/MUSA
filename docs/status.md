@@ -1,5 +1,22 @@
 # Current status
 
+## TASK-027 classifier feasibility — 2026-11-07
+
+Completed [issue #57](https://github.com/valeesGB/MUSA/issues/57) via the explicit
+**no-go** path. [Evidence](experiments/2026-11-07-classifier-feasibility.md): source-verified
+Essentia/PANNs surveys, 55 development clips and 31 held-out IRMAS recordings,
+all 172 native predictions retained with zero failures, per-class P/R/coverage and
+CPU runtime. Missing six-target reference coverage, limited label semantics and
+poor held-out transfer preclude adopting screening; eligible targets: none.
+193 tests pass (two existing warnings), deterministic metric replay, source/model
+hash checks, local Markdown links and diff checks pass. No generator/retrieval run
+or manuscript change. PR publication pending; issue stays open until merge.
+
+RM-003 M1 is met via no-go; remaining eight tasks are todo. Next: TASK-028 must
+explicitly stop or address missing references with a new feasibility version before
+freezing any screen. [Planning PR #66](https://github.com/valeesGB/MUSA/pull/66) is
+merged in current main `7f761fb`; the planning snapshot below is historical.
+
 ## Synthetic benchmark planning — 2026-11-07
 
 Registered draft [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md), nine todo task records

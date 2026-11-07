@@ -80,3 +80,12 @@ retrieval defaults, previous judge evidence and final-evaluation gates. Listenin
 preparation supplies no human-validated labels. The roadmap owns detailed settings.
 Follow-up judge/FIGMA work lives in unmerged [PR #55](https://github.com/valeesGB/MUSA/pull/55)
 and its disclosed prerequisites; main's older RM-002 summary is a branch snapshot.
+
+## TASK-027 execution authorization — 2026-11-07
+
+The user's request to solve #57 supersedes the planning-only restriction above for
+bounded TASK-027 reference/model downloads and classifier inference. Its
+[recorded independent validation](experiments/2026-11-07-classifier-feasibility.md)
+ends in no-go: no production screening target adopted. No generation, retrieval
+experiment or participant collection is authorized by this completed feasibility
+step. Remaining proposed settings require TASK-028 to address feasibility gaps.

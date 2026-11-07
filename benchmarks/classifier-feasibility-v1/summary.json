@@ -1,0 +1,688 @@
+{
+  "models": {
+    "essentia": {
+      "classes": {
+        "cel": {
+          "threshold": 0.05,
+          "development": {
+            "tp": 5,
+            "fp": 13,
+            "fn": 0,
+            "positives": 5,
+            "predicted": 18,
+            "precision": 0.2777777777777778,
+            "recall": 1.0,
+            "f1": 0.43478260869565216,
+            "predicted_fraction": 0.32727272727272727,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 1,
+            "positives": 2,
+            "predicted": 5,
+            "precision": 0.2,
+            "recall": 0.5,
+            "f1": 0.2857142857142857,
+            "predicted_fraction": 0.16129032258064516,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "cla": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 4,
+            "positives": 5,
+            "predicted": 2,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.2857142857142857,
+            "predicted_fraction": 0.03636363636363636,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "positives": 1,
+            "predicted": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.0,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "flu": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 2,
+            "fp": 12,
+            "fn": 3,
+            "positives": 5,
+            "predicted": 14,
+            "precision": 0.14285714285714285,
+            "recall": 0.4,
+            "f1": 0.21052631578947367,
+            "predicted_fraction": 0.2545454545454545,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 2,
+            "positives": 3,
+            "predicted": 4,
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.2857142857142857,
+            "predicted_fraction": 0.12903225806451613,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "gac": {
+          "threshold": 0.2,
+          "development": {
+            "tp": 3,
+            "fp": 5,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 8,
+            "precision": 0.375,
+            "recall": 0.6,
+            "f1": 0.46153846153846156,
+            "predicted_fraction": 0.14545454545454545,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 3,
+            "positives": 6,
+            "predicted": 3,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.0967741935483871,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "gel": {
+          "threshold": 0.3,
+          "development": {
+            "tp": 3,
+            "fp": 11,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 14,
+            "precision": 0.21428571428571427,
+            "recall": 0.6,
+            "f1": 0.3157894736842105,
+            "predicted_fraction": 0.2545454545454545,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 5,
+            "positives": 11,
+            "predicted": 7,
+            "precision": 0.8571428571428571,
+            "recall": 0.5454545454545454,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.22580645161290322,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "org": {
+          "threshold": 0.9,
+          "development": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "positives": 5,
+            "predicted": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.0,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "positives": 5,
+            "predicted": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.0,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "pia": {
+          "threshold": 0.8,
+          "development": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 4,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.07272727272727272,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "positives": 11,
+            "predicted": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.0,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "sax": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 3,
+            "fp": 6,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 9,
+            "precision": 0.3333333333333333,
+            "recall": 0.6,
+            "f1": 0.42857142857142855,
+            "predicted_fraction": 0.16363636363636364,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 6,
+            "fp": 6,
+            "fn": 0,
+            "positives": 6,
+            "predicted": 12,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.3870967741935484,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "tru": {
+          "threshold": 0.05,
+          "development": {
+            "tp": 2,
+            "fp": 14,
+            "fn": 3,
+            "positives": 5,
+            "predicted": 16,
+            "precision": 0.125,
+            "recall": 0.4,
+            "f1": 0.19047619047619047,
+            "predicted_fraction": 0.2909090909090909,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 5,
+            "fp": 9,
+            "fn": 0,
+            "positives": 5,
+            "predicted": 14,
+            "precision": 0.35714285714285715,
+            "recall": 1.0,
+            "f1": 0.5263157894736842,
+            "predicted_fraction": 0.45161290322580644,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "vio": {
+          "threshold": 0.5,
+          "development": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "positives": 5,
+            "predicted": 2,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "predicted_fraction": 0.03636363636363636,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "positives": 4,
+            "predicted": 1,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "predicted_fraction": 0.03225806451612903,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "voi": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 4,
+            "fp": 3,
+            "fn": 1,
+            "positives": 5,
+            "predicted": 7,
+            "precision": 0.5714285714285714,
+            "recall": 0.8,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.12727272727272726,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 3,
+            "positives": 8,
+            "predicted": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "predicted_fraction": 0.1935483870967742,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        }
+      },
+      "init_seconds": 0.8165183779783547,
+      "inference_seconds": 78.59670500992797,
+      "predictions_sha256": "e48d94986fd082f4de60db36feae7b864439a087d6ee190adc582d9dfedb18a5",
+      "runtime_by_split": {
+        "development": {
+          "clips": 55,
+          "audio_seconds": 164.99875283446713,
+          "total_seconds": 50.197043888736516,
+          "median_seconds": 0.9082735099364072
+        },
+        "heldout": {
+          "clips": 31,
+          "audio_seconds": 506.7,
+          "total_seconds": 28.399661121191457,
+          "median_seconds": 0.917372127994895
+        }
+      }
+    },
+    "panns": {
+      "classes": {
+        "cel": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 5,
+            "fp": 3,
+            "fn": 0,
+            "positives": 5,
+            "predicted": 8,
+            "precision": 0.625,
+            "recall": 1.0,
+            "f1": 0.7692307692307693,
+            "predicted_fraction": 0.14545454545454545,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "positives": 2,
+            "predicted": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.03225806451612903,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "cla": {
+          "threshold": 0.05,
+          "development": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 4,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.07272727272727272,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "positives": 1,
+            "predicted": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.03225806451612903,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "flu": {
+          "threshold": 0.05,
+          "development": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 3,
+            "positives": 5,
+            "predicted": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5,
+            "predicted_fraction": 0.05454545454545454,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "positives": 3,
+            "predicted": 2,
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "predicted_fraction": 0.06451612903225806,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "gac": {
+          "threshold": 0.2,
+          "development": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "positives": 5,
+            "predicted": 5,
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1": 0.8,
+            "predicted_fraction": 0.09090909090909091,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 4,
+            "positives": 6,
+            "predicted": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.3333333333333333,
+            "f1": 0.4444444444444444,
+            "predicted_fraction": 0.0967741935483871,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "gel": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 0,
+            "positives": 5,
+            "predicted": 6,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "predicted_fraction": 0.10909090909090909,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 9,
+            "positives": 11,
+            "predicted": 2,
+            "precision": 1.0,
+            "recall": 0.18181818181818182,
+            "f1": 0.3076923076923077,
+            "predicted_fraction": 0.06451612903225806,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "org": {
+          "threshold": 0.2,
+          "development": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "positives": 5,
+            "predicted": 4,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888,
+            "predicted_fraction": 0.07272727272727272,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "positives": 5,
+            "predicted": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.0,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "pia": {
+          "threshold": 0.4,
+          "development": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "positives": 5,
+            "predicted": 4,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888,
+            "predicted_fraction": 0.07272727272727272,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 11,
+            "positives": 11,
+            "predicted": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "predicted_fraction": 0.0,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "sax": {
+          "threshold": 0.3,
+          "development": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 3,
+            "positives": 5,
+            "predicted": 2,
+            "precision": 1.0,
+            "recall": 0.4,
+            "f1": 0.5714285714285714,
+            "predicted_fraction": 0.03636363636363636,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 4,
+            "fp": 2,
+            "fn": 2,
+            "positives": 6,
+            "predicted": 6,
+            "precision": 0.6666666666666666,
+            "recall": 0.6666666666666666,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.1935483870967742,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "tru": {
+          "threshold": 0.1,
+          "development": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 4,
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1": 0.6666666666666666,
+            "predicted_fraction": 0.07272727272727272,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 0,
+            "positives": 5,
+            "predicted": 6,
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "predicted_fraction": 0.1935483870967742,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "vio": {
+          "threshold": 0.5,
+          "development": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 2,
+            "positives": 5,
+            "predicted": 3,
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.75,
+            "predicted_fraction": 0.05454545454545454,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "positives": 4,
+            "predicted": 1,
+            "precision": 1.0,
+            "recall": 0.25,
+            "f1": 0.4,
+            "predicted_fraction": 0.03225806451612903,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        },
+        "voi": {
+          "threshold": 0.05,
+          "development": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "positives": 5,
+            "predicted": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "predicted_fraction": 0.09090909090909091,
+            "successful_fraction": 1.0,
+            "failures": 0
+          },
+          "heldout": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 2,
+            "positives": 8,
+            "predicted": 6,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "predicted_fraction": 0.1935483870967742,
+            "successful_fraction": 1.0,
+            "failures": 0
+          }
+        }
+      },
+      "init_seconds": 15.177700579166412,
+      "inference_seconds": 12.358094944152981,
+      "predictions_sha256": "46732164c89f3c83e49dd6cc37fbeca776505b102b9a89661df55ee5227970f1",
+      "runtime_by_split": {
+        "development": {
+          "clips": 55,
+          "audio_seconds": 164.99875283446713,
+          "total_seconds": 5.176323146326467,
+          "median_seconds": 0.06663738982751966
+        },
+        "heldout": {
+          "clips": 31,
+          "audio_seconds": 506.7,
+          "total_seconds": 7.181771797826514,
+          "median_seconds": 0.26509612309746444
+        }
+      }
+    }
+  },
+  "decision": "no-go",
+  "eligible_targets": [],
+  "reason": "No adoption of the proposed six-target screen without independent reference coverage for each target and appropriate presence/absence labels. IRMAS diagnostics cannot alone certify exclusivity, strings sections, bass, drums or synthesizer. Preserve no-go even if diagnostic precision is high.",
+  "protocol_sha256": "e6fefb7a68fe3e0fff2f0afcb832e7373194e82ac609bc5c12d314d5d86f5a5b"
+}

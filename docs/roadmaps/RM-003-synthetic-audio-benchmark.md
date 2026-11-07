@@ -3,13 +3,13 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-003 |
-| Status | draft |
+| Status | active |
 | Created | 2026-11-07 |
 | Updated | 2026-11-07 |
 | Supersedes | none |
 | Replaced by | none |
 | GitHub tracker | [#56](https://github.com/valeesGB/MUSA/issues/56) |
-| Documentation PR | [PR #66](https://github.com/valeesGB/MUSA/pull/66) (open for review, unmerged) |
+| Documentation PR | [PR #66](https://github.com/valeesGB/MUSA/pull/66) (merged; main base `7f761fb`) |
 
 ## Goal and completion criteria
 
@@ -18,7 +18,7 @@ acoustic measurements. Start with automatic silver labels and prepare independen
 human listening validation for later. All six milestones require evidence;
 M6 completes preparation only and never establishes human-validated labels.
 
-- [ ] M1: Independent reference evidence identifies eligible classes or records an explicit no-go.
+- [x] M1: Independent reference evidence identifies eligible classes or records an explicit no-go.
 - [ ] M2: Protocol is frozen before outcomes and versioned provenance/state fixtures validate.
 - [ ] M3: Pinned generation and screening pass bounded smoke, resume, cache and failure checks.
 - [ ] M4: Every fixed-budget attempt and screening disposition is exported and audited.
@@ -142,6 +142,15 @@ without closing implementation work.
 
 ## Progress and next action
 
+- 2026-11-07 execution: user requested TASK-027/#57. M1 is complete via explicit
+  **no-go**, with [independent reference metrics and source surveys](../experiments/2026-11-07-classifier-feasibility.md).
+  No production target is eligible. RM-003 is active for this bounded feasibility
+  work only; TASK-028–035 remain todo. The planning-only delivery limits above
+  describe the earlier PR, superseded for TASK-027 downloads/inference only.
+- Next gate: TASK-028 must record a stop or a new feasibility plan covering missing
+  targets and appropriate independent labels; no validated six-target freeze or
+  pilot is enabled. Existing protocols/results and judge gates are preserved.
+
 - Planning evidence (2026-11-07): unique IDs, registries, acyclic reciprocal
   dependencies, local Markdown targets and exact local/GitHub task deliverables
   and acceptance checklists verified. GitHub readback: ten open unassigned issues,
@@ -151,8 +160,10 @@ without closing implementation work.
 - Blockers: classifier feasibility, reference coverage and generator compatibility
   remain unknown until their tasks execute; no claimed technical go.
 - Next action: review the draft, then begin [TASK-027](../tasks/TASK-027-classifier-feasibility.md)
-  when execution is requested. RM-003 remains draft and all nine tasks todo.
+  when execution is requested (historical planning snapshot; superseded by the execution entry above).
 
 ## Change history
 
 - 2026-11-07: Created draft and nine todo tasks; technical settings remain proposed.
+
+- 2026-11-07: M1 completed via independent-reference no-go; eight later tasks remain todo.
