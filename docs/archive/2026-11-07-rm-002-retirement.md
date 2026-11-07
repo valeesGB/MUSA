@@ -47,3 +47,5 @@ registry columns validate; all removed branch tips remain reachable.
 `git diff --check` passes. Implementation, tests, scripts, requirements, benchmark
 and thesis directories match main; application tests and thesis build were not
 rerun for this documentation-only cleanup.
+
+Retirement documentation: [PR #67](https://github.com/valeesGB/MUSA/pull/67), open for review against main, unmerged.

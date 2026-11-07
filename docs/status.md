@@ -5,7 +5,7 @@
 Deleted 38 local and 21 remote obsolete branches after preservation ancestry
 checks. Worktrees remain detached in place; local files/artifacts retained.
 [Cleanup inventory and verification](archive/2026-11-07-rm-002-retirement.md#branch-cleanup-and-verification--2026-11-07).
-Delivery: documentation-only retirement PR, pending publication/review.
+Delivery: [PR #67](https://github.com/valeesGB/MUSA/pull/67), open for review against main; unmerged.
 
 ## RM-002 retirement — 2026-11-07
 

@@ -233,3 +233,5 @@ Planning verification supplies no implementation acceptance or musical-quality e
 - 2026-11-06: Created draft RM-002, registered TASK-015–TASK-022 and organized the
   tracker/milestones at user request. Added verified seed source notes; all
   implementation criteria remain unchecked. RM-001's historical scope is preserved.
+
+Retirement documentation: [PR #67](https://github.com/valeesGB/MUSA/pull/67), open for review against main, unmerged.
