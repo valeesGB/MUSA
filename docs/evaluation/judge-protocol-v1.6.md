@@ -2,12 +2,13 @@
 
 ## State
 
-Frozen local candidate profile, development acceptance pending. Existing rubric,
-controls and gates remain unchanged. No simplification or final authorization.
+Frozen local candidate profile. Native development passes; the complete pilot is
+reliability no-go. [Evidence](../experiments/2026-11-06-qwen-instruct-existing-task.md).
+Existing rubric, controls and gates remain unchanged. No final authorization.
 
 ## Updated
 
-2026-11-06.
+2026-11-07.
 
 ## Related records
 
