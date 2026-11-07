@@ -66,3 +66,17 @@ and [dataset specification](datasets/fsld.md). The [catalog audit](experiments/2
 traces the older 9,455 count to published sources; the discrepancy relative to
 9,486 archive files remains unresolved. Field eligibility supports annotation-based
 checks and does not establish independently validated musical correctness.
+
+## Synthetic benchmark planning — 2026-11-07
+
+User requests draft [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md): generated audio,
+pretrained classifier screening and acoustic measurements for retrieval evaluation,
+starting with silver labels and preparing blinded human listening validation later.
+This delivery authorizes documentation and GitHub publication only. No downloads,
+generation, classifier inference, retrieval experiments or participant collection.
+TASK-027–035 remain todo; technical settings are proposed until TASK-028 freezes
+them after independent classifier feasibility. Preserve existing FSLD artifacts,
+retrieval defaults, previous judge evidence and final-evaluation gates. Listening
+preparation supplies no human-validated labels. The roadmap owns detailed settings.
+Follow-up judge/FIGMA work lives in unmerged [PR #55](https://github.com/valeesGB/MUSA/pull/55)
+and its disclosed prerequisites; main's older RM-002 summary is a branch snapshot.

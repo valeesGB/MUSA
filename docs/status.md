@@ -1,8 +1,25 @@
 # Current status
 
+## Synthetic benchmark planning — 2026-11-07
+
+Registered draft [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md), nine todo task records
+TASK-027–035, [tracker #56](https://github.com/valeesGB/MUSA/issues/56), nine task issues and six open
+milestones. Documentation branch `docs/rm-003-synthetic-benchmark` starts directly
+from main `29add68`; no implementation prerequisites are included in this PR.
+Later FIGMA integration may require [PR #55](https://github.com/valeesGB/MUSA/pull/55) and its unmerged chain.
+TASK-023–026 IDs are reserved with links to their existing branch records.
+Main's older RM-002 progress below is a branch snapshot; preserve the newer
+branch evidence and final gates when integrating. No downloads, generated audio,
+inference, retrieval experiments, participant data or manuscript changes here.
+
+Publication and verification: TODO final readback and PR URL.
+Next for RM-003: review draft, then TASK-027 classifier feasibility when execution
+is requested. No implementation acceptance has been met. Proposed settings and
+unresolved feasibility/compatibility remain in the roadmap.
+
 ## State
 
-Updated 2026-11-06. The [knowledge base](README.md) now groups design, datasets,
+Updated 2026-11-07. The [knowledge base](README.md) now groups design, datasets,
 sources, evaluation, experiments and manuscript planning by purpose. Original
 [status](archive/2026-11-05-status-log.md) and
 [decision](archive/2026-11-05-decisions-log.md) logs remain accessible as history.
