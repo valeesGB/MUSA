@@ -12,7 +12,13 @@ Main's older RM-002 progress below is a branch snapshot; preserve the newer
 branch evidence and final gates when integrating. No downloads, generated audio,
 inference, retrieval experiments, participant data or manuscript changes here.
 
-Publication and verification: TODO final readback and PR URL.
+Publication: [PR #66](https://github.com/valeesGB/MUSA/pull/66) (open for review, unmerged) against main. Planning checks passed: unique IDs, complete
+registries, acyclic reciprocal dependencies, local Markdown targets, exact
+local/GitHub deliverable/checklist parity and `git diff --check`. Live readback
+confirms ten open unassigned issues, correct labels and milestone assignments,
+six open milestones without due dates, and no milestone on the tracker. Published
+documentation readback is included in final delivery verification. No application
+tests or thesis build needed for this documentation-only change; no publication blocker.
 Next for RM-003: review draft, then TASK-027 classifier feasibility when execution
 is requested. No implementation acceptance has been met. Proposed settings and
 unresolved feasibility/compatibility remain in the roadmap.

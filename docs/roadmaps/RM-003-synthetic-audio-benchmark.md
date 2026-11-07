@@ -9,7 +9,7 @@
 | Supersedes | none |
 | Replaced by | none |
 | GitHub tracker | [#56](https://github.com/valeesGB/MUSA/issues/56) |
-| Documentation PR | TODO publication |
+| Documentation PR | [PR #66](https://github.com/valeesGB/MUSA/pull/66) (open for review, unmerged) |
 
 ## Goal and completion criteria
 
@@ -142,7 +142,12 @@ without closing implementation work.
 
 ## Progress and next action
 
-- Evidence: documentation preparation only; no implementation or experiment evidence.
+- Planning evidence (2026-11-07): unique IDs, registries, acyclic reciprocal
+  dependencies, local Markdown targets and exact local/GitHub task deliverables
+  and acceptance checklists verified. GitHub readback: ten open unassigned issues,
+  correct labels, nine task assignments across six open milestones, no due dates,
+  tracker without milestone. `git diff --check` passes. Published documentation
+  readback is part of final delivery verification. No implementation evidence.
 - Blockers: classifier feasibility, reference coverage and generator compatibility
   remain unknown until their tasks execute; no claimed technical go.
 - Next action: review the draft, then begin [TASK-027](../tasks/TASK-027-classifier-feasibility.md)
