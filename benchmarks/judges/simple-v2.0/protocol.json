@@ -1,0 +1,98 @@
+{
+  "name": "musa-simple-relevance-v2.0",
+  "frozen_on": "2026-11-07",
+  "seed": 20261106,
+  "state": "development-diagnostic-only",
+  "final_authorized": false,
+  "development_queries": [
+    "listen-01",
+    "listen-06",
+    "listen-11",
+    "listen-16",
+    "listen-21"
+  ],
+  "labels": {
+    "no_match": "Requested audible attributes are absent or contradicted.",
+    "partial_match": "Some requested audible attributes match, with material differences.",
+    "strong_match": "Key requested audible attributes match without important contradiction.",
+    "insufficient_evidence": "The audio does not support a grounded relevance decision."
+  },
+  "counts": {
+    "ordinary": 12,
+    "repeat": 10,
+    "identity": 10,
+    "silence": 10,
+    "synthetic_positive": 10,
+    "synthetic_negative": 10,
+    "corrupt_input": 2,
+    "leakage": 20
+  },
+  "thresholds": {
+    "coverage": [
+      0.9,
+      false
+    ],
+    "errors": [
+      0.05,
+      true
+    ],
+    "repeat": [
+      0.9,
+      false
+    ],
+    "identity": [
+      0.9,
+      false
+    ],
+    "silence": [
+      0.9,
+      false
+    ],
+    "synthetic_positive": [
+      0.9,
+      false
+    ],
+    "synthetic_negative": [
+      0.9,
+      false
+    ],
+    "corrupt_input": [
+      1.0,
+      false
+    ],
+    "leakage": [
+      1.0,
+      false
+    ]
+  },
+  "fixtures": {
+    "recipe": "continuous-tones-and-pulses-v1",
+    "sample_rate": 16000,
+    "seconds": 4,
+    "amplitude": 0.2,
+    "frequencies": [
+      110,
+      165,
+      220,
+      330,
+      440
+    ],
+    "pulse_intervals": [
+      0.25,
+      0.35,
+      0.45,
+      0.55,
+      0.65
+    ],
+    "descriptions": {
+      "tone": "A continuous steady tone without silent gaps.",
+      "pulse": "Regular brief sound pulses separated by silence."
+    },
+    "signed_zero": "positive"
+  },
+  "native_profiles": {
+    "qwen": "benchmarks/judges/v1.6",
+    "moss": "benchmarks/judges/v1.5"
+  },
+  "limits": "Constructed audio provides mechanistic controls, not human musical relevance labels. No old score conversion or reliability/final go; all natural-loop outputs are development diagnostics."
+}

@@ -51,3 +51,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Judge protocol v1.5](judge-protocol-v1.5.md): user-authorized MOSS generation-time format remediation; unchanged musical rubric and full pilot gates.
 
 - [Judge protocol v1.6](judge-protocol-v1.6.md): pinned Qwen3-Omni Instruct existing-task test, before separately simplifying the contract.
+
+- [Simpler relevance v2.0](simple-relevance-v2.md): separate single-audio categorical development diagnostics, crossed mechanistic controls and explicit unvalidated natural-loop semantics; never a final go.

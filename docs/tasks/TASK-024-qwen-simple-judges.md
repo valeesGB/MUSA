@@ -43,7 +43,7 @@ validity or replace independent held-out evaluation.
 
 - [x] Qwen exact model identity/access/license/resource and isolated runtime recorded.
 - [x] Qwen existing-task development and eligible reliability outcome recorded first.
-- [ ] Separate simpler task implemented without old score/threshold reinterpretation.
+- [x] Separate simpler task implemented without old score/threshold reinterpretation.
 - [ ] Deterministic diagnostics and independent evidence/resume verification complete.
 - [ ] Task, registries, experiment/decision/status and PR delivery updated.
 
@@ -65,3 +65,12 @@ output. Downloads and adapter development are active; no new acceptance claim.
 Delivery in progress: [draft PR #51](https://github.com/valeesGB/MUSA/pull/51), open/unmerged against main, closes #50, based on unmerged #49/#47/#42–#46. Not ready until Qwen and subsequent simpler-task work complete.
 
 Qwen existing-task pilot completed before simpler implementation: 102/102 valid, no errors/missing work, no-go (coverage37/42, repeats8/10, order3/10, real-over-silence8/10). Identity/silence10/10 pass. All nine gates independently recounted; terminal resume and failed receipt verified. Next: separate simpler development diagnostic.
+
+## Simpler-task implementation — 2026-11-07
+
+[Separate v2.0 contract](../evaluation/simple-relevance-v2.md) is implemented after
+Qwen's complete v1.6 outcome was saved and independently recounted. It selects
+12 development units and 50 single-input control presentations per model, plus
+22 pre-provider checks. Constructed crossed tone/pulse controls prevent constant
+or query-only success. 138 judging tests pass in Omni; 33 focused tests pass in
+MOSS. Native runs follow implementation/configuration freeze. No semantic/final go.

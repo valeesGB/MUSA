@@ -320,3 +320,12 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   previous no-go outcomes immutable; the new task cannot inherit a final go from
   schema compliance or from reinterpreted old scores.
   [Task](tasks/TASK-024-qwen-simple-judges.md), [v1.6](evaluation/judge-protocol-v1.6.md).
+
+- **2026-11-07 — Separate simpler relevance target:** after completing Qwen's
+  unchanged-task test, use a direct single-audio categorical semantic contract.
+  Keep metadata outside the prompt and retain explicit insufficient evidence;
+  never map old scores or relabel old no-go evidence. Cross tone/pulse descriptions
+  across both matching and mismatching audio so constant/query-only predictions
+  cannot pass grounding checks. Constructed physical labels establish only
+  diagnostic behavior; real-loop musical semantic validity remains unvalidated.
+  [Frozen specification](evaluation/simple-relevance-v2.md).
