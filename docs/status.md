@@ -28,11 +28,20 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
-Active work: [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch
-`task-024-qwen-simple-judges` from PR #49. Test pinned Qwen3-Omni Instruct on the
-existing task first, then implement/test a separately versioned simpler relevance
-contract. Weights are verified and native development passes both modes. The full Qwen existing-task pilot is complete/no-go (coverage37/42, repeats8/10, order3/10, real-over-silence8/10); simpler-task implementation is frozen and native Qwen/MOSS diagnostics are running; [PR #51](https://github.com/valeesGB/MUSA/pull/51) is draft/open/unmerged. Prior
-no-go outcomes below remain unchanged; TASK-021 stays gated.
+[TASK-024](tasks/TASK-024-qwen-simple-judges.md) is complete in the requested
+order. [Qwen Instruct existing-task evidence](experiments/2026-11-06-qwen-instruct-existing-task.md)
+records 102/102 valid outputs but no-go: coverage 37/42, repeats 8/10, order 3/10,
+real-over-silence 8/10 fail. Then [simpler v2.0](experiments/2026-11-07-simple-relevance.md)
+runs 62/62 valid labels per model: coverage 12/12, repeats/ID invariance 10/10 and
+constructed negatives 10/10 pass for both. Qwen fails silence 8/10; MOSS fails constructed
+positives 8/10. No model/target is adopted. Independent raw/artifact recounts,
+fixture reconstruction and full resume verify both stages. 138 judging tests and
+33 MOSS compatibility tests pass. Real-loop semantic validity remains unvalidated.
+[PR #51](https://github.com/valeesGB/MUSA/pull/51) is ready for review, open/unmerged
+against main; issue #50 stays open until merge. Unmerged #49/#47/#42–#46 remain
+prerequisites. Future input-filter/quality changes need versioned validation.
+TASK-021/final inference remain gated; no paid calls, excluded-session access or
+new human data. Model agreement is not human accuracy.
 
 Previous follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
 complete with [MOSS remediation evidence](experiments/2026-11-06-moss-structured-judge.md).
@@ -323,7 +332,7 @@ pointwise/pairwise checks and unchanged terminal resume. All task criteria are m
 PR #46 ready for review, unmerged, issue #36 open. [Evidence](experiments/2026-11-06-hosted-judge-v1.2.md).
 No pilot/final run; musical reliability remains unvalidated.
 
-## Active TASK-024 — 2026-11-06
+## TASK-024 registration — 2026-11-06 (historical)
 
 User authorized Qwen3-Omni Instruct testing first, then simpler semantic-only
 judging. [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch

@@ -329,3 +329,9 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   cannot pass grounding checks. Constructed physical labels establish only
   diagnostic behavior; real-loop musical semantic validity remains unvalidated.
   [Frozen specification](evaluation/simple-relevance-v2.md).
+
+- **2026-11-07 — Preserve simpler diagnostic failures:** retain v2.0 outcomes
+  without tuning or silently adding a silence filter. Stable categories and
+  constructed grounding do not validate natural music relevance. A proposed
+  deterministic digital-silence precheck is a future versioned pipeline change,
+  not a retroactive model success. [Evidence](experiments/2026-11-07-simple-relevance.md).

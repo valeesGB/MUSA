@@ -2,7 +2,8 @@
 
 ## State
 
-Frozen development diagnostic, authorized after Qwen's existing-task test. This
+Frozen development diagnostic, completed for Qwen and MOSS with one failed gate
+each; [observations](../experiments/2026-11-07-simple-relevance.md). This
 is a new target, not a relaxation or reinterpretation of previous no-go results.
 No final-inference authorization or human semantic ground truth.
 

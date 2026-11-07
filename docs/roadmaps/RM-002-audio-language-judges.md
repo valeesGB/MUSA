@@ -252,3 +252,9 @@ User authorized [TASK-024](../tasks/TASK-024-qwen-simple-judges.md), issue #50:
 test Qwen3-Omni Instruct on the existing task first, then implement/test a separate
 simpler single-audio relevance contract. Preserve negative results, require fresh
 validation for the new target, and keep final inference and human collection off.
+
+TASK-024 completes both stages in the user-requested order: full existing-task
+Qwen no-go, then separate simpler diagnostics with stable labels but one failed
+gate per model. [Evidence](../experiments/2026-11-07-simple-relevance.md); PR #51
+ready/open/unmerged, issue #50 open until merge. No final inference or semantic
+validity adoption; the roadmap remains active and TASK-021 remains gated.
