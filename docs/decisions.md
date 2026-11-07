@@ -335,3 +335,12 @@ ranking settings remain in design and RM-001, not confirmed implementation facts
   constructed grounding do not validate natural music relevance. A proposed
   deterministic digital-silence precheck is a future versioned pipeline change,
   not a retroactive model success. [Evidence](experiments/2026-11-07-simple-relevance.md).
+
+- **2026-11-07 — Default simpler MOSS and two-GPU benchmark:** user explicitly
+  selects the simpler task and confirms A/B/D preference should come from MOSS.
+  Use two full replicas (the model fits one GPU) for throughput. Freeze device
+  identities, scheduling and cross-GPU duplicate controls. Compare strong-match
+  yield across fixed top-five slots, then partial-match yield; preserve ties and
+  unassessed/excluded coverage. Keep final data quarantined and earlier failures
+  intact: this is exploratory operational use, not reliability/human validation.
+  [TASK-025](tasks/TASK-025-moss-default-benchmark.md).

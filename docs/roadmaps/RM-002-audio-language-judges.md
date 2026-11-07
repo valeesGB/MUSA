@@ -258,3 +258,10 @@ Qwen no-go, then separate simpler diagnostics with stable labels but one failed
 gate per model. [Evidence](../experiments/2026-11-07-simple-relevance.md); PR #51
 ready/open/unmerged, issue #50 open until merge. No final inference or semantic
 validity adoption; the roadmap remains active and TASK-021 remains gated.
+
+## Operational default and preference benchmark — 2026-11-07
+
+User-authorized [TASK-025](../tasks/TASK-025-moss-default-benchmark.md) makes the
+simpler task/MOSS operational defaults, deploys one replica per GPU and compares
+A/B/D over ten development/pilot queries. Preserve final quarantine and all
+no-go/diagnostic evidence; model preference is exploratory. TASK-021 stays gated.

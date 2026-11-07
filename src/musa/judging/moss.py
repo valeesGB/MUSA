@@ -69,11 +69,14 @@ def native_prompt(tokenizer,prompt,count):
 class MossAdapter(LocalAudioAdapter):
     model_identity=(MODEL_ID,MODEL_REVISION)
 
-    def _create_runtime(self):return MossRuntime()
+    def _create_runtime(self):return MossRuntime(self.device)
 
 
 class MossRuntime:
-    def __init__(self):
+    def __init__(self,device='cuda:0'):
+        if device not in ('cuda:0','cuda:1'):raise ValueError('explicit GPU 0 or 1 required')
+        self.device=device
+        self.device_index=int(device.split(':')[1])
         self.model=self.processor=None
         self.load_seconds=None
         self._load_reported=False
@@ -100,20 +103,21 @@ class MossRuntime:
         if self.model is not None:return
         import torch
         import importlib
-        if not torch.cuda.is_available() or torch.cuda.mem_get_info(0)[0]<40*1024**3:
-            raise OSError('explicit GPU 0 with 40 GiB free required')
+        if not torch.cuda.is_available() or torch.cuda.device_count()<=self.device_index or torch.cuda.mem_get_info(self.device_index)[0]<40*1024**3:
+            raise OSError('selected GPU with 40 GiB free required')
+        torch.cuda.set_device(self.device_index)
         start=time.monotonic()
         root,processor=load_processor()
         cls=importlib.import_module('src.modeling_moss_music').MossMusicModel
         model,loading=cls.from_pretrained(root,local_files_only=True,
             trust_remote_code=False,torch_dtype=torch.bfloat16,attn_implementation='sdpa',
-            device_map={'':'cuda:0'},output_loading_info=True)
+            device_map={'':self.device},output_loading_info=True)
         if any(loading.get(k) for k in ('missing_keys','unexpected_keys','mismatched_keys','error_msgs')):
             raise ValueError('native checkpoint does not exactly initialize model parameters')
         model.eval()
-        if any(p.device.type!='cuda' or p.device.index!=0 for p in model.parameters()):
+        if any(p.device.type!='cuda' or p.device.index!=self.device_index for p in model.parameters()):
             raise OSError('native profile forbids CPU/disk offload')
-        torch.cuda.synchronize(0)
+        torch.cuda.synchronize(self.device_index)
         self.model,self.processor=model,processor
         self.load_seconds=time.monotonic()-start
 
@@ -123,7 +127,7 @@ class MossRuntime:
         import torch
         if (config.model_id,config.model_revision)!=(MODEL_ID,MODEL_REVISION):
             raise ValueError('runtime/config identity mismatch')
-        if config.environment.get('device')!='cuda:0' or config.environment.get('custom_code_sha256')!=CODE_HASHES:
+        if config.environment.get('device')!=self.device or config.environment.get('gpu_devices')!=[self.device_index] or config.environment.get('custom_code_sha256')!=CODE_HASHES:
             raise ValueError('native resource/code identity mismatch')
         if config.decoding not in (DECODING,STRUCTURED_DECODING) or config.seed!=20261106:
             raise ValueError('unsupported native generation configuration')
@@ -141,25 +145,26 @@ class MossRuntime:
         inputs=self.processor(text=text,audios=audios,return_tensors='pt')
         if inputs['audio_data'].shape[0]!=len(audios):
             raise ValueError('native processor changed candidate audio count')
-        inputs=inputs.to('cuda:0')
+        inputs=inputs.to(self.device)
         inputs['audio_data']=inputs['audio_data'].to(torch.bfloat16)
         inputs['audio_input_mask']=inputs['input_ids']==self.processor.audio_token_id
         format_start=time.monotonic()
         generation_options=self._generation_options(config,response_regex)
         format_setup_seconds=time.monotonic()-format_start
         torch.manual_seed(config.seed);torch.cuda.manual_seed_all(config.seed)
-        torch.cuda.synchronize(0);torch.cuda.reset_peak_memory_stats(0)
+        torch.cuda.synchronize(self.device_index);torch.cuda.reset_peak_memory_stats(self.device_index)
         start=time.monotonic()
         with torch.inference_mode():
             output=self.model.generate(**inputs,do_sample=False,max_new_tokens=768,
                 max_time=config.timeout_seconds,use_cache=True,return_dict_in_generate=False,
                 **generation_options)
-        torch.cuda.synchronize(0);elapsed=time.monotonic()-start
+        torch.cuda.synchronize(self.device_index);elapsed=time.monotonic()-start
         tokens=output[:,inputs['input_ids'].shape[1]:]
         raw=self.processor.batch_decode(tokens,skip_special_tokens=True,
             clean_up_tokenization_spaces=False)[0]
         load=0.0 if self._load_reported else self.load_seconds;self._load_reported=True
         return raw,dict(provider_attempted=True,input_tokens=int(inputs['input_ids'].numel()),
             output_tokens=int(tokens.numel()),generation_seconds=elapsed,load_seconds=load,
-            peak_vram_bytes=int(torch.cuda.max_memory_allocated(0)),dtype='bfloat16',
+            peak_vram_bytes=int(torch.cuda.max_memory_allocated(self.device_index)),dtype='bfloat16',device=self.device,
+            device_name=torch.cuda.get_device_name(self.device_index),
             format_setup_seconds=format_setup_seconds,timeout_exceeded=elapsed>config.timeout_seconds)

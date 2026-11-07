@@ -1,0 +1,141 @@
+{
+  "name": "musa-simple-relevance-v2.1",
+  "frozen_on": "2026-11-07",
+  "seed": 20261106,
+  "state": "default-exploratory-relevance",
+  "final_authorized": false,
+  "development_queries": [
+    "listen-01",
+    "listen-06",
+    "listen-11",
+    "listen-16",
+    "listen-21"
+  ],
+  "labels": {
+    "no_match": "Requested audible attributes are absent or contradicted.",
+    "partial_match": "Some requested audible attributes match, with material differences.",
+    "strong_match": "Key requested audible attributes match without important contradiction.",
+    "insufficient_evidence": "The audio does not support a grounded relevance decision."
+  },
+  "counts": {
+    "ordinary": 12,
+    "repeat": 10,
+    "identity": 10,
+    "silence": 10,
+    "synthetic_positive": 10,
+    "synthetic_negative": 10,
+    "corrupt_input": 2,
+    "leakage": 20
+  },
+  "thresholds": {
+    "coverage": [
+      0.9,
+      false
+    ],
+    "errors": [
+      0.05,
+      true
+    ],
+    "repeat": [
+      0.9,
+      false
+    ],
+    "identity": [
+      0.9,
+      false
+    ],
+    "silence": [
+      0.9,
+      false
+    ],
+    "synthetic_positive": [
+      0.9,
+      false
+    ],
+    "synthetic_negative": [
+      0.9,
+      false
+    ],
+    "corrupt_input": [
+      1.0,
+      false
+    ],
+    "leakage": [
+      1.0,
+      false
+    ]
+  },
+  "fixtures": {
+    "recipe": "continuous-tones-and-pulses-v1",
+    "sample_rate": 16000,
+    "seconds": 4,
+    "amplitude": 0.2,
+    "frequencies": [
+      110,
+      165,
+      220,
+      330,
+      440
+    ],
+    "pulse_intervals": [
+      0.25,
+      0.35,
+      0.45,
+      0.55,
+      0.65
+    ],
+    "descriptions": {
+      "tone": "A continuous steady tone without silent gaps.",
+      "pulse": "Regular brief sound pulses separated by silence."
+    },
+    "signed_zero": "positive"
+  },
+  "native_profiles": {
+    "qwen": "benchmarks/judges/v1.6",
+    "moss": "benchmarks/judges/v1.5"
+  },
+  "limits": "User-selected operational MOSS default. Benchmark covers development/pilot only and reports exploratory model-derived preference, not human semantic ground truth or a validated final go. Prior failures remain unchanged.",
+  "default_model": "moss",
+  "devices": {
+    "moss": [
+      "cuda:0",
+      "cuda:1"
+    ],
+    "qwen": [
+      "cuda:0,1"
+    ]
+  },
+  "benchmark": {
+    "splits": [
+      "development",
+      "pilot"
+    ],
+    "systems": [
+      "A",
+      "B",
+      "D"
+    ],
+    "top_k": 5,
+    "preference": "lexicographic strong-match yield, then partial-match yield; ties preserved",
+    "unassessed": "retain fixed ranked-slot denominators and report exclusions/insufficient separately",
+    "cross_device_units": 10,
+    "cross_device_threshold": 0.9,
+    "final_authorized": false,
+    "query_splits": {
+      "listen-01": "development",
+      "listen-06": "development",
+      "listen-11": "development",
+      "listen-16": "development",
+      "listen-21": "development",
+      "listen-02": "pilot",
+      "listen-07": "pilot",
+      "listen-12": "pilot",
+      "listen-17": "pilot",
+      "listen-22": "pilot"
+    }
+  },
+  "amendment": {
+    "parent_protocol_sha256": "2fce89ab876cbd91878b982a99e0988084c36cbd069dcb59e54af8f72996b607",
+    "reason": "User selected simpler task as operational default and MOSS replicas on both GPUs for exploratory A/B/D preference benchmarking. Prior failures unchanged."
+  }
+}

@@ -91,3 +91,12 @@ User authorized [TASK-024](tasks/TASK-024-qwen-simple-judges.md): test Qwen3-Omn
 Instruct first, then simplify the task. A narrower relevance-only contract is a
 new evaluation target; earlier no-go results remain unchanged. No final inference,
 new human collection or paid calls authorized.
+
+## Operational evaluator selection — 2026-11-07
+
+The user selects the simpler single-audio relevance task as the default and MOSS
+on both GPUs, confirming model-derived preference across A/B/D. [TASK-025](tasks/TASK-025-moss-default-benchmark.md)
+implements two replicas and an exploratory benchmark on the existing ten
+non-final development/pilot queries. Preserve prior diagnostic failures, final
+quarantine and human-comparison restrictions. This operational choice does not
+establish a validated judge go or authorize TASK-021/human collection.

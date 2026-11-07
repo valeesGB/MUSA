@@ -28,6 +28,12 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
+Active work: [TASK-025](tasks/TASK-025-moss-default-benchmark.md), issue #52,
+branch `task-025-moss-default-benchmark` from unmerged PR #51. User selects simpler
+MOSS as operational default and two-GPU replicas to benchmark A/B/D over ten
+non-final queries. Defaults/device binding/aggregation are implemented; tests and
+native deployment follow. Prior failures remain unchanged; final study gated.
+
 [TASK-024](tasks/TASK-024-qwen-simple-judges.md) is complete in the requested
 order. [Qwen Instruct existing-task evidence](experiments/2026-11-06-qwen-instruct-existing-task.md)
 records 102/102 valid outputs but no-go: coverage 37/42, repeats 8/10, order 3/10,

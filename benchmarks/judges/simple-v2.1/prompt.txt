@@ -1,0 +1,8 @@
+Listen to the single supplied audio clip and judge its relevance to the English sound description. Assess only descriptive audible content. Exact BPM and key constraints are handled separately.
+Choose one label:
+no_match: requested audible attributes are absent or contradicted.
+partial_match: some requested audible attributes match, with material differences.
+strong_match: key requested audible attributes match without important contradiction.
+insufficient_evidence: you cannot make a grounded relevance decision from the sound.
+For a description requesting audible sound, silence is no_match or insufficient_evidence.
+Return exactly one JSON object with only label and evidence. Evidence is a concrete audible justification of 1 to 20 words. Do not copy metadata, add other ratings, or use Markdown.

@@ -26,6 +26,15 @@ KINDS=dict(ordinary=12,repeat=10,identity=10,silence=10,
            synthetic_positive=10,synthetic_negative=10,corrupt_input=2,leakage=20)
 
 
+def sanitize_evidence(value):
+    if isinstance(value,list):return [sanitize_evidence(v) for v in value]
+    if isinstance(value,dict):return {k:sanitize_evidence(v) for k,v in value.items() if k not in ('path','fixture_path','protocol_dir')}
+    return value
+
+
+def public_seal(value):return sealed(sanitize_evidence({k:v for k,v in value.items() if k!='sha256'}))
+
+
 class SimpleResponse(Contract):
     label:Literal['no_match','partial_match','strong_match','insufficient_evidence']
     evidence:str=Field(min_length=1)
@@ -84,27 +93,30 @@ def load_simple_protocol(root):
     for name,h in freeze['files'].items():
         if sha256_file(root/name)!=h:raise ValueError('simple protocol changed')
     p=json.loads((root/'protocol.json').read_text())
-    if p['name']!='musa-simple-relevance-v2.0' or p['counts']!=KINDS or p['final_authorized'] is not False:
+    if p['name'] not in ('musa-simple-relevance-v2.0','musa-simple-relevance-v2.1') or p['counts']!=KINDS or p['final_authorized'] is not False:
         raise ValueError('unsupported simple task or final authorization')
     if set(p['labels'])!=set(LABELS) or p['development_queries']!=load_protocol(Path(p['native_profiles']['qwen']))['splits']['development']:
         raise ValueError('simple labels or development split changed')
     return p
 
 
-def build_simple_config(model,root):
+def build_simple_config(model,root,*,device=None):
     root=Path(root);p=load_simple_protocol(root)
-    base=Path(p['native_profiles'][model]);device='cuda:0,1' if model=='qwen' else 'cuda:0'
+    base=Path(p['native_profiles'][model]);device=device or ('cuda:0,1' if model=='qwen' else 'cuda:0')
+    allowed=p.get('devices',{'qwen':['cuda:0,1'],'moss':['cuda:0']})
+    if device not in allowed[model]:raise ValueError('device not supported by frozen protocol')
     c=build_config('local_audio',base,device=device)
     native_sha=c.protocol_sha256;prompt=(root/'prompt.txt').read_text()
     env=dict(c.environment,task_contract=p['name'],native_protocol_sha256=native_sha,
         execution_cli_sha256=sha256_file(Path(__file__).resolve().parents[3]/'scripts/simple_judges.py'))
+    if model=='moss':env['gpu_devices']=[int(device.split(':')[1])]
     value=c.model_dump(mode='json');value.update(prompt=prompt,prompt_sha256=text_sha256(prompt),
         rubric_sha256=digest(p['labels']),protocol_sha256=sha256_file(root/'protocol.json'),environment=env)
     return RunConfig.model_validate(value)
 
 
 def validate_simple_config(config,model,root):
-    if config!=build_simple_config(model,root):raise ValueError('stale simple runtime/configuration')
+    if config!=build_simple_config(model,root,device=config.environment['device']):raise ValueError('stale simple runtime/configuration')
 
 
 def select_units(inventory,seed):
@@ -196,10 +208,10 @@ def prepare_simple_plan(pool_dir,protocol_dir,config,output,fixture_dir):
     validate_simple_plan(plan,config);return plan
 
 
-def restore_request(value):
+def restore_request(value,request_type=SimpleRequest):
     value=json.loads(json.dumps(value));a=value['audio_asset']
     if 'path' not in a:a['path']='analysis-only' if a['status']=='ready' else None
-    return SimpleRequest.model_validate(value)
+    return request_type.model_validate(value)
 
 
 def validate_simple_plan(plan,config):
@@ -243,16 +255,17 @@ def validate_simple_plan(plan,config):
 
 
 class SimpleRunner:
-    def __init__(self,directory,*,sleep=time.sleep):self.directory=Path(directory);self.sleep=sleep
+    def __init__(self,directory,*,sleep=time.sleep,request_type=SimpleRequest):
+        self.directory=Path(directory);self.sleep=sleep;self.request_type=request_type
 
     def run(self,request,config,runtime):
-        request=SimpleRequest.model_validate_json(request.model_dump_json());self.directory.mkdir(parents=True,exist_ok=True)
+        request=self.request_type.model_validate_json(request.model_dump_json());self.directory.mkdir(parents=True,exist_ok=True)
         key=request_key(request,config);path=self.directory/(key+'.json')
         with (self.directory/'.writer.lock').open('a') as lock:
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
             if path.exists():
                 record=json.loads(path.read_text());verify_seal(record)
-                if record['config_sha256']!=digest(config.model_dump(mode='json')) or request_key(restore_request(record['request']),config)!=key:raise ValueError('cached identity changed')
+                if record['config_sha256']!=digest(config.model_dump(mode='json')) or request_key(restore_request(record['request'],self.request_type),config)!=key:raise ValueError('cached identity changed')
                 if record['state']=='complete' and verify_assets(SimpleNamespace(audio_assets=[request.audio_asset])):
                     raise ValueError('cached input bytes changed')
                 if record['state'] in ('complete','failed'):return record

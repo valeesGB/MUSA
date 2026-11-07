@@ -57,9 +57,9 @@ def report(paths):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
-    prep=sub.add_parser('prepare');prep.add_argument('--model',choices=['qwen','moss'],required=True);prep.add_argument('--base',type=Path,required=True);prep.add_argument('--pool-dir',type=Path,default=Path('output/judges/v1/pools'));prep.add_argument('--fixtures',type=Path,default=Path('output/judges/simple-v2.0/fixtures'));prep.add_argument('--protocol',type=Path,default=Path('benchmarks/judges/simple-v2.0'))
+    prep=sub.add_parser('prepare');prep.add_argument('--model',choices=['qwen','moss'],default='moss');prep.add_argument('--device');prep.add_argument('--base',type=Path,required=True);prep.add_argument('--pool-dir',type=Path,default=Path('output/judges/v1/pools'));prep.add_argument('--fixtures',type=Path,default=Path('output/judges/simple-v2.1/fixtures'));prep.add_argument('--protocol',type=Path,default=Path('benchmarks/judges/simple-v2.1'))
     for name in ('run','summarize'):
-        q=sub.add_parser(name);q.add_argument('--base',type=Path,required=True);q.add_argument('--protocol',type=Path,default=Path('benchmarks/judges/simple-v2.0'))
+        q=sub.add_parser(name);q.add_argument('--base',type=Path,required=True);q.add_argument('--protocol',type=Path)
         if name=='run':q.add_argument('--max-new',type=int)
         else:q.add_argument('--artifact',type=Path,required=True)
     v=sub.add_parser('verify');v.add_argument('artifact',type=Path)
@@ -71,14 +71,14 @@ def main():
     if a.command=='report':
         a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(report(a.artifacts));return
     if a.command=='prepare':
-        config=build_simple_config(a.model,a.protocol);plan=prepare_simple_plan(a.pool_dir,a.protocol,config,a.base,a.fixtures)
+        config=build_simple_config(a.model,a.protocol,device=a.device);plan=prepare_simple_plan(a.pool_dir,a.protocol,config,a.base,a.fixtures)
         values={'config.json':config.model_dump(mode='json'),'plan.json':plan,'model.json':{'model':a.model}}
         for name,value in values.items():
             dest=a.base/name
             if dest.exists() and json.loads(dest.read_text())!=value:raise ValueError('refusing to overwrite frozen simple bundle')
             atomic_json(dest,value)
         print(json.dumps(dict(model=a.model,items=len(plan['items']),sha256=plan['sha256'])));return
-    model=json.loads((a.base/'model.json').read_text())['model'];config=RunConfig.model_validate_json((a.base/'config.json').read_text());plan=json.loads((a.base/'plan.json').read_text());validate_simple_config(config,model,a.protocol);validate_simple_plan(plan,config)
+    model=json.loads((a.base/'model.json').read_text())['model'];config=RunConfig.model_validate_json((a.base/'config.json').read_text());plan=json.loads((a.base/'plan.json').read_text());a.protocol=a.protocol or Path('benchmarks/judges')/plan['task'].replace('musa-simple-relevance-','simple-');validate_simple_config(config,model,a.protocol);validate_simple_plan(plan,config)
     if a.command=='summarize':
         summary=summarize_simple(plan,config,a.base/'runs');atomic_json(a.base/'summary.json',summary);export(a.base,a.artifact);print(json.dumps(dict(model=model,decision=summary['diagnostic_decision'],metrics=summary['metrics'])));return
     if model=='qwen':
@@ -86,7 +86,7 @@ def main():
         runtime=InstructOmniRuntime()
     else:
         from musa.judging.moss import MossRuntime
-        runtime=MossRuntime()
+        runtime=MossRuntime(config.environment['device'])
     runner=SimpleRunner(a.base/'runs');new=0
     for item in plan['items']:
         if not item['execution']:continue

@@ -27,6 +27,13 @@ def validate_execution_policy(config, requested_interval):
 
 
 def main():
+    # Default operational entry point is the simpler MOSS benchmark. Explicit
+    # archived plans retain the legacy schema/final-go enforcement below.
+    explicit_plan=any(a=='--plan' or a.startswith('--plan=') for a in sys.argv[1:])
+    if '--legacy' not in sys.argv and not explicit_plan:
+        from benchmark_judges import main as benchmark_main
+        return benchmark_main()
+    if '--legacy' in sys.argv:sys.argv.remove('--legacy')
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--plan',type=Path,required=True)
     p.add_argument('--config',type=Path,required=True)

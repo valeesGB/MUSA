@@ -79,6 +79,36 @@ and [confirmed scope](docs/context.md). Explore the
 For manuscript builds and exports, see the [writing documentation](docs/manuscript/index.md).
 Coding agents should read [AGENTS.md](AGENTS.md) before making changes.
 
+## Default semantic evaluator
+
+The default evaluator is now **MOSS with the simpler single-audio relevance task**:
+no-match, partial-match, strong-match or insufficient evidence, plus a brief audible
+reason. It is an operational choice for exploratory comparison, not validated
+human relevance ground truth; earlier diagnostic failures remain recorded.
+
+Use the isolated MOSS environment and frozen pool prepared by TASK-017:
+
+```sh
+export UV_PROJECT_ENVIRONMENT="$HOME/.cache/musa-moss-venv"
+# Prepare/review inputs, then run one full MOSS replica on each GPU.
+uv run --no-sync python scripts/run_judges.py prepare
+uv run --no-sync python scripts/run_judges.py run
+uv run --no-sync python scripts/run_judges.py summarize --artifact output/judges/default-v2.1/moss/public.json --report output/judges/default-v2.1/moss/report.md
+uv run --no-sync python scripts/run_judges.py verify output/judges/default-v2.1/moss/public.json
+```
+
+The benchmark compares frozen A/B/D top-five outputs over the ten development/pilot
+queries, keeps all150 ranked slots/exclusions, and quarantines the final split.
+Identical query/audio units are judged once and reused across rank memberships.
+Ten cross-GPU checks test replica label consistency. Workers keep models resident
+for their assigned requests and exit after the run; this does not install a
+persistent network service. Loading and parallel wall time are recorded separately.
+[Task and setup](docs/tasks/TASK-025-moss-default-benchmark.md).
+
+Explicit legacy `--plan` executions (or `--legacy`) retain complex schemas and
+final-go checks. Reproduce historical configurations at their recorded commits;
+new defaults do not reinterpret old failures or receipts.
+
 ## Optional CLAP validation
 
 TASK-005's [adopted encoder protocol](docs/design/clap-candidate-v1.md) provides a small
