@@ -28,6 +28,15 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
+Current follow-up: [TASK-026](tasks/TASK-026-figma-retrieval.md), issue #54,
+branch `task-026-figma-retrieval`. Full 9,486-row FIGMA extraction and standalone
+retrieval complete. Fresh blinded MOSS comparison: A 20/50, D 12/50, B 7/50,
+FIGMA 5/50 strong matches; assessed slots 36/28/33/33 respectively. All 133
+presentations valid, cross-device consistency 10/10. Independent recount,
+full-library cache replay and immutable terminal resume verified; 28 tests pass.
+[Experiment](experiments/2026-11-07-figma-retrieval.md) records evidence/coverage.
+PR publication is in progress; final queries and TASK-021 remain gated.
+
 [TASK-025](tasks/TASK-025-moss-default-benchmark.md) is complete: simpler MOSS
 is the operational default, with one native replica on each GPU. The
 [exploratory A/B/D benchmark](experiments/2026-11-07-moss-default-benchmark.md)
@@ -351,3 +360,6 @@ judging. [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch
 `task-024-qwen-simple-judges` from unmerged PR #49. Exact public weights pinned;
 download and existing-task native adapter development active. No new reliability
 claim, final inference, paid calls or human collection.
+
+TASK-026 uses strict 968/968 checkpoint coverage, official zero padding for one
+zero-frame source, fresh labels and union ownership. Prior evidence is unchanged.

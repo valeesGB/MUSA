@@ -1,0 +1,24 @@
+{
+  "rows": 9486,
+  "authoritative_bundle": "data/processed/full_library_run/imported/dense",
+  "input_files": {
+    "samples.parquet": "8e2e29067250c1bb31fb0fb1c7995fab3cf7c125e7402d6fbf73c8b9d189a530",
+    "samples.manifest.json": "abaf414f48e244131fcc08db8d2885b1eff372bacd73bbe8ecec2e2b6b2e28ff",
+    "audio.manifest.json": "87acddf99fb0fc3b09a39d6671ff2a2a96f27e244f282bca69388839980d0f22",
+    "resume.json": "b7f7323f84fe8136c88ef7d76227c7baaa604b118c65c77ac46fb3fd491b99e6"
+  },
+  "ordered_inventory_sha256": "dcf3d840f9a7cc2270c6cf740a5d10d8cdf0a53239ee1b6dbb6c27e84fed23b0",
+  "source_files": {
+    "LICENSE": "f4930532e0816e12e098a491219b8efadbc6ff81fcfd6113c7ba3f0341ad38e5",
+    "README.md": "af1a86a25c4831fbf296a1050efe3367f0e892f68f930105e1f21c514bc40a7a",
+    "figma_model.py": "d268afdb4272276a54b3d6d4761ccd0dc66a8ccc2a88508a7e00d09abef518a7",
+    "inference.py": "b93f7987443ee44635a8a1cd7024111f0c85b8dbf715d1d65aae6b08e06fafd5",
+    "requirements.txt": "3ab1f1b2cfa08564149c48f5a30e411bd180b9660d7088bc7a74274b1777bf2d"
+  },
+  "revisions": {
+    "figma": "ed03b15ada20dc77f7b75d338176bec8b0f42b0a",
+    "muq": "0562a57814f6f8bbd9fdea0a25921a2fce1a841a",
+    "e5": "274baa43b0e13e37fafa6428dbc7938e62e5c439"
+  },
+  "source_revision": "0180a03f72fa78ff821e41af6ba045be6b9b91d2"
+}

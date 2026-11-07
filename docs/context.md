@@ -100,3 +100,11 @@ implements two replicas and an exploratory benchmark on the existing ten
 non-final development/pilot queries. Preserve prior diagnostic failures, final
 quarantine and human-comparison restrictions. This operational choice does not
 establish a validated judge go or authorize TASK-021/human collection.
+
+## Standalone retrieval follow-up — 2026-11-07
+
+User authorizes [TASK-026](tasks/TASK-026-figma-retrieval.md): FIGMA searches the
+same complete library and retrieves five results for each of the ten existing
+non-final queries. Compare against frozen A/B/D ranks with default simpler MOSS;
+keep previous evidence, final quarantine and TASK-021 gates. No reranking,
+paid calls, excluded-session access, new human collection or merging.

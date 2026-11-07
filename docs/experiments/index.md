@@ -66,3 +66,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Simpler relevance diagnostic](2026-11-07-simple-relevance.md): separate v2.0 single-audio label task after complete Qwen existing-task testing; 62/62 valid per model, stable labels but one failed gate each; independently recounted, natural-loop semantic validity unvalidated.
 
 - [Default two-GPU MOSS benchmark](2026-11-07-moss-default-benchmark.md): user-selected simpler default, frozen A/B/D comparison over ten non-final queries; complete, 101 valid presentations and 10/10 cross-device consistency; MOSS favors A, exploratory semantic relevance only.
+
+- [Standalone FIGMA retrieval](2026-11-07-figma-retrieval.md): completed 9,486-row extraction and fresh MOSS comparison, independent recount/resume verified (TASK-026).

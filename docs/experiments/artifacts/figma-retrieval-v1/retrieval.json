@@ -1,0 +1,446 @@
+{
+  "protocol_sha256": "aedcad661da4f1692ae8d69026ffb10560956cda9857058024bbc85c5cb36125",
+  "matrix_sha256": "8d2f2897c80a317b45ee8b0f8d8a21cad33770265167a561ec91a06d29c4cc80",
+  "queries": [
+    {
+      "query_id": "listen-01",
+      "split": "development",
+      "text": "Dry vintage acoustic drum break with crisp snare",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:431874",
+          "audio_sha256": "8c416ab18936da4e3103b8099f65423faff283a2011ba251de7678e8e86d557f",
+          "audio_path": "data/raw/fsld/full/audio/431874.wav",
+          "score": 0.6715368833475001
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:32172",
+          "audio_sha256": "eb89866a855b94c11cedab9a0209bd482c5bd011fc3e0fdfa61cb87386d4853e",
+          "audio_path": "data/raw/fsld/full/audio/32172.wav",
+          "score": 0.668231612730517
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:102012",
+          "audio_sha256": "bedef8b50a3b5acf971a5b07459c49fae53b55d1472465493b035db19a7ea43a",
+          "audio_path": "data/raw/fsld/full/audio/102012.wav",
+          "score": 0.6584994890071008
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:431873",
+          "audio_sha256": "5da3230a0b11702d36e2ddec28d416f8c9b65becc5b8c0f7be3e5c7fa572fa9d",
+          "audio_path": "data/raw/fsld/full/audio/431873.wav",
+          "score": 0.6557712807495045
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:387905",
+          "audio_sha256": "57e171d19f413d202f3eb0a15d17607e781d7cfcf14258517b5d180df0c9c2ae",
+          "audio_path": "data/raw/fsld/full/audio/387905.wav",
+          "score": 0.6510299463792124
+        }
+      ],
+      "text_seconds": 0.14033983903937042,
+      "ranking_seconds": 0.019009680952876806
+    },
+    {
+      "query_id": "listen-02",
+      "split": "pilot",
+      "text": "Warm fingerpicked acoustic guitar progression",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:476235",
+          "audio_sha256": "cbc4ce73e9665c5557f7693a7ae1be6a6f32c682d23a76aa236d417dd33b6ef4",
+          "audio_path": "data/raw/fsld/full/audio/476235.wav",
+          "score": 0.532551115938642
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:413092",
+          "audio_sha256": "e0f3b071864549453a4f1b2d272b07091b8fb454367210506484c126c1d658a8",
+          "audio_path": "data/raw/fsld/full/audio/413092.wav",
+          "score": 0.5311268020138379
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:14329",
+          "audio_sha256": "32e4581b0833523d339507163058a57e724240b60c1d987f07f59ef4554686b9",
+          "audio_path": "data/raw/fsld/full/audio/14329.wav",
+          "score": 0.5236240638484444
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:270695",
+          "audio_sha256": "a4b5ba778686d114b68f23e8ed303a9551bc835d5e8c7ab93be8422c549c404f",
+          "audio_path": "data/raw/fsld/full/audio/270695.wav",
+          "score": 0.5188051364681218
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:270696",
+          "audio_sha256": "6f6e1c97811b31d9d806f3d6da4ac67250e5f4eeff62f80f5609bebbc367f051",
+          "audio_path": "data/raw/fsld/full/audio/270696.wav",
+          "score": 0.5135414532589788
+        }
+      ],
+      "text_seconds": 0.011453561019152403,
+      "ranking_seconds": 0.017969380132853985
+    },
+    {
+      "query_id": "listen-06",
+      "split": "development",
+      "text": "Acid 303 squelch bassline with resonance cutoff",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:249867",
+          "audio_sha256": "db0174dd3f41e80d38cd3fe96c367cdce6326b11b5513ae164f5f8a6dce8d0d4",
+          "audio_path": "data/raw/fsld/full/audio/249867.wav",
+          "score": 0.6168288773643725
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:330888",
+          "audio_sha256": "12e704ff30379f3f087239f6551672acb5fd9dcbf5ea687e508f44f067f7c74e",
+          "audio_path": "data/raw/fsld/full/audio/330888.wav",
+          "score": 0.5873567741740793
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:412902",
+          "audio_sha256": "4ca074efa818ae9f76765a3c499c6999927e443f0cd622b0db0b029cdb6348f5",
+          "audio_path": "data/raw/fsld/full/audio/412902.wav",
+          "score": 0.5730516089911948
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:262444",
+          "audio_sha256": "5a331344ea7c4d786200f9918127fc190504f778acaab3b520d1e4897014b59c",
+          "audio_path": "data/raw/fsld/full/audio/262444.wav",
+          "score": 0.5618396350209234
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:26087",
+          "audio_sha256": "95c908456e3ae9619a386e0fabf733da32817be6d3b7307a37de83ccdecb816a",
+          "audio_path": "data/raw/fsld/full/audio/26087.wav",
+          "score": 0.5548239090137267
+        }
+      ],
+      "text_seconds": 0.010286101140081882,
+      "ranking_seconds": 0.01842103200033307
+    },
+    {
+      "query_id": "listen-07",
+      "split": "pilot",
+      "text": "Airy shimmering polyphonic synth pad with slow attack",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:207179",
+          "audio_sha256": "a314880c8c982ea9a1972a627879931d2cf5e7592e64a0e8b1ebcdae4f5338d0",
+          "audio_path": "data/raw/fsld/full/audio/207179.wav",
+          "score": 0.6693762881194538
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:479131",
+          "audio_sha256": "fc48129754e97d4f43f3c6ea378a4a44505bc02ca534bdbeb7c6aff6b378ddc6",
+          "audio_path": "data/raw/fsld/full/audio/479131.wav",
+          "score": 0.6677267030796832
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:261563",
+          "audio_sha256": "c30975f52d25a6a984074532c8c4f4a5df8076505a6d59873a1a1375f1f516c8",
+          "audio_path": "data/raw/fsld/full/audio/261563.wav",
+          "score": 0.6576917053001428
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:235403",
+          "audio_sha256": "ddece20492f9eb6c3ad21444d18daba58005651089d6349b68486cb270c2794a",
+          "audio_path": "data/raw/fsld/full/audio/235403.wav",
+          "score": 0.6531547907857932
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:330888",
+          "audio_sha256": "12e704ff30379f3f087239f6551672acb5fd9dcbf5ea687e508f44f067f7c74e",
+          "audio_path": "data/raw/fsld/full/audio/330888.wav",
+          "score": 0.6365147241727562
+        }
+      ],
+      "text_seconds": 0.01048328005708754,
+      "ranking_seconds": 0.018379959976300597
+    },
+    {
+      "query_id": "listen-11",
+      "split": "development",
+      "text": "Moody neo-soul electric piano chords with gentle vibrato",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:396225",
+          "audio_sha256": "84625a27368a3761b08c03cc28e48bb690a13b1649a2102fe36b3fcfb48e0d27",
+          "audio_path": "data/raw/fsld/full/audio/396225.wav",
+          "score": 0.6366358283436651
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:176322",
+          "audio_sha256": "d30d9383434dd0d26bb716575d11761bdb4c3d08324278eaeb3437d085a605d7",
+          "audio_path": "data/raw/fsld/full/audio/176322.wav",
+          "score": 0.5966834760527571
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:136289",
+          "audio_sha256": "9a579a6105901fe98fbdcaa7cd66898e86aeae1f82229e3b291ea9a03ad0b894",
+          "audio_path": "data/raw/fsld/full/audio/136289.wav",
+          "score": 0.5878517518882214
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:491283",
+          "audio_sha256": "fc443dc74df0e0f78195f000d53d542efc199c5829ade0266513504feb8032a0",
+          "audio_path": "data/raw/fsld/full/audio/491283.wav",
+          "score": 0.5821451745993681
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:402953",
+          "audio_sha256": "3dc846da918f170d155a125519a1a6430baf59a2838f53705c7ac46141305d1e",
+          "audio_path": "data/raw/fsld/full/audio/402953.wav",
+          "score": 0.5816269557905989
+        }
+      ],
+      "text_seconds": 0.010486373910680413,
+      "ranking_seconds": 0.01895379787310958
+    },
+    {
+      "query_id": "listen-12",
+      "split": "pilot",
+      "text": "Lo-fi jazzy electric piano chord progression with tape hiss",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:270762",
+          "audio_sha256": "30824beb3eaaf7f4fe04ceb8b845548b6b8fb1ca136ab208c01f5a5d77634a67",
+          "audio_path": "data/raw/fsld/full/audio/270762.wav",
+          "score": 0.7068306128583439
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:270761",
+          "audio_sha256": "612b1001894d6986270e0e276f49f9bfde72b5dd671967ade779fe7c4719fb24",
+          "audio_path": "data/raw/fsld/full/audio/270761.wav",
+          "score": 0.6861669648475096
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:270708",
+          "audio_sha256": "8726d8acfbf94dbc24560db110ca2ef22bbd47aef1b7c37213024f4274ffd21b",
+          "audio_path": "data/raw/fsld/full/audio/270708.wav",
+          "score": 0.6685363798405975
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:270713",
+          "audio_sha256": "d891a72404ef58deada43d0fe1003fc6ec855dec0d239a282a730c26894868d3",
+          "audio_path": "data/raw/fsld/full/audio/270713.wav",
+          "score": 0.665808119368459
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:270685",
+          "audio_sha256": "17bfbcc6b25806010e837d6f9c7ede68412bd61d9ee13af23a80213d1ac8a442",
+          "audio_path": "data/raw/fsld/full/audio/270685.wav",
+          "score": 0.6530634665122159
+        }
+      ],
+      "text_seconds": 0.010361162945628166,
+      "ranking_seconds": 0.01791850384324789
+    },
+    {
+      "query_id": "listen-16",
+      "split": "development",
+      "text": "Heavy sub-bass 808 glide with deep low-end",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:249867",
+          "audio_sha256": "db0174dd3f41e80d38cd3fe96c367cdce6326b11b5513ae164f5f8a6dce8d0d4",
+          "audio_path": "data/raw/fsld/full/audio/249867.wav",
+          "score": 0.6608489177322145
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:377880",
+          "audio_sha256": "bc7e5c2cc596f70a0321e0283cc6d9c0132ff24a35ef7cfa9213e20085caee55",
+          "audio_path": "data/raw/fsld/full/audio/377880.wav",
+          "score": 0.6248061960523351
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:155609",
+          "audio_sha256": "8dc914df1c8e25b4c7b8fda6fdcb0a4734e69cd874f099a061719944dc7c4c63",
+          "audio_path": "data/raw/fsld/full/audio/155609.wav",
+          "score": 0.6187021577044094
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:330888",
+          "audio_sha256": "12e704ff30379f3f087239f6551672acb5fd9dcbf5ea687e508f44f067f7c74e",
+          "audio_path": "data/raw/fsld/full/audio/330888.wav",
+          "score": 0.6151055740631661
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:476957",
+          "audio_sha256": "f1db382dfa8185be19ddfa08d8c7b1ae4b590973631f2fc37cee776dce46dad1",
+          "audio_path": "data/raw/fsld/full/audio/476957.wav",
+          "score": 0.6145960096608887
+        }
+      ],
+      "text_seconds": 0.01113099604845047,
+      "ranking_seconds": 0.018115444108843803
+    },
+    {
+      "query_id": "listen-17",
+      "split": "pilot",
+      "text": "Punchy slap bassline with bright string pop",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:59259",
+          "audio_sha256": "71ed471e98faeec2b363d52e964590f872e09801557843710a9d9386d81ee9a2",
+          "audio_path": "data/raw/fsld/full/audio/59259.wav",
+          "score": 0.7307363742183457
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:15833",
+          "audio_sha256": "e277559be487a86f4c356368ccdb36b6606f5f2e75f180982a611a7de1c48919",
+          "audio_path": "data/raw/fsld/full/audio/15833.wav",
+          "score": 0.7157735210504976
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:233809",
+          "audio_sha256": "90aa355670654549431546755bf1102ee85b58ead17937369ddcdf2698408b70",
+          "audio_path": "data/raw/fsld/full/audio/233809.wav",
+          "score": 0.7132316128911418
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:268712",
+          "audio_sha256": "c2a051c67e6a9f21041bb8797e8ea267d66ed43434941a3f46c0aa8e3d79bc6f",
+          "audio_path": "data/raw/fsld/full/audio/268712.wav",
+          "score": 0.711988999423768
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:233821",
+          "audio_sha256": "d7245ed6ff9415fe5f3d7b3b2736eaadb38b3a5846db2e6d314ab4a27969461e",
+          "audio_path": "data/raw/fsld/full/audio/233821.wav",
+          "score": 0.6993828226564229
+        }
+      ],
+      "text_seconds": 0.0109876140486449,
+      "ranking_seconds": 0.018031404120847583
+    },
+    {
+      "query_id": "listen-21",
+      "split": "development",
+      "text": "Dark cinematic drone atmosphere with evolving tension",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:387891",
+          "audio_sha256": "9ba51ed98466dbcc13792c6fcb4e295b1de783aa92468974574e7fe81026ddb6",
+          "audio_path": "data/raw/fsld/full/audio/387891.wav",
+          "score": 0.723351712239239
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:427514",
+          "audio_sha256": "403b9d1d6509f7b6ba40d0ed848a2532cf61ba369eed553014b905be7800ed51",
+          "audio_path": "data/raw/fsld/full/audio/427514.wav",
+          "score": 0.7102096457159924
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:328638",
+          "audio_sha256": "8ca162ead98345ae324f0b2c2a8ab7ca69f30870e985a4c1d549127e8ed87647",
+          "audio_path": "data/raw/fsld/full/audio/328638.wav",
+          "score": 0.6668839822022156
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:396158",
+          "audio_sha256": "da74268e9d424f6e4b4034ab5d6a30d74e20474f4126d30d697b8c0d1d4055dd",
+          "audio_path": "data/raw/fsld/full/audio/396158.wav",
+          "score": 0.664548378476215
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:427607",
+          "audio_sha256": "f4eba316c02f775957db879d91d2c78019defd52604c87ed5babd084502d5e1d",
+          "audio_path": "data/raw/fsld/full/audio/427607.wav",
+          "score": 0.6561681587585155
+        }
+      ],
+      "text_seconds": 0.010301289847120643,
+      "ranking_seconds": 0.01866864296607673
+    },
+    {
+      "query_id": "listen-22",
+      "split": "pilot",
+      "text": "Bright sparkling bell melody with long natural reverb",
+      "slots": [
+        {
+          "rank": 1,
+          "sample_id": "fsld:361026",
+          "audio_sha256": "ce3f3a70714ae16e4c2485b42829db2504aa321551c5c53ee1087d2a0850c451",
+          "audio_path": "data/raw/fsld/full/audio/361026.wav",
+          "score": 0.6634828247313895
+        },
+        {
+          "rank": 2,
+          "sample_id": "fsld:484634",
+          "audio_sha256": "d6d8d1a1b46dd08690498c291a68182192ff8b85f3adcd81c36611e632205cff",
+          "audio_path": "data/raw/fsld/full/audio/484634.wav",
+          "score": 0.6544295109864011
+        },
+        {
+          "rank": 3,
+          "sample_id": "fsld:39870",
+          "audio_sha256": "ef195a98d5fefbdb0b9ccf4698a1b3ce8a60a91a663a1e271d3ae5b9d5fcfc89",
+          "audio_path": "data/raw/fsld/full/audio/39870.wav",
+          "score": 0.645472632228843
+        },
+        {
+          "rank": 4,
+          "sample_id": "fsld:272008",
+          "audio_sha256": "3a64a1bd1a510c07b0a006ee672806ca71bddffa7ddbbd88b2c86c0b211cdf07",
+          "audio_path": "data/raw/fsld/full/audio/272008.wav",
+          "score": 0.630899765825885
+        },
+        {
+          "rank": 5,
+          "sample_id": "fsld:71373",
+          "audio_sha256": "804c8cfcf7ced1bd830a94e489fae30337182851cdd9dc3ddfc510e350ef487a",
+          "audio_path": "data/raw/fsld/full/audio/71373.wav",
+          "score": 0.6211055976706943
+        }
+      ],
+      "text_seconds": 0.010498285992071033,
+      "ranking_seconds": 0.018533243099227548
+    }
+  ]
+}

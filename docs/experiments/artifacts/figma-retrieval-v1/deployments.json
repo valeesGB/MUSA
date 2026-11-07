@@ -1,0 +1,26 @@
+[
+  {
+    "exit_codes": [
+      0,
+      0
+    ],
+    "max_new": 2,
+    "wall_seconds": 34.59266614401713
+  },
+  {
+    "exit_codes": [
+      0,
+      0
+    ],
+    "max_new": null,
+    "wall_seconds": 636.0263356710784
+  },
+  {
+    "exit_codes": [
+      0,
+      0
+    ],
+    "max_new": null,
+    "wall_seconds": 0.795952009037137
+  }
+]

@@ -352,3 +352,13 @@ reports MOSS's frozen semantic-label preference. Keep retrieval defaults and
 exact BPM/key evaluation unchanged: this small non-final comparison has unequal
 eligible coverage and no human ground truth. Operational evaluator selection
 does not reverse earlier diagnostic failures or authorize final inference.
+
+## Standalone FIGMA comparison — 2026-11-07
+
+User selects FIGMA as a full-library retrieval engine. Freeze official raw-text
+and audio settings before outcomes; compare top-five slots for the existing ten
+non-final queries using simpler MOSS. Use a new comparison artifact and union
+split ownership across A/B/D/FIGMA. Fresh labels for all eligible units avoid
+assuming old runtime/cache equivalence after extending the implementation;
+original evidence remains unchanged. The [protocol](evaluation/figma-retrieval-v1.md)
+owns settings and metrics. This does not select retrieval defaults or lift final gates.

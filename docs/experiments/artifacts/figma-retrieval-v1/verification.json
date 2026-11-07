@@ -1,0 +1,12 @@
+{
+  "ranked_slots": 200,
+  "fresh_labels": 133,
+  "cross_device": [
+    10,
+    10
+  ],
+  "preference": [
+    "A"
+  ],
+  "independent_recount": true
+}

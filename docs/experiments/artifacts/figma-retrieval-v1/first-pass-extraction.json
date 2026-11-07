@@ -1,0 +1,20 @@
+{
+  "complete": false,
+  "computed": 9477,
+  "cache_hits": 9,
+  "failures": [
+    {
+      "sample_id": "fsld:395035",
+      "audio_sha256": "1dd716e221cc440f397563c731c733ebd7c12364cab0f54ac9038d4b33c5a1ac",
+      "error": "empty/nonfinite audio"
+    }
+  ],
+  "inventory_rows": 9486,
+  "shape": [
+    9485,
+    512
+  ],
+  "matrix_sha256": "f14689db95a03ad9b46dae2574955ba1b96cbb617b70ec4f072bf977e3777889",
+  "identity_sha256": "5a4828ae986dd1cf3794861f81a9e3ec7733c2b695b9fa317ef62c8661cc05e0",
+  "wall_seconds": 310.5020511939656
+}

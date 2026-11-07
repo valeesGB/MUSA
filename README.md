@@ -196,3 +196,12 @@ resumable GPU embeddings, checksummed transfer/import, exact indexing and CLI
 queries to the frozen proxy/full evaluator. It also assesses roadmap completion
 against evidence. Final full-library findings remain pending TASK-012; artifact
 integrity and constraint compliance do not validate perceived relevance.
+
+## Standalone FIGMA comparison
+
+[TASK-026's protocol](docs/evaluation/figma-retrieval-v1.md) compares official
+FIGMA text retrieval over the same full library with frozen A/B/D ranks on ten
+non-final queries. It uses a separate uv environment, resumable extraction and
+fresh blinded simpler-MOSS labels under union split ownership. See the
+[experiment and reproduction commands](docs/experiments/2026-11-07-figma-retrieval.md).
+This comparison preserves retrieval defaults and the final-study gate.

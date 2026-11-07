@@ -56,3 +56,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Simpler relevance v2.0](simple-relevance-v2.md): separate single-audio categorical development diagnostics, crossed mechanistic controls and explicit unvalidated natural-loop semantics; never a final go.
 
 - [Default MOSS benchmark v2.1](default-moss-benchmark-v2.1.md): user-selected simpler default, explicit two-replica placement and frozen exploratory A/B/D preference on ten non-final queries.
+
+- [Standalone FIGMA retrieval v1](figma-retrieval-v1.md): frozen non-final full-library comparison protocol (TASK-026).

@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "computed": 0,
+  "cache_hits": 9486,
+  "failures": [],
+  "inventory_rows": 9486,
+  "shape": [
+    9486,
+    512
+  ],
+  "matrix_sha256": "8d2f2897c80a317b45ee8b0f8d8a21cad33770265167a561ec91a06d29c4cc80",
+  "identity_sha256": "5a4828ae986dd1cf3794861f81a9e3ec7733c2b695b9fa317ef62c8661cc05e0",
+  "wall_seconds": 25.33300574705936
+}

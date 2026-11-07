@@ -273,3 +273,13 @@ completes both GPU replicas and the exploratory A/B/D comparison; MOSS favors A.
 Independent recount/resume verify all 101 presentations; 144 judging tests pass.
 [PR #53](https://github.com/valeesGB/MUSA/pull/53) is ready, open/unmerged with
 prerequisite PRs preserved. Prior failures and TASK-021/final gates remain.
+
+## FIGMA retrieval comparison follow-up — 2026-11-07
+
+User authorizes [TASK-026](../tasks/TASK-026-figma-retrieval.md), issue #54:
+standalone FIGMA full-library retrieval compared with A/B/D using the same
+non-final queries and default simpler MOSS assessment. Full extraction/retrieval and fresh MOSS comparison are complete: A 20/50,
+D 12/50, B 7/50, FIGMA 5/50 strong labels; 133 valid presentations, 10/10 device
+consistency, independent recount/resume and 28 tests. See the
+[experiment](../experiments/2026-11-07-figma-retrieval.md). PR publication in progress;
+final inference and human collection remain excluded.

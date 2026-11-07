@@ -1,0 +1,32 @@
+{
+  "base_commit": "d42de9191f01f50590bdfc6b1ec7458f29ce0adf",
+  "branch": "task-026-figma-retrieval",
+  "python": "3.12.14",
+  "sources": {
+    "src/musa/retrieval/figma.py": "25df8aa510a7c94d074cffec27411602fa7e1559465d4305b7403025b2c2b29a",
+    "src/musa/judging/figma_comparison.py": "311969e840bbe9a188b7cd813f1fcae3f554086efc8b00ec6ea5eaf59e1d1d04",
+    "scripts/figma_retrieval.py": "ecc147ae9136b3453b997e56a33846c0f0a9aa6dff58b4f379baca7ad24c8061",
+    "scripts/prepare_figma.py": "d6961b8978b5e17ed77d70645b154a5755cdfc4a250a6db3699c5293fe056a7f",
+    "scripts/compare_figma.py": "23f0f53eb0534bda3f84db6251baf2a154fd0a500827d28cbd478e7ac9142c0d",
+    "scripts/report_figma.py": "5b495d48a591c89dc53e5f5f721fe77786d6b04672487e15685eab15fbcbc77d",
+    "scripts/verify_figma_comparison.py": "d03448a3115b87eb4c09f434371689983e2aaa166282f7456a8b1247bbaa99d0",
+    "requirements/figma.lock": "5c4518745aa202aa364c3af9f6267a5768d8e504cc04987b8c77bc4a5da94095",
+    "docs/evaluation/figma-retrieval-v1.md": "aedcad661da4f1692ae8d69026ffb10560956cda9857058024bbc85c5cb36125"
+  },
+  "files": {
+    "cache-only-resume.json": "b6668a9beec00699aa318ba581b96dc9113440ebd4bdea879ff48facada06fbc",
+    "comparison.json": "e1e2754c846f816230ea9d805a3c31a9e94d4f884d671859bb0454f6a6e9f836",
+    "completed-extraction.json": "9277aade881e1f0e63f1e978c8124a890402a14f08c2907665096c5342056b01",
+    "deployments.json": "6cdda7892bcd51fb7451004f1bab437e45d4b120a8de5bd40b8e2b5241e95040",
+    "first-pass-extraction.json": "1cd1ae73d7c2e2cf86bd4c6c5b0a7f7c83f7116c5ba81a0464e0757fa87e62ca",
+    "inventory-provenance.json": "7eb3c253e0da3f82f770d445419909138495b078f22ea04af72fd9e9e4c44233",
+    "model-files.json": "7f8a9bfe4e8dfa5df10512a1248d9cc88397d2cf1140f8b0e4317b50dc41584f",
+    "non-final-quarantine.json": "5eee9797fc3ed47ca05f67408c51aba9720dbd3148089d6a02b8dfedce4b202d",
+    "resume-verification.json": "d1830981987610cff91b4bc9b25685decc1f411c104c974ffcaf8c5ab024dce7",
+    "retrieval-loading.json": "269b279d7003989802502b32c7cd0a4b433be20d552f1b583ddec44008039dcc",
+    "retrieval.json": "a5abe3319e8c057608932f71ec8406d4970e26a2656104e7b628536c54ade37e",
+    "smoke.json": "6f33ee944a2b2ab010bd5472a0b4b6dfbcd55be9fb204b1f24107486a17b4e68",
+    "summary.md": "c6280b8b7b7573104efea9d2b12f5a7376e27ecd0e53e461b36ffd49292536f5",
+    "verification.json": "3d0187622d206fb558ee2dbb4e81a444118b3fc17019df45d2e6cbf35355a951"
+  }
+}
