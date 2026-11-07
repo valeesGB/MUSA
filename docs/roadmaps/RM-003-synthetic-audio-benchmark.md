@@ -27,12 +27,13 @@ M6 completes preparation only and never establishes human-validated labels.
 
 ## Scope and requirements
 
-- Confirmed: publish this draft, nine todo tasks and matching GitHub organization.
-  This delivery covers documentation only; it starts no downloads, generation,
-  classifier inference, retrieval experiments or participant collection.
+- Original planning delivery: published the draft, nine todo tasks and matching
+  GitHub organization, without downloads/inference. The subsequent issue #57
+  execution authorizes bounded TASK-027 validation only; see progress below.
 - Planned execution: feasibility, frozen protocol/contracts, resumable generation,
   screening, fixed pilot, A/B/D and standalone FIGMA comparison, reporting and
-  blinded listening preparation. Execution acceptance remains entirely unchecked.
+  blinded listening preparation. M1 is now complete via no-go; later execution
+  acceptance remains unchecked.
 - Preserve existing FSLD artifacts, retrieval defaults, previous judge evidence
   and final-evaluation gates. This roadmap neither replaces RM-001/RM-002 nor
   lifts TASK-021 restrictions. Genre and mood remain exploratory; exact key,
@@ -144,6 +145,7 @@ without closing implementation work.
 
 - 2026-11-07 execution: user requested TASK-027/#57. M1 is complete via explicit
   **no-go**, with [independent reference metrics and source surveys](../experiments/2026-11-07-classifier-feasibility.md).
+  Delivery: [PR #68](https://github.com/valeesGB/MUSA/pull/68) (open for review, unmerged).
   No production target is eligible. RM-003 is active for this bounded feasibility
   work only; TASK-028–035 remain todo. The planning-only delivery limits above
   describe the earlier PR, superseded for TASK-027 downloads/inference only.
@@ -157,10 +159,11 @@ without closing implementation work.
   correct labels, nine task assignments across six open milestones, no due dates,
   tracker without milestone. `git diff --check` passes. Published documentation
   readback is part of final delivery verification. No implementation evidence.
-- Blockers: classifier feasibility, reference coverage and generator compatibility
-  remain unknown until their tasks execute; no claimed technical go.
-- Next action: review the draft, then begin [TASK-027](../tasks/TASK-027-classifier-feasibility.md)
-  when execution is requested (historical planning snapshot; superseded by the execution entry above).
+- Current blockers: TASK-027 records no-go for adopting screening; reference
+  coverage/label semantics must be addressed before TASK-028 can freeze an
+  executable screen. Generator compatibility remains unknown; no technical go.
+- Next action: TASK-028 must address the feasibility decision above; retain
+  TASK-027 artifacts and do not treat diagnostic thresholds as production settings.
 
 ## Change history
 

@@ -69,7 +69,8 @@ Both models completed 86/86 predictions without failures. Final verification:
 193 tests pass (two existing warnings), deterministic offline summary/report replay,
 model-hash checks, local Markdown targets and `git diff --check` pass.
 
-Delivery: PR link will be recorded after publication. Issue #57 stays open until merge.
+Delivery: [PR #68](https://github.com/valeesGB/MUSA/pull/68) is open for review against main, unmerged.
+Issue #57 stays open until merge.
 
 ## Blockers and next action
 

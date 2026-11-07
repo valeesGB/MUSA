@@ -10,7 +10,8 @@ CPU runtime. Missing six-target reference coverage, limited label semantics and
 poor held-out transfer preclude adopting screening; eligible targets: none.
 193 tests pass (two existing warnings), deterministic metric replay, source/model
 hash checks, local Markdown links and diff checks pass. No generator/retrieval run
-or manuscript change. PR publication pending; issue stays open until merge.
+or manuscript change. [PR #68](https://github.com/valeesGB/MUSA/pull/68) is open
+for review against main, unmerged; issue #57 stays open until merge.
 
 RM-003 M1 is met via no-go; remaining eight tasks are todo. Next: TASK-028 must
 explicitly stop or address missing references with a new feasibility version before
