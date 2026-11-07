@@ -4,16 +4,22 @@
 | --- | --- |
 | ID | TASK-020 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-06 |
-| Updated | 2026-11-06 |
+| Updated | 2026-11-07 |
 | Dependencies | [TASK-017](TASK-017-judge-pools.md), [TASK-019](TASK-019-judge-adapters.md) |
 | GitHub issue | [#37](https://github.com/valeesGB/MUSA/issues/37) |
 | GitHub tracker | [#31](https://github.com/valeesGB/MUSA/issues/31) |
 | GitHub milestone | [M4: Reliability and retrieval study](https://github.com/valeesGB/MUSA/milestone/9) |
 | GitHub labels | `roadmap:rm-002`, `area:evaluation` |
 
-## Objective
+## Retirement — 2026-11-07
+
+RM-002 discontinued; issue closed as not planned because further delivery to
+main is cancelled. Completed acceptance evidence is retained in the [preserved task record](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/tasks/TASK-020-judge-pilot.md).
+The original planning body below is historical; no further execution is planned.
+
+## Historical objective
 
 Measure pilot reliability and select or reject judges using the frozen criteria before final evaluation. Parent milestone: M4.
 

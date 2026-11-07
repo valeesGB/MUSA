@@ -1,0 +1,149 @@
+{
+  "retained": [
+    "archive/rm-002-research-2026-11-07",
+    "docs/retire-rm-002",
+    "main"
+  ],
+  "local_removed": {
+    "chore/uv-environment": "86d7e419b39d354d92814c4fd0618900a8591865",
+    "docs/rm-002-audio-language-judges": "7032e622189abd204d0e779751070a0b7284c9fb",
+    "docs/rm-003-synthetic-benchmark": "a15db01e056c57141ad0066bda1d601f98a8e488",
+    "impl/36-caption": "dfed630728d9ea972bdcd9c3077998ea7c5888e8",
+    "impl/36-hosted-adapter": "91d405dd2197e2a327950a26a417f61e2dd31f0c",
+    "impl/36-local": "04acf542ffd6c33b9f752b2673d36364cdafcebc",
+    "impl/37-judge-study": "96c69958814e40bb536af12be4151411112644db",
+    "issue-1-orchestration": "1174d84f1da15027026dab7eca04cc01e94cb804",
+    "issue-10-benchmark": "1ab286df3d5523715063b2bf8dd215634476b60a",
+    "issue-11-proxy-evaluation": "fa65331b4b8dd61ab1e2dc1f0a7d86de4f0da1f5",
+    "issue-12-full-library": "c8b6c76ff3056d058aacd3d4d21a11b845c723e4",
+    "issue-13-retrieval-report": "9decab8eeff38e883051db23b4f2c480ea04531f",
+    "issue-2-fsld-catalog-audit": "e572a59058156446280d6549dfc9f044f1547f3e",
+    "issue-26-listening-interface": "8e7a25ce1134b210f117bafb995b6d7f54b1b4ef",
+    "issue-3-retrieval-contracts": "5b2ea33781fb949d0e97194c7084d18a8c434ea0",
+    "issue-32-judge-survey": "762af3854730178e8768d2b030d9cf95f847a91f",
+    "issue-33-judge-protocol": "5cb40835bcecea29d4cbacdcd8141236b284fde4",
+    "issue-33-protocol": "94ad48fe0780d91a011bb96fc19213b90d6e89c3",
+    "issue-34-judge-pools": "ae9e858df16c9b4c53385f655d0dbd4097e81a67",
+    "issue-34-pools": "ab02983278302c1a457defe48072814e3208d141",
+    "issue-35-contracts": "04acf542ffd6c33b9f752b2673d36364cdafcebc",
+    "issue-35-judge-contracts": "4a8049345e62d5915c0b2ac9ae80d0ce8daef53e",
+    "issue-36-judge-execution": "c6d3fd4ef79ddb6f435443b826c958fd4bf3a4d8",
+    "issue-37-judge-reliability": "f35da72f9b4e6bf8eae350d9f4f59ebba34cd152",
+    "issue-4-acoustic-descriptors": "47a93b24d4cdf8abc3b7e342dbde4f5255a08331",
+    "issue-5-clap-validation": "19aadbeca6e71a9e444e4bde8c7e524b313dd0f8",
+    "issue-6-dense-retrieval": "f88b3aa2543bb92b8e66e98cc6f5d97bf0749762",
+    "issue-7-filters": "446d4774f3ce4be8ac1787994bd42ebf823a88c1",
+    "issue-7-strict-filters": "a2bf075410f9348811c7e95342f591c6af502b06",
+    "issue-8-bm25-fusion": "55904acef9a74cde2273484a4a786df53e8aeedd",
+    "issue-9-engine-cli": "232785b5e8c2f2c3211546ad52d6056331f831fd",
+    "research/32-caption-survey": "f69029cbe2414933b93a1593fe5a60d7217f4ade",
+    "research/32-hosted-survey": "88f0dd888c7cd1d7b3ea06d08e5711021d2350b1",
+    "research/32-local-survey": "ce20280327ccb9d6f598b985f5fac68ff955676d",
+    "task-023-open-audio-judges": "95fba08b798d40414cff64c9aed3f261bdd21b5d",
+    "task-024-qwen-simple-judges": "0789952773c69690f0578c843ecb5aa53842a6af",
+    "task-025-moss-default-benchmark": "d42de9191f01f50590bdfc6b1ec7458f29ce0adf",
+    "task-026-figma-retrieval": "839508d0232e7d14f65f691bab13408504a23823"
+  },
+  "remote_removed": {
+    "chore/uv-environment": "86d7e419b39d354d92814c4fd0618900a8591865",
+    "docs/rm-002-audio-language-judges": "7032e622189abd204d0e779751070a0b7284c9fb",
+    "docs/rm-003-synthetic-benchmark": "a15db01e056c57141ad0066bda1d601f98a8e488",
+    "issue-1-orchestration": "1174d84f1da15027026dab7eca04cc01e94cb804",
+    "issue-11-proxy-evaluation": "fa65331b4b8dd61ab1e2dc1f0a7d86de4f0da1f5",
+    "issue-12-full-library": "c8b6c76ff3056d058aacd3d4d21a11b845c723e4",
+    "issue-26-listening-interface": "8e7a25ce1134b210f117bafb995b6d7f54b1b4ef",
+    "issue-32-judge-survey": "762af3854730178e8768d2b030d9cf95f847a91f",
+    "issue-33-protocol": "94ad48fe0780d91a011bb96fc19213b90d6e89c3",
+    "issue-34-pools": "ab02983278302c1a457defe48072814e3208d141",
+    "issue-35-contracts": "04acf542ffd6c33b9f752b2673d36364cdafcebc",
+    "issue-36-judge-execution": "c6d3fd4ef79ddb6f435443b826c958fd4bf3a4d8",
+    "issue-37-judge-reliability": "f35da72f9b4e6bf8eae350d9f4f59ebba34cd152",
+    "issue-6-dense-retrieval": "f88b3aa2543bb92b8e66e98cc6f5d97bf0749762",
+    "issue-7-filters": "446d4774f3ce4be8ac1787994bd42ebf823a88c1",
+    "issue-8-bm25-fusion": "55904acef9a74cde2273484a4a786df53e8aeedd",
+    "issue-9-engine-cli": "232785b5e8c2f2c3211546ad52d6056331f831fd",
+    "task-023-open-audio-judges": "95fba08b798d40414cff64c9aed3f261bdd21b5d",
+    "task-024-qwen-simple-judges": "0789952773c69690f0578c843ecb5aa53842a6af",
+    "task-025-moss-default-benchmark": "d42de9191f01f50590bdfc6b1ec7458f29ce0adf",
+    "task-026-figma-retrieval": "839508d0232e7d14f65f691bab13408504a23823"
+  },
+  "github_bodies_pinned": [
+    [
+      "issues",
+      65
+    ],
+    [
+      "issues",
+      64
+    ],
+    [
+      "issues",
+      63
+    ],
+    [
+      "issues",
+      62
+    ],
+    [
+      "issues",
+      61
+    ],
+    [
+      "issues",
+      60
+    ],
+    [
+      "issues",
+      59
+    ],
+    [
+      "issues",
+      58
+    ],
+    [
+      "issues",
+      57
+    ],
+    [
+      "issues",
+      56
+    ],
+    [
+      "issues",
+      39
+    ],
+    [
+      "issues",
+      38
+    ],
+    [
+      "issues",
+      37
+    ],
+    [
+      "issues",
+      36
+    ],
+    [
+      "issues",
+      35
+    ],
+    [
+      "issues",
+      34
+    ],
+    [
+      "issues",
+      33
+    ],
+    [
+      "issues",
+      32
+    ],
+    [
+      "issues",
+      31
+    ]
+  ],
+  "worktrees": "Detached in place; no directories, ignored artifacts or uncommitted files removed."
+}

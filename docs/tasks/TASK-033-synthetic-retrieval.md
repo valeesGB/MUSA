@@ -1,5 +1,14 @@
 # TASK-033: Compare retrieval systems
 
+## Scope clarification — 2026-11-07
+
+RM-002 is discontinued; its closed PR chain is not a dependency for execution.
+Any planned FIGMA comparison requires a separately scoped extraction from the
+[preserved implementation](https://github.com/valeesGB/MUSA/tree/archive/rm-002-research-2026-11-07)
+into main, without importing judge defaults or reopening the discontinued study.
+All protocol and feasibility gates remain in force; no experiment has started.
+
+
 | Field | Value |
 | --- | --- |
 | ID | TASK-033 |

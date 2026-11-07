@@ -1,5 +1,14 @@
 # RM-003: Synthetic audio benchmark with automatic label screening
 
+## Scope clarification — 2026-11-07
+
+RM-002 is discontinued; its closed PR chain is not a dependency for execution.
+Any planned FIGMA comparison requires a separately scoped extraction from the
+[preserved implementation](https://github.com/valeesGB/MUSA/tree/archive/rm-002-research-2026-11-07)
+into main, without importing judge defaults or reopening the discontinued study.
+All protocol and feasibility gates remain in force; no experiment has started.
+
+
 | Field | Value |
 | --- | --- |
 | ID | RM-003 |
@@ -9,7 +18,7 @@
 | Supersedes | none |
 | Replaced by | none |
 | GitHub tracker | [#56](https://github.com/valeesGB/MUSA/issues/56) |
-| Documentation PR | [PR #66](https://github.com/valeesGB/MUSA/pull/66) (open for review, unmerged) |
+| Documentation PR | [PR #66](https://github.com/valeesGB/MUSA/pull/66) (merged) |
 
 ## Goal and completion criteria
 

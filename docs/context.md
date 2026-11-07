@@ -1,5 +1,23 @@
 # Project context
 
+## RM-002 retirement — 2026-11-07
+
+The user discontinued RM-002. Its 10 implementation PRs (#42–47, #49, #51,
+#53, #55) are closed without merging; tracker/task issues #31–39, #48, #50,
+#52 and #54 are closed as not planned. This cancels further delivery to main,
+not the completed implementation evidence. Five RM-002 milestones are retired
+without asserting milestone acceptance. Planning PR #40 remains merged.
+
+[Preserved implementation and evidence](https://github.com/valeesGB/MUSA/tree/archive/rm-002-research-2026-11-07)
+include all original branch histories and 14 uncommitted snapshots. See the
+[preservation inventory](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/archive/2026-11-07-rm-002-preservation.md).
+TASK-015–020 and TASK-023–026 retain completed archived evidence; TASK-021–022
+are cancelled. RM-003 remains draft, with #56–65 open and PR #66 merged.
+Continue from main. Any FIGMA reuse must be extracted in a scoped change;
+closed RM-002 PRs and their dependency chain are not integration prerequisites.
+Earlier planning and review-state text below is historical where superseded here.
+
+
 ## Confirmed requirements
 
 - Bachelor's thesis workspace with separate research code and manuscript source.

@@ -35,3 +35,5 @@ for history; the replacements below are navigable.
 ## Related records
 
 [Knowledge base](../README.md), [migration evidence](../experiments/2026-11-05-docs-reorganization.md).
+
+- [RM-002 retirement](2026-11-07-rm-002-retirement.md): cancellation, closed deliveries and preservation location (2026-11-07).

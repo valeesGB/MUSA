@@ -4,16 +4,22 @@
 | --- | --- |
 | ID | TASK-022 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | cancelled |
 | Created | 2026-11-06 |
-| Updated | 2026-11-06 |
+| Updated | 2026-11-07 |
 | Dependencies | [TASK-021](TASK-021-judge-study.md) |
 | GitHub issue | [#39](https://github.com/valeesGB/MUSA/issues/39) |
 | GitHub tracker | [#31](https://github.com/valeesGB/MUSA/issues/31) |
 | GitHub milestone | [M5: Reporting and reproduction](https://github.com/valeesGB/MUSA/milestone/10) |
 | GitHub labels | `roadmap:rm-002`, `area:evaluation`, `documentation` |
 
-## Objective
+## Retirement — 2026-11-07
+
+RM-002 discontinued; issue closed as not planned because further delivery to
+main is cancelled. This task was not completed. Historical planning is retained in the [preserved task record](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/tasks/TASK-022-judge-report.md).
+The original planning body below is historical; no further execution is planned.
+
+## Historical objective
 
 Publish an evidence-linked evaluation report and end-to-end reproduction guide covering all judge families and material limits. Parent milestone: M5.
 
