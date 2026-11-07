@@ -62,3 +62,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [MOSS constrained judge](2026-11-06-moss-structured-judge.md): v1.5 fixes native schema output (102/102 valid); completed unchanged-threshold pilot no-go, independently recounted.
 
 - [Qwen3-Omni Instruct existing-task test](2026-11-06-qwen-instruct-existing-task.md): pinned v1.6 passes native development; completed 102-response existing-task pilot no-go, independently recounted before simplification.
+
+- [Simpler relevance diagnostic](2026-11-07-simple-relevance.md): separate v2.0 single-audio label task after complete Qwen existing-task testing; native diagnostics in progress, natural-loop semantic validity unvalidated.
