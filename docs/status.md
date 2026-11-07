@@ -28,14 +28,16 @@ issue #37 stays open until merge. Stop before TASK-021. Hosted reliability remai
 pending, and zero usable human observations support no agreement claim. No paid
 calls, final study, retrieval changes or human collection occurred.
 
-Current follow-up: [TASK-026](tasks/TASK-026-figma-retrieval.md), issue #54,
+Completed follow-up: [TASK-026](tasks/TASK-026-figma-retrieval.md), issue #54,
 branch `task-026-figma-retrieval`. Full 9,486-row FIGMA extraction and standalone
 retrieval complete. Fresh blinded MOSS comparison: A 20/50, D 12/50, B 7/50,
 FIGMA 5/50 strong matches; assessed slots 36/28/33/33 respectively. All 133
 presentations valid, cross-device consistency 10/10. Independent recount,
 full-library cache replay and immutable terminal resume verified; 28 tests pass.
 [Experiment](experiments/2026-11-07-figma-retrieval.md) records evidence/coverage.
-PR publication is in progress; final queries and TASK-021 remain gated.
+[PR #55](https://github.com/valeesGB/MUSA/pull/55) is ready for review against main,
+open/unmerged with #53 and its prerequisite chain disclosed. Issue #54 stays
+open until merge. Final queries and TASK-021 remain gated.
 
 [TASK-025](tasks/TASK-025-moss-default-benchmark.md) is complete: simpler MOSS
 is the operational default, with one native replica on each GPU. The

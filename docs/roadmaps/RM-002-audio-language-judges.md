@@ -281,5 +281,6 @@ standalone FIGMA full-library retrieval compared with A/B/D using the same
 non-final queries and default simpler MOSS assessment. Full extraction/retrieval and fresh MOSS comparison are complete: A 20/50,
 D 12/50, B 7/50, FIGMA 5/50 strong labels; 133 valid presentations, 10/10 device
 consistency, independent recount/resume and 28 tests. See the
-[experiment](../experiments/2026-11-07-figma-retrieval.md). PR publication in progress;
+[experiment](../experiments/2026-11-07-figma-retrieval.md). [PR #55](https://github.com/valeesGB/MUSA/pull/55) is ready, open/unmerged against main,
+with #53 and its prerequisite chain disclosed. Issue #54 stays open until merge;
 final inference and human collection remain excluded.

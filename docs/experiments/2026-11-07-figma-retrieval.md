@@ -187,3 +187,7 @@ blinded deduplication, final isolation, union ownership and resealed summary
 corruption. No manuscript edits or LaTeX build. The GitHub connector returns 404;
 authenticated CLI readback confirms main as default, issue #54 open, and PR #53
 open/unmerged at the starting commit.
+
+Delivery: [PR #55](https://github.com/valeesGB/MUSA/pull/55), ready for review against main,
+open/unmerged; issue #54 remains open until merge. Based on unmerged PR #53
+and its #51/#49/#47/#42–#46 prerequisite chain. No merge performed.

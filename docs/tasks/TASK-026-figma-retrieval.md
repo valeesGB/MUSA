@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-026 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | in_progress |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-07 |
 | Dependencies | TASK-025 |
@@ -58,7 +58,7 @@ missing projection keys. Review checkpoint contents and actual load coverage;
 pin all encoder/tokenizer artifacts locally, hash-check source and weights, avoid
 silently accepting unmatched encoder weights. Compatibility remains untested.
 
-## Implementation and verification remaining
+## Original implementation and verification plan
 
 1. Freeze a separate FIGMA retrieval/comparison profile and resolved uv lock.
    Download pinned weights/tokenizer/configs and verify integrity. Smoke-test
@@ -96,7 +96,7 @@ silently accepting unmatched encoder weights. Compatibility remains untested.
 - [x] Pinned native FIGMA embeddings and full-library extraction verified.
 - [x] Standalone top-five retrieval compared with A/B/D over identical non-final queries.
 - [x] Blinded default MOSS assessment, full coverage and independent recount published.
-- [ ] Focused tests, resume and final isolation verified; PR ready, unmerged.
+- [x] Focused tests, resume and final isolation verified; PR ready, unmerged.
 
 ## Prior comparison and useful files
 
@@ -114,7 +114,7 @@ Implementation entry points: `src/musa/judging/benchmark.py`,
 Original frozen pool: `output/judges/v1/pools/`; original benchmark private state:
 `output/judges/default-v2.1/moss/`. Never read excluded human-session records.
 
-## Execution progress — 2026-11-07
+## Initial execution progress — 2026-11-07
 
 [Protocol](../evaluation/figma-retrieval-v1.md) frozen before outcomes.
 Pinned model artifacts downloaded and verified; resolved `requirements/figma.lock`.
@@ -135,4 +135,7 @@ A 20/50, D 12/50, B 7/50, FIGMA 5/50. Independent recount reproduces summaries;
 28 focused tests pass. Full-library cache-only replay computes zero vectors;
 terminal judging resume preserves all manifests and byte-identical public evidence.
 [Measured evidence](../experiments/2026-11-07-figma-retrieval.md) owns results and limits.
-Implementation acceptance is met; commit/push/PR delivery remains in progress.
+Implementation and delivery acceptance are met. [PR #55](https://github.com/valeesGB/MUSA/pull/55) is
+ready for review against main, open/unmerged; issue #54 remains open until merge.
+Implementation commit `bbfb35a`; unmerged #53/#51/#49/#47/#42–#46 prerequisites
+are disclosed. Do not merge; TASK-021 remains gated.
