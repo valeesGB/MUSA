@@ -61,3 +61,5 @@ output. Downloads and adapter development are active; no new acceptance claim.
 [MOSS evidence](../experiments/2026-11-06-moss-structured-judge.md).
 
 [Qwen native development](../experiments/2026-11-06-qwen-instruct-existing-task.md) passes both modes; 125 judging tests pass. All weight hashes verified. Full unchanged-task pilot running before simplification.
+
+Delivery in progress: [draft PR #51](https://github.com/valeesGB/MUSA/pull/51), open/unmerged against main, closes #50, based on unmerged #49/#47/#42–#46. Not ready until Qwen and subsequent simpler-task work complete.

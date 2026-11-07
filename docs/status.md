@@ -2,7 +2,7 @@
 
 ## State
 
-Updated 2026-11-06. The [knowledge base](README.md) now groups design, datasets,
+Updated 2026-11-07. The [knowledge base](README.md) now groups design, datasets,
 sources, evaluation, experiments and manuscript planning by purpose. Original
 [status](archive/2026-11-05-status-log.md) and
 [decision](archive/2026-11-05-decisions-log.md) logs remain accessible as history.
@@ -31,7 +31,7 @@ calls, final study, retrieval changes or human collection occurred.
 Active work: [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch
 `task-024-qwen-simple-judges` from PR #49. Test pinned Qwen3-Omni Instruct on the
 existing task first, then implement/test a separately versioned simpler relevance
-contract. Weight download and existing-task adapter checks are active. Prior
+contract. Weights are verified and native development passes both modes. The full existing-task pilot is running; [PR #51](https://github.com/valeesGB/MUSA/pull/51) is draft/open/unmerged. Prior
 no-go outcomes below remain unchanged; TASK-021 stays gated.
 
 Previous follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is
