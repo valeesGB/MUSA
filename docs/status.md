@@ -31,7 +31,7 @@ calls, final study, retrieval changes or human collection occurred.
 Active work: [TASK-024](tasks/TASK-024-qwen-simple-judges.md), issue #50, branch
 `task-024-qwen-simple-judges` from PR #49. Test pinned Qwen3-Omni Instruct on the
 existing task first, then implement/test a separately versioned simpler relevance
-contract. Weights are verified and native development passes both modes. The full existing-task pilot is running; [PR #51](https://github.com/valeesGB/MUSA/pull/51) is draft/open/unmerged. Prior
+contract. Weights are verified and native development passes both modes. The full Qwen existing-task pilot is complete/no-go (coverage37/42, repeats8/10, order3/10, real-over-silence8/10); simpler-task implementation is next; [PR #51](https://github.com/valeesGB/MUSA/pull/51) is draft/open/unmerged. Prior
 no-go outcomes below remain unchanged; TASK-021 stays gated.
 
 Previous follow-up: [TASK-023](tasks/TASK-023-open-audio-judges.md) / issue #48 is

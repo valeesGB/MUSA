@@ -2,8 +2,8 @@
 
 ## State
 
-Native development acceptance passes; full frozen existing-task pilot running.
-No reliability conclusion yet. The simpler task starts after this test is recorded.
+Recorded native acceptance and completed existing-task pilot: reliability no-go.
+The requested simpler-task stage follows this saved outcome.
 
 ## Updated
 
@@ -81,7 +81,19 @@ map, not a claim that audio output is active. No CPU/disk offload occurs.
 Real development is recorded on 2026-11-07, after preparation began 2026-11-06.
 Full existing-task pilot is now running. Stop after one completed presentation,
 record its file hash, then resume all remaining work. The same frozen source,
-configuration and plan remain fixed until completion. Full-pilot result: TODO.
+configuration and plan remain fixed until completion. Full-pilot result: **no-go**. All 102 generations complete with valid output,
+zero terminal errors, zero missing/unavailable work. Coverage 37/42, repeats 8/10,
+order consistency 3/10 and real-over-silence 8/10 fail unchanged >=0.9 gates.
+Identity 10/10, silence 10/10, corruption 2/2 and leakage 20/20 pass; ordinary
+errors 0/42 pass <=0.05. Caption verbosity is inapplicable. The complete
+[generated report](artifacts/qwen-instruct/summary.md) gives every exact numerator,
+denominator, threshold and result. [Sanitized pilot evidence](artifacts/qwen-instruct/pilot.json)
+contains all unmodified raw outputs and original file/configuration hashes.
+
+Independent original/artifact analysis parses 102 raw responses and reproduces all
+nine applicable gates. Full terminal resume changes none of the 102 manifests;
+the first pre-restart result is unchanged, summary recomputation is identical and
+the exact failed receipt rejects final inference. [Verification](artifacts/qwen-instruct/verification.json).
 No simpler-task implementation starts before this Qwen test is recorded.
 
 ## Interpretation and limits
@@ -91,3 +103,23 @@ formatting cannot establish reliable musical relevance. Future simplification is
 separate and cannot reinterpret these scores or change this pilot's thresholds.
 No paid calls, final inference, TASK-021, excluded-session access or new human
 collection. Zero usable human observations; no agreement claim.
+
+## Completed-pilot resources
+
+102 known generation attempts; 16 overall abstentions and 196 unsupported candidate/dimension ratings. Observed input/output tokens: 113210 / 20844. Adapter latency excluding loading: 2902.037165 seconds; model loading: 27.974343 seconds. API charge zero; hardware/electricity/total monetary cost unknown. Zero human observations; agreement null.
+
+Exact configuration `39b085671499cd24caa6a05f8dd1a528679c3c3ec788f00530d8508f3364f650`; protocol `c1a49f110af0d99f84eb289d697da6e7b823a23cae86287c15f5f4b5b174e20a`. Native source remains frozen at `23dbfe2`; later simpler-task source changes require that checkout for existing-task runtime/configuration validation. Old artifacts remain independently analyzable without native inference.
+
+Post-run commands use the same existing scripts as the earlier MOSS experiment:
+
+```sh
+uv run --no-sync python scripts/summarize_judge_pilot.py --plan output/judges/v1.6/pilot/qwen-instruct/plan.json --config output/judges/v1.6/pilot/qwen-instruct/config.json --output-dir output/judges/v1.6/pilot/qwen-instruct/runs --summary output/judges/v1.6/pilot/qwen-instruct/summary.json --receipt output/judges/v1.6/pilot/qwen-instruct/receipt.json
+uv run --no-sync python scripts/verify_judge_pilot.py output/judges/v1.6/pilot/qwen-instruct
+uv run --no-sync python scripts/export_judge_pilot.py output/judges/v1.6/pilot/qwen-instruct --output docs/experiments/artifacts/qwen-instruct/pilot.json
+uv run --no-sync python scripts/verify_judge_pilot.py docs/experiments/artifacts/qwen-instruct/pilot.json --artifact
+uv run --no-sync python scripts/report_judge_pilot.py docs/experiments/artifacts/qwen-instruct/pilot.json --output docs/experiments/artifacts/qwen-instruct/summary.md
+```
+
+Re-run the same native execution command after completion and compare SHA-256
+maps of all manifests; the verification artifact records them. All tests and
+recounts precede simpler-task implementation. No existing-task tuning on outcomes.
