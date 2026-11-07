@@ -2,12 +2,12 @@
 
 ## State
 
-Preparation/development in progress. No measured acceptance or reliability claim.
-The separate simpler task starts only after this existing-task test is recorded.
+Native development acceptance passes; full frozen existing-task pilot running.
+No reliability conclusion yet. The simpler task starts after this test is recorded.
 
 ## Updated
 
-2026-11-06.
+2026-11-07.
 
 ## Related records
 
@@ -65,8 +65,24 @@ unique generation requests. All 75 ranked slots and exclusions are retained;
 44 ready memberships deduplicate to 42 query/audio units. Existing pool hashes
 verify. The plan is prepared; no pilot inference has occurred yet.
 
-Real native development and eligible full-pilot outcomes: TODO after verified
-weights and execution. Preserve every failure and terminal cached presentation.
+All 70,523,299,202 weight bytes verify against pinned LFS hashes; [receipt](artifacts/qwen-instruct/weights-verified.json).
+Native CPU preprocessing accepts two separate arrays at 16 kHz with non-thinking
+formatting. Native pointwise and pairwise checks both complete in one attempt,
+with unchanged terminal resume and independent strict raw parsing.
+[Development evidence](artifacts/qwen-instruct/development.json) contains exact
+configuration, raw responses, hashes, usage and load maps. Pointwise generation:
+16.704234 seconds, 937 input / 139 output tokens; pairwise: 30.691154 seconds,
+1055 / 234 tokens. Model load 14.029497 seconds separate. Formatting setup
+3.616710 / 4.803866 seconds. Peak allocated bytes reach 35,690,253,824 on GPU 0
+and 28,476,949,504 on GPU 1. Native load-map metadata retains entries for the
+talker/code2wav modules deleted before generation; this is the original dispatch
+map, not a claim that audio output is active. No CPU/disk offload occurs.
+
+Real development is recorded on 2026-11-07, after preparation began 2026-11-06.
+Full existing-task pilot is now running. Stop after one completed presentation,
+record its file hash, then resume all remaining work. The same frozen source,
+configuration and plan remain fixed until completion. Full-pilot result: TODO.
+No simpler-task implementation starts before this Qwen test is recorded.
 
 ## Interpretation and limits
 

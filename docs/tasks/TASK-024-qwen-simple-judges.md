@@ -6,7 +6,7 @@
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
 | Status | in_progress |
 | Created | 2026-11-06 |
-| Updated | 2026-11-06 |
+| Updated | 2026-11-07 |
 | Dependencies | TASK-020, TASK-023 |
 | GitHub issue | [#50](https://github.com/valeesGB/MUSA/issues/50) |
 
@@ -41,7 +41,7 @@ validity or replace independent held-out evaluation.
 
 ## Acceptance criteria
 
-- [ ] Qwen exact model identity/access/license/resource and isolated runtime recorded.
+- [x] Qwen exact model identity/access/license/resource and isolated runtime recorded.
 - [ ] Qwen existing-task development and eligible reliability outcome recorded first.
 - [ ] Separate simpler task implemented without old score/threshold reinterpretation.
 - [ ] Deterministic diagnostics and independent evidence/resume verification complete.
@@ -59,3 +59,5 @@ output. Downloads and adapter development are active; no new acceptance claim.
 
 [Prior task](TASK-023-open-audio-judges.md), [task registry](index.md),
 [MOSS evidence](../experiments/2026-11-06-moss-structured-judge.md).
+
+[Qwen native development](../experiments/2026-11-06-qwen-instruct-existing-task.md) passes both modes; 125 judging tests pass. All weight hashes verified. Full unchanged-task pilot running before simplification.
