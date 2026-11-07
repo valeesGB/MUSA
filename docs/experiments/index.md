@@ -64,3 +64,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Qwen3-Omni Instruct existing-task test](2026-11-06-qwen-instruct-existing-task.md): pinned v1.6 passes native development; completed 102-response existing-task pilot no-go, independently recounted before simplification.
 
 - [Simpler relevance diagnostic](2026-11-07-simple-relevance.md): separate v2.0 single-audio label task after complete Qwen existing-task testing; 62/62 valid per model, stable labels but one failed gate each; independently recounted, natural-loop semantic validity unvalidated.
+
+- [Default two-GPU MOSS benchmark](2026-11-07-moss-default-benchmark.md): user-selected simpler default, frozen A/B/D comparison over ten non-final queries; two native replicas verified, benchmark in progress.

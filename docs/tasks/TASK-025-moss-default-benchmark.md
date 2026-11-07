@@ -39,9 +39,9 @@ excluded-session access or merge. One agent; two model worker processes.
 
 ## Acceptance criteria
 
-- [ ] Simpler/MOSS defaults exposed; explicit legacy plans keep their final gates.
-- [ ] Both GPU replicas execute with pinned, verified device-specific identities.
-- [ ] All150 slots and deduplicated requests are accounted for without final leakage.
+- [x] Simpler/MOSS defaults exposed; explicit legacy plans keep their final gates.
+- [x] Both GPU replicas execute with pinned, verified device-specific identities.
+- [x] All150 slots and deduplicated requests are accounted for without final leakage.
 - [ ] Cross-device consistency and independent aggregation/resume checks complete.
 - [ ] Experiment, memory, registries and unmerged PR contain evidence and preference.
 
@@ -52,3 +52,5 @@ Existing pool: development49 + pilot42 unique units, 97 ready ranked memberships
 judgments plus10 cross-device checks. Implementation and focused tests are active;
 no new benchmark result yet. Final model preference is exploratory and conditional
 on observed eligible outputs, not human musical accuracy.
+
+[Native deployment evidence](../experiments/2026-11-07-moss-default-benchmark.md): both GPU replicas pass one-presentation acceptance with actual device binding and ~17GiB peak allocation.144 judging tests pass. Full101-presentation benchmark running on frozen source425825b.
