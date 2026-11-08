@@ -15,6 +15,10 @@ replay, packaged JSON resource imports from the built wheel, prior artifact hash
 and Markdown/diff checks pass. The augmented export is under ignored data/; the
 mapping/receipt are versioned. Delivery continues in
 [PR #68](https://github.com/valeesGB/MUSA/pull/68), open and unmerged; issue #57 open.
+Follow-up verification: all 480 exports match independent NumPy sums exactly;
+three real audio clips reproduce native scores and role sums exactly. A reusable
+CLI/live verifier and package-install step for `.venv-screening` are documented;
+no aggregation logic fix or locked dependency change was needed.
 Next: separately validate proposed role scores before fitting/adopting role
 thresholds. No generation, relabeling, retrieval evaluation or full pilot was run.
 

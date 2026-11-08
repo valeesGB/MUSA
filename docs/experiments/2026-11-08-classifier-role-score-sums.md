@@ -75,3 +75,40 @@ to another, and overlapping native labels can count the same event multiple time
 No normalization, clamping, argmax, old-threshold reuse or accuracy metric is added.
 New role evaluation must be separately predeclared; previous reference results and
 negative findings remain unchanged. PR #68 stays open for review; issue #57 open.
+
+
+## Follow-up end-to-end verification — 2026-11-08
+
+User requested verification after implementation. Re-ran all 236 tests (two existing
+warnings), exported a new complete 480-record ledger through the actual CLI and
+independently summed native score-matrix columns with NumPy. Maximum absolute
+difference: **0.0** across all five supported roles and 480 recordings. Native
+records/source bytes remain unchanged. CLI returns exit 2 for overwrite and NaN
+input; no invalid output file is created. A clearly synthetic decode-failure
+fixture propagates null roles and the original error through the CLI.
+
+The isolated `.venv-screening` initially lacked the local `musa` package. Installed
+only that editable project with `--no-deps`; locked dependencies and model bytes
+were not changed. This is a setup requirement for calling the adapter from the
+model environment, now documented in the design. No aggregation logic fix was needed.
+
+A new repeatable verifier also runs three original ten-second references through
+actual pinned Essentia audio loading, embeddings, head and role adapter. Selection:
+first v3 piano-positive, guitar-positive and piano-negative primary reference in
+manifest order. These references are already inspected, so this is functional
+smoke evidence, not new confirmation or role accuracy evaluation. Native-vector
+replay and independent role-column sums have maximum difference **0.0** on all
+three clips. Existing native Essentia scheduler warnings persist; they do not
+replace the recorded replay/shape evidence or resolve the earlier golden-output limit.
+
+```sh
+uv pip install --python .venv-screening/bin/python --no-deps -e .
+uv run --python .venv-screening/bin/python --no-project python scripts/verify_classifier_role_scores.py --live
+# For only saved-score/CLI checks, omit --live; no audio or model loading required.
+```
+
+[Verification receipt](../../benchmarks/classifier-role-aggregation-v1/verification.json)
+records input IDs/hashes, exact differences, CLI/failure checks and verifier hash.
+Temporary exports/live log stay under ignored data/. Prior v1–v3 artifacts are
+unchanged. This verifies implementation, not the semantic family-to-role mapping,
+probability calibration or an argmax decision rule. PR #68 remains open and unmerged.

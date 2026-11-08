@@ -91,6 +91,21 @@ explicitly declare all seven roles; default keys/lead family assignments can be
 changed without changing native inference. Results explicitly state
 `validated_for_musa_roles=false`; there are no automatic role decisions.
 
+## End-to-end verification
+
+The isolated screening environment must have the local package installed before
+using the adapter; install it without changing pinned model dependencies:
+
+```sh
+uv pip install --python .venv-screening/bin/python --no-deps -e .
+uv run --python .venv-screening/bin/python --no-project python scripts/verify_classifier_role_scores.py --live
+```
+
+The verifier exercises real CLI export/failure paths, independently sums native
+columns with NumPy and optionally replays three existing audio clips through the
+pinned model. Omit `--live` for saved-score verification without audio/model loading.
+Its functional result does not validate the role mapping or choose thresholds.
+
 ## Next validation
 
 Before adopting role thresholds, predeclare a separate evaluation against suitable

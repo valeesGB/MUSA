@@ -174,3 +174,8 @@ Register later substantive specifications in their owning indexes.
 - 2026-11-08: V3 confirms three reference-domain pairs on 480 fresh artist-separated clips; PANNs guitar abstains, strings remains insufficient. Generated-domain preparation awaits actual generation/listening resources.
 
 - 2026-11-08: Added user-requested configurable MUSA role-score summation adapter; native evidence retained, role validity unmeasured.
+
+- 2026-11-08: User-requested end-to-end role-adapter verification passes: 236 tests,
+  all 480 native column sums exact, CLI failures/overwrite handling and three live
+  Essentia audio replays exact. Added repeatable verifier; installed only local musa
+  in the isolated screening environment. Role semantics remain unvalidated.

@@ -1,0 +1,61 @@
+{
+  "state": "functional verification; not role-accuracy validation",
+  "source_sha256": "f42bd98da0f6596ab980e80f53e99b4b369b930d2f7b3d92131239cd3929f55c",
+  "records": 480,
+  "independent_sum_max_abs_error": 0.0,
+  "cli_success": true,
+  "overwrite_rejected": true,
+  "invalid_input_rejected": true,
+  "failure_preserved": true,
+  "workdir": "data/processed/role-sums-verification-ayl9_m7d",
+  "live_audio": [
+    {
+      "id": "000190_126720",
+      "source_sha256": "e8fd1ec3453604b98ae14419240d11474959d9b4a84e82f630b876c3399deba3",
+      "native_replay_max_abs_error": 0.0,
+      "independent_sum_max_abs_error": 0.0,
+      "role_scores": {
+        "bass": 0.3930735979229212,
+        "drums": 0.38994490168988705,
+        "keys": 0.5249913285369985,
+        "lead": 1.3081082303542644,
+        "vocal": 0.1977544128894806,
+        "fx": null,
+        "other": null
+      }
+    },
+    {
+      "id": "003522_195840",
+      "source_sha256": "ee0139409c2a6925d70cf3efd5e9379196519b93d7fc38746d64589047f07737",
+      "native_replay_max_abs_error": 0.0,
+      "independent_sum_max_abs_error": 0.0,
+      "role_scores": {
+        "bass": 0.5246197548694909,
+        "drums": 0.6191466609016061,
+        "keys": 0.1760920807137154,
+        "lead": 1.119332632777514,
+        "vocal": 0.14313295483589172,
+        "fx": null,
+        "other": null
+      }
+    },
+    {
+      "id": "000395_119040",
+      "source_sha256": "473ca75f312f956bdf02a0845b08ab6eab596315a9f339cbe8c032f0c4cd4524",
+      "native_replay_max_abs_error": 0.0,
+      "independent_sum_max_abs_error": 0.0,
+      "role_scores": {
+        "bass": 0.5438445151085034,
+        "drums": 0.5979784842347726,
+        "keys": 0.2599922351218993,
+        "lead": 0.9636447893826698,
+        "vocal": 0.07624930888414383,
+        "fx": null,
+        "other": null
+      }
+    }
+  ],
+  "verification_script_sha256": "f308a94ec31aa6ae1eb8f404158682fadaaf8e216d478eb3aa434b2b592d8444",
+  "live_log_sha256": "e6f6946c12b70e98777eca6f15d361105d78d707388fe03435bd86d153baf69a",
+  "environment_setup": "uv pip install --python .venv-screening/bin/python --no-deps -e .; installed local musa only"
+}
