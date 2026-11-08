@@ -1,0 +1,29 @@
+{
+  "version": "classifier-feasibility-v2",
+  "date": "2026-11-08",
+  "state": "predeclared before new reference inference",
+  "question": "Class-specific instrument presence; exclusivity and generated-audio validity are out of scope",
+  "targets": {
+    "piano": ["piano", "Piano"],
+    "guitar": ["guitar", "Guitar"],
+    "bass": ["bass", "Bass guitar"],
+    "drums": ["drums", "Drum kit"],
+    "strings": ["strings", "String section"],
+    "synthesizer": ["synthesizer", "Synthesizer"]
+  },
+  "reference": "https://zenodo.org/records/1432913",
+  "archive_md5": "e4ccf187e2bb5ab2e115416e8aafe7f4",
+  "seed": "musa-task027-v2-20261108",
+  "selection": "OpenMIC explicit relevance >=0.8 positive, <=0.2 negative, >=3 responses; others unknown. Exclude ten upstream errata tracks. Assign artists by SHA256(seed+artist_id) modulo 10: 0..6 development, 7..9 heldout. Per split, target order as declared, positive then negative: select by SHA256(seed+sample_key), one recording per artist globally per split, until 30 each or exhaust. Include all available target annotations on selected clips, preserving unknown. No score-dependent filling or replacement.",
+  "minimum_positive_per_split": 30,
+  "minimum_negative_per_split": 30,
+  "strings_policy": "No OpenMIC strings-section annotation; leave unknown, do not substitute violin or cello",
+  "threshold_selection": "Development only: all unique known-label scores plus 0 and 1; maximize F1, ties higher threshold. If no positives or negatives, no fitted threshold. Unknown pairs excluded; failures retain positive recall denominator.",
+  "metrics": "Known-label TP FP FN TN, precision recall F1, predicted/known and known/all coverage, failure counts, tie-aware AUROC and average precision, Wilson 95% intervals for precision and recall. Unknown predictions separately counted. Ranking excludes failed scores with explicit coverage.",
+  "eligibility": "Per model and target independently: audited inference, >=30 known positives and >=30 known negatives in each split, heldout >=20 positive predictions, 100% inference success, heldout precision Wilson lower >=0.80, recall Wilson lower >=0.60, AP >=0.80. Otherwise insufficient evidence or criterion not met. Eligibility is limited to this reference domain; no generated-domain adoption. No requirement that all six pass to report class-specific eligibility; full six-target adoption still requires all six.",
+  "uncertainty": "Per-class nominal intervals, no simultaneous six-target guarantee. Stratified small sample precision depends on sample prevalence. No calibrated-probability or deployment-prevalence claim.",
+  "inference": "Same pinned checkpoints as v1, verify hashes and vocabulary before inference. Essentia explicit 16kHz MonoLoader quality4, embeddings PartitionedCall:1, batch64 lastBatchMode same patch128 hop62 lastPatchMode repeat, instrument model/Sigmoid patch mean. PANNs Cnn14 eval CPU native whole-clip 32kHz librosa soxr_hq mono; no duration padding.",
+  "diagnostics": "v1 is inspected exploratory data. Replay saved scores with expanded thresholds; report annotation-agreement ranking only. For first three development piano, first three heldout piano and first three development organ in manifest order: replay whole scores, PANNs direct forward parity and soundfile channel-mean/resample parity; compare first/center/last 3s crops and development 10s repeat/zero pad, Essentia repeat versus discard patches. These manipulations are exploratory, inherit no crop labels and cannot identify mixture/domain effects causally. Save full vectors and failures. No synthetic generator.",
+  "heldout_policy": "OpenMIC heldout is untouched before this version. Freeze manifests and development-selected thresholds before heldout inference. Never use v1 or newly inspected heldout for future confirmatory tuning. Model-training overlap remains unresolved and must be disclosed.",
+  "preservation": "Never write classifier-feasibility-v1; save v1 file hashes before work. Keep raw audio, archive, logs and weights in ignored data/. Fail closed on integrity and split leakage."
+}
