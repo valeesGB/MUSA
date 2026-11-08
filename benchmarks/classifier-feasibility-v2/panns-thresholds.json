@@ -1,0 +1,16 @@
+{
+  "thresholds": {
+    "piano": 0.00933889951556921,
+    "guitar": 0.20894603431224823,
+    "bass": 0.012950555421411991,
+    "drums": 0.0028670302126556635,
+    "strings": null,
+    "synthesizer": 0.003173193894326687
+  },
+  "development_predictions_sha256": "5f35f18c11acb60bc2bb8347b52c7ca3668794fdc2c54d0d976898c0f560e1e7",
+  "manifests": {
+    "development": "f2b0f5d01cb8152ee42430e17eab2f2011e45e84c5cc0dccd1515dde4cc472a3",
+    "heldout": "dc5d88f191b1f3d537af9b3380e9b6cd4694c2e192c51edd78f4279dc65afaa3"
+  },
+  "protocol_sha256": "6103c8785f38f44830b0d42b8bb5e9dce0c049c29f78dde845dc87c8226fd02c"
+}
