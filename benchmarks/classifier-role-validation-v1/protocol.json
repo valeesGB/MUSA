@@ -1,0 +1,36 @@
+{
+  "version": "classifier-role-validation-v1",
+  "date": "2026-11-08",
+  "question": "Do the frozen raw Essentia subclass sums discriminate MUSA musical roles on eligible FSLD loop annotations?",
+  "scope": "User-authorized role validation only; no generated audio, retrieval rerun, relabeling, mapping tuning or production deployment",
+  "roles": ["bass", "drums", "keys", "lead"],
+  "other_outputs": {"vocal": "No positive reference in this audit-eligible pool; insufficient evidence", "fx": "Unsupported null score", "other": "Unsupported null score"},
+  "reference": {
+    "catalog": "data/processed/fsld_audit/fsld_full_catalog.corrected.parquet",
+    "eligibility": "Full-catalog role rows eligible under fsld-conservative-1 only; exact join by catalog,row,sample_id,source_sound_id; require annotation_mapping provenance, complete unanimous six source flags, one supported active role. No metadata-inferred or fallback labels. This is annotation agreement, not independently re-adjudicated acoustic truth.",
+    "label_semantics": "bass->bass, percussion->drums, chords->keys, melody->lead. Other requested role flags are explicitly false on selected references; do not infer negatives from missing annotations. Retain raw annotation hashes and single/multiple-annotator counts.",
+    "grouping": "Connect clips sharing a Freesound uploader or audio SHA256. Group identity is the lexicographically first uploader in each component; store only SHA256 uploader/component identifiers in manifests. This conservative proxy does not detect related recordings across otherwise unconnected accounts. Remove byte-duplicate rows, retain lowest source ID for identical labels, exclude conflicting-label byte groups.",
+    "seed": "musa-role-validation-v1",
+    "split": "SHA256(seed+canonical component uploader) modulo 2: 0 development, 1 heldout. All related clips stay in one split, including full/proxy copies. Neither split has been inspected for these role sums before this version.",
+    "selection": "Within each split/role, order by SHA256(seed+source_sound_id decimal text), accept at most 3 clips per component and at most 50 per role. Preserve shortages; no score-dependent replacement, uploader rebalancing or seed search.",
+    "maximum_clips": 400,
+    "audio": "Original whole-loop WAV, no crop/padding outside pinned Essentia preprocessing; verify source SHA256. Keep original duration/rate/channels; short/long failures remain explicit."
+  },
+  "mapping": "Freeze current essentia-musa-role-sums-v1 configuration and adapter bytes; raw label sums unchanged, no clipping/normalization/argmax in primary decisions. Native model, label order and patch mean match audited v2 setup_model. Preserve full native vectors, role sums, errors and runtime.",
+  "threshold_selection": "Per role, successful known development aggregate scores as candidates, plus 0 and nextafter(theoretical maximum role sum, +infinity) to allow abstention. Maximize development F1; ties higher threshold. Fit no threshold without positive and negative development references. Scores may exceed one. No prior instrument thresholds or heldout values used.",
+  "metrics": "Per split and role: TP FP FN TN, precision recall F1, average precision and AUROC, inference/known/prediction coverage, failures, positive clips/groups, annotation-count and duration distributions. Failure is no hit and retains positive recall denominator; ranking excludes failed scores with explicit coverage. Report sample prevalence, not deployment PPV.",
+  "uncertainty": "Uploader-component cluster bootstrap, 10000 resamples, RNG seed 20261108. Sample all observed groups with replacement and retain every selected clip of each sampled group. Nominal percentile 95% P/R intervals plus conservative lower quantile at 0.05/8 for the four-role/two-endpoint family. Undefined bootstrap P/R is zero for lower bounds and counted. This is an approximate cluster-bootstrap assessment, not exact simultaneous finite-sample coverage; label error/training overlap remain unresolved.",
+  "acceptance": {
+    "minimum_positive_clips_each_split": 20,
+    "minimum_positive_groups_each_split": 15,
+    "minimum_negative_groups_each_split": 15,
+    "minimum_heldout_predictions": 20,
+    "precision_lower": 0.80,
+    "recall_lower": 0.60,
+    "average_precision": 0.80,
+    "rule": "Class-specific annotated-reference eligibility only if all support criteria, complete successful inference, fitted development threshold, >=20 heldout predictions, adjusted bootstrap precision lower >=0.80 and recall lower >=0.60, heldout AP >=0.80. Otherwise retain insufficient evidence, inference failure or criterion not met. No full adoption requires or follows a forced four-role success."
+  },
+  "argmax_diagnostic": "Separately report unnormalized four-role raw-sum argmax confusion/accuracy and macro F1 as an exploratory description of group-size bias; fixed role order breaks ties, failures abstain. This is not primary screening or a production decision rule.",
+  "freeze": "Commit protocol before new inference; commit both manifests/mapping/implementation before development inference; commit development ledger and fitted thresholds before heldout inference. Reject changed inputs, overlap or partial ledgers. Do not modify mapping or protocol after scores.",
+  "limits": "Subset selected for conservative source annotation eligibility, bounded per role/uploader; class and source distributions differ from full FSLD. Prior retrieval inspection is disclosed, but no previous role-score inference on FSLD. Unknown upstream model-training overlap, uploader grouping approximation, short clips and annotation errors limit generalization. Generated-domain suitability and calibrated probabilities remain unvalidated."
+}
