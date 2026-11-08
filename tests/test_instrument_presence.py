@@ -71,3 +71,38 @@ def test_heldout_changes_do_not_change_fit():
     heldout=copy.deepcopy(ps)
     heldout['p']['scores']=[.00001]
     assert v.fit(rows,ps,'organ',0) == first
+
+
+def test_summary_replays_frozen_thresholds_and_rejects_heldout_manifest_change(tmp_path,monkeypatch):
+    monkeypatch.setattr(v,'OUT',tmp_path)
+    protocol={'targets':{'piano':['piano','Piano'],'strings':['strings','String section']}}
+    v.save(tmp_path/'protocol.json',protocol)
+    refs={s:[dict(id=f'{s}-{i}',group=f'{s}-{i}',artist=f'{s}-{i}',sha256=f'{s}-{i}',
+                  labels={'piano':int(i<30),'strings':None}) for i in range(60)]
+          for s in ['development','heldout']}
+    for split,rows in refs.items():
+        v.save(tmp_path/f'{split}.json',rows)
+    for name,vocab in [('essentia',['piano','strings']),('panns',['Piano','String section'])]:
+        fields = ['v1_replay_max_abs','direct_forward_max_abs','decode_channel_mean_resample_max_abs'] if name=='panns' else ['v1_replay_max_abs','default_explicit_embedding_max_abs','mean_aggregation_max_abs']
+        v.save(tmp_path/f'{name}-inference-audit.json',dict(
+            protocol_sha256=v.digest(tmp_path/'protocol.json'),
+            checks=[dict.fromkeys(fields,0) for _ in range(9)],predictions=[{'error':None}]))
+        for split,rows in refs.items():
+            v.save(tmp_path/f'{name}-{split}.json',dict(vocabulary=vocab,
+                protocol_sha256=v.digest(tmp_path/'protocol.json'),
+                manifest_sha256=v.digest(tmp_path/f'{split}.json'),
+                predictions=[dict(id=r['id'],scores=[.01 if r['labels']['piano'] else .001,.9],error=None) for r in rows]))
+        v.save(tmp_path/f'{name}-thresholds.json',dict(thresholds={'piano':.01,'strings':None},
+            development_predictions_sha256=v.digest(tmp_path/f'{name}-development.json'),
+            protocol_sha256=v.digest(tmp_path/'protocol.json'),
+            manifests={s:v.digest(tmp_path/f'{s}.json') for s in refs}))
+    v.summarize(protocol)
+    result=v.read(tmp_path/'summary.json')['models']['essentia']
+    assert result['piano']['disposition'].startswith('reference-domain criteria met')
+    assert not result['piano']['eligible_for_generated_screen']
+    assert result['strings']['disposition']=='insufficient evidence'
+    assert result['strings']['splits']['heldout']['known']==0
+    heldout=tmp_path/'heldout.json'
+    heldout.write_text(heldout.read_text()+'\n')
+    with pytest.raises(ValueError,match='threshold provenance'):
+        v.summarize(protocol)

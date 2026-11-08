@@ -6,7 +6,7 @@ Verified source summary, 2026-11-07; bounded reference subset used for TASK-027.
 
 ## Updated
 
-2026-11-07.
+2026-11-08.
 
 ## Related records
 
@@ -36,3 +36,11 @@ hashes and derived diagnostic scores. Resolve these stated terms with the owner
 before any redistribution. Bass/percussion and string sections are excluded from
 the main pitched-instrument annotations; optional training drum flags are not a
 matched held-out drum reference. No synthetic-audio validity follows.
+
+## Reassessment — 2026-11-08
+
+All v1 held-out scores have now been inspected. They can support exploratory
+annotation-agreement/duration diagnostics only; none are untouched confirmatory
+references. Non-predominant instruments remain unknown rather than absent.
+The [v2 assessment](../experiments/2026-11-08-classifier-presence-feasibility.md)
+uses a separate presence-annotation source and preserves v1 bytes unchanged.

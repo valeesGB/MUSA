@@ -8,7 +8,7 @@ musical correctness remains independently unvalidated.
 
 ## Updated
 
-2026-11-07.
+2026-11-08.
 
 ## Notes
 
@@ -23,3 +23,5 @@ musical correctness remains independently unvalidated.
 
 [Knowledge base](../README.md), [download evidence](../experiments/2026-11-05-fsld-download.md),
 [TASK-001](../tasks/TASK-001-catalog-audit.md), [local data layout](../../data/README.md).
+
+| [OpenMIC presence references](openmic-presence-feasibility.md) | Explicit partial presence/absence labels, grouped v2 references and six-target gaps | Recorded TASK-027 v2 |

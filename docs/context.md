@@ -89,3 +89,12 @@ bounded TASK-027 reference/model downloads and classifier inference. Its
 ends in no-go: no production screening target adopted. No generation, retrieval
 experiment or participant collection is authorized by this completed feasibility
 step. Remaining proposed settings require TASK-028 to address feasibility gaps.
+
+## TASK-027 reassessment authorization — 2026-11-08
+
+User explicitly continues #57/PR #68 for an inference audit, bounded diagnostics
+and a separate predeclared reference-validation version. This authorizes the
+OpenMIC reference download and classifier inference in the [v2 assessment](experiments/2026-11-08-classifier-presence-feasibility.md).
+Presence and exclusivity are separate questions; prompts are never reference truth.
+V1 no-go means not yet validated, not general incapability. No full generation/
+retrieval pilot is authorized; no generated audio has been tested in either version.

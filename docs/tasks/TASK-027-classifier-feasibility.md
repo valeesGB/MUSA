@@ -6,7 +6,7 @@
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
 | Status | done |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
+| Updated | 2026-11-08 |
 | Dependencies | none |
 | Enables | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-031](TASK-031-audio-screening.md) |
 | Milestone | M1 |
@@ -16,8 +16,9 @@ GitHub dependencies: none. Enables: [TASK-028](https://github.com/valeesGB/MUSA/
 
 ## Objective
 
-Survey and validate classifier candidates for RM-003 M1. Completed via the explicit
-no-go path on independent human-labeled references; no screening target is adopted.
+Survey and validate classifier candidates for RM-003 M1. Reassessed in a separate
+v2 presence protocol after v1 established that adoption was not yet validated.
+No generated-domain screening target is adopted; a no-go is not a capability verdict.
 
 Tracker: [RM-003](https://github.com/valeesGB/MUSA/issues/56).
 
@@ -47,7 +48,7 @@ TASK-028 must address the recorded no-go before adopting any screening protocol.
 - [x] Record per-class precision/recall, coverage, runtime, licensing and short-clip limitations on separate development and held-out references.
 - [x] Preserve negative findings and identify eligible classes or record no-go without silently replacing unsupported targets.
 
-## Verification evidence
+## V1 verification evidence (2026-11-07)
 
 [Dated experiment](../experiments/2026-11-07-classifier-feasibility.md),
 [source surveys](../literature/index.md), [reference specification](../datasets/irmas-feasibility.md)
@@ -72,12 +73,45 @@ model-hash checks, local Markdown targets and `git diff --check` pass.
 Delivery: [PR #68](https://github.com/valeesGB/MUSA/pull/68) is open for review against main, unmerged.
 Issue #57 stays open until merge.
 
+## Reassessment delivery — 2026-11-08
+
+The user requested continuation on the existing branch/PR, with v1 artifacts
+unchanged. [V2 experiment](../experiments/2026-11-08-classifier-presence-feasibility.md)
+and [artifacts](../../benchmarks/classifier-feasibility-v2/README.md) own the new
+inference audit, paired exploratory duration diagnostics, original score
+reassessment and predeclared independent presence assessment. Protocol committed
+before new inference; grouped OpenMIC manifests frozen before inference; thresholds
+committed separately before each model's untouched held-out pass.
+
+V1's full six-target coverage rule could not pass on IRMAS regardless of classifier
+performance. Its held-out scores are inspected and exploratory only. Expanded
+threshold candidates expose the organ grid failure; PANNs piano transfer remains
+unexplained after preprocessing/replay and bounded duration checks. Presence and
+exclusivity are separate; absent predominant labels do not imply acoustic absence.
+
+V2 has 252 development and 250 held-out ten-second references, one per artist,
+with >=30 explicit positives and >=30 negatives per covered class/split. Unknown
+labels remain unknown; strings sections lack references. See the saved per-class
+report for ranking, precision/recall uncertainty, coverage and dispositions.
+Both models complete all 502 references without failures. No covered class meets
+the full predeclared acceptance gate; strings has insufficient evidence. Useful
+piano/guitar ranking does not authorize generated-domain adoption. 204 tests pass
+(two existing warnings), deterministic replay, model/v1 checksum checks, changed
+Markdown targets and diff checks pass. No prompt labels, generated examples or
+full generation/retrieval pilot.
+
+Delivery continues in [PR #68](https://github.com/valeesGB/MUSA/pull/68), open and
+unmerged; issue #57 remains open pending review/merge.
+
 ## Blockers and next action
 
-- TASK-027 acceptance is complete via no-go; no implementation blocker remains here.
-- Downstream screening is not validated. TASK-028 must explicitly stop or plan a
-  new reference-coverage/acceptance version; TASK-031 must not adopt these diagnostic
-  thresholds. Remaining roadmap tasks are unstarted.
+- Generated-domain suitability remains not yet validated. TASK-028 must retain
+  class-specific uncertainty and the missing strings-section reference gap;
+  TASK-031 must not adopt diagnostic thresholds as production screening.
+- Obtain independently adjudicated, target-domain presence labels and matched
+  strings-section references before adoption. Treat both inspected held-out sets
+  as unavailable for future confirmatory tuning; preserve negative findings.
+- All later roadmap tasks remain unstarted; do not start the full pilot.
 
 ## Related files and memory
 
@@ -92,3 +126,5 @@ Register later substantive specifications in their owning indexes.
 - 2026-11-07: Created todo task under draft RM-003; no implementation evidence.
 
 - 2026-11-07: Executed bounded independent CPU validation and source survey; completed with explicit no-go, no production-eligible targets.
+
+- 2026-11-08: Continued #57 in PR #68; preserve v1, audit inference and reassess presence under predeclared v2 with new independent references. See the dated experiment for acceptance evidence and limitations.

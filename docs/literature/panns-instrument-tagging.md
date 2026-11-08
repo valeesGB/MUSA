@@ -6,7 +6,7 @@ Source-verified survey, 2026-11-07; diagnostic use only.
 
 ## Updated
 
-2026-11-07.
+2026-11-08.
 
 ## Related records
 
@@ -37,3 +37,21 @@ is MIT. The Zenodo page does not expose a clear separate weight-license statemen
 in the inspected view: TODO verify weight rights before redistribution/deployment;
 code licensing alone is not evidence. No weights are committed. CPU timing and
 all prediction failures are recorded in the experiment.
+
+## Inference reassessment — 2026-11-08
+
+The installed 0.1.1 [inference wrapper](https://github.com/qiuqiangkong/panns_inference/blob/master/panns_inference/inference.py)
+loads Cnn14 strictly and sets evaluation mode inside inference. Configuration:
+32 kHz waveform, 1024-sample Hann FFT, 320-sample hop, 64 mel bands, 50–14,000 Hz,
+centered reflective STFT; convolutional temporal max-plus-mean pooling precedes
+sigmoid scores. It uses no whole-clip duration normalization. Short inputs must
+survive STFT and successive pooling; tested three-second clips do not establish
+behavior at arbitrarily short durations.
+
+V2 [audit](../../benchmarks/classifier-feasibility-v2/panns-inference-audit.json)
+retains installed source hashes, asserts all CSV indexes/label order, compares
+wrapper scores with direct forward calls and compares librosa loading with a
+soundfile/channel-mean/resample path. These share libraries and architecture;
+exact parity does not establish an independent golden prediction reference.
+The [paired duration diagnostics](../experiments/2026-11-08-classifier-presence-feasibility.md)
+are exploratory; no cause for the v1 piano domain shift is assumed.

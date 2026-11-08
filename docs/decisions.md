@@ -241,3 +241,15 @@ show missing target coverage, non-exhaustive annotation semantics, small held-ou
 support and poor transfer for some classes. TASK-028 must explicitly stop or specify
 new independently labeled coverage and acceptance evidence before any adoption.
 This decision does not assert general classifier failure or alter retrieval defaults.
+
+## Classifier reassessment — 2026-11-08
+
+The user corrects the inference from v1: **not yet validated**, not classifiers
+incapable. Its complete six-target requirement could not pass on IRMAS regardless
+of model scores. Preserve v1 bytes and negative findings; mark inspected held-out
+data exploratory. Use [v2](../benchmarks/classifier-feasibility-v2/protocol.json)
+for class-specific presence assessment with explicit positive/negative/unknown
+annotations, grouped splits, expanded development-only thresholds and predeclared
+uncertainty gates. This supersedes interpreting the 2026-11-07 adoption no-go as
+a capability verdict. Exclusivity, strings sections and generated-domain adoption
+require separate evidence; no full pilot is enabled.

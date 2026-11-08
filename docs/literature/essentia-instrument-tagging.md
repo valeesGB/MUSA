@@ -6,7 +6,7 @@ Source-verified candidate survey, 2026-11-07; not adopted for screening.
 
 ## Updated
 
-2026-11-07.
+2026-11-08.
 
 ## Related records
 
@@ -40,3 +40,18 @@ inferred from publisher aggregate metrics.
 
 Target-domain presence/absence validation and licenses for any later deployment
 remain required before TASK-028 can adopt screening.
+
+## Inference reassessment — 2026-11-08
+
+V2 audits the installed build `v2.1_beta5-1389-g36ec3d92` against its
+[pinned EffnetDiscogs source](https://github.com/MTG/essentia/blob/36ec3d92/src/algorithms/machinelearning/tensorflowpredicteffnetdiscogs.cpp).
+The standard wrapper zero-pads the waveform to fill a fixed batch and removes
+padding-patch outputs with `lastBatchMode=same`. Thus `lastPatchMode=repeat`
+alone does not describe every boundary operation. V2 explicitly records batch,
+patch, output-node and aggregation settings. Its
+[numerical audit](../../benchmarks/classifier-feasibility-v2/essentia-inference-audit.json)
+checks patch/head shapes, defaults versus explicit settings and original score
+replay. This is implementation consistency evidence, not an independent golden
+prediction test. Native scheduler warnings persist; their origin is not proven.
+Follow the [v2 experiment](../experiments/2026-11-08-classifier-presence-feasibility.md)
+for class-specific evidence; v1 zero thresholded recall does not prove incapability.

@@ -1,0 +1,69 @@
+{
+  "recorded_at": "2026-11-08T13:23:59.854453+00:00",
+  "revision_before_final_report": "0d967dcdb8ecff8b96a565c3d9149b9f1987d5ab",
+  "protocol_commit": "e361c32",
+  "reference_commit": "c605666",
+  "threshold_commits": {
+    "panns": "d99aea8",
+    "essentia": "0d967dc"
+  },
+  "python": "3.12.14",
+  "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+  "device": "cpu",
+  "threads": 4,
+  "packages": {
+    "essentia-tensorflow": "2.1b6.dev1389",
+    "panns-inference": "0.1.1",
+    "torch": "2.5.1",
+    "numpy": "1.26.4",
+    "librosa": "0.11.0",
+    "soundfile": "0.14.0"
+  },
+  "sources_sha256": {
+    "scripts/validate_instrument_presence.py": "68e8a0d4c72f04ab9443ae01bd305bb7b490f17abd9728f1b121376f56a0acb1",
+    "scripts/audit_instrument_inference.py": "b9dbdf17b6b0a069df78cb491ab7c54df1b6ab9035ce8df28c6b9b86a33933db",
+    "scripts/report_instrument_presence.py": "2e5949aace3ce96bef2e28cbd67c1d35520836a9ae4112cca4dd1cb412c0ac51",
+    "scripts/record_instrument_presence_run.py": "d559c1efd7f70bad67987741dccf77e794e864e8a821afc481fc335962bb6026",
+    "scripts/validate_instrument_classifiers.py": "f4dc4f5a1e388f8e47fc2ac8d438a47efc30d8a0cb9b196d30782be5e0d7f44d",
+    "requirements/screening.lock": "3f0dd8e698ae76d8eabc8e217e190bd04f00304de1e3613fcb34512c0e4611c7"
+  },
+  "models_sha256": {
+    "Cnn14.pth": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31",
+    "classes.csv": "cdd1049833c4b86127c2773ac0d14a2754b6a6d0d1798002ed5c66e699708429",
+    "discogs.pb": "3ed9af50d5367c0b9c795b294b00e7599e4943244f4cbd376869f3bfc87721b1",
+    "instrument.pb": "2e8c3003c722e098da371b6a1f7ad0ce62fac0dcfc09c7c7997d430941196c2a",
+    "discogs.json": "395479c8d0e23c1185bf903079c38b9c536014787db6e1184abd68463c92b2da",
+    "instrument.json": "7d02204c6451b5615e2968ec6364bbae3b915c886e608f05f00d3a38dc5177c4"
+  },
+  "logs_sha256": {
+    "data/raw/openmic-2018/prepare.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/raw/openmic-2018/panns-audit.log": "0571994382210132081ef5ea7bd1bb595059d503401d6bb632cf12a012937fa8",
+    "data/raw/openmic-2018/essentia-audit.log": "74008e287677042a09815b2c9c9aa41d881ffdddf4dd3f3f29221c35d139bbeb",
+    "data/raw/openmic-2018/panns-development.log": "fca7f97cc72996cef96fcd934594ba8a4d1a3b1488c0d927a1b09034d635bbeb",
+    "data/raw/openmic-2018/panns-heldout.log": "fca7f97cc72996cef96fcd934594ba8a4d1a3b1488c0d927a1b09034d635bbeb",
+    "data/raw/openmic-2018/essentia-development.log": "ea1a7d383adc44355ee611ff6e467c41b4867610d502d163481103a52288dd48",
+    "data/raw/openmic-2018/essentia-heldout.log": "8732de8174a74cdf0a9a6fb8ed0feaf4f7e882f828f74b38a59016b2e246ba6e",
+    "data/raw/openmic-2018/download.log": "310bc524db0d43ca3f3d4d401c38f7c3fc59a3228bc866d87c8c4736431f89fe"
+  },
+  "artifacts_sha256": {
+    "README.md": "841a1b679741d4d298a1d8bb06e3421de4ec087d4538a0b22564f23cf2259da0",
+    "development.json": "f2b0f5d01cb8152ee42430e17eab2f2011e45e84c5cc0dccd1515dde4cc472a3",
+    "essentia-development.json": "a9ea5e5111daa0cbce50a93aaa52c03b6999d43e2c73ab5b1a050ba80d9ded8c",
+    "essentia-heldout.json": "0c2bc4d88d49a7c5e4bc4f477167784ff8fe18260c5c46f8b54dbe003a530194",
+    "essentia-inference-audit.json": "06ae44f6f7e0368ea7a9cd1850ec352a206d135e29c411f5d5a1268e436f88d7",
+    "essentia-thresholds.json": "ab07abc028905e8ca5399064c6984cc1a5da14466fed07121b992d8ba3e4ec1c",
+    "heldout.json": "dc5d88f191b1f3d537af9b3380e9b6cd4694c2e192c51edd78f4279dc65afaa3",
+    "metrics.md": "83182f2a8189206c85d3d0bab06c3d2644173f82061c5902377ece85ee69d79b",
+    "panns-development.json": "5f35f18c11acb60bc2bb8347b52c7ca3668794fdc2c54d0d976898c0f560e1e7",
+    "panns-heldout.json": "3c021b891ca462a8ea456c5c2aa86c29c1b75418e984b2cdc594e7abc6c4d760",
+    "panns-inference-audit.json": "51655304f743519b5548bdcd077dd92000d03070cb7e747d2f9126e17b82df72",
+    "panns-thresholds.json": "0249ead97dd385921bb694b57dadbd5655df1e7de5c7f2f9989a737a6644b323",
+    "protocol.json": "6103c8785f38f44830b0d42b8bb5e9dce0c049c29f78dde845dc87c8226fd02c",
+    "reference-provenance.json": "bbdd05f8c45c5c7a71fa2d8c00650cc3304518031e59a6a7566c63c561c56ec5",
+    "summary.json": "da8616b309ff8c5328e46f106f889751c85fad10181437e5680ce83d96af5e94",
+    "v1-exploratory.json": "a2ad76f93061ef6f5f02b4814d7ea139f0b7fcd9251afaec0fef411463b0e561",
+    "v1.sha256": "6b80cfaddedff84d53bc5cb11b34ffc7a14e8c87943d941f5b044c71d441a30d"
+  },
+  "generated_audio_tested": false,
+  "limits": "Descriptive CPU timings; overlapping development model passes. No independent golden model output, no exhaustive training overlap audit, no generated-domain or exclusivity validation."
+}

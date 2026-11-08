@@ -6,6 +6,12 @@ Recorded observations. TASK-027 complete via the explicit **no-go** path:
 no instrument target is eligible for production screening from this evidence.
 This is not a general claim that these classifiers are unusable.
 
+Reassessment (2026-11-08): the adoption decision means **not yet validated**,
+not classifier incapability. IRMAS could not meet the required six-target coverage
+regardless of model performance. All v1 held-out data is now inspected. Follow the
+[separate v2 assessment](2026-11-08-classifier-presence-feasibility.md); the original
+artifact bundle and measured results below are unchanged.
+
 ## Updated
 
 2026-11-07.

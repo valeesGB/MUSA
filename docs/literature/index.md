@@ -8,7 +8,7 @@ Earlier notes retain their own verification dates.
 
 ## Updated
 
-2026-11-07.
+2026-11-08.
 
 ## Notes
 
@@ -32,3 +32,5 @@ Earlier notes retain their own verification dates.
 [Knowledge base](../README.md), [design](../design/index.md),
 [dataset descriptions](../datasets/index.md), [original mixed note](../archive/2026-11-02-multimodal-retrieval.md),
 [bibliography](../../thesis/bibliography.bib).
+
+- [OpenMIC-2018](openmic-2018.md): verified partial presence/absence source, vocabulary, terms and errata; TASK-027 v2.

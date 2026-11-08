@@ -5,7 +5,7 @@
 | ID | RM-003 |
 | Status | active |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
+| Updated | 2026-11-08 |
 | Supersedes | none |
 | Replaced by | none |
 | GitHub tracker | [#56](https://github.com/valeesGB/MUSA/issues/56) |
@@ -170,3 +170,19 @@ without closing implementation work.
 - 2026-11-07: Created draft and nine todo tasks; technical settings remain proposed.
 
 - 2026-11-07: M1 completed via independent-reference no-go; eight later tasks remain todo.
+
+## Classifier reassessment — 2026-11-08
+
+The user continues TASK-027 in [PR #68](https://github.com/valeesGB/MUSA/pull/68),
+open and unmerged. Its [v2 assessment](../experiments/2026-11-08-classifier-presence-feasibility.md)
+supersedes reading v1 no-go as evidence of classifier incapability: IRMAS could
+never meet full six-target reference coverage. Preserve v1 bytes and negative
+findings. V2 audits inference, uses separate presence/absence/unknown annotations,
+artist/recording-separated references, development-only expanded thresholds and
+class-specific uncertainty/acceptance. Strings sections remain uncovered, with
+no substitutions. Both versions' held-out scores are now inspected.
+
+M1 is an assessment gate, not production screening adoption. TASK-028–035 remain
+todo; no generated-domain screen or full generation/retrieval pilot is enabled.
+Next: independently adjudicated target-domain references and strings-section
+coverage, or an explicit scoped stop. The task/experiment own detailed evidence.

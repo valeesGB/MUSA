@@ -50,3 +50,9 @@ failed predictions retain their reference positives and fixed denominators.
 No matched main labels for bass, drums or synthesizer; cello/violin do not validate
 the strings-section target. Specific guitar labels do not validate every generic
 guitar subtype. This subset cannot authorize the proposed six-instrument screen.
+
+## Reassessment — 2026-11-08
+
+V1 held-out data is already inspected and exploratory only. Missing predominant
+labels must not become acoustic-absence labels. Follow [OpenMIC v2](openmic-presence-feasibility.md)
+for separate partial presence/absence references. Original v1 artifacts are unchanged.

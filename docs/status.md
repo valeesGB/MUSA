@@ -1,22 +1,35 @@
 # Current status
 
-## TASK-027 classifier feasibility — 2026-11-07
+## TASK-027 classifier presence reassessment — 2026-11-08
 
-Completed [issue #57](https://github.com/valeesGB/MUSA/issues/57) via the explicit
-**no-go** path. [Evidence](experiments/2026-11-07-classifier-feasibility.md): source-verified
-Essentia/PANNs surveys, 55 development clips and 31 held-out IRMAS recordings,
-all 172 native predictions retained with zero failures, per-class P/R/coverage and
-CPU runtime. Missing six-target reference coverage, limited label semantics and
-poor held-out transfer preclude adopting screening; eligible targets: none.
-193 tests pass (two existing warnings), deterministic metric replay, source/model
-hash checks, local Markdown links and diff checks pass. No generator/retrieval run
-or manuscript change. [PR #68](https://github.com/valeesGB/MUSA/pull/68) is open
-for review against main, unmerged; issue #57 stays open until merge.
+Continued [issue #57](https://github.com/valeesGB/MUSA/issues/57) in existing
+[PR #68](https://github.com/valeesGB/MUSA/pull/68), open and unmerged on
+`issue-57-classifier-feasibility`. [V2 evidence](experiments/2026-11-08-classifier-presence-feasibility.md)
+reassesses v1 as **not yet validated**, not general classifier incapability;
+IRMAS could not meet the original full six-target coverage rule regardless of scores.
+Original v1 artifacts are byte-for-byte unchanged; inspected held-out data is exploratory.
 
-RM-003 M1 is met via no-go; remaining eight tasks are todo. Next: TASK-028 must
-explicitly stop or address missing references with a new feasibility version before
-freezing any screen. [Planning PR #66](https://github.com/valeesGB/MUSA/pull/66) is
-merged in current main `7f761fb`; the planning snapshot below is historical.
+Audit checks find no discrepancy in nine original clips per model: exact replay,
+PANNs label/eval/direct-forward/decode consistency, Essentia metadata/patch shapes,
+explicit defaults and aggregation. Shared upstream implementations are not independent
+golden-output tests; native Essentia warnings remain disclosed. Bounded crop/padding
+probes and expanded v1 thresholds are saved separately; no causal domain-shift verdict.
+
+Predeclared v2 uses 252 development/250 held-out ten-second OpenMIC clips from
+502 distinct artists, with explicit positive/negative/unknown semantics. Each of
+five covered targets has >=30 positives and >=30 negatives per split; strings
+sections remain uncovered. Thresholds were committed before held-out inference.
+Both models complete 502/502 predictions without failures. Piano/guitar held-out
+AP is 0.951–0.987, but no covered class meets the full conservative acceptance
+gate; strings has insufficient evidence. [Class-specific metrics and uncertainty](../benchmarks/classifier-feasibility-v2/metrics.md)
+retain all negative findings. No generated-domain screening target is adopted.
+
+204 tests pass (two existing warnings), deterministic replay, model/v1 preservation
+checks, changed Markdown targets and diff checks pass. No generated audio, full
+pilot, retrieval experiment or manuscript change. Both held-out sets are now
+inspected; future confirmation requires untouched references. Next: independently
+adjudicated target-domain presence and strings-section coverage, or a scoped stop;
+TASK-028–035 remain todo. No exclusivity inference or pilot is enabled.
 
 ## Synthetic benchmark planning — 2026-11-07
 

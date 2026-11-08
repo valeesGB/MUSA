@@ -7,7 +7,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 ## Updated
 
-2026-11-07.
+2026-11-08.
 
 ## Notes
 
@@ -38,3 +38,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [Engine/CLI verification](2026-11-05-engine-cli.md): 161 tests and exact real CPU Python/CLI equality (recorded observations).
 - [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
+
+- [Classifier presence reassessment](2026-11-08-classifier-presence-feasibility.md): v1 preservation, audited inference, exploratory duration diagnostics and independent predeclared v2 presence assessment.
