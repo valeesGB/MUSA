@@ -1,0 +1,54 @@
+{
+  "version": "essentia-musa-role-sums-v1",
+  "model": "mtg_jamendo_instrument-discogs-effnet-1",
+  "semantics": "Unnormalized sums of multilabel scores; unvalidated instrument-family proxies for MUSA roles, not probabilities or decisions",
+  "roles": {
+    "bass": [
+      "acousticbassguitar",
+      "bass",
+      "doublebass"
+    ],
+    "drums": [
+      "bongo",
+      "drummachine",
+      "drums",
+      "percussion"
+    ],
+    "keys": [
+      "accordion",
+      "electricpiano",
+      "keyboard",
+      "organ",
+      "pad",
+      "piano",
+      "pipeorgan",
+      "rhodes",
+      "synthesizer"
+    ],
+    "lead": [
+      "acousticguitar",
+      "brass",
+      "cello",
+      "clarinet",
+      "classicalguitar",
+      "electricguitar",
+      "flute",
+      "guitar",
+      "harmonica",
+      "harp",
+      "horn",
+      "oboe",
+      "saxophone",
+      "strings",
+      "trombone",
+      "trumpet",
+      "viola",
+      "violin"
+    ],
+    "vocal": [
+      "voice"
+    ],
+    "fx": [],
+    "other": []
+  }
+}

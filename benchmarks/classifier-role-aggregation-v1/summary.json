@@ -1,0 +1,81 @@
+{
+  "state": "numerical transformation only; not role validation",
+  "predictions": 480,
+  "native_failures": 0,
+  "source_ledger": "benchmarks/classifier-feasibility-v3/essentia-heldout.json",
+  "source_sha256": "f42bd98da0f6596ab980e80f53e99b4b369b930d2f7b3d92131239cd3929f55c",
+  "ignored_export": "data/processed/essentia-musa-role-sums-v1.json",
+  "export_sha256": "2f60cb932582dec9072f348dac0a3b9a7b5ee8d735967f250cbe37c6bcd15061",
+  "mapping_sha256": "ad2d58364b51139566441a04e267ae209a2d84e0b09c215ef316775cf1c6f6ee",
+  "source_code_sha256": {
+    "src/musa/screening/roles.py": "b8ce4f2c78306e360df693f8438ef95a0d6f5116574b6cca226b5a2bf428f3c4",
+    "src/musa/screening/essentia_roles_v1.json": "7d76f09a26a70876079d857b8ced087839321de55367d5fce430da747b847752",
+    "scripts/aggregate_classifier_roles.py": "a0ef61fecf73ee51c5010c1f326d494477f489d335543be39073359f4c1b5db1"
+  },
+  "role_score_distributions": {
+    "bass": {
+      "known": 480,
+      "null": 0,
+      "above_one": 0,
+      "minimum": 0.01290139090269804,
+      "maximum": 0.8109493879601359,
+      "median": 0.23194380104541779
+    },
+    "drums": {
+      "known": 480,
+      "null": 0,
+      "above_one": 1,
+      "minimum": 0.010323370224796236,
+      "maximum": 1.0250809229910374,
+      "median": 0.2964545034337789
+    },
+    "keys": {
+      "known": 480,
+      "null": 0,
+      "above_one": 55,
+      "minimum": 0.09174569597962545,
+      "maximum": 1.2669668751768768,
+      "median": 0.5946254275040701
+    },
+    "lead": {
+      "known": 480,
+      "null": 0,
+      "above_one": 190,
+      "minimum": 0.05360876489430666,
+      "maximum": 2.2977263641078025,
+      "median": 0.8618521771859378
+    },
+    "vocal": {
+      "known": 480,
+      "null": 0,
+      "above_one": 0,
+      "minimum": 0.0017639140132814646,
+      "maximum": 0.7299906611442566,
+      "median": 0.06100091524422169
+    },
+    "fx": {
+      "known": 0,
+      "null": 480,
+      "above_one": 0,
+      "minimum": null,
+      "maximum": null,
+      "median": null
+    },
+    "other": {
+      "known": 0,
+      "null": 480,
+      "above_one": 0,
+      "minimum": null,
+      "maximum": null,
+      "median": null
+    }
+  },
+  "unmapped_labels": [
+    "beat",
+    "bell",
+    "computer",
+    "orchestra",
+    "sampler"
+  ],
+  "accuracy_or_calibration_evaluated": false
+}

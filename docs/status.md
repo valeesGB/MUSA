@@ -1,5 +1,23 @@
 # Current status
 
+## Classifier output alignment — 2026-11-08
+
+User-requested [raw subclass sums](design/classifier-role-score-sums.md) are
+implemented as a separate configurable Essentia adapter. Default family proxies
+produce bass/drums/keys/lead/vocal scores; fx/other remain null, and five ambiguous
+native labels remain explicitly unmapped. Sums can exceed one and are not calibrated
+probabilities, validated FSLD roles or automatic decisions. Retrieval labels,
+rankings, native inference and all v1/v2/v3 evidence remain unchanged.
+
+[Verification](experiments/2026-11-08-classifier-role-score-sums.md): 236 tests pass
+(two existing warnings), all 480 native records preserved with exact role-sum
+replay, packaged JSON resource imports from the built wheel, prior artifact hashes
+and Markdown/diff checks pass. The augmented export is under ignored data/; the
+mapping/receipt are versioned. Delivery continues in
+[PR #68](https://github.com/valeesGB/MUSA/pull/68), open and unmerged; issue #57 open.
+Next: separately validate proposed role scores before fitting/adopting role
+thresholds. No generation, relabeling, retrieval evaluation or full pilot was run.
+
 ## TASK-027 precision confirmation v3 — 2026-11-08
 
 [Fresh reference confirmation](experiments/2026-11-08-classifier-precision-confirmation.md)

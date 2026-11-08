@@ -109,3 +109,13 @@ to preparation for small, independently labeled generated-domain validation;
 generation prompts and classifier agreement never provide labels. No full
 six-target generation/retrieval pilot or production freeze is authorized. Genuine
 independent listening annotations and verified generation resources remain required.
+
+## Classifier output-alignment requirement — 2026-11-08
+
+The user requests MUSA-aligned classifier outputs by summing subclass scores.
+Implement a separate configurable output adapter, retaining native evidence. Raw
+multilabel sums may exceed one and must not be presented as calibrated probabilities.
+The [default family profile](design/classifier-role-score-sums.md) is an explicit
+heuristic implementation choice; FSLD chords/melody semantics and independent role
+validation remain separate. This authorizes score postprocessing, not new role
+truth, inherited thresholds, catalog relabeling or a full pilot.

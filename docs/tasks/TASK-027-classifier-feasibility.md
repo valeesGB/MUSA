@@ -127,7 +127,24 @@ is reviewable, but generation runtime/checkpoint and two independent listeners
 remain unavailable in project records. The user was asked for those resources;
 no audio generation or fabricated human labels. PR #68 remains open and unmerged.
 
+## Output score alignment — 2026-11-08
+
+User requests summed subclass scores aligned with MUSA. The separate
+[adapter and configurable profile](../design/classifier-role-score-sums.md) expose
+raw family-proxy scores for bass/drums/keys/lead/vocal and null unsupported fx/other.
+It retains native vectors, contributions and five unmapped labels; missing native
+labels/invalid scores fail explicitly. No new role classifier, ground truth,
+calibration or threshold adoption is implied. Full retrieval defaults are unchanged.
+
+[Verification](../experiments/2026-11-08-classifier-role-score-sums.md): 236 tests
+pass (two existing warnings), exact transformation replay for 480 saved Essentia
+records, native/prior-artifact preservation, built-wheel JSON loading and link/diff
+checks pass. The new mapping and receipt are versioned separately; no v1/v2/v3
+artifact is rewritten. Delivery remains PR #68, open and unmerged.
+
 ## Blockers and next action
+
+- Role-sum semantics/thresholds require separate role-annotation validation before adoption.
 
 - Generated-domain suitability remains not yet validated. TASK-028 must retain
   class-specific uncertainty and the missing strings-section reference gap;
@@ -155,3 +172,5 @@ Register later substantive specifications in their owning indexes.
 - 2026-11-08: Continued #57 in PR #68; preserve v1, audit inference and reassess presence under predeclared v2 with new independent references. See the dated experiment for acceptance evidence and limitations.
 
 - 2026-11-08: V3 confirms three reference-domain pairs on 480 fresh artist-separated clips; PANNs guitar abstains, strings remains insufficient. Generated-domain preparation awaits actual generation/listening resources.
+
+- 2026-11-08: Added user-requested configurable MUSA role-score summation adapter; native evidence retained, role validity unmeasured.

@@ -199,3 +199,12 @@ independent audio; no substitution or full six-target go. A separate bounded
 generated-domain diagnostic plan is prepared; generator/listener resources are
 pending. No full pilot is enabled; TASK-028–035 remain todo. Delivery continues
 in PR #68, open and unmerged.
+
+## Classifier output alignment — 2026-11-08
+
+TASK-027 now includes the user-requested [role-score sum adapter](../design/classifier-role-score-sums.md).
+It is a configurable postprocessing layer, with role/instrument semantics explicit
+and all prior native artifacts unchanged. Summed scores are not probabilities or
+validated role decisions; new role thresholds need separate evidence. Production
+screening/TASK-031, the six-target gate and full pilot remain unstarted. Delivery
+continues in PR #68, open and unmerged.

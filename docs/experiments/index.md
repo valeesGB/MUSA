@@ -42,3 +42,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Classifier presence reassessment](2026-11-08-classifier-presence-feasibility.md): v1 preservation, audited inference, exploratory duration diagnostics and independent predeclared v2 presence assessment.
 
 - [Precision-focused confirmation v3](2026-11-08-classifier-precision-confirmation.md): predeclared constrained thresholds, fresh 480-reference assessment, paired F1 comparators and strings access audit.
+
+- [Role-score summation verification](2026-11-08-classifier-role-score-sums.md): 480 preserved Essentia records, exact numeric replay, above-one sums, packaged mapping and 236 passing tests.

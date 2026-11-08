@@ -274,3 +274,15 @@ benefit. Reference eligibility permits only the separately planned generated-dom
 diagnostic, conditional on verified generation resources and independent listeners.
 Do not generalize 50/50 reference precision to unknown deployment prevalence or
 promote the PANNs guitar descriptive comparator after observing confirmation.
+
+## Classifier role-score aggregation — 2026-11-08
+
+Implement the user's requested raw subclass summation in a separate, versioned
+[adapter](design/classifier-role-score-sums.md), matching native labels by name and
+retaining per-label contributions/unmapped scores. Use instrument-family proxies
+as the configurable default; do not equate instrument identity with FSLD chords or
+melody. Leave unsupported fx/other groups null and native failures null. Reject
+missing labels/invalid vectors rather than silently inserting zeros. Preserve sums
+above one without clipping, normalization, argmax or old-threshold reuse: overlapping
+sigmoid outputs are not disjoint probabilities. This changes output representation,
+not retrieval defaults, native inference or established validation evidence.
