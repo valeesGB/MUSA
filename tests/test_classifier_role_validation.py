@@ -46,3 +46,19 @@ def test_argmax_is_separate_with_failure_abstention():
     assert r['confusion']['keys']['lead']==1
     assert r['confusion']['lead']['failure']==1
     assert r['accuracy']==0 and not r['production_rule']
+
+
+def test_native_failure_is_retained_without_poisoning_subsequent_predictions():
+    calls=[]
+    def factory():
+        state={'poisoned':False};calls.append(state)
+        def predict(path):
+            if path=='short':state['poisoned']=True
+            if state['poisoned']:raise RuntimeError('poisoned native graph')
+            return [7.]
+        return ['x'],lambda p:p,predict,state
+    model=v.RecoveringModel(factory)
+    with pytest.raises(RuntimeError):model('short')
+    assert len(calls)==1  # The failed sample is not retried or silently replaced.
+    assert model('normal')==[7.]
+    assert len(calls)==2 and model.reinitializations==1

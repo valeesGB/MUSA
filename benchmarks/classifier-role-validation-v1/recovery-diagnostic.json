@@ -1,0 +1,17 @@
+[
+  {
+    "id": "fsld:113625",
+    "fresh_model": false,
+    "error": "In TensorflowPredictEffnetDiscogs.compute: TensorflowPredict: Error running the Tensorflow session. Input to reshape is a tensor with 1280 values, but the requested shape has 81920\n\t [[{{node Reshape_16}}]]"
+  },
+  {
+    "id": "fsld:381292",
+    "fresh_model": false,
+    "error": "In TensorflowPredictEffnetDiscogs.compute: TensorflowPredict: Error running the Tensorflow session. Input to reshape is a tensor with 1280 values, but the requested shape has 81920\n\t [[{{node Reshape_16}}]]"
+  },
+  {
+    "id": "fsld:381292",
+    "fresh_model": true,
+    "error": null
+  }
+]

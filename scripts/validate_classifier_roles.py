@@ -173,6 +173,27 @@ def frozen_git(paths):
         if hashlib.sha256(b).hexdigest()!=sha(p):raise ValueError('commit frozen inputs before inference')
 
 
+class RecoveringModel:
+    """Discard native state after an exception; never retry/drop the failed clip."""
+    def __init__(self,factory):
+        self.factory=factory;self.failed=True;self.vocabulary=None;self.reinitializations=-1
+        self._reset()
+
+    def _reset(self):
+        vocab,load,predict,context=self.factory()
+        if self.vocabulary is not None and vocab!=self.vocabulary:
+            raise ValueError('vocabulary changed during recovery')
+        self.vocabulary=vocab;self.load=load;self.predict=predict;self.context=context
+        self.failed=False;self.reinitializations+=1
+
+    def __call__(self,path):
+        if self.failed:self._reset()
+        try:return self.predict(self.load(path))
+        except Exception:
+            self.failed=True
+            raise
+
+
 def infer(protocol,split):
     protocol,refs=inputs();path=OUT/f'{split}-predictions.json'
     if path.exists():raise FileExistsError('preserve inspected predictions')
@@ -182,7 +203,7 @@ def infer(protocol,split):
         if frozen['development_sha256']!=sha(OUT/'development-predictions.json'):raise ValueError('development changed')
         freeze += [OUT/'thresholds.json',OUT/'development-predictions.json']
     frozen_git(freeze)
-    vocab,load,predict,_=setup_model('essentia');mapping=read(OUT/'mapping.json')
+    model=RecoveringModel(lambda:setup_model('essentia'));vocab=model.vocabulary;mapping=read(OUT/'mapping.json')
     artifact=dict(vocabulary=vocab,inputs_sha256={p.name:sha(p) for p in freeze},
         runner_sha256=sha(Path(__file__)),predictions=[])
     for row in refs[split]:
@@ -190,13 +211,13 @@ def infer(protocol,split):
         try:
             audio=ROOT/row['path']
             if sha(audio)!=row['sha256']:raise ValueError('reference audio changed')
-            scores=np.asarray(predict(load(audio)))
+            scores=np.asarray(model(audio))
             aggregation=aggregate_role_scores(vocab,scores,mapping=mapping)
             result=dict(scores=scores.tolist(),error=None,musa_role_aggregation=aggregation)
         except Exception as exc:
             error=f'{type(exc).__name__}: {exc}'
             result=dict(scores=None,error=error,musa_role_aggregation=aggregate_role_scores(vocab,None,mapping=mapping,error=error))
-        artifact['predictions'].append(dict(id=row['id'],seconds=time.perf_counter()-started,**result))
+        artifact['predictions'].append(dict(id=row['id'],seconds=time.perf_counter()-started,reinitializations_so_far=model.reinitializations,**result))
         write(path,artifact)
     if split=='development':fit(protocol)
 
