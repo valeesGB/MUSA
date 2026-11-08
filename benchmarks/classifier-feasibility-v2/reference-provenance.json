@@ -1,0 +1,75 @@
+{
+  "archive_sha256": "cb6831f7fb2bfc6653f187a5dc9255f147eda6e48f570d6f43382587888a0cc6",
+  "metadata_sha256": {
+    "openmic-2018-aggregated-labels.csv": "2bf15208c41324b9f73f5981be8cfdb00a190dfdff823b0bdee3e95d898dbfe1",
+    "openmic-2018-metadata.csv": "efb8e3120c1a379e74264ceaa51c04afa94f85c64704a622b36743180ef4f1fd",
+    "checksums": "09d0d18035d69c63f2d883332465dba248b525c0909e9718f189e85699c64862"
+  },
+  "protocol_sha256": "6103c8785f38f44830b0d42b8bb5e9dce0c049c29f78dde845dc87c8226fd02c",
+  "coverage": {
+    "development": {
+      "piano": {
+        "0": 30,
+        "1": 36,
+        "None": 186
+      },
+      "guitar": {
+        "0": 30,
+        "1": 35,
+        "None": 187
+      },
+      "bass": {
+        "0": 33,
+        "1": 30,
+        "None": 189
+      },
+      "drums": {
+        "0": 30,
+        "1": 31,
+        "None": 191
+      },
+      "strings": {
+        "0": 0,
+        "1": 0,
+        "None": 252
+      },
+      "synthesizer": {
+        "0": 30,
+        "1": 30,
+        "None": 192
+      }
+    },
+    "heldout": {
+      "piano": {
+        "0": 33,
+        "1": 30,
+        "None": 187
+      },
+      "guitar": {
+        "0": 31,
+        "1": 33,
+        "None": 186
+      },
+      "bass": {
+        "0": 33,
+        "1": 30,
+        "None": 187
+      },
+      "drums": {
+        "0": 30,
+        "1": 31,
+        "None": 189
+      },
+      "strings": {
+        "0": 0,
+        "1": 0,
+        "None": 250
+      },
+      "synthesizer": {
+        "0": 30,
+        "1": 30,
+        "None": 190
+      }
+    }
+  }
+}
