@@ -44,3 +44,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Precision-focused confirmation v3](2026-11-08-classifier-precision-confirmation.md): predeclared constrained thresholds, fresh 480-reference assessment, paired F1 comparators and strings access audit.
 
 - [Role-score summation verification](2026-11-08-classifier-role-score-sums.md): 480 preserved Essentia records, exact numeric replay, above-one sums, packaged mapping and 236 passing tests.
+
+- [FSLD aggregate-role validation](2026-11-08-fsld-role-score-validation.md): predeclared role-score assessment, native error recovery with preserved initial attempts and grouped uncertainty.

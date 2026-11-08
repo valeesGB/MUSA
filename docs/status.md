@@ -1,5 +1,32 @@
 # Current status
 
+## FSLD validation of summed role scores — 2026-11-08
+
+[Predeclared FSLD assessment](experiments/2026-11-08-fsld-role-score-validation.md)
+finds that the current raw-sum mapping **is not validated as a MUSA role classifier**.
+339 eligible annotated loops, uploader/byte-separated development 163 and held-out
+176, fixed mapping and development-only thresholds. Held-out P/R: bass 0.227/0.625,
+drums 0.571/0.720, keys 0.251/0.977, lead 0.286/1.000. No role meets precision/AP
+criteria, independently of native short-clip failures. Keys/lead rank poorly and
+predict nearly everything; raw argmax accuracy is 22.7%.
+
+Native inference error isolation is corrected: a sub-second clip previously
+poisoned later predictions. Initial failed attempt and diagnostic are preserved;
+model state now restarts before the next clip, without retries, padding or dropping.
+Corrected coverage is 336/339, with three genuine sub-second failures. All 40
+initially successful vectors reproduce exactly. [Metrics and uncertainty](../benchmarks/classifier-role-validation-v1/metrics.md)
+retain every reference/failure and uploader-cluster intervals. Vocal lacks positive
+support; fx/other remain unsupported.
+
+243 tests pass (two existing warnings), deterministic replay, source/model and
+prior-artifact checks, split/annotation integrity and Markdown/diff checks pass.
+Delivery: [PR #68](https://github.com/valeesGB/MUSA/pull/68), open and unmerged;
+issue #57 open. The raw-sum adapter remains numerically correct and experimental;
+no current role threshold, catalog label or retrieval default is adopted/changed.
+Next: separate role-aware modeling with untouched groups/labels, and explicit
+short-clip preprocessing validation. Prior instrument-presence findings remain;
+no generated audio or full generation/retrieval pilot was run.
+
 ## Classifier output alignment — 2026-11-08
 
 User-requested [raw subclass sums](design/classifier-role-score-sums.md) are

@@ -286,3 +286,24 @@ missing labels/invalid vectors rather than silently inserting zeros. Preserve su
 above one without clipping, normalization, argmax or old-threshold reuse: overlapping
 sigmoid outputs are not disjoint probabilities. This changes output representation,
 not retrieval defaults, native inference or established validation evidence.
+
+## Role-score validation protocol — 2026-11-08
+
+Use [frozen FSLD role-eligible references](datasets/fsld-role-validation.md) to test
+the requested subclass sums against musical-role annotations, instead of reusing
+instrument-presence labels as role truth. Split uploader/duplicate-byte components,
+cap per-role/uploader contributions, freeze the existing mapping and fit thresholds
+only on development. Include raw candidates above one and report cluster uncertainty,
+coverage and all failures. Preserve the original failed development pass and isolate
+native exceptions by recreating model state before the next clip; do not retry/drop
+failed clips or change preprocessing after outcomes. Complete-inference adoption
+failure and role-discrimination evidence are distinct; neither proves global
+classifier incapability. No role or retrieval default is adopted from registration.
+
+
+Role-validation outcome: [FSLD evidence](experiments/2026-11-08-fsld-role-score-validation.md)
+fails acceptance for the current sums on all four tested roles. Keep the adapter
+experimental and preserve negative findings; do not adopt fitted role thresholds
+or change retrieval/catalog labels. This is a profile/domain-specific assessment,
+not a general classifier incapability claim. Independent future confirmation must
+use untouched groups; short-clip handling also requires explicit validation.

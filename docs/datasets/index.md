@@ -28,3 +28,5 @@ musical correctness remains independently unvalidated.
 
 | [Precision references v3](classifier-precision-references.md) | Fresh artist-separated piano/guitar strata and standardized precision population | Recorded TASK-027 v3 |
 | [Strings reference access](strings-reference-access.md) | Actual MedleyDB section labels, official-release counts and audio-access gaps | Recorded source/access audit; insufficient evidence |
+
+- [FSLD role validation](fsld-role-validation.md): frozen role-eligible loop references and uploader/byte-separated splits; source-annotation agreement, not re-adjudicated truth.

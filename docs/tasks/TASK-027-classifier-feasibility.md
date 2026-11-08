@@ -142,9 +142,30 @@ records, native/prior-artifact preservation, built-wheel JSON loading and link/d
 checks pass. The new mapping and receipt are versioned separately; no v1/v2/v3
 artifact is rewritten. Delivery remains PR #68, open and unmerged.
 
+## Semantic role validation — 2026-11-08
+
+User requests role validation beyond summation correctness. The [FSLD assessment](../experiments/2026-11-08-fsld-role-score-validation.md)
+freezes the existing mapping and 339 audit-eligible references, separated by uploader/
+byte components. Protocol `f138d75`, references/initial implementation `9978285`,
+recovery fix `07fe817`, development thresholds `d3ea5e7`, all before the corresponding
+inference stages; held-out never fits thresholds.
+
+No tested role meets precision/AP gates: held-out P/R bass 0.227/0.625,
+drums 0.571/0.720, keys 0.251/0.977, lead 0.286/1.000. Argmax accuracy is 22.7%.
+The original development error cascade is preserved and isolated; corrected native
+coverage is 336/339 with three genuine sub-second failures. Score discrimination
+fails acceptance separately from inference completeness. Vocal/FX/other gaps remain.
+
+243 tests and deterministic replay pass, with native/source/split integrity and
+prior-artifact preservation. Keep sums experimental; no calibrated probabilities,
+validated musical-role classifier or production threshold adoption. A future model/
+mapping needs new predeclared role data and untouched groups. PR #68 remains open,
+unmerged; previous instrument-level results and retrieval defaults remain unchanged.
+
 ## Blockers and next action
 
-- Role-sum semantics/thresholds require separate role-annotation validation before adoption.
+- The frozen role-sum profile failed role validation; do not adopt its experimental thresholds.
+- Future role-aware modeling and short-clip handling require separate predeclared validation.
 
 - Generated-domain suitability remains not yet validated. TASK-028 must retain
   class-specific uncertainty and the missing strings-section reference gap;
@@ -179,3 +200,5 @@ Register later substantive specifications in their owning indexes.
   all 480 native column sums exact, CLI failures/overwrite handling and three live
   Essentia audio replays exact. Added repeatable verifier; installed only local musa
   in the isolated screening environment. Role semantics remain unvalidated.
+
+- 2026-11-08: Validated current sums on 339 role-eligible FSLD loops; no role meets acceptance. Retained native failure cascade/recovery and all negative score findings.

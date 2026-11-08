@@ -3,8 +3,9 @@
 ## State
 
 Implemented experimental output adapter, requested by the user. Numerical summation
-is verified; instrument-family mappings are heuristic, not validated FSLD role
-classifiers or production screening decisions.
+is verified. The subsequent [FSLD assessment](../experiments/2026-11-08-fsld-role-score-validation.md)
+does not validate the current family mapping for any tested role; it remains
+experimental and supplies no production screening decisions.
 
 ## Updated
 
@@ -106,7 +107,15 @@ columns with NumPy and optionally replays three existing audio clips through the
 pinned model. Omit `--live` for saved-score verification without audio/model loading.
 Its functional result does not validate the role mapping or choose thresholds.
 
-## Next validation
+## Role-validation outcome and next work
+
+The [frozen FSLD role assessment](../experiments/2026-11-08-fsld-role-score-validation.md)
+finds weak precision for all four primary roles and poor keys/lead ranking. Preserve
+the raw-sum API, but do not equate it with a validated role classifier or promote
+its fitted experimental thresholds. Native short-clip errors and all initial/
+corrected attempts are retained. Prior instrument-presence validation does not
+transfer to musical roles.
+
 
 Before adopting role thresholds, predeclare a separate evaluation against suitable
 role annotations, with provenance eligibility, grouped development/untouched

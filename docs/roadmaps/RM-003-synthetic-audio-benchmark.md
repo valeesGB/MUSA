@@ -208,3 +208,14 @@ and all prior native artifacts unchanged. Summed scores are not probabilities or
 validated role decisions; new role thresholds need separate evidence. Production
 screening/TASK-031, the six-target gate and full pilot remain unstarted. Delivery
 continues in PR #68, open and unmerged.
+
+## FSLD role-score assessment — 2026-11-08
+
+The user-requested [semantic role validation](../experiments/2026-11-08-fsld-role-score-validation.md)
+does not support the current family-sum mapping: all four tested roles fail the
+predeclared precision/AP gates on uploader-separated FSLD references. Retain the
+numerical adapter and prior instrument findings, but adopt no role threshold or
+retrieval change. Native failure cascade/recovery and remaining short-clip failures
+are disclosed separately from score discrimination. Vocal/FX/other gaps remain.
+Future role-aware modeling needs new predeclared data/untouched groups. PR #68
+remains open and unmerged; the full pilot remains disabled.

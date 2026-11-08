@@ -1,0 +1,10 @@
+{
+  "initial_attempts": 163,
+  "initial_successes": 40,
+  "initial_failures": 123,
+  "corrected_attempts": 163,
+  "corrected_failures": 2,
+  "successful_native_vectors_replay_exactly": 40,
+  "references_or_mapping_changed": false,
+  "failed_clip_retry": false
+}

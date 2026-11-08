@@ -119,3 +119,12 @@ The [default family profile](design/classifier-role-score-sums.md) is an explici
 heuristic implementation choice; FSLD chords/melody semantics and independent role
 validation remain separate. This authorizes score postprocessing, not new role
 truth, inherited thresholds, catalog relabeling or a full pilot.
+
+## Aggregated musical-role validation authorization — 2026-11-08
+
+The user requests validation of the summed MUSA role scores, beyond numerical
+verification. This authorizes the [bounded FSLD reference assessment](experiments/2026-11-08-fsld-role-score-validation.md),
+with source-eligible role annotations, grouped splits, fixed mapping and predeclared
+threshold/uncertainty rules. Preserve existing experiment/catalog artifacts and
+negative findings. This is reference annotation agreement, not new human acoustic
+adjudication, generated-domain validation or a full generation/retrieval pilot.
