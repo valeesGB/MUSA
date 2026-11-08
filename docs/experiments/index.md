@@ -40,3 +40,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
 
 - [Classifier presence reassessment](2026-11-08-classifier-presence-feasibility.md): v1 preservation, audited inference, exploratory duration diagnostics and independent predeclared v2 presence assessment.
+
+- [Precision-focused confirmation v3](2026-11-08-classifier-precision-confirmation.md): predeclared constrained thresholds, fresh 480-reference assessment, paired F1 comparators and strings access audit.

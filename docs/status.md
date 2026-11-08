@@ -1,5 +1,37 @@
 # Current status
 
+## TASK-027 precision confirmation v3 — 2026-11-08
+
+[Fresh reference confirmation](experiments/2026-11-08-classifier-precision-confirmation.md)
+passes the predeclared reference gate for **Essentia piano, Essentia guitar and
+PANNs piano**. V1/v2 artifacts are unchanged. 480 new ten-second OpenMIC clips
+exclude all 502 previous artists; each target has 120 explicit positives and
+120 negatives. Both models complete all 480 clips without failures (960 vectors).
+Protocol, references and development-only thresholds were committed before inference.
+
+[Per-class report](../benchmarks/classifier-feasibility-v3/metrics.md): P/R are
+0.951/0.967, 0.939/0.775 and 0.921/0.975 respectively. Adjusted reference-precision
+lower bounds are 0.880, 0.844 and 0.845 at standardized 50/50 prevalence, not
+unknown deployment prevalence. All three thresholds equal their v2 F1 values;
+there is no demonstrated operating-point improvement from changing the objective.
+PANNs guitar abstains at development under the fixed constraints; its F1 comparator
+is descriptive only. Preserve this negative result.
+
+[Strings audit](datasets/strings-reference-access.md) verifies actual section
+metadata: eight official MedleyDB recording/artist groups, none in the acquired
+public sample; full audio needs owner access and support remains insufficient.
+No solo-instrument substitution or strings inference. Bass/drums/synthesizer retain
+v2 findings; full six-target adoption remains unvalidated.
+
+219 tests pass (two existing warnings), deterministic replay, model/prior-artifact
+hashes, changed Markdown targets and diff checks pass. Delivery:
+[PR #68](https://github.com/valeesGB/MUSA/pull/68), open and unmerged; issue #57 open.
+[Bounded generated-domain diagnostic plan](evaluation/generated-presence-followup.md)
+is prepared, but a generator/checkpoint and independent listeners/annotations are
+not available in project records; user input on these resources is pending.
+No generated audio, participant collection, full pilot or retrieval run occurred.
+TASK-028–035 remain todo; reference eligibility alone enables no production freeze.
+
 ## TASK-027 classifier presence reassessment — 2026-11-08
 
 Continued [issue #57](https://github.com/valeesGB/MUSA/issues/57) in existing

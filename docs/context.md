@@ -98,3 +98,14 @@ OpenMIC reference download and classifier inference in the [v2 assessment](exper
 Presence and exclusivity are separate questions; prompts are never reference truth.
 V1 no-go means not yet validated, not general incapability. No full generation/
 retrieval pilot is authorized; no generated audio has been tested in either version.
+
+## Precision-focused follow-up authorization — 2026-11-08
+
+The user approved a precision-focused piano/guitar follow-up, fresh independent
+confirmation with sample-size planning and parallel strings-reference acquisition.
+[V3](experiments/2026-11-08-classifier-precision-confirmation.md) reuses development
+scores only and preserves prior evidence. A reference-eligible class may proceed
+to preparation for small, independently labeled generated-domain validation;
+generation prompts and classifier agreement never provide labels. No full
+six-target generation/retrieval pilot or production freeze is authorized. Genuine
+independent listening annotations and verified generation resources remain required.

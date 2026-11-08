@@ -1,0 +1,337 @@
+{
+  "state": "source and access audit; no classifier validation",
+  "metadata_revision": "537bb7bad0601fc58e4fff8404f71658b86ef60e",
+  "audit_script_sha256": "0a15dcc883f0ff2ef53aefee598d06af3a333aaaa77c47ff78017c9446140e38",
+  "metadata_files": 330,
+  "tracklist_sha256": {
+    "v1": "62ad6904fbdeaa0157465241bc8ad01a0d2201ec6a8959db4709687ee5217fe6",
+    "v2": "71f99d1068c600a2684b61ae8fb981dd4942251c9c51342475095313a2fe6ab7",
+    "extra": "8295b91e232197819cb30e20cb90d3f0a7d7eecbc153ce582990928e4606cf67"
+  },
+  "all_string_section_records": [
+    {
+      "track": "AlexanderRoss_VelvetCurtain",
+      "artist": "Alexander Ross",
+      "release": "v1",
+      "has_bleed": "no",
+      "metadata_sha256": "61291debb546dd2a9779db2bae2b9e06a20073f578e0f9aa01f8a2fd6b7c2c97",
+      "stems": [
+        {
+          "id": "S08",
+          "labels": [
+            "string section"
+          ],
+          "filename": "AlexanderRoss_VelvetCurtain_STEM_08.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "ArcadeFire_BlackMirror",
+      "artist": "Arcade Fire",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "4a5e25ac991a33babad50e6fcfdf70093e34bd3acca0134c2bed4b7402f55f1a",
+      "stems": [
+        {
+          "id": "S05",
+          "labels": [
+            "string section",
+            "woodwind section",
+            "harp"
+          ],
+          "filename": "ArcadeFire_BlackMirror_STEM_05.wav",
+          "mixed_stem": true
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "CarrieUnderwood_HomeSweetHome",
+      "artist": "Carrie Underwood",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "9601b182ad49860fd5e66034ba3931e667acf866a213a86ff383850b3d3d3742",
+      "stems": [
+        {
+          "id": "S07",
+          "labels": [
+            "string section"
+          ],
+          "filename": "CarrieUnderwood_HomeSweetHome_STEM_07.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "CassandraJenkins_PerfectDay",
+      "artist": "Cassandra Jenkins",
+      "release": "v2",
+      "has_bleed": "no",
+      "metadata_sha256": "122677ef713a582764f5dea3c0772430166609328abb314475882605fb711f82",
+      "stems": [
+        {
+          "id": "S01",
+          "labels": [
+            "string section"
+          ],
+          "filename": "CassandraJenkins_PerfectDay_STEM_01.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "EthanHein_GirlOnABridge",
+      "artist": "Ethan Hein",
+      "release": "v1",
+      "has_bleed": "no",
+      "metadata_sha256": "b91e24d6d8bf76bb8c2ead1ed44681093cf36b280aabec211e3f833a6b2ff508",
+      "stems": [
+        {
+          "id": "S04",
+          "labels": [
+            "string section"
+          ],
+          "filename": "EthanHein_GirlOnABridge_STEM_04.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "JoelHelander_Definition",
+      "artist": "Joel Helander",
+      "release": "v1",
+      "has_bleed": "yes",
+      "metadata_sha256": "83a3a180da3f5b594b37e155247887bc57a37474a626c7d16a13d4926c6f7f79",
+      "stems": [
+        {
+          "id": "S06",
+          "labels": [
+            "string section"
+          ],
+          "filename": "JoelHelander_Definition_STEM_06.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "LadyGaga_BornThisWay",
+      "artist": "Lady Gaga",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "ac6b54b9ff60cb55af0fd63c4da774e33f9834adc9ef3cb9e911b99878c0ceed",
+      "stems": [
+        {
+          "id": "S05",
+          "labels": [
+            "string section",
+            "synthesizer"
+          ],
+          "filename": "LadyGaga_BornThisWay_STEM_05.wav",
+          "mixed_stem": true
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "LewisAndClarke_TheSilverSea",
+      "artist": "Lewis And Clarke",
+      "release": "v2",
+      "has_bleed": "yes",
+      "metadata_sha256": "7c136cd1564ceafd614dcda53b33adc3f5fc38715abc64a705c57a4c4d5563a5",
+      "stems": [
+        {
+          "id": "S02",
+          "labels": [
+            "string section"
+          ],
+          "filename": "LewisAndClarke_TheSilverSea_STEM_02.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "LinkinPark_InTheEnd",
+      "artist": "Linkin Park",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "ba862ef21c82ab968d6da456e8db99692cd351825f962d4eb7bb5520350ba51c",
+      "stems": [
+        {
+          "id": "S05",
+          "labels": [
+            "piano",
+            "string section"
+          ],
+          "filename": "LinkinPark_InTheEnd_STEM_05.wav",
+          "mixed_stem": true
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "Lushlife_ToynbeeSuite",
+      "artist": "Lushlife",
+      "release": "v1",
+      "has_bleed": "no",
+      "metadata_sha256": "982bc2cf6c7b38115f9e5e4f106ce226f75ad22f97c0c706ec9157aba52ae654",
+      "stems": [
+        {
+          "id": "S24",
+          "labels": [
+            "string section"
+          ],
+          "filename": "Lushlife_ToynbeeSuite_STEM_24.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "MarvinGaye_IHeardItThroughTheGrapevine",
+      "artist": "Marvin Gaye",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "52b40cab96ba271bedc3dbe6fd5a14c03ca1094ad6eae7b63ff96affc85e6758",
+      "stems": [
+        {
+          "id": "S02",
+          "labels": [
+            "synthesizer",
+            "string section"
+          ],
+          "filename": "MarvinGaye_IHeardItThroughTheGrapevine_STEM_02.wav",
+          "mixed_stem": true
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "MarvinGaye_WhatsGoingOn",
+      "artist": "Marvin Gaye",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "f3ff2f316513d9178224f41bc91a7608e76ec31fb066247b643722044345b6a6",
+      "stems": [
+        {
+          "id": "S04",
+          "labels": [
+            "string section"
+          ],
+          "filename": "MarvinGaye_WhatsGoingOn_STEM_04.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "MatthewEntwistle_FairerHopes",
+      "artist": "Matthew Entwistle",
+      "release": "v1",
+      "has_bleed": "no",
+      "metadata_sha256": "27ccbba38e42ccb908cec9b40998effa31c54bc7b40441a3b78f95cd21fa8761",
+      "stems": [
+        {
+          "id": "S15",
+          "labels": [
+            "string section"
+          ],
+          "filename": "MatthewEntwistle_FairerHopes_STEM_15.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "NightPanther_Fire",
+      "artist": "Night Panther",
+      "release": "v1",
+      "has_bleed": "no",
+      "metadata_sha256": "99165096f15d7b31c89906400f14a8ce20479afeb09f92aa62c65e27d202682c",
+      "stems": [
+        {
+          "id": "S09",
+          "labels": [
+            "string section"
+          ],
+          "filename": "NightPanther_Fire_STEM_09.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "TheBeatles_WithinYouWithoutYou",
+      "artist": "The Beatles",
+      "release": "extra",
+      "has_bleed": "yes",
+      "metadata_sha256": "420f4cda57bbbce2d0763c4f743f7f0dbc406307b07d5271ca284dcab7dda220",
+      "stems": [
+        {
+          "id": "S04",
+          "labels": [
+            "string section"
+          ],
+          "filename": "TheBeatles_WithinYouWithoutYou_STEM_04.wav",
+          "mixed_stem": false
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    },
+    {
+      "track": "VillagePeople_Ymca",
+      "artist": "Village People",
+      "release": "extra",
+      "has_bleed": "no",
+      "metadata_sha256": "741dee8a7ed85dca0fa967c9582f65ff54f62823e0b7dc9776778533827fa4f2",
+      "stems": [
+        {
+          "id": "S02",
+          "labels": [
+            "horn section",
+            "string section"
+          ],
+          "filename": "VillagePeople_Ymca_STEM_02.wav",
+          "mixed_stem": true
+        }
+      ],
+      "status": "candidate metadata only; clip presence/absence not adjudicated"
+    }
+  ],
+  "official_section_recordings": 8,
+  "official_section_artists": 8,
+  "official_release_counts": {
+    "v1": 6,
+    "v2": 2,
+    "extra": 8
+  },
+  "public_sample": {
+    "source": "https://zenodo.org/records/1438309",
+    "md5": "dbb5b4ff5122233915d04cab4486ead1",
+    "sha256": "603fa6cc6fc8d6dd0f5ffcc5bd97b8b2c74820e2498b1e44a285308e772d7910",
+    "metadata": [
+      {
+        "member": "MedleyDB_sample/Audio/Phoenix_ScotchMorris/Phoenix_ScotchMorris_METADATA.yaml",
+        "sha256": "6a12c1d7ff592e9464f518ba2fe5dd98f3a8501747f5131e9530840ecb1911a6",
+        "artist": "Phoenix",
+        "string_section_stems": []
+      },
+      {
+        "member": "MedleyDB_sample/Audio/LizNelson_Rainfall/LizNelson_Rainfall_METADATA.yaml",
+        "sha256": "ea5d97db36aedcb00c1863932bc2da7270c419607502d9ac0ef609210d78cf9c",
+        "artist": "Liz Nelson & Jennifer Davies",
+        "string_section_stems": []
+      }
+    ],
+    "section_recordings": 0
+  },
+  "access": "Public sample acquired; complete v1/v2 audio requires owner access via Zenodo. No access request sent.",
+  "annotation_limits": "Source taxonomy defines string section explicitly. Activity labels are stem-energy-derived and not manually corrected. Track/stem labels are not exhaustive per-clip presence/absence; bleed/mixed stems require review. Extra-collection metadata does not establish audio licensing or access.",
+  "disposition": "insufficient independent recording/artist support for confirmatory strings screening; no solo violin/cello substitution"
+}

@@ -103,11 +103,36 @@ full generation/retrieval pilot.
 Delivery continues in [PR #68](https://github.com/valeesGB/MUSA/pull/68), open and
 unmerged; issue #57 remains open pending review/merge.
 
+## Precision-focused confirmation — 2026-11-08
+
+User approved the next bounded study. [V3 experiment](../experiments/2026-11-08-classifier-precision-confirmation.md)
+and [report](../../benchmarks/classifier-feasibility-v3/metrics.md) record fresh
+120-positive/120-negative strata for piano/guitar, excluding every prior v2 artist.
+Both models complete all 480 references without failures. Protocol committed at
+`c5a0775`; both development-only threshold sets and manifest frozen at `de6100d`
+before new inference. All v1/v2 artifact hashes remain unchanged.
+
+Essentia piano/guitar and PANNs piano meet the adjusted reference gate; all three
+thresholds happen to equal their original F1 values. PANNs guitar abstains because
+no development candidate meets the fixed precision/support constraints. Its F1
+comparator is descriptive only. The precision policy itself shows no operating-point
+improvement. 219 tests pass with two existing warnings; replay, integrity and link
+checks pass. No generated-domain target is adopted.
+
+[Strings source/access audit](../datasets/strings-reference-access.md) finds eight
+official MedleyDB section recording/artist groups, none accessible in its public
+sample; full audio access and adequate independent support remain missing. Other
+original targets retain v2 findings. A [bounded generated-domain diagnostic plan](../evaluation/generated-presence-followup.md)
+is reviewable, but generation runtime/checkpoint and two independent listeners
+remain unavailable in project records. The user was asked for those resources;
+no audio generation or fabricated human labels. PR #68 remains open and unmerged.
+
 ## Blockers and next action
 
 - Generated-domain suitability remains not yet validated. TASK-028 must retain
   class-specific uncertainty and the missing strings-section reference gap;
   TASK-031 must not adopt diagnostic thresholds as production screening.
+- Resolve generator/listener availability for the separately planned bounded diagnostic.
 - Obtain independently adjudicated, target-domain presence labels and matched
   strings-section references before adoption. Treat both inspected held-out sets
   as unavailable for future confirmatory tuning; preserve negative findings.
@@ -128,3 +153,5 @@ Register later substantive specifications in their owning indexes.
 - 2026-11-07: Executed bounded independent CPU validation and source survey; completed with explicit no-go, no production-eligible targets.
 
 - 2026-11-08: Continued #57 in PR #68; preserve v1, audit inference and reassess presence under predeclared v2 with new independent references. See the dated experiment for acceptance evidence and limitations.
+
+- 2026-11-08: V3 confirms three reference-domain pairs on 480 fresh artist-separated clips; PANNs guitar abstains, strings remains insufficient. Generated-domain preparation awaits actual generation/listening resources.

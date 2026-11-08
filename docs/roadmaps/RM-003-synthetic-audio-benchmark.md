@@ -186,3 +186,16 @@ M1 is an assessment gate, not production screening adoption. TASK-028–035 rema
 todo; no generated-domain screen or full generation/retrieval pilot is enabled.
 Next: independently adjudicated target-domain references and strings-section
 coverage, or an explicit scoped stop. The task/experiment own detailed evidence.
+
+## Precision-focused confirmation — 2026-11-08
+
+[TASK-027 v3](../experiments/2026-11-08-classifier-precision-confirmation.md) confirms
+Essentia piano/guitar and PANNs piano on fresh reference strata; PANNs guitar abstains
+at development. These are reference-domain results at standardized prevalence, not
+production or generated-domain adoption. The three fitted thresholds equal v2 F1;
+no policy improvement is claimed. Prior artifacts and negative evidence remain.
+The strings access audit identifies actual section metadata but insufficient accessible
+independent audio; no substitution or full six-target go. A separate bounded
+generated-domain diagnostic plan is prepared; generator/listener resources are
+pending. No full pilot is enabled; TASK-028–035 remain todo. Delivery continues
+in PR #68, open and unmerged.

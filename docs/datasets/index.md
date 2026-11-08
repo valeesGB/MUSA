@@ -25,3 +25,6 @@ musical correctness remains independently unvalidated.
 [TASK-001](../tasks/TASK-001-catalog-audit.md), [local data layout](../../data/README.md).
 
 | [OpenMIC presence references](openmic-presence-feasibility.md) | Explicit partial presence/absence labels, grouped v2 references and six-target gaps | Recorded TASK-027 v2 |
+
+| [Precision references v3](classifier-precision-references.md) | Fresh artist-separated piano/guitar strata and standardized precision population | Recorded TASK-027 v3 |
+| [Strings reference access](strings-reference-access.md) | Actual MedleyDB section labels, official-release counts and audio-access gaps | Recorded source/access audit; insufficient evidence |

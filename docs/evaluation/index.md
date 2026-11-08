@@ -28,3 +28,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 - [Running benchmark v1](running-benchmark-v1.md): verified proxy/full invocation and output/resume semantics.
 - [Proxy results](../experiments/2026-11-05-proxy-evaluation.md): measured automatic comparisons; independent relevance remains unvalidated.
+
+- [Conditional generated-domain presence diagnostic](generated-presence-followup.md): proposed bounded follow-up after a v3 reference pass; generation resources and independent listeners remain required.

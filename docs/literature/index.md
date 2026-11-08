@@ -34,3 +34,5 @@ Earlier notes retain their own verification dates.
 [bibliography](../../thesis/bibliography.bib).
 
 - [OpenMIC-2018](openmic-2018.md): verified partial presence/absence source, vocabulary, terms and errata; TASK-027 v2.
+
+- [MedleyDB string sections](medleydb-string-sections.md): verified taxonomy, activity semantics, access, licensing and pinned source metadata.

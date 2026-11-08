@@ -253,3 +253,24 @@ annotations, grouped splits, expanded development-only thresholds and predeclare
 uncertainty gates. This supersedes interpreting the 2026-11-07 adoption no-go as
 a capability verdict. Exclusivity, strings sections and generated-domain adoption
 require separate evidence; no full pilot is enabled.
+
+## Precision-focused confirmation design — 2026-11-08
+
+Following the user's approval, [v3](../benchmarks/classifier-feasibility-v3/protocol.json)
+maximizes development recall subject to precision/support constraints, with explicit
+abstention. Use fresh artists/recordings excluding all v2 references, fixed 120/120
+primary strata and a predeclared four-pair uncertainty family. Derive standardized
+50/50 precision uncertainty from TPR/FPR components rather than claiming unknown
+prevalence or exact binomial precision for a case-control sample. Existing F1
+thresholds are paired descriptive comparators, never held-out tuning. This isolates
+operating-point policy from new-data effects without erasing prior negative results.
+A source/metadata access audit does not validate strings audio, and a reference
+pass cannot establish generated-domain validity. No full pilot is enabled.
+
+
+V3 outcome: three model/class pairs meet the reference gate, while PANNs guitar
+abstains. Their thresholds equal v2 F1; retain the absence of a new operating-point
+benefit. Reference eligibility permits only the separately planned generated-domain
+diagnostic, conditional on verified generation resources and independent listeners.
+Do not generalize 50/50 reference precision to unknown deployment prevalence or
+promote the PANNs guitar descriptive comparator after observing confirmation.
