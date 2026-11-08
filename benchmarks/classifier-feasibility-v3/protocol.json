@@ -1,0 +1,49 @@
+{
+  "version": "classifier-feasibility-v3",
+  "date": "2026-11-08",
+  "state": "predeclared before precision-focused threshold fitting or fresh reference inference",
+  "question": "Can precision-focused development thresholds retain useful recall for piano and guitar on fresh independent presence annotations?",
+  "scope": "Bounded TASK-027 follow-up; all six original targets retained. Piano/guitar alone have confirmatory tests in this version. No full generation/retrieval pilot, exclusivity assertion or production adoption.",
+  "targets": {"piano": ["piano", "Piano"], "guitar": ["guitar", "Guitar"]},
+  "original_targets": ["piano", "guitar", "bass", "drums", "strings", "synthesizer"],
+  "development": "Reuse only v2 development manifests and scores. V2 heldout remains inspected exploratory evidence and never participates in threshold fitting. Target prioritization and policy design are informed by v2 outcomes and disclosed as such.",
+  "threshold_rule": {
+    "candidates": "All unique known-label successful development scores plus 0 and 1; threshold comparison >=",
+    "minimum_predicted": 20,
+    "minimum_precision": 0.95,
+    "minimum_precision_wilson95_lower": 0.80,
+    "selection": "Among candidates satisfying all three development constraints, maximize development recall; ties maximize precision, then higher threshold. If none qualify, abstain with threshold null; do not relax constraints.",
+    "uncertainty": "Development intervals are selection diagnostics, not post-search confidence guarantees. Fresh confirmation supplies uncertainty evidence."
+  },
+  "references": {
+    "source": "https://zenodo.org/records/1432913",
+    "archive_md5": "e4ccf187e2bb5ab2e115416e8aafe7f4",
+    "seed": "musa-task027-v3-precision-20261108",
+    "positive_per_target": 120,
+    "negative_per_target": 120,
+    "labels": "OpenMIC relevance >=0.8 positive, <=0.2 negative, >=3 responses. Missing/ambiguous pairs stay unknown. Exclude all ten upstream errata tracks.",
+    "selection": "Exclude all artist, track and sample IDs appearing in either v2 split. In declared target order, positive then negative, sort eligible samples by SHA256(seed+sample_key); accept one sample per artist globally until 120 in each stratum or exhaust. No score-based selection or replacement. Verify no previous/new byte-hash intersection. Each sample belongs to exactly one primary target/label stratum; other annotations are retained but excluded from primary counts to preserve fixed class denominators.",
+    "bounds": "At most 480 new ten-second recordings and 960 model attempts; no adaptive additions after inspected scores. Shortages are insufficient evidence. No additional archive download is needed."
+  },
+  "inference": "Reuse v2 audited setup_model without changing checkpoints, ordered vocabularies, decoding, Essentia patch mean or PANNs native whole-clip inference. Verify original model hashes before loading. Save full native vectors, errors and timing. Freeze selection and both models' thresholds in Git before fresh inference. Partial ledgers are never treated as complete.",
+  "comparator": "Apply original frozen v2 F1 thresholds to identical fresh reference scores. Report paired count/precision/recall/coverage changes descriptively; no test-set threshold selection, comparator adoption or best-model selection on these results.",
+  "metrics": {
+    "primary": "Per model and target: TP FP FN TN, known coverage, prediction coverage, precision recall F1, AP AUROC, Wilson nominal 95% intervals, failure counts and full attempt denominators. Conditional ranking excludes failures and records coverage; failures count against recall.",
+    "standardized_precision": "Primary sample has exactly 120 positives and 120 negatives. Precision is standardized to prior prevalence 0.5; it is not deployment PPV. For uncertainty derive a lower bound from recall/TPR lower and FPR upper: P_lower = TPR_lower / (TPR_lower + FPR_upper).",
+    "bounds": "One-sided Clopper-Pearson bounds on TPR and FPR using alpha=0.05/8 per endpoint (four predeclared model/target pairs times two bounds), under the stated within-stratum sampling model. Bonferroni lower precision and recall bounds are simultaneous across those eight components without assuming independence between models. No confidence guarantee for unknown deployment prevalence or imperfect crowd labels.",
+    "sample_plan": "120 per stratum chosen before new scores. Illustrative assumptions TPR=0.80 and FPR=0.04 imply standardized precision 0.9524 and about 101 predictions per target. Exact binomial enumeration gives about 0.978 probability of satisfying the count/precision/recall gates at n=120 versus 0.925 at n=100; excludes AP, threshold-selection success, label errors and distribution shift. These are planning assumptions, not measured performance."
+  },
+  "acceptance": {
+    "minimum_positive": 120,
+    "minimum_negative": 120,
+    "minimum_predicted": 60,
+    "precision_lower": 0.80,
+    "recall_lower": 0.60,
+    "minimum_ap": 0.80,
+    "rule": "Per model/target independently: fitted non-null development threshold; complete support and inference success; at least 60 predicted positives; simultaneous standardized precision lower >=0.80, recall lower >=0.60 and AP >=0.80. Otherwise report insufficient evidence, development abstention, inference failure or criterion not met. No threshold, sample or criterion change after outcomes.",
+    "domain_limit": "Passing permits a separate generated-domain validation preparation only. No generated-domain adoption, exclusivity claim, full six-target go or model-training independence claim."
+  },
+  "strings": "Parallel source/metadata audit for actual string-section annotations, recording-group support, access and licenses. Do not substitute solo violin/cello or call MIDI program names human-audited acoustic truth. No strings inference or confirmatory claim in this version.",
+  "generated_followup": "Only if a model/target passes, prepare a separate fixed-budget, blinded presence-label validation protocol and annotation contract. Independently adjudicated listening labels are required; generator prompts and classifier agreement never supply truth. No fabricated annotators or labels. Lack of generation resources or independent annotation must remain an explicit blocker; no full pilot.",
+  "preservation": "All v1 and v2 artifacts remain unchanged, with SHA256 preservation receipt. Future tuning must use new version and untouched confirmation data."
+}
