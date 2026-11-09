@@ -27,3 +27,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Engine and JSON CLI v1](engine-cli-v1.md): public API, validated inputs, strict ranking and failure behavior (implemented).
 
 - [Benchmark-aligned classifier interfaces](benchmark-classifiers-v2.md): proposed compatible outputs and software readiness; generated-sound labeling/validation later. No replacement model is implemented by this plan.
+
+- [Generated contracts v1](generated-contracts-v1.md) — implemented standalone identities, evidence/state rules and portable bundle format.
