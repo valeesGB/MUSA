@@ -10,7 +10,7 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 ## Updated
 
-2026-11-06.
+2026-11-09.
 
 ## Notes
 
@@ -30,3 +30,7 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 - [Proxy results](../experiments/2026-11-05-proxy-evaluation.md): measured automatic comparisons; independent relevance remains unvalidated.
 
 - [Conditional generated-domain presence diagnostic](generated-presence-followup.md): proposed bounded follow-up after a v3 reference pass; generation resources and independent listeners remain required.
+
+- [Generated-sound classifier validation](../tasks/TASK-037-generated-classifier-validation.md): planned after generation; compatible fields retained and no other-benchmark validation prerequisite (2026-11-09). The earlier conditional v3 diagnostic is historical for RM-003.
+
+- Current RM-003 scope is [generated-sample labeling and validation](../roadmaps/RM-003-synthetic-audio-benchmark.md), ending in a dataset release. Retrieval comparison TASK-033 is cancelled in this scope; TASK-037 owns classifier/sample evidence and final labels (2026-11-09).

@@ -6,7 +6,7 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 
 ## Updated
 
-2026-11-05.
+2026-11-09.
 
 ## Notes
 
@@ -27,3 +27,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Engine and JSON CLI v1](engine-cli-v1.md): public API, validated inputs, strict ranking and failure behavior (implemented).
 
 - [Classifier role-score sums](classifier-role-score-sums.md): implemented configurable raw-sum adapter; family mappings and role accuracy remain unvalidated.
+
+- [Benchmark-aligned classifiers v2](benchmark-classifiers-v2.md): compatible fields/producers and prediction/provenance interface; TASK-036 software readiness, TASK-037 later generated-sound validation; no external-benchmark gate.

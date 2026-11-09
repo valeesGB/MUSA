@@ -1,5 +1,112 @@
 # Current status
 
+## RM-003 GitHub alignment — 2026-11-09
+
+Tracker #56, task issues #58–65/#69–70 and milestones 11–16 now follow the
+current generated-sample roadmap. #69 is default M1, #70 is labeling/validation;
+#57 has no active milestone and #63 is closed as not planned. Active descriptions
+replace superseded planning. Execution issues remain open; no work is marked
+complete by this synchronization. Current documentation is published on branch
+`docs/rm-003-retrieval-alignment`; prior experiments remain unchanged.
+
+## RM-003 focuses on generated samples — 2026-11-09
+
+[RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) now delivers generation,
+labeling and validation of artificial audio samples. Former M1b/TASK-036 is the
+default unchecked M1; TASK-027 remains completed history and is removed from active
+prerequisites. Current M1–M6 cover interface readiness, protocol/contracts,
+generation/labeling pipeline, generation/audit, labeling/validation and dataset release.
+
+TASK-037 now owns independent audio labeling, classifier/sample validation and
+final field-level label decisions; TASK-034 releases the labeled collection and
+evidence. TASK-033 is cancelled in this scope. Retrieval comparisons, CLAP/index
+extraction, engine/CLI migration and query evaluation are not release prerequisites.
+Compatible contract fields, explicit unknowns and later validation against generated
+sounds remain intact; no other-benchmark classifier validation is planned.
+
+Next: TASK-036 software/interface checks, then TASK-028/029 generation/labeling
+protocol and dataset contracts. Generator/annotation resources and numeric settings
+remain unresolved. All active tasks stay todo; no current milestone is completed.
+This is local planning only, with no generation, inference, collection, production
+code/schema change or GitHub synchronization. Earlier dated scope summaries below
+are historical where superseded by this dataset focus.
+Verification: 461 local Markdown targets resolve; task registries, active reciprocal
+dependencies and acyclic IDs pass. M1–M6 are unchecked and dataset release has no
+TASK-027/TASK-033 prerequisite. Compatible contract fields and source/test/benchmark
+artifacts are unchanged; `git diff --check` passes. No application test or thesis
+build was required for planning-only edits.
+
+## Classifier validation deferred to generated sounds — 2026-11-09
+
+The user removes validation on other benchmarks and keeps compatible contract
+fields. Updated [classifier design](design/benchmark-classifiers-v2.md), roadmap
+and task dependencies: TASK-036 checks interfaces/software only; TASK-028/029/031
+prepare the pipeline; TASK-032 generates sounds; TASK-035 prepares annotations;
+new [TASK-037](tasks/TASK-037-generated-classifier-validation.md) validates classifiers
+on that generated audio later, before classifier-quality-dependent TASK-033 reporting.
+Historical M6 listening preparation is scheduled before M4b validation in the
+roadmap's execution order. All unstarted tasks stay todo.
+
+No fresh FSLD/OpenMIC/IRMAS confirmation, reference-support audit or new trained-head
+gate blocks generation. Four-role fields, nullable decisions, provenance, native
+diagnostics and existing BPM/acoustic contracts remain intact. Experimental
+predictions may be exported with null validation receipts; independent audio labels
+are still needed for later accuracy claims. Prior evidence/API artifacts are preserved.
+
+Next: implement TASK-036 compatible interfaces/software checks and freeze the
+generation/later-validation plan in TASK-028. This is local planning only; no
+generation, classifier inference, annotation collection or production code/schema
+change occurred. GitHub remains unsynchronized. Earlier dated summaries below
+are superseded where they require fresh external-reference validation.
+Verification: 483 local links resolve; TASK-027–037 registry/title/status/dependency
+parity, unique IDs and acyclic dependencies pass; design targets match current
+Role/Query/Descriptors. `git diff --check` passes. Source, tests and benchmark
+artifacts are unchanged; no application test or thesis build was needed.
+
+## Benchmark-aligned classifier redesign — 2026-11-08
+
+The user clarifies that RM-003 must redesign classifiers for current benchmark
+schema/contracts, rather than retain them only as optional diagnostics. Added
+[v2 architecture](design/benchmark-classifiers-v2.md) and todo
+[TASK-036](tasks/TASK-036-benchmark-classifier-redesign.md): direct four-role learning,
+typed prediction/provenance/abstention records, reused BPM/acoustic descriptors,
+explicit unsupported key, and separate predicted metadata/evaluation labels.
+M1b precedes TASK-028 freeze; TASK-031 integrates the validated producer/adapter.
+
+Next: audit fresh role-reference support and freeze TASK-036's model/validation
+protocol. Prior role-sum API/results remain unchanged; no model training, inference,
+threshold adoption or production schema change occurred. The model architecture,
+numeric gates and source-aware ingestion still need implementation/validation.
+This is local planning; GitHub wording remains unsynchronized.
+Verification: 441 local Markdown targets resolve, TASK-027–036 registry/title/
+status/dependency parity and acyclic IDs pass; current Role/Query/Descriptors
+definitions match the design targets. `git diff --check` passes. No application
+tests or thesis build are needed for these planning-only edits.
+
+## RM-003 retrieval-aligned redesign — 2026-11-08
+
+[RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) and TASK-028–035 now plan
+coverage of the implemented MUSA engine: English text, four musical roles,
+BPM/key/acoustic constraints, combined/constraint-only queries and the five frozen
+A/B/C/D/D-no-BM25 ablations. The former six-instrument quota and audio-only primary
+assumptions are superseded; detailed execution settings remain proposed.
+
+TASK-027 evidence and completed assessment remain intact; role sums are not adopted.
+Next: TASK-028 freezes a capability/label-source plan or scoped stop; TASK-029
+specifies source-aware ingestion because current contracts require FSLD identity,
+proxy/full memberships and non-null roles. TASK-031 must implement and verify real
+synthetic engine/CLI integration before a pilot. Independent role/key/text sources
+and verified generator resources remain unresolved. TASK-028–035 stay todo.
+
+Documentation only on `docs/rm-003-retrieval-alignment`, based on the existing
+classifier branch. No new experiment, production change, commit/push or GitHub
+issue/PR update; external issue/milestone wording still reflects the original plan.
+Verification: 382 local Markdown targets resolve; task IDs/dependencies are unique
+and acyclic; TASK-027–035 titles/dates/statuses match the registry; no unstarted
+task is marked complete. `git diff --check` passes. No application tests or thesis
+build were needed for documentation-only edits.
+Prior sections below are dated evidence, not the current RM-003 next action.
+
 ## FSLD validation of summed role scores — 2026-11-08
 
 [Predeclared FSLD assessment](experiments/2026-11-08-fsld-role-score-validation.md)

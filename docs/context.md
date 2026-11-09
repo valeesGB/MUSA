@@ -128,3 +128,44 @@ with source-eligible role annotations, grouped splits, fixed mapping and predecl
 threshold/uncertainty rules. Preserve existing experiment/catalog artifacts and
 negative findings. This is reference annotation agreement, not new human acoustic
 adjudication, generated-domain validation or a full generation/retrieval pilot.
+
+## RM-003 alignment requirement — 2026-11-08
+
+The user requests redesigning roadmap 3 to align with the MUSA retrieval system.
+The [revised roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) owns the proposed
+capability-based plan and supersedes earlier six-instrument/primary-audio-only
+planning assumptions. Existing classifier results remain evidence, not role labels.
+This request authorizes planning changes; it does not extend generation, inference,
+participant collection or full-pilot execution scope. Specific matrix, annotation
+resources and source-aware contract design remain unresolved until TASK-028/029.
+
+## Benchmark-aligned classifier redesign — 2026-11-08
+
+The user clarifies that classifiers themselves must be redesigned for the current
+benchmark schema and contracts. [V2 design](design/benchmark-classifiers-v2.md) and
+[TASK-036](tasks/TASK-036-benchmark-classifier-redesign.md) own the four-role learning,
+field-producer and prediction/abstention/provenance plan. Prior sums are a baseline,
+not the replacement design. This continuation updates planning; it does not claim
+trained/validated new models or authorize a full synthetic pilot.
+
+## Generated-sound validation requirement — 2026-11-09
+
+The user removes classifier validation on other benchmarks and keeps compatible
+current contract fields. This supersedes the 2026-11-08 fresh-reference validation
+prerequisite: TASK-036 now covers interface/software readiness; classifiers are
+validated later against actual generated sounds in
+[TASK-037](tasks/TASK-037-generated-classifier-validation.md), after generation and
+annotation preparation. Predictions, generator requests and independently established
+audio labels remain separate. No new experiment is started by this planning update.
+
+## Artificial-sample dataset focus — 2026-11-09
+
+The user replaces RM-003's former M1 with M1b as the default M1 and focuses the
+roadmap on generation, validation and labeling of artificially generated samples.
+[TASK-036](tasks/TASK-036-benchmark-classifier-redesign.md) is now the unchecked
+default M1; TASK-027 remains completed historical evidence, outside the active
+sequence. [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) owns the six-stage
+dataset plan and label-release criteria. Retrieval comparison/engine integration
+is outside current completion scope; TASK-033 is cancelled and TASK-034 releases
+samples, labels and validation evidence. Compatible fields and later validation
+on generated sounds remain confirmed. No new experiment starts in this revision.

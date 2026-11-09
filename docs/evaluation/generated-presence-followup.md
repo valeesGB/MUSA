@@ -2,13 +2,19 @@
 
 ## State
 
+Historical conditional v3 follow-up proposal. For current RM-003 execution, the
+2026-11-09 user instruction removes its external-reference prerequisite: follow
+[TASK-037](../tasks/TASK-037-generated-classifier-validation.md) and the
+[current classifier design](../design/benchmark-classifiers-v2.md). The original
+proposal below is retained, not an active v3-pass or piano/guitar-only gate.
+
 Proposed preparation only after a v3 reference pass. No generation, listener
 collection, independent labels or generated-domain validation has occurred.
 This is a bounded diagnostic, not TASK-032's full pilot or a production freeze.
 
 ## Updated
 
-2026-11-08.
+2026-11-09.
 
 ## Related records
 

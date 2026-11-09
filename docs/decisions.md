@@ -307,3 +307,64 @@ experimental and preserve negative findings; do not adopt fitted role thresholds
 or change retrieval/catalog labels. This is a profile/domain-specific assessment,
 not a general classifier incapability claim. Independent future confirmation must
 use untouched groups; short-clip handling also requires explicit validation.
+
+## RM-003 retrieval alignment — 2026-11-08
+
+Redesign [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) in place, retaining
+permanent IDs and TASK-027 evidence. The user requires alignment with MUSA retrieval;
+the proposed plan follows its four role values, text/catalog/acoustic inputs and
+existing A/B/C/D/D-no-BM25 behavior. Reason: instrument-presence labels cannot
+stand in for musical function, and an audio-only primary study cannot assess the
+complete metadata/filter/fusion path. FIGMA becomes an optional extension.
+
+Make synthetic identity/nullable metadata integration an explicit TASK-029/031
+gate: current contracts are FSLD-specific, so assuming synthetic compatibility or
+fabricating FSLD IDs would hide required implementation. Keep catalog-visible
+metadata separate from evaluation labels and exclude generation/screen targets
+from primary inputs. TASK-028 must freeze independent evidence availability or
+an explicit limited scope/stop; no failed role threshold is adopted. Detailed
+matrix/settings remain proposals and this documentation change enables no pilot.
+
+## Classifier architecture aligned with benchmark contracts — 2026-11-08
+
+Following the user's correction, make classifier redesign an explicit M1b/TASK-036
+workstream before RM-003 protocol freeze. [Proposed v2](design/benchmark-classifiers-v2.md)
+learns musical function for the current four Role values and separates native
+instrument diagnostics, descriptors, unsupported key estimation and predicted
+metadata from independent labels. A typed prediction adapter alone cannot fix the
+failed family-sum semantics. Preserve existing API/evidence and require fresh grouped
+confirmation plus explicit domain-specific promotion gates; no new model/threshold
+is adopted by this planning change.
+
+## Defer classifier validation to generated sounds — 2026-11-09
+
+The user explicitly rejects further classifier validation on another benchmark.
+Retain compatible Role/Query/Descriptors and prediction fields, including nullable
+validation receipts. [TASK-036](tasks/TASK-036-benchmark-classifier-redesign.md)
+checks implementation behavior only; remove fresh external-reference/trained-head
+acceptance as a prerequisite for generation.
+[TASK-037](tasks/TASK-037-generated-classifier-validation.md) assesses classifiers
+after TASK-032 generates the sounds and TASK-035 prepares annotations.
+
+Reason: validate on the intended generated domain later, without blocking dataset
+construction on another benchmark campaign. Historical findings stay intact;
+software conformance is not accuracy, and generation intent is not a reference
+label. Protocol/model/threshold tuning, if used, stays within generated development
+groups; later confirmation and promotion require separate audio-based evidence.
+This supersedes the external-reference gate in the 2026-11-08 architecture decision.
+
+## RM-003 becomes a generated-sample dataset roadmap — 2026-11-09
+
+At the user's request, replace former M1 evidence assessment with former M1b
+software readiness, now named M1. Keep TASK-027 done as history and remove it from
+active prerequisites; TASK-036 retains its permanent ID and stays todo.
+[RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) now ends in a versioned
+generated-audio collection, field-level labels and validation evidence.
+
+Reason: generation, labeling and validation are the deliverable; retrieval
+comparisons and production engine migration would add unrelated completion gates.
+Cancel TASK-033 within this scope, preserving its proposal; refocus TASK-034 on
+dataset release and TASK-037 on independent labeling, classifier/sample validation
+and final label provenance. No new roadmap/task IDs replace historical records.
+Retain compatible fields, explicit unknowns and the exclusion of external-benchmark
+validation. This supersedes the earlier retrieval-focused milestone sequence.

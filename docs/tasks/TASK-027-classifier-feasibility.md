@@ -1,4 +1,4 @@
-# TASK-027: Survey and validate classifier candidates
+# TASK-027: Survey and validate classifier candidates (instrument references and FSLD role assessment)
 
 | Field | Value |
 | --- | --- |
@@ -6,13 +6,13 @@
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
 | Status | done |
 | Created | 2026-11-07 |
-| Updated | 2026-11-08 |
+| Updated | 2026-11-09 |
 | Dependencies | none |
-| Enables | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-031](TASK-031-audio-screening.md) |
-| Milestone | M1 |
+| Enables | none (historical evidence only) |
+| Milestone | historical former M1; not current execution |
 | GitHub issue | [57](https://github.com/valeesGB/MUSA/issues/57) |
 
-GitHub dependencies: none. Enables: [TASK-028](https://github.com/valeesGB/MUSA/issues/58), [TASK-031](https://github.com/valeesGB/MUSA/issues/61).
+Historically published GitHub dependencies: none. Former enables: [TASK-028](https://github.com/valeesGB/MUSA/issues/58), [TASK-031](https://github.com/valeesGB/MUSA/issues/61).
 
 ## Objective
 
@@ -202,3 +202,28 @@ Register later substantive specifications in their owning indexes.
   in the isolated screening environment. Role semantics remain unvalidated.
 
 - 2026-11-08: Validated current sums on 339 role-eligible FSLD loops; no role meets acceptance. Retained native failure cascade/recovery and all negative score findings.
+
+## RM-003 redesign handoff — 2026-11-08
+
+The [retrieval-aligned roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
+now governs TASK-028–035. This completed assessment and all experiment artifacts
+remain unchanged. The next action is TASK-028's capability/label-source scope
+freeze or stop, followed by TASK-029's source-aware ingestion design; completing
+TASK-027 does not validate the summed role scores or enable the full pilot.
+
+Classifier follow-up is now [TASK-036](TASK-036-benchmark-classifier-redesign.md),
+which redesigns the model targets and prediction contract before TASK-028 freeze.
+This new work does not reopen or rewrite the completed historical assessment.
+
+## Generated-sound validation correction — 2026-11-09
+
+TASK-036 now owns contract/software readiness only; no new reference validation
+is planned. [TASK-037](TASK-037-generated-classifier-validation.md) validates actual
+generated sounds later. This supersedes the earlier fresh-reference handoff above,
+without changing TASK-027 evidence or reopening its completed assessment.
+
+## Default milestone replaced — 2026-11-09
+
+The user replaces this historical M1 with former M1b/TASK-036 as the default M1.
+This assessment remains done and its artifacts stay intact, but it no longer
+blocks active tasks or counts toward current RM-003 completion.

@@ -5,7 +5,9 @@
 Implemented experimental output adapter, requested by the user. Numerical summation
 is verified. The subsequent [FSLD assessment](../experiments/2026-11-08-fsld-role-score-validation.md)
 does not validate the current family mapping for any tested role; it remains
-experimental and supplies no production screening decisions.
+experimental and supplies no production screening decisions. The intended
+replacement architecture is the [benchmark-aligned v2 design](benchmark-classifiers-v2.md);
+this legacy adapter/API and all evidence are preserved.
 
 ## Updated
 

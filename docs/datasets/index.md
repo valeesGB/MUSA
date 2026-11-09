@@ -30,3 +30,5 @@ musical correctness remains independently unvalidated.
 | [Strings reference access](strings-reference-access.md) | Actual MedleyDB section labels, official-release counts and audio-access gaps | Recorded source/access audit; insufficient evidence |
 
 - [FSLD role validation](fsld-role-validation.md): frozen role-eligible loop references and uploader/byte-separated splits; source-annotation agreement, not re-adjudicated truth.
+
+- [Artificial audio generation, labeling and validation](../roadmaps/RM-003-synthetic-audio-benchmark.md): active planning for a compatible, versioned labeled sample collection; no generated dataset release yet (2026-11-09).
