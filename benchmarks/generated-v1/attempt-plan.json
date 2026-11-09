@@ -1,9 +1,9 @@
 {
   "schema_version": "musa-generated-attempt-plan-1",
-  "state": "proposed",
+  "state": "frozen",
   "protocol": "docs/evaluation/generated-audio-protocol-v1.md",
   "generator": null,
-  "annotation_resources": "unconfirmed",
+  "annotation_resources": "deferred_unconfirmed",
   "attempts": [
     {
       "attempt_id": "planned-001",

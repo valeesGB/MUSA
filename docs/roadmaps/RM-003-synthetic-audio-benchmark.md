@@ -64,9 +64,9 @@ label to satisfy a generation quota.
 
 ## Assumptions, proposed defaults, and open questions
 
-- Proposed generation strata: four role intents with bounded tempo/instrument
-  variation. Counts, seeds, duration, exact instruments/tempos and sample budgets:
-  TODO in TASK-028; the former six-instrument/120-candidate quota is not adopted.
+- [Frozen protocol v1](../evaluation/generated-audio-protocol-v1.md): 48 attempts,
+  four roles × three tempos × two timbres × two seeds; 10 seconds per attempt.
+  The former six-instrument/120-candidate quota is not adopted.
 - Generator/source/checkpoint, access/license and local runtime: TODO in TASK-030.
   No named generator is selected by a past suggestion.
 - Compatible classifier/prediction behavior follows the
@@ -75,8 +75,9 @@ label to satisfy a generation quota.
   prerequisite; classifiers are validated against generated sounds later in M5.
 - TASK-028 predeclares annotation resources/method, validation sample selection,
   grouped development/confirmation if tuning is used, metrics, numeric acceptance
-  rules and explicit insufficient-evidence outcomes before assessment. Sizes and
-  thresholds remain TODO; absence of validation labels does not block generation.
+  rules and explicit insufficient-evidence outcomes. V1 fixes descriptive reporting
+  floors and uncertainty rules, with no promotion threshold. Annotation resources
+  are deferred to TASK-035/037's pre-acquisition addendum; validation remains pending.
 - Independent labels must be established from actual audio. If resources or support
   are insufficient, report unresolved fields and limited conclusions rather than
   replacing them with prompt labels or inherited classifier thresholds.
@@ -164,9 +165,10 @@ remain open. Prior experiment artifacts are retained as evidence only.
 
 ## Progress and next action
 
-M1 software acceptance is complete (PR #73 merged, #69 closed). TASK-028/#58 is
-in progress with a [48-attempt protocol proposal](../evaluation/generated-audio-protocol-v1.md).
-The user selected that proposal and reports annotation resources unconfirmed.
-Final protocol freeze is pending; TASK-029 contracts follow. Generator pinning
-belongs to TASK-030. No generation or independent annotation has occurred.
-TASK-033 remains cancelled; TASK-034 releases the labeled collection.
+M1 software acceptance is complete (PR #73 merged, #69 closed). TASK-028 protocol
+acceptance is complete with [frozen v1](../evaluation/generated-audio-protocol-v1.md)
+and its hash receipt; PR #74 is open for review, #58 stays open until merge.
+M2 still requires TASK-029/#59 contracts. Generator pinning belongs to TASK-030.
+Independent annotation resources are deferred to a pre-acquisition addendum in
+TASK-035/037; validation and M5/M6 remain pending. No generation or independent
+annotation has occurred. TASK-033 remains cancelled; TASK-034 owns final release.

@@ -16,7 +16,7 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 | Note | Purpose | State |
 | --- | --- | --- |
-| [Generated-audio protocol v1](generated-audio-protocol-v1.md) | 48-attempt proposal, provenance, grouping, independent annotation and reporting gates | Proposed; TASK-028 in progress, resources unconfirmed |
+| [Generated-audio protocol v1](generated-audio-protocol-v1.md) | 48-attempt plan, provenance, grouping, independent annotation and reporting gates | Frozen v1; annotation resources deferred and validation pending |
 | [Frozen benchmark v1](../../benchmarks/v1/protocol.md) | Queries, executable ablations, metrics, latency and hash freeze | Frozen; no retrieval results |
 | [Retrieval metrics](retrieval-metrics.md) | Constraint, annotation-based relevance and latency definitions; historical extensions | Proposal; semantic targets unvalidated, final aggregation TODO |
 | [Ablation study](ablation-study.md) | A–D configurations, historical queries/predictions, current benchmark constraints | Planned; numerical matrix is hypothetical, broader DAW scope superseded |

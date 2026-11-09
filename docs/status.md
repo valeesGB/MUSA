@@ -1,16 +1,19 @@
 # Current project status
 
-## TASK-028 started — 2026-11-09
+## TASK-028 finalized — 2026-11-09
 
-Next issue [#58](https://github.com/valeesGB/MUSA/issues/58) is in progress on
-`issue-58-generation-protocol`, based on merged main `44ed3ba`.
-[Protocol proposal](evaluation/generated-audio-protocol-v1.md) includes an explicit
-48-attempt plan (12 per role), 24 two-seed families, separate label evidence,
-fixed-policy assessment and proposed support/uncertainty rules. The user selected
-the 48-attempt proposal and confirmed annotation resources are unconfirmed.
-[Planning verification](experiments/2026-11-09-generation-protocol-draft.md) records
-inventory checks. Final freeze awaits resource/review and design decisions; #58
-remains open. [Draft PR #74](https://github.com/valeesGB/MUSA/pull/74) is open and unmerged. No generation or label collection occurred.
+[Protocol v1](evaluation/generated-audio-protocol-v1.md) and its 48-attempt plan
+are frozen with a checksummed receipt at the user's request. Twelve attempts per
+role, 24 two-seed families, 10-second duration, tempos/timbres and descriptive
+analysis rules are fixed. [PR #74](https://github.com/valeesGB/MUSA/pull/74) is open
+for review, unmerged; #58 remains open until merge. Protocol acceptance is complete.
+[Verification](experiments/2026-11-09-generation-protocol-finalization.md) records
+hash/inventory checks and 189 passing tests. No generation or labeling occurred.
+
+Next: TASK-029/#59 source-aware contracts. TASK-030 must pin generator/resources
+before execution. Unconfirmed independent labeling resources are explicitly deferred
+to TASK-035/037's pre-acquisition addendum; validation and M5/M6 remain pending,
+with null labels/receipts rather than invented evidence.
 
 ## TASK-036 implementation — 2026-11-09
 

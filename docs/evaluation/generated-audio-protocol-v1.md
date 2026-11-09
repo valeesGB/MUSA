@@ -2,11 +2,13 @@
 
 ## State
 
-Proposed protocol, started under TASK-028 on 2026-11-09. The user selected a
-48-attempt proposal and confirmed independent labeling resources are not yet
-confirmed. This document freezes no classifier-quality policy and authorizes no
-label collection. Final protocol acceptance remains pending resource confirmation.
-The accompanying attempt plan is a concrete proposal for review, not generated data.
+Frozen protocol v1, accepted by the user on 2026-11-09. The fixed 48-attempt
+plan and analysis conventions below are adopted. Independent labeling resources
+remain unconfirmed: annotation acquisition and classifier validation are deferred
+to TASK-035/037 with an explicit resource gate. This permits protocol completion
+and downstream contracts without asserting that listeners or labels exist.
+The [freeze receipt](../../benchmarks/generated-v1/freeze.json) binds the exact
+protocol and attempt-plan bytes. Changes require a versioned amendment and receipt.
 
 ## Updated
 
@@ -20,13 +22,13 @@ The accompanying attempt plan is a concrete proposal for review, not generated d
 [attempt plan](../../benchmarks/generated-v1/attempt-plan.json),
 [evaluation index](index.md).
 
-## Fixed-attempt proposal
+## Fixed attempt plan
 
 Plan 48 attempts: four role intents × three requested tempos (80, 110, 140 BPM)
 × two timbre conditions per role × two seeds (42, 43). Duration is 10 seconds
 per attempt, or 480 requested audio seconds total. These values are experimental
 design choices, not claims about achievable tempo, duration or generator quality.
-Tempo, duration and timbre choices are proposed until this protocol is accepted.
+Tempo, duration, timbre conditions and seeds are fixed for this pilot.
 
 | Role intent | Function requested | Timbre condition A | Timbre condition B |
 | --- | --- | --- | --- |
@@ -119,13 +121,13 @@ data and cannot retroactively become untouched confirmation evidence.
 
 ## Independent audio labeling and review
 
-Resource state: **unconfirmed**, explicitly reported by the user. TODO before final
-protocol freeze: named annotation method, listener availability/competence, number
+Resource state: **deferred; unconfirmed**, explicitly reported by the user.
+TASK-035/037 must record a resource addendum before annotation acquisition: named annotation method, listener availability/competence, number
 of independent ratings, review/adjudication responsibility and time/access budget.
 No annotations or agreements are presumed to exist. Lack of resources does not
 justify using predictions or generation intent as reference truth.
 
-Proposed sampling is a census of every technically usable output, regardless of
+Sampling is a census of every technically usable output, regardless of
 intent, scores, abstention, descriptor failure or semantic disposition. Thus each
 usable item has inclusion probability 1. Retain technical failures in the attempt
 ledger and attrition denominators; they have no audio annotation. If resources
@@ -140,9 +142,17 @@ multiple roles, ambiguous/unknown/out-of-taxonomy, uncertain tempo and unknown k
 TASK-037 obtains labels. Review must retain disagreements and originals; absent
 an agreed resolution, retain the disputed field as unresolved. A single listener,
 if that is the available method, supplies a single-listener observation, never
-inter-rater agreement or consensus. Resource-specific review rules remain TODO.
+inter-rater agreement or consensus. Resource-specific review rules remain TODO
+in the pre-acquisition addendum. TASK-035 may prepare materials before that gate;
+TASK-037 may not collect labels or claim validation until it is satisfied.
+If resources remain unavailable, export empty annotation inventories, null final
+semantic labels with reason `annotation_resources_unavailable`, zero independent
+label coverage and `not_assessed` metrics/receipts. Retain all experimental scores
+and measurements. This is an incomplete validation outcome, not M5/M6 acceptance;
+TASK-037 and validated dataset release remain pending. No automatic promotion or
+classifier-quality conclusion substitutes for unavailable independent evidence.
 
-## Predeclared metrics and proposed support rules
+## Predeclared metrics and support rules
 
 Keep requested-intent fulfillment separate from role-score discrimination. Use
 independent observations as references, not requested strata or classifier outputs.
@@ -158,7 +168,7 @@ Report denominators explicitly, including every scheduled attempt and field fail
   and negative role observations exist. Multiple-role references may enter that
   analysis only when each role's presence/absence was explicitly annotated; an
   unselected or unknown role is not automatically a negative. Publish support and
-  tied-score handling. Proposed AP convention: group equal-score thresholds and
+  tied-score handling. AP convention: group equal-score thresholds and
   sum precision × recall increments; no interpolated/trapezoidal substitute.
 - Decisions: per-role precision/recall, confusion with an explicit abstention
   column, and abstention fraction on single-role known references. Abstentions
@@ -172,21 +182,21 @@ Report denominators explicitly, including every scheduled attempt and field fail
   Acoustic descriptors remain numerical measurements without perceptual-validity
   claims. No accuracy targets for those measurements are invented.
 
-Proposed numerical reporting support: report role AP as an exploratory estimate
+Numerical reporting support: report role AP as an exploratory estimate
 only with at least 5 known positives, 5 known negatives and 3 independent analysis
 groups supporting each side. Otherwise report `insufficient_support` and raw
 counts/scores. Conditional decision precision requires at least one decision and
 is descriptive; any quality/promotion acceptance threshold is **none in v1**.
 This is a reporting floor, not evidence of statistical power or validated accuracy.
 
-Proposed uncertainty: 2,000 bootstrap replicates of whole connected analysis groups,
+Uncertainty: 2,000 bootstrap replicates of whole connected analysis groups,
 seed 20261109, percentile 95% intervals. Resample groups with replacement and retain
 all their members, respecting multiplicity. Recompute metrics on each replicate;
 report undefined replicate counts. Suppress the interval if fewer than 1,800
 replicates have the required reference classes or the original support floor is
 not met. Report insufficient support rather than deleting unsuccessful replicates
 without disclosure. Counts and point estimates remain conditional on label coverage.
-These analysis conventions require confirmation with the final protocol.
+These conventions are fixed for the descriptive pilot; no promotion threshold is adopted.
 
 ## Release inventories and reproducibility
 
@@ -207,15 +217,22 @@ git diff --check
 
 Later commands are TODO in TASK-029/030/031/035/037/034; these implementations do
 not exist yet. Do not present imagined generation/annotation commands as executable.
-Final freeze must pin both the protocol and plan SHA-256 before generation.
+The freeze receipt pins both protocol and plan SHA-256; the validator verifies both.
 
-## Open freeze gates
+## Execution and validation gates
 
-1. Confirm proposed 80/110/140 BPM, timbre descriptions, seeds and 10-second duration.
-2. Confirm independent annotation resources and resource-specific review method.
-3. Accept or revise reporting support/uncertainty conventions before assessment.
-4. TASK-030 pins a compatible generator/license/runtime before production execution;
-   incompatible controls require protocol amendment, not silent substitution.
+TASK-028 protocol acceptance is complete. Remaining gates belong to their execution
+owners and do not imply those tasks are done:
 
-TASK-028 remains in progress. This proposal permits review and downstream contract
-planning but is not evidence of generated audio, acquired labels or validation.
+1. TASK-030 pins a compatible generator/checkpoint/license/runtime, exact prompt
+   serialization and access budget before production execution. Unsupported controls
+   require protocol amendment, not silent substitution.
+2. TASK-035/037 record the annotation-resource addendum before label acquisition:
+   method, listener availability/competence, ratings per item, review responsibility,
+   disagreement rules and time/access budget. Sampling changes require amendment
+   before acquisition, without inspecting labels or choosing classifier positives.
+3. TASK-037 reports independent-label support, missingness and uncertainty under
+   the frozen rules. No resources means validation remains pending, never passed.
+
+No audio generation, acquired labels or classifier validation is evidenced by this
+freeze. TASK-029 can now implement the source-aware contracts.
