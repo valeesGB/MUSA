@@ -34,3 +34,6 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Generated contracts v1](generated-contracts-v1.md) — implemented standalone identities, evidence/state rules and portable bundle format.
 
 - [Audio generation v1](audio-generation-v1.md) — pinned runtime, atomic runner and resume/smoke reproduction; software and five-request real smoke verified; musical accuracy unassessed.
+
+- [Prompt coherence v1](prompt-coherence-v1.md): implemented sidecar semantics,
+  descriptive deviations/ranks and bounded pinned-CLAP timbre scoring (TASK-038).

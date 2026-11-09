@@ -1,0 +1,77 @@
+{
+  "alternatives": "two frozen timbres within requested role only",
+  "batch_size": 1,
+  "descriptions": {
+    "bass": {
+      "electric bass": "An audio loop providing the low-pitched bass foundation, played on electric bass.",
+      "synthesized bass": "An audio loop providing the low-pitched bass foundation, played on synthesized bass."
+    },
+    "drums": {
+      "acoustic drum kit": "An audio loop providing the rhythmic percussion part, played on acoustic drum kit.",
+      "electronic drum kit": "An audio loop providing the rhythmic percussion part, played on electronic drum kit."
+    },
+    "keys": {
+      "piano": "An audio loop providing chordal harmonic accompaniment, played on piano.",
+      "synthesizer pad": "An audio loop providing chordal harmonic accompaniment, played on synthesizer pad."
+    },
+    "lead": {
+      "electric guitar": "An audio loop playing the main lead melody, played on electric guitar.",
+      "monophonic synthesizer": "An audio loop playing the main lead melody, played on monophonic synthesizer."
+    }
+  },
+  "device": "cpu",
+  "encoder": {
+    "allow_tf32": false,
+    "architecture": "HTSAT-base",
+    "batch_size": 1,
+    "checkpoint": {
+      "filename": "music_audioset_epoch_15_esc_90.14.pt",
+      "repository": "lukewys/laion_clap",
+      "revision": "b3708341862f581175dba5c356a4ebf74a9b6651",
+      "sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd"
+    },
+    "cpu_threads": 1,
+    "deterministic_algorithms": true,
+    "dimensions": 512,
+    "eval": true,
+    "fusion": false,
+    "inference_mode": true,
+    "normalization": "L2 rows",
+    "packages": {
+      "librosa": "0.11.0",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "pyarrow": "19.0.1",
+      "soundfile": "0.13.1",
+      "torch": "2.5.1",
+      "torchaudio": "2.5.1",
+      "torchvision": "0.20.1",
+      "transformers": "4.51.3"
+    },
+    "precision": "float32",
+    "preprocessing": {
+      "clip_samples": 480000,
+      "decode": "soundfile float32 always_2d; reject empty/nonfinite",
+      "long": "center crop; start=floor((length-480000)/2)",
+      "mono": "arithmetic channel mean float32",
+      "quantization": "clip [-1,1]; multiply 32767; int16 truncation; divide 32767 float32",
+      "resample": "librosa soxr_hq; fix=True; scale=False",
+      "sample_rate": 48000,
+      "short": "repeat floor(480000 / length) times; right zero pad remainder"
+    },
+    "schema_version": "clap-candidate-1",
+    "seed": 42,
+    "source_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+    "tokenizer": {
+      "class_name": "RobertaTokenizer",
+      "max_length": 77,
+      "padding": "max_length",
+      "repository": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "truncation": true
+    }
+  },
+  "schema_version": "musa-timbre-scoring-1",
+  "scoring": "float64 dot product of normalized embeddings; cosine similarity",
+  "ties": "exact numerical equality; competition rank"
+}

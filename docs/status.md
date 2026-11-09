@@ -1,5 +1,16 @@
 # Current project status
 
+## TASK-038 prompt labels and descriptive coherence complete — 2026-11-09
+
+[Recorded evidence](experiments/2026-11-09-prompt-coherence.md) reconciles all 48
+attempts with prompt-derived labels, duration/BPM deviations and role/timbre scores,
+ranks, ties and margins. All four characteristics have complete evidence coverage;
+no thresholds or overall musical-quality pass. Timbre scoring is feasible with the
+pinned CPU CLAP encoder. Repeated exports are byte-identical and source files
+unchanged; all 310 tests pass. Original abstentions and null receipts remain intact.
+TASK-037 PR #81 is merged; #82 reactivated. TASK-034 release follows TASK-038 PR
+acceptance. Earlier planning/status snapshots below are historical.
+
 ## RM-003 scope cleanup assigned to TASK-038/#82 — 2026-11-09
 
 The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now explicitly moves

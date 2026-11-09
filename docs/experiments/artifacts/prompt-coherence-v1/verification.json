@@ -1,0 +1,15 @@
+{
+  "attempts": 48,
+  "byte_identical_exports": true,
+  "output_sha256": {
+    "checksums.json": "8169d41dec904bfd4fc465eb0851ebafb6f4d1c7e3244022a825db7b7dd82b57",
+    "coherence.json": "a78059ec6caa8c1f560d7c2b79a750680ea24d95c8fad9a2fd88ee5f65850764",
+    "coherence.md": "711a8436f546520c631ddb9020fdf2753941c5736b669a1f59aca896b5e8a1c7",
+    "timbre-evidence.json": "eabd9847e0247cd75496b5698d11b639daebd8dc15b6d8f0001f694d4c03d16a"
+  },
+  "schema_version": "musa-prompt-coherence-verification-1",
+  "source_files": 1213,
+  "source_snapshot_sha256": "c72a6378ad24e4f232faaf453bd9816b1f988ed81e3223ed5e25f1ef746fad96",
+  "source_unchanged": true,
+  "verifier_sha256": "d266569c701bb7829d686b227f68e7cd18560f67df4476b9196c46246b9a61e7"
+}

@@ -1,0 +1,696 @@
+{
+  "attempts": [
+    {
+      "attempt_id": "planned-001",
+      "audio_id": "audio-planned-001",
+      "audio_sha256": "d4a0ba4853f9a0bf0a80b4b87cfee85a25d44f976b3584a8b1842ae90006d8b7",
+      "sample_id": "synthetic:sa3-medium-v1:planned-001",
+      "scores": {
+        "electric bass": 0.33556811589550356,
+        "synthesized bass": 0.2738975925364097
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-002",
+      "audio_id": "audio-planned-002",
+      "audio_sha256": "d16106ea2c0964ab7422327270ef8b2636bb93ae7608b2569f94874dc24630c6",
+      "sample_id": "synthetic:sa3-medium-v1:planned-002",
+      "scores": {
+        "electric bass": 0.42160281763285923,
+        "synthesized bass": 0.3671326485655913
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-003",
+      "audio_id": "audio-planned-003",
+      "audio_sha256": "8427dc38d77eeae308b7539a17dd23c54ced0919dba9419984cdb136217ea8c8",
+      "sample_id": "synthetic:sa3-medium-v1:planned-003",
+      "scores": {
+        "electric bass": 0.32605760643187354,
+        "synthesized bass": 0.2663042853679823
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-004",
+      "audio_id": "audio-planned-004",
+      "audio_sha256": "0177be9cfab96e45e93fae3577f74f95648834365ee05710694c8062e9e86542",
+      "sample_id": "synthetic:sa3-medium-v1:planned-004",
+      "scores": {
+        "electric bass": 0.27474887217512567,
+        "synthesized bass": 0.2555477873499839
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-005",
+      "audio_id": "audio-planned-005",
+      "audio_sha256": "b7082820d5e671f950fe93823dd111aad04769a41dd52c3efc8061d75f06bdda",
+      "sample_id": "synthetic:sa3-medium-v1:planned-005",
+      "scores": {
+        "electric bass": 0.37237999568940017,
+        "synthesized bass": 0.30396557720233586
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-006",
+      "audio_id": "audio-planned-006",
+      "audio_sha256": "3c2a3b1491d62fec560c46693ec8ecd1e138e550e06947cc254f291a3f697097",
+      "sample_id": "synthetic:sa3-medium-v1:planned-006",
+      "scores": {
+        "electric bass": 0.3210855419724542,
+        "synthesized bass": 0.25440105614039676
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-007",
+      "audio_id": "audio-planned-007",
+      "audio_sha256": "6412cd4761ab8e38b0b569060bef21e69a74a6e70cafeb3329391d16c2964220",
+      "sample_id": "synthetic:sa3-medium-v1:planned-007",
+      "scores": {
+        "electric bass": 0.3566672739056973,
+        "synthesized bass": 0.33768669688177777
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-008",
+      "audio_id": "audio-planned-008",
+      "audio_sha256": "d2ac8cc6c0789996397508adbff4e0efe94c53177b512de0d9d2408f7c9a6521",
+      "sample_id": "synthetic:sa3-medium-v1:planned-008",
+      "scores": {
+        "electric bass": 0.3357130211075913,
+        "synthesized bass": 0.30459627178234533
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-009",
+      "audio_id": "audio-planned-009",
+      "audio_sha256": "c4cd559d6b190d9bed4ee73a7c5325873bdb9e7a257d5cae063ec5a150f753b2",
+      "sample_id": "synthetic:sa3-medium-v1:planned-009",
+      "scores": {
+        "electric bass": 0.3521604414692504,
+        "synthesized bass": 0.29593892852893583
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-010",
+      "audio_id": "audio-planned-010",
+      "audio_sha256": "58a4142290bcf4cbef8238df6645f527de7c3033ed8968bd843b38b8d2fbd507",
+      "sample_id": "synthetic:sa3-medium-v1:planned-010",
+      "scores": {
+        "electric bass": 0.35344266863632756,
+        "synthesized bass": 0.3096286367238049
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-011",
+      "audio_id": "audio-planned-011",
+      "audio_sha256": "e069039056f06174a8601e354e577ce0aa7dc84bcda2e830dd95d5eb887ba03b",
+      "sample_id": "synthetic:sa3-medium-v1:planned-011",
+      "scores": {
+        "electric bass": 0.3668353917851435,
+        "synthesized bass": 0.32970248294992743
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-012",
+      "audio_id": "audio-planned-012",
+      "audio_sha256": "a5476d1b93d99daa7ca6e770aac713a8eef880af8c16b62e23e90796f5c7b0b1",
+      "sample_id": "synthetic:sa3-medium-v1:planned-012",
+      "scores": {
+        "electric bass": 0.22939835856078977,
+        "synthesized bass": 0.2121115581552882
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-013",
+      "audio_id": "audio-planned-013",
+      "audio_sha256": "4f8f46a8b8873740a70bfb370a9d2e2e9b80d8594c865514cbb3484a30038f6d",
+      "sample_id": "synthetic:sa3-medium-v1:planned-013",
+      "scores": {
+        "acoustic drum kit": 0.2508502261901512,
+        "electronic drum kit": 0.18678148932571076
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-014",
+      "audio_id": "audio-planned-014",
+      "audio_sha256": "29532597092034aa38691fb6365801026541073e4b4df3f249aa8e61b253fac3",
+      "sample_id": "synthetic:sa3-medium-v1:planned-014",
+      "scores": {
+        "acoustic drum kit": 0.3125142887335859,
+        "electronic drum kit": 0.28886625707867475
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-015",
+      "audio_id": "audio-planned-015",
+      "audio_sha256": "0f0996a2183d9dc1668740af9b749bac32c9ff2a1f8c34aac0746484e1a8aee4",
+      "sample_id": "synthetic:sa3-medium-v1:planned-015",
+      "scores": {
+        "acoustic drum kit": 0.34346785480688913,
+        "electronic drum kit": 0.3015766861351322
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-016",
+      "audio_id": "audio-planned-016",
+      "audio_sha256": "5c326646eaea090e53dddf9b018b39c0e2f76d52531ed1a8e0c276e5782dacd3",
+      "sample_id": "synthetic:sa3-medium-v1:planned-016",
+      "scores": {
+        "acoustic drum kit": 0.3341432009706865,
+        "electronic drum kit": 0.30085109521968123
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-017",
+      "audio_id": "audio-planned-017",
+      "audio_sha256": "6c933da53dc84226f4f0644d1162d32fd80f2726623f1d2572a06c751503c084",
+      "sample_id": "synthetic:sa3-medium-v1:planned-017",
+      "scores": {
+        "acoustic drum kit": 0.3209328173849175,
+        "electronic drum kit": 0.27123622836954436
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-018",
+      "audio_id": "audio-planned-018",
+      "audio_sha256": "95e5265a83e81bf8ff16fdc6169bc93ba809ddec2d4c3461e6071e16ced80b22",
+      "sample_id": "synthetic:sa3-medium-v1:planned-018",
+      "scores": {
+        "acoustic drum kit": 0.2957724908965314,
+        "electronic drum kit": 0.2246238257182716
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-019",
+      "audio_id": "audio-planned-019",
+      "audio_sha256": "0dd7c7f65c5532bd2e95a93160b865d082b41c49c98b4680f6e5a634f99ff8a8",
+      "sample_id": "synthetic:sa3-medium-v1:planned-019",
+      "scores": {
+        "acoustic drum kit": 0.35518017725294626,
+        "electronic drum kit": 0.3102150833506485
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-020",
+      "audio_id": "audio-planned-020",
+      "audio_sha256": "7ea212452b8d46626f49feb3db22f08216c09d1ca8e8ef11ab639b76463b8ac1",
+      "sample_id": "synthetic:sa3-medium-v1:planned-020",
+      "scores": {
+        "acoustic drum kit": 0.3570532240060731,
+        "electronic drum kit": 0.32927224852059656
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-021",
+      "audio_id": "audio-planned-021",
+      "audio_sha256": "c63ba2e6ddd0af55a9f1e43713585002dfd8a0b47db3e128d4613832bb8f2bdd",
+      "sample_id": "synthetic:sa3-medium-v1:planned-021",
+      "scores": {
+        "acoustic drum kit": 0.30747045188948996,
+        "electronic drum kit": 0.26476520550183763
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-022",
+      "audio_id": "audio-planned-022",
+      "audio_sha256": "3284a330db95deaec70ad6376e598d4c3de31f97f3609e68780e6469de73cee7",
+      "sample_id": "synthetic:sa3-medium-v1:planned-022",
+      "scores": {
+        "acoustic drum kit": 0.28300392762390075,
+        "electronic drum kit": 0.24915137674788515
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-023",
+      "audio_id": "audio-planned-023",
+      "audio_sha256": "a0beb18a26890d8f66c51e02542064bd44386ada867a56930585d4e50c17286c",
+      "sample_id": "synthetic:sa3-medium-v1:planned-023",
+      "scores": {
+        "acoustic drum kit": 0.2118460813688101,
+        "electronic drum kit": 0.2883824483204934
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-024",
+      "audio_id": "audio-planned-024",
+      "audio_sha256": "35b7935a5885f53a19a4406b88ab26f3b200068d5eb01338ee5cec2b4c063166",
+      "sample_id": "synthetic:sa3-medium-v1:planned-024",
+      "scores": {
+        "acoustic drum kit": 0.293438760510501,
+        "electronic drum kit": 0.3801401379814447
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-025",
+      "audio_id": "audio-planned-025",
+      "audio_sha256": "ee32a0f572bfd2c8784d0e84291003cb88764e5f8261739a0563aabe1c0c2592",
+      "sample_id": "synthetic:sa3-medium-v1:planned-025",
+      "scores": {
+        "piano": 0.3312218528451784,
+        "synthesizer pad": 0.20759243162315583
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-026",
+      "audio_id": "audio-planned-026",
+      "audio_sha256": "3b1ae474525902dfa62cc0392740f727f4678285fd64e752715a7b169e7cd77b",
+      "sample_id": "synthetic:sa3-medium-v1:planned-026",
+      "scores": {
+        "piano": 0.35722181002904363,
+        "synthesizer pad": 0.23590526524435287
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-027",
+      "audio_id": "audio-planned-027",
+      "audio_sha256": "923fe3d8184f5ea219f552cc14369f4c7da00214a9c2b3ea8f3376a23bb86884",
+      "sample_id": "synthetic:sa3-medium-v1:planned-027",
+      "scores": {
+        "piano": 0.23850840742423107,
+        "synthesizer pad": 0.4403714930052649
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-028",
+      "audio_id": "audio-planned-028",
+      "audio_sha256": "0d23ce2868be366e12597ed03cc167a67134f8bac8c21baec0724b2889348c5b",
+      "sample_id": "synthetic:sa3-medium-v1:planned-028",
+      "scores": {
+        "piano": 0.23386181135655856,
+        "synthesizer pad": 0.40920064996046296
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-029",
+      "audio_id": "audio-planned-029",
+      "audio_sha256": "c2320f03aca87771b601cd8ce08da2a57de8228d72ea6492d3a50849fffc3e12",
+      "sample_id": "synthetic:sa3-medium-v1:planned-029",
+      "scores": {
+        "piano": 0.38281305792024745,
+        "synthesizer pad": 0.2593020459762039
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-030",
+      "audio_id": "audio-planned-030",
+      "audio_sha256": "8eb82958e7ba376c059b8faa8a042d93dc682847d18d87a910bcb3fefdd0a03b",
+      "sample_id": "synthetic:sa3-medium-v1:planned-030",
+      "scores": {
+        "piano": 0.33757827009295105,
+        "synthesizer pad": 0.24092133083434933
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-031",
+      "audio_id": "audio-planned-031",
+      "audio_sha256": "2b1728ca1f3ad7c82b01bcc92e1e17c12bd4779264fa0d887ab706c4286d48a3",
+      "sample_id": "synthetic:sa3-medium-v1:planned-031",
+      "scores": {
+        "piano": 0.23438999261910198,
+        "synthesizer pad": 0.3951652859816658
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-032",
+      "audio_id": "audio-planned-032",
+      "audio_sha256": "cf48dc34ec559951b9a24f0df8645122d9111d1213398d5f9ffb1b59228121cf",
+      "sample_id": "synthetic:sa3-medium-v1:planned-032",
+      "scores": {
+        "piano": 0.24653079040144138,
+        "synthesizer pad": 0.41016505353201516
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-033",
+      "audio_id": "audio-planned-033",
+      "audio_sha256": "96d75f38864de070e0770236b66bef39296067e1a584fa16555f0a02b39e6f6a",
+      "sample_id": "synthetic:sa3-medium-v1:planned-033",
+      "scores": {
+        "piano": 0.3676064039029586,
+        "synthesizer pad": 0.24353871680227718
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-034",
+      "audio_id": "audio-planned-034",
+      "audio_sha256": "368a3875b431cf65fca8c4008f4e10aff1b99dc2eb9da8e1710775b5435158b1",
+      "sample_id": "synthetic:sa3-medium-v1:planned-034",
+      "scores": {
+        "piano": 0.38956875559255966,
+        "synthesizer pad": 0.26755291032543116
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-035",
+      "audio_id": "audio-planned-035",
+      "audio_sha256": "57848666ae82c9544fd60650bbb753cab15349ba2576cce01e9fbd5fb3132d9a",
+      "sample_id": "synthetic:sa3-medium-v1:planned-035",
+      "scores": {
+        "piano": 0.1791491887061744,
+        "synthesizer pad": 0.3541236043286752
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-036",
+      "audio_id": "audio-planned-036",
+      "audio_sha256": "4be139ba98b27b405ae399c589bf8bef37544c19c5dab24245a2050a2bb6a1fa",
+      "sample_id": "synthetic:sa3-medium-v1:planned-036",
+      "scores": {
+        "piano": 0.25841148682083503,
+        "synthesizer pad": 0.4283162680140486
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-037",
+      "audio_id": "audio-planned-037",
+      "audio_sha256": "0c8c0072e5e877b2fb3918483ce7e1d0391c5a5617dc571d783c997a06731009",
+      "sample_id": "synthetic:sa3-medium-v1:planned-037",
+      "scores": {
+        "electric guitar": 0.44561850419507226,
+        "monophonic synthesizer": 0.17874651904092712
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-038",
+      "audio_id": "audio-planned-038",
+      "audio_sha256": "8b9ab7f284df147cf2cb3fdbe1398f7b9a9afa678565bf7f0ed369f6d62a499a",
+      "sample_id": "synthetic:sa3-medium-v1:planned-038",
+      "scores": {
+        "electric guitar": 0.4550211936387829,
+        "monophonic synthesizer": 0.18680142334058947
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-039",
+      "audio_id": "audio-planned-039",
+      "audio_sha256": "c1f78baaafe4b86cb772fec6c1786fb92f0cbd6a9ed98bb5ce2656b9412d275b",
+      "sample_id": "synthetic:sa3-medium-v1:planned-039",
+      "scores": {
+        "electric guitar": 0.32682618237115474,
+        "monophonic synthesizer": 0.49274199298355015
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-040",
+      "audio_id": "audio-planned-040",
+      "audio_sha256": "09ffc83a5ef9c1d67616c1559790625484c7c4f938c24e3836dc3aeda23ae2d8",
+      "sample_id": "synthetic:sa3-medium-v1:planned-040",
+      "scores": {
+        "electric guitar": 0.28308816859779895,
+        "monophonic synthesizer": 0.47850638389672634
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-041",
+      "audio_id": "audio-planned-041",
+      "audio_sha256": "fb40a821c44d00f5d229f8d07b763ebd40e96a850e5d63acd5947dc45e239c07",
+      "sample_id": "synthetic:sa3-medium-v1:planned-041",
+      "scores": {
+        "electric guitar": 0.48191870722754654,
+        "monophonic synthesizer": 0.25597391593226937
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-042",
+      "audio_id": "audio-planned-042",
+      "audio_sha256": "37573ae05ab8ca1173807e5fb1900b3a34986a641097f26ae629fddd1a9e7033",
+      "sample_id": "synthetic:sa3-medium-v1:planned-042",
+      "scores": {
+        "electric guitar": 0.4635711687905254,
+        "monophonic synthesizer": 0.26728531775849224
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-043",
+      "audio_id": "audio-planned-043",
+      "audio_sha256": "cba46350c1851322410846d69665e8a4e41a6ba2413b47d0d125ecaf6411be52",
+      "sample_id": "synthetic:sa3-medium-v1:planned-043",
+      "scores": {
+        "electric guitar": 0.33794505242122674,
+        "monophonic synthesizer": 0.49043873256406306
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-044",
+      "audio_id": "audio-planned-044",
+      "audio_sha256": "a2699d578b0a23c59eabdcd8583b7543fe59573e3e3a5ba394d93bba8e3d5a5b",
+      "sample_id": "synthetic:sa3-medium-v1:planned-044",
+      "scores": {
+        "electric guitar": 0.42935637409611693,
+        "monophonic synthesizer": 0.5286694156867491
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-045",
+      "audio_id": "audio-planned-045",
+      "audio_sha256": "0311257eb3bd21390a800ee93372a2840013068f148e18b73ec05d577a22d86f",
+      "sample_id": "synthetic:sa3-medium-v1:planned-045",
+      "scores": {
+        "electric guitar": 0.4659854610008675,
+        "monophonic synthesizer": 0.2207570006275665
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-046",
+      "audio_id": "audio-planned-046",
+      "audio_sha256": "a53dfc7d4cddb7d0d124cfeaad47514cc02bd9137240e1eb65ad5aada337e5c1",
+      "sample_id": "synthetic:sa3-medium-v1:planned-046",
+      "scores": {
+        "electric guitar": 0.44446398768459905,
+        "monophonic synthesizer": 0.20757077353039555
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-047",
+      "audio_id": "audio-planned-047",
+      "audio_sha256": "6cc0d2e67c9eeac5321116dd9514bab91e94e09ea4c16e5d9695b36f8d4ccff6",
+      "sample_id": "synthetic:sa3-medium-v1:planned-047",
+      "scores": {
+        "electric guitar": 0.3538015612201178,
+        "monophonic synthesizer": 0.5473484219392436
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "planned-048",
+      "audio_id": "audio-planned-048",
+      "audio_sha256": "d717258dd236190354788268c1a711db511dfd058308044ef4e00f8c11fe5f84",
+      "sample_id": "synthetic:sa3-medium-v1:planned-048",
+      "scores": {
+        "electric guitar": 0.37011809521506966,
+        "monophonic synthesizer": 0.500148508942714
+      },
+      "status": "available"
+    }
+  ],
+  "configuration_sha256": "fc0353d6909d4852980b90dd1f18a2e25eaf877c8d56877740d0daa93a30554a",
+  "encoder_implementation_sha256": "654b06bb5092b897e7eeac775a877c9911479e50e7cdd737efb5f27013c7ff7d",
+  "implementation_sha256": "477820359ff2a5f119eccf86645e757fb45dfc734053b7f461070097221340f0",
+  "manifest_sha256": "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+  "runtime": {
+    "clap_source": {
+      "url": "https://github.com/LAION-AI/CLAP.git",
+      "vcs_info": {
+        "commit_id": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+        "requested_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+        "vcs": "git"
+      }
+    },
+    "cuda_runtime": "12.4",
+    "cudnn": 90100,
+    "device": "cpu",
+    "model_configuration": {
+      "audio_cfg": {
+        "audio_length": 1024,
+        "class_num": 527,
+        "clip_samples": 480000,
+        "fmax": 14000,
+        "fmin": 50,
+        "hop_size": 480,
+        "mel_bins": 64,
+        "model_name": "base",
+        "model_type": "HTSAT",
+        "sample_rate": 48000,
+        "window_size": 1024
+      },
+      "embed_dim": 1024,
+      "enable_fusion": false,
+      "fusion_type": "None",
+      "text_cfg": {
+        "context_length": 77,
+        "heads": 8,
+        "layers": 12,
+        "model_type": "roberta",
+        "vocab_size": 49408,
+        "width": 512
+      }
+    },
+    "packages": {
+      "GitPython": "3.2.1",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "Pygments": "2.21.0",
+      "annotated-doc": "0.0.5",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "audioread": "3.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "braceexpand": "0.1.7",
+      "certifi": "2026.10.23",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.2",
+      "click": "8.5.0",
+      "cloudpickle": "3.1.2",
+      "decorator": "5.3.1",
+      "docker-pycreds": "0.4.0",
+      "fastapi": "0.162.0",
+      "filelock": "4.2.9",
+      "fsspec": "2026.9.0",
+      "ftfy": "6.3.1",
+      "gitdb": "4.0.12",
+      "h11": "0.16.0",
+      "h5py": "3.16.0",
+      "hf-xet": "1.8.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "huggingface_hub": "0.36.2",
+      "idna": "3.20",
+      "importlib_metadata": "8.0.0",
+      "inflect": "7.3.1",
+      "iniconfig": "2.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "joblib": "1.6.0",
+      "laion_clap": "1.1.6",
+      "lazy-loader": "0.6",
+      "librosa": "0.11.0",
+      "llvmlite": "0.44.0",
+      "more-itertools": "10.3.0",
+      "mpmath": "1.3.0",
+      "msgpack": "1.2.4",
+      "musa": "0.1.0",
+      "networkx": "3.7",
+      "numba": "0.61.2",
+      "numpy": "1.26.4",
+      "nvidia-cublas-cu12": "12.4.5.8",
+      "nvidia-cuda-cupti-cu12": "12.4.127",
+      "nvidia-cuda-nvrtc-cu12": "12.4.127",
+      "nvidia-cuda-runtime-cu12": "12.4.127",
+      "nvidia-cudnn-cu12": "9.1.0.70",
+      "nvidia-cufft-cu12": "11.2.1.3",
+      "nvidia-curand-cu12": "10.3.5.147",
+      "nvidia-cusolver-cu12": "11.6.1.9",
+      "nvidia-cusparse-cu12": "12.3.1.170",
+      "nvidia-nccl-cu12": "2.21.5",
+      "nvidia-nvjitlink-cu12": "12.4.127",
+      "nvidia-nvtx-cu12": "12.4.127",
+      "opentelemetry-api": "1.45.2",
+      "packaging": "24.2",
+      "pandas": "2.2.3",
+      "pillow": "13.0.0",
+      "platformdirs": "4.2.2",
+      "pluggy": "1.7.0",
+      "pooch": "1.9.0",
+      "progressbar": "2.5",
+      "protobuf": "6.33.6",
+      "psutil": "7.2.2",
+      "pyarrow": "19.0.1",
+      "pycparser": "3.12",
+      "pydantic": "2.14.3",
+      "pydantic_core": "2.50.4",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "regex": "2026.9.29",
+      "requests": "2.34.2",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.2",
+      "sentry-sdk": "2.74.0",
+      "setproctitle": "1.3.8",
+      "setuptools": "75.8.0",
+      "six": "1.17.0",
+      "smmap": "5.0.3",
+      "soundfile": "0.13.1",
+      "soxr": "1.1.0",
+      "starlette": "1.10.0",
+      "sympy": "1.13.1",
+      "threadpoolctl": "3.8.0",
+      "tokenizers": "0.21.4",
+      "tomli": "2.0.1",
+      "torch": "2.5.1",
+      "torchaudio": "2.5.1",
+      "torchlibrosa": "0.1.0",
+      "torchvision": "0.20.1",
+      "tqdm": "4.70.1",
+      "transformers": "4.51.3",
+      "triton": "3.1.0",
+      "typeguard": "4.3.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "uvicorn": "0.54.0",
+      "wandb": "0.19.10",
+      "wcwidth": "0.9.4",
+      "webdataset": "1.0.2",
+      "wget": "3.2",
+      "wheel": "0.43.0",
+      "zipp": "3.19.2"
+    },
+    "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+    "python": "3.12.14",
+    "tokenizer_fingerprint": "8755019bd9597afc5c9e191a0a5d87ab56f99199695a53ef761f792f7e1ae0c3"
+  },
+  "schema_version": "musa-timbre-evidence-1"
+}
