@@ -1,0 +1,8 @@
+{
+  "policy": "musa-generated-label-transition-v1",
+  "measurements": "Successful acoustic fields become ineligible measurements; failures remain explicit. Estimated BPM is never an independent annotation.",
+  "automatic": "Role abstention, unsupported key and absent instrument evidence remain unresolved. No silver promotion.",
+  "independent": "An accepted review must cite matching known audio-only observations for the field. Disagreement, rejected or uncertain review produces unresolved evidence.",
+  "history": "Append consecutive versions only when field evidence changes; retain original evidence. Processing preserves independent labels. Identical review replay is idempotent.",
+  "resources": "Annotation resource addenda and review policies must be checksummed bundle resources. Acquisition and validation remain TASK-035/037."
+}

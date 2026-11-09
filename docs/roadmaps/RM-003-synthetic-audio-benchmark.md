@@ -20,7 +20,7 @@ compatible MUSA fields so the collection can support later retrieval work.
 
 - [x] M1: Compatible classifier interfaces and experimental producer pass software checks.
 - [x] M2: Generation, labeling and generated-sound validation protocol/contracts frozen.
-- [ ] M3: Resumable generation and measurement/prediction/labeling pipeline verified.
+- [x] M3: Resumable generation and measurement/prediction/labeling pipeline verified.
 - [ ] M4: Fixed-budget generated collection and full attempt ledger audited.
 - [ ] M5: Labels reviewed/finalized and classifiers assessed against generated sounds, with uncertainty and unknowns retained.
 - [ ] M6: Versioned labeled collection, validation report and reproduction guide published as artifacts.
@@ -186,3 +186,12 @@ TASK-030 follow-up (2026-11-09): authorized checkpoint access restored; five-req
 real smoke, repeated-seed PCM equality, zero-call replay and portable import pass.
 TASK-030 accepted; [PR #77](https://github.com/valeesGB/MUSA/pull/77) remains unmerged.
 M3 still requires TASK-031; primary 48-attempt collection remains TASK-032.
+
+### TASK-031 acceptance — 2026-11-09
+
+[Verification](../experiments/2026-11-09-generated-analysis.md) records seven focused
+and 285 full tests plus real analysis/replay on five diagnostic clips. Descriptor,
+experimental score, seven-field label history and review-import software acceptance
+complete M3. No independent annotations acquired. TASK-032 full collection is next;
+TASK-035/037 retain resource and validation gates. Delivery remains under PR review.
+PR #77 is now merged into the roadmap branch; prior unmerged snapshots above are historical.

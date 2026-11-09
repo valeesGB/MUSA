@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-031 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-029](TASK-029-synthetic-contracts.md), [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) |
@@ -19,11 +19,7 @@ Produce compatible measurements, experimental classifier outputs and versioned l
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). This task is
-unstarted. Current edits change planning only; no experiment or collection starts
-here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+and [classifier design](../design/benchmark-classifiers-v2.md). Software acceptance is verified; independent acquisition and generated-domain classifier validation remain TASK-035/037. Full collection remains TASK-032.
 
 ## Implementation steps
 
@@ -39,20 +35,24 @@ yet synchronized with these local task records.
 
 ## Acceptance criteria
 
-- [ ] Export descriptors with existing fields/units and distinct estimated versus annotated BPM; key stays unknown if unsupported.
-- [ ] Preserve exactly four role score keys, native instrument diagnostics, nullable decisions/receipts and explicit failure states.
-- [ ] Keep provisional predictions separate from independently supported final labels; prompts and classifier agreement never become reference truth.
-- [ ] Verify label-state replay, annotation import, hash joins, cache invalidation and failures; no engine/CLI indexing or retrieval ranking gate.
+- [x] Export descriptors with existing fields/units and distinct estimated versus annotated BPM; key stays unknown if unsupported.
+- [x] Preserve exactly four role score keys, native instrument diagnostics, nullable decisions/receipts and explicit failure states.
+- [x] Keep provisional predictions separate from independently supported final labels; prompts and classifier agreement never become reference truth.
+- [x] Verify label-state replay, annotation import, hash joins, cache invalidation and failures; no engine/CLI indexing or retrieval ranking gate.
 
 ## Verification evidence
 
-Not started. Documentation checks are not execution acceptance or measured
-validation evidence. Record commands/outcomes in dated experiment notes.
+[Recorded experiment](../experiments/2026-11-09-generated-analysis.md): seven focused
+and 285 total tests pass. Five real diagnostic originals processed with zero
+failures; replay has five descriptor/five role cache hits and identical manifests.
+Twenty measured and fifteen unresolved latest fields; no independent labels.
+Frozen inputs, generation audio, production paths and primary collection unchanged.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then implement TASK-029 dataset/sidecar records without forcing synthetic audio through FSLD-only production identities.
+No implementation blocker. TASK-032 owns full collection; TASK-035/037 own resource
+addenda, independent acquisition and validation. Delivery PR targets the roadmap
+branch, remains unmerged; #61 stays open until merge.
 
 ## Related files and memory
 
@@ -74,3 +74,5 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   generated sounds in TASK-037 after generation, with no external-benchmark gate.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+
+- 2026-11-09: Implemented record-bundle analysis/review imports and frozen transitions; offline and five-clip real inference acceptance recorded.
