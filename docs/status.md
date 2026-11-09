@@ -1,5 +1,16 @@
 # Current project status
 
+## RM-003 scope cleanup assigned to TASK-038/#82 — 2026-11-09
+
+The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now explicitly moves
+listening/annotation review, classifier accuracy/calibration, label promotion and
+key estimation outside the active path. Existing acoustic descriptors are optional.
+Reuse the completed integrity audit. [TASK-038/#82](tasks/TASK-038-prompt-coherence.md)
+owns this simplification in the report flow, coherence implementation and a bounded
+existing-encoder timbre-check feasibility assessment; then TASK-034 releases results.
+Historical code/evidence is preserved. Planning cleanup only; implementation remains todo.
+[PR #81](https://github.com/valeesGB/MUSA/pull/81) remains open/unmerged.
+
 ## RM-003 repurposed for prompt labels and audio coherence — 2026-11-09
 
 The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now targets generation

@@ -51,13 +51,33 @@ future work and is not a completion gate.
 - This revision authorizes planning and task publication; TASK-038 implementation
   and new coherence measurements are pending.
 
+## Active path and preserved optional work
+
+The remaining path is TASK-038 prompt-label export and coherence checks →
+TASK-034 release. Reuse TASK-032/037 integrity validation as a prerequisite; extend
+existing reporting rather than building another audit system.
+
+| Work | Disposition for this goal |
+| --- | --- |
+| TASK-035 listening preparation and annotation/review imports | Completed optional research, preserved outside the active path; no further extension required. |
+| Independent classifier accuracy, calibration and validation receipts | Outside completion scope; existing null receipts are compatibility metadata only. |
+| Classifier-generated final labels | No additional label-promotion work; requests supply dataset labels and scores supply coherence evidence. |
+| Key estimation | Outside active checks because v1 requests no key; retain not_requested metadata. |
+| LFER, centroid, RMS and chroma | Optional existing diagnostics; no new extraction, expectations or completion gate. |
+| TASK-027 / TASK-033 | Already cancelled; retained historical records, no execution work. |
+| TASK-032 / TASK-037 audits | Reusable completed foundation; no duplicate integrity-reporting project. |
+
+TASK-038/#82 owns implementation of this simplification in the new sidecar and
+report flow. Preserve existing APIs, historical artifacts and tests; this cleanup
+does not call for deleting working code or changing frozen records.
+
 ## Label fields and evidence
 
 | Characteristic | Dataset label | Automatic coherence evidence |
 | --- | --- | --- |
 | Role: bass/drums/keys/lead | Requested role, provenance prompt-derived | Requested-role CLAP score/rank and margin over strongest competitor; retain all scores and ties. Classifier continues to abstain. |
 | BPM | Requested BPM, provenance prompt-derived | Estimated BPM deviation from request; direct agreement and half/double-tempo alternatives reported separately. |
-| Timbre/instrument | Exact requested timbre text, provenance prompt-derived | Unchecked: no supported checker in current pipeline. |
+| Timbre/instrument | Exact requested timbre text, provenance prompt-derived | Current gap: TASK-038 must assess a bounded checker using the existing encoder; document feasibility and unchecked outcomes explicitly. |
 | Duration | Requested seconds, provenance prompt-derived | Decoded duration and deviation from request. |
 | Key | No requested key in v1 | not_requested; current key estimator unsupported. |
 | LFER / centroid / RMS / chroma | Measured descriptors, not inherited prompt labels | Descriptive evidence; no invented request-specific expectation. |
@@ -82,7 +102,8 @@ accuracy and independently validated musical correctness remain unassessed.
   Report descriptive values when a categorical rule is not justified. No minimum
   collection coherence score is required; mismatches are findings to retain.
 - No calibrated CLAP probability, automatic timbre verification or independent
-  accuracy reference is currently available. Report those limits explicitly.
+  accuracy reference is currently available. TASK-038 owns the timbre gap; a
+  proposed checker is not established evidence. Report those limits explicitly.
 
 ## Milestones
 
@@ -139,7 +160,8 @@ fields; these are technical observations, not newly measured coherence results.
 TASK-037 implementation is in [PR #81](https://github.com/valeesGB/MUSA/pull/81),
 open/unmerged against `roadmap/rm-003-generated-audio`.
 
-Next: TASK-038 policy, prompt-label export and coherence implementation, then
+Next: TASK-038 simplification, policy, prompt-label export and coherence implementation
+(including timbre-check feasibility), then
 TASK-034 release. No human-resource blocker under this scope. Numeric coherence
 rules are TODO; do not treat completed technical auditing as M5 completion.
 
@@ -154,3 +176,6 @@ rules are TODO; do not treat completed technical auditing as M5 completion.
   Repurpose roadmap for automatic audio–prompt coherence, add TASK-038, keep M5
   pending that task and make TASK-034 release depend on it. Earlier scope summaries
   are superseded by this record; historical evidence remains in linked experiments.
+
+- 2026-11-09: User-approved cleanup removes independent-label research and optional
+  diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.

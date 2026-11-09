@@ -378,3 +378,13 @@ and policy choices; TASK-034 release now depends on it. Keep unchecked timbre,
 unrequested key and unassessed independent accuracy explicit. Numerical tolerances
 remain TODO; no coherence result or threshold is adopted by planning. See the
 [owning roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md).
+
+## Remove optional research from the active RM-003 path — 2026-11-09
+
+At the user's request, keep TASK-035 and independent annotation/review work as
+preserved optional research. Accuracy/calibration, classifier-label promotion and
+key estimation are outside completion scope; acoustic descriptors are optional.
+Reuse completed integrity checks rather than building another audit system.
+[TASK-038/#82](tasks/TASK-038-prompt-coherence.md) owns implementing the simplified
+flow and investigating timbre coherence with the existing encoder. Preserve code,
+contracts and frozen evidence; no timbre checker or new result is adopted here.

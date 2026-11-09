@@ -29,6 +29,25 @@ or classifier decisions. Keep source bundle, protocol, freeze receipt, existing
 label history and unconditional role abstention unchanged. Use a separate versioned
 export/sidecar rather than inserting request values into independent-label fields.
 No human acquisition, new model, training, regeneration or retrieval experiment.
+Additional scoring with the existing encoder is permitted only for a bounded,
+versioned timbre coherence check. No checker has been adopted or run by this plan.
+
+## Cleanup owned by this issue
+
+- Keep the active execution path to prompt-derived labels → automatic coherence
+  checks → release. Retain TASK-035 as completed optional research, outside M5.
+- Reuse TASK-032/037 integrity checks and extend existing reporting; avoid a second
+  audit implementation or redundant copies of complete evidence histories.
+- Remove independent annotation acquisition/review, classifier accuracy/calibration
+  and receipt population from new pipeline requirements. Preserve existing code,
+  schemas, tests and historical evidence; null receipt fields may remain compatible.
+- Do not build classifier-generated final labels: retain prompt labels and separate
+  automatic checking evidence, with original role abstention unchanged.
+- Exclude key estimation from active checks (no requested key). Make existing
+  LFER/centroid/RMS/chroma optional diagnostics, never completion gates or mandatory
+  new computation. Keep previously cancelled tasks cancelled.
+- Resolve the timbre-check design gap explicitly as described below; never equate
+  an unchecked requested characteristic with established coherence.
 
 ## Implementation steps
 
@@ -49,10 +68,15 @@ No human acquisition, new model, training, regeneration or retrieval experiment.
    score, rank with explicit tie handling, and margin over the strongest competing
    role. Keep the original classifier decision null/abstained. Rank or positive
    margin is relative consistency evidence, not a calibrated probability.
-5. Export timbre/instrument as prompt-derived text and mark coherence unchecked
-   because no supported checker exists. Mark key not_requested and its automatic
-   estimate unsupported. LFER, centroid, RMS and chroma remain descriptors unless
-   a separately justified request-specific expectation is declared.
+5. Export timbre/instrument as prompt-derived text and assess a bounded coherence
+   checker using the existing CLAP encoder. Candidate approach: contrast the two
+   frozen timbres within each requested role while holding role wording constant;
+   version exact descriptions, alternatives, scoring and tie/failure rules before
+   the run. This is a proposal, not an adopted instrument classifier. If feasible,
+   implement and report complete scores/ranks/margins as relative evidence. If
+   unsupported, record the concrete limitation and unchecked coverage rather than
+   claiming full timbre coherence. No new model or training. Keep key not_requested
+   metadata and existing acoustic diagnostics optional; add no estimator work.
 6. Provide repeatable JSON/Markdown exports with input/policy/implementation hashes,
    per-field results and summaries by requested role, tempo and timbre. Keep all
    attempts, duplicates, contradictions, failures and unchecked characteristics;
@@ -71,14 +95,19 @@ No human acquisition, new model, training, regeneration or retrieval experiment.
 
 ## Acceptance criteria
 
+- [ ] New pipeline/report flow implements the cleanup above: no human-label,
+  calibration, classifier-label-promotion or duplicate-audit requirement; historical
+  code/evidence remain intact and optional diagnostics do not block completion.
 - [ ] Every frozen attempt is represented and joins to the exact request/audio;
   prompt labels, measurements, scores and coherence outcomes remain distinct.
 - [ ] Duration and BPM comparisons include deviations, coverage and failures;
   direct tempo agreement is separated from half/double-tempo diagnostics.
 - [ ] Requested-role scores/ranks/margins include ties and all competing scores;
   no forced classifier label or change to the abstention policy.
-- [ ] Timbre unchecked, key not_requested/unsupported, and descriptive acoustic
-  fields have explicit states; unchecked fields cannot silently pass.
+- [ ] Timbre checker feasibility is recorded; supported scoring is versioned and
+  tested, or a concrete unsupported limitation and unchecked coverage are exported.
+  Key stays not_requested; optional descriptors create no acceptance requirement.
+  Unchecked fields cannot silently pass.
 - [ ] Policy is versioned with explicit numeric rules or explicitly descriptive
   outcomes; no minimum collection pass rate is required for task completion.
 - [ ] All 48 attempts reconcile in deterministic checksummed reports; input hashes
@@ -94,9 +123,11 @@ provides inputs and integrity evidence only.
 
 ## Blockers and next action
 
-- Blockers: no execution blocker established; numeric decision rules remain TODO.
-- Next action: version the coherence policy and sidecar contract, then implement
-  comparisons using existing evidence before TASK-034 release.
+- Blockers: no execution blocker established; numeric decision rules and timbre
+  checker feasibility remain TODO.
+- Next action: implement the scoped simplification, version the coherence policy
+  and sidecar contract, and resolve timbre-check feasibility before comparisons
+  and TASK-034 release.
 
 ## Related files and memory
 
@@ -108,3 +139,6 @@ provides inputs and integrity evidence only.
 
 - 2026-11-09: Registered after the user clarified that request characteristics
   supply dataset labels and automatic assessment must check audio coherence.
+
+- 2026-11-09: User-approved cleanup removes independent-label research and optional
+  diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.

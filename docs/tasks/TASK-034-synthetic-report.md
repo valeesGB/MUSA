@@ -33,7 +33,9 @@ adds TASK-038 coherence assessment as a release dependency; no human acquisition
    experimental score and separate coherence outcome. Preserve request provenance and
    distinguish existing unresolved classifier labels from supplied prompt labels.
 2. Reproduce TASK-038 duration/BPM comparisons and requested-role score/rank/margin
-   summaries, with unsupported timbre/key checks, failures and mismatches retained.
+   summaries and TASK-038 timbre feasibility/scoring results, with unchecked coverage,
+   failures and mismatches retained. Key metadata is not_requested; existing acoustic
+   descriptors are optional diagnostics.
 3. Publish versioned manifests, artifact locations, exact uv commands, environments/seeds/hashes and access/license notes; keep large audio outside Git.
 
 ## Deliverables
@@ -48,7 +50,7 @@ adds TASK-038 coherence assessment as a release dependency; no human acquisition
 - [ ] Export versioned prompt-derived labels with exact request/audio provenance,
   separate measurements/scores/coherence states, policy hashes and unchecked fields.
 - [ ] Include completed TASK-038 coherence reports and technical integrity reports;
-  reconcile counts and state unchecked timbre, unrequested key and unassessed
+  reconcile counts and state timbre coverage/limits, unrequested key and unassessed
   independent musical/classifier accuracy.
 - [ ] Preserve prior studies and source artifacts; completion requires no A/B/C/D, FIGMA or retrieval-quality evaluation.
 
@@ -84,3 +86,6 @@ validation evidence. Record commands/outcomes in dated experiment notes.
 
 - 2026-11-09: User clarified prompt-derived labels and audio coherence as the goal;
   TASK-038 is now a release prerequisite. Existing technical audit alone is insufficient.
+
+- 2026-11-09: User-approved cleanup removes independent-label research and optional
+  diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.

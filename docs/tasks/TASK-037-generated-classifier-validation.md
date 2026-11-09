@@ -7,7 +7,7 @@
 | Status | done |
 | Created | 2026-11-09 |
 | Updated | 2026-11-09 |
-| Dependencies | [TASK-032](TASK-032-synthetic-pilot.md), [TASK-035](TASK-035-listening-preparation.md), [TASK-036](TASK-036-benchmark-classifier-redesign.md) |
+| Dependencies | [TASK-032](TASK-032-synthetic-pilot.md), [TASK-036](TASK-036-benchmark-classifier-redesign.md) |
 | Enables | [TASK-038](TASK-038-prompt-coherence.md), then [TASK-034](TASK-034-synthetic-report.md) |
 | GitHub issue | [70](https://github.com/valeesGB/MUSA/issues/70) |
 | Milestone | M5 |
@@ -16,6 +16,13 @@
 
 Assess pipeline integrity and coverage automatically using existing measurements,
 experimental scores and unresolved labels. Musical accuracy remains unassessed.
+
+## Current reuse
+
+Completed reusable integrity foundation for TASK-038. No further independent
+accuracy/calibration, annotation/review or classifier-label-promotion work is
+required. TASK-035 is optional and no longer a dependency. Existing checks and
+historical evidence remain intact; TASK-038 should extend the report flow.
 
 ## Adopted scope
 
@@ -52,3 +59,6 @@ Technical acceptance remains complete; it does not fulfill the repurposed M5 coh
 - 2026-11-09: Original independent generated-audio validation task registered.
 - 2026-11-09: User plan replaces acquisition with automatic assessment; original
   protocol preserved and versioned amendment adopted. Acceptance evidence above.
+
+- 2026-11-09: User-approved cleanup removes independent-label research and optional
+  diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.
