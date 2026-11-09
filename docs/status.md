@@ -1,3 +1,15 @@
+# Current project status
+
+## TASK-036 implementation — 2026-11-09
+
+Experimental CLAP role sidecar implemented on `issue-69-role-interface`:
+[verification](experiments/2026-11-09-screening-interface.md). Eight focused tests,
+189 total tests pass; eight real proxy clips produce finite scores, all abstained,
+and identical manifest replay with eight cache hits. Software acceptance is complete;
+[PR #73](https://github.com/valeesGB/MUSA/pull/73) is open for review, unmerged; issue #69 remains open. No classifier accuracy or production
+promotion is claimed. Next: TASK-031 integration, TASK-029 synthetic contracts and
+TASK-037 generated-audio validation; key is explicitly unsupported.
+
 # Current status
 
 ## RM-002 retirement reconciled — 2026-11-09

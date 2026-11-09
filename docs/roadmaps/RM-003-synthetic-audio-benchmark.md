@@ -18,14 +18,14 @@ traceable generation requests, measured attributes, classifier predictions,
 independent audio-based validation and versioned final labels. Keep the current
 compatible MUSA fields so the collection can support later retrieval work.
 
-- [ ] M1: Compatible classifier interfaces and experimental producer pass software checks.
+- [x] M1: Compatible classifier interfaces and experimental producer pass software checks.
 - [ ] M2: Generation, labeling and generated-sound validation protocol/contracts frozen.
 - [ ] M3: Resumable generation and measurement/prediction/labeling pipeline verified.
 - [ ] M4: Fixed-budget generated collection and full attempt ledger audited.
 - [ ] M5: Labels reviewed/finalized and classifiers assessed against generated sounds, with uncertainty and unknowns retained.
 - [ ] M6: Versioned labeled collection, validation report and reproduction guide published as artifacts.
 
-No active milestone is complete yet. Dataset publication means reproducible release
+M1 software readiness is verified in [TASK-036](../tasks/TASK-036-benchmark-classifier-redesign.md); PR review is pending. Dataset publication means reproducible release
 artifacts and documentation; distribution/access decisions must respect the selected
 generator and audio licenses. It does not imply uploading large audio into Git.
 

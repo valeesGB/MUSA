@@ -2,8 +2,9 @@
 
 ## State
 
-Proposed architecture and contract design, requested 2026-11-08. No replacement
-model is implemented, trained or validated. This supersedes instrument-family
+Architecture and contract design requested 2026-11-08; TASK-036 now implements
+the experimental CLAP candidate described below. No trained replacement or
+validated decision policy is adopted. This supersedes instrument-family
 score sums as the intended RM-003 role-classification design, not their historical
 API or evidence. The 2026-11-09 user correction removes validation on other
 benchmarks: TASK-036 owns interface/implementation readiness, while TASK-037 owns
@@ -181,8 +182,8 @@ validation or fresh external reference acquisition is planned.
 
 ## Open questions
 
-- TODO in TASK-036: candidate implementation and experimental policy; retain the
-  compatible prediction envelope rather than introduce unnecessary schema changes.
+- TASK-036 implements the fixed CLAP musical-function candidate with unconditional
+  abstention; candidate quality and decision-policy adoption remain TASK-037.
 - TODO in TASK-029: source-aware synthetic identity and nullable catalog metadata.
 - TODO in TASK-028/037: generated validation budget, label resources/method, groups,
   metrics and numeric acceptance rules. Their absence does not block generation
@@ -198,3 +199,47 @@ validation or fresh external reference acquisition is planned.
 
 - 2026-11-09: RM-003 refocused on generation, labeling and validation; default M1
   is TASK-036 software readiness and TASK-034 releases the labeled dataset.
+
+## Implemented experimental candidate — 2026-11-09
+
+TASK-036 implements [musa.screening](../../src/musa/screening/) and
+[batch CLI](../../scripts/predict_musical_roles.py). The strict v2 prediction
+record retains validated Descriptors, unsupported key, separate native diagnostics,
+producer hashes/runtime and nullable validation receipts. CLAP has no native
+instrument vector: its diagnostics are empty rather than fabricated. The schema
+can preserve separately supplied instrument diagnostics even when role inference fails.
+
+The frozen `clap-musical-function-abstain-v1` policy uses, in bass/drums/keys/lead order:
+
+- “An audio loop providing the low-pitched bass foundation.”
+- “An audio loop providing the rhythmic percussion part.”
+- “An audio loop providing chordal harmonic accompaniment.”
+- “An audio loop playing the main lead melody.”
+
+Scores are float64 dot products of normalized frozen CLAP embeddings, declared
+cosine similarities, never probabilities. All successful outputs abstain with null
+decision and “Experimental scores; decision policy awaiting generated-data validation.”
+Both validation receipts remain null. This shares CLAP's representation with retrieval;
+it supplies no independent quality evidence. No query, request or annotation enters
+inference; sample memberships select paths only. No production adapter is installed.
+
+The batch CLI verifies existing sample/descriptor manifests and their input files;
+`--sample-input-root` allows the audit inputs to live separately from descriptor
+inputs. A descriptor artifact may cover an ordered subset of the sample inventory;
+unknown IDs and hash disagreement are rejected. Optional `--sample-ids` selects an
+explicit ordered subset. Descriptors join by identity, never position. Their failures
+remain independent of role inference. Annotated-first BPM behavior is unchanged.
+
+One writer per cache/output directory is supported. Successful numerical cache
+entries bind verified audio bytes to the complete producer configuration, including
+policy/descriptions/mapping, encoder/checkpoint/tokenizer, code and execution device.
+Identity and descriptors stay outside the cache. Invalid cache receipts/schema are
+recomputed; inference failures retry. Atomic content-addressed records followed by
+an atomic manifest commit preserve a completed ledger across interruption.
+`load_predictions` verifies checksums, ordered identities and producer consistency.
+Missing/invalid audio receives a per-sample failure; inventory hash disagreement
+fails preflight. Unknown policies are rejected before sample inference.
+
+[Software evidence](../experiments/2026-11-09-screening-interface.md) completes
+implementation readiness only. TASK-031 owns pipeline integration, TASK-029 owns
+synthetic identities and TASK-037 owns generated-audio quality/policy validation.

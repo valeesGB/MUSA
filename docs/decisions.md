@@ -266,3 +266,13 @@ retains RM-002 retirement documentation while preserving current RM-003 files.
 PR #68's exact head `14d6adf052e854c06278c2e93f1c83d7593e50c8` is preserved on
 `archive/classifier-research-pr-68-2026-11-09` and the original branch; future reuse
 requires a separately scoped change. Neither retired implementation enters main.
+
+## Experimental role candidate — 2026-11-09
+
+For TASK-036 adopt fixed musical-function CLAP descriptions and unconditional
+abstention as an experimental software candidate. This reuses the pinned encoder
+without training or threshold selection and retains complete cosine scores while
+preventing premature labels. Representation is shared with retrieval. Both validation
+receipts remain null. [Design](design/benchmark-classifiers-v2.md) owns the fixed
+policy; [software observations](experiments/2026-11-09-screening-interface.md) do not
+establish quality. TASK-037 owns generated-audio validation and later policy adoption.

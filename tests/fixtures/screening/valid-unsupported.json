@@ -1,0 +1,14 @@
+{
+  "scores": {
+    "bass": null,
+    "drums": null,
+    "keys": null,
+    "lead": null
+  },
+  "score_semantics": "cosine_similarity",
+  "decision": null,
+  "status": "unsupported",
+  "reason": "Experimental",
+  "reference_domain_validation_receipt": null,
+  "generated_domain_validation_receipt": null
+}

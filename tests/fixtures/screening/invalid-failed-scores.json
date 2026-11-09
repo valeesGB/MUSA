@@ -1,0 +1,14 @@
+{
+  "scores": {
+    "bass": 0.1,
+    "drums": 0.2,
+    "keys": 0.3,
+    "lead": 0.4
+  },
+  "score_semantics": "cosine_similarity",
+  "decision": null,
+  "status": "failed",
+  "reason": "Experimental",
+  "reference_domain_validation_receipt": null,
+  "generated_domain_validation_receipt": null
+}
