@@ -13,6 +13,7 @@ from musa.screening.models import RolePrediction, Producer, KeyEstimate, NativeD
 Token = Annotated[str, Field(pattern=r'^[a-zA-Z0-9][a-zA-Z0-9_-]*$')]
 SyntheticID = Annotated[str, Field(pattern=r'^synthetic:[a-zA-Z0-9][a-zA-Z0-9_-]*:[a-zA-Z0-9][a-zA-Z0-9_-]*$')]
 FieldName = Literal['role', 'bpm', 'key', 'instrument', 'lfer', 'spectral_centroid_hz', 'rms_mean']
+RolePresence = Literal['present', 'absent', 'unknown']
 
 
 class Record(Contract):
@@ -183,6 +184,7 @@ class Annotation(AudioRecord):
     audio_only: Literal[True]
     state: Literal['known', 'multiple', 'ambiguous', 'unknown', 'out_of_taxonomy']
     roles: list[Role] = Field(default_factory=list)
+    role_presence: dict[Role, RolePresence] | None = None
     raw_observation: Nonblank
     uncertainty: Nonblank | None = None
 
@@ -195,8 +197,14 @@ class Annotation(AudioRecord):
             raise ValueError('only known observations have scalar values')
         if len(self.roles) != len(set(self.roles)):
             raise ValueError('duplicate roles')
-        if self.field != 'role' and (self.roles or self.state in ('multiple', 'out_of_taxonomy')):
-            raise ValueError('role states only apply to role observations')
+        if self.field != 'role' and (self.roles or self.state == 'multiple'):
+            raise ValueError('role lists and multiple-role state only apply to role observations')
+        if self.role_presence is not None:
+            if self.field != 'role' or set(self.role_presence) != {'bass', 'drums', 'keys', 'lead'}:
+                raise ValueError('role presence must explicitly cover all four roles')
+            present = {role for role, status in self.role_presence.items() if status == 'present'}
+            if present != set(self.roles):
+                raise ValueError('role list must match explicit present observations')
         if self.field == 'role':
             if self.state == 'known' and self.roles != [self.value]:
                 raise ValueError('known role requires one matching role')

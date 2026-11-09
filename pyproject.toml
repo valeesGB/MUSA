@@ -22,6 +22,7 @@ dependencies = [
 
 [project.scripts]
 musa-retrieve = "musa.retrieval.cli:main"
+musa-generated-listening = "musa.generated.listening_cli:main"
 
 [project.optional-dependencies]
 dev = [

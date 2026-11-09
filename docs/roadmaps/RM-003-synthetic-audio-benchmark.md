@@ -202,6 +202,9 @@ PR #77 is now merged into the roadmap branch; prior unmerged snapshots above are
 48 terminal attempts, every usable original analyzed and audited, zero-call generation
 replay and unchanged analysis replay. A checksummed read-only bundle archive remains
 outside Git. Semantic dispositions remain unassessed; no independent label or
-classifier validation is claimed. Next TASK-035 preparation, TASK-037 acquisition/
-validation and TASK-034 release. [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap branch;
+classifier validation is claimed. TASK-035 blinded preparation is complete; see the
+[package design](../design/generated-listening-v1.md) and
+[verification](../experiments/2026-11-09-listening-preparation.md). Next TASK-037
+resource approval/acquisition/validation, then TASK-034 release.
+[PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap branch;
 #62 remains open until merge.

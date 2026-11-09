@@ -12,6 +12,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 ## Notes
 
 - [Generated collection](2026-11-09-generated-collection.md): TASK-032 full collection audit, replay verification and immutable snapshot; independent semantic validation pending.
+- [Listening preparation](2026-11-09-listening-preparation.md): TASK-035 real 48-clip blinded package and synthetic conversion/import verification; no labels acquired.
 
 
 | Note | Purpose | State |
