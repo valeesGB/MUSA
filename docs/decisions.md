@@ -388,3 +388,15 @@ Reuse completed integrity checks rather than building another audit system.
 [TASK-038/#82](tasks/TASK-038-prompt-coherence.md) owns implementing the simplified
 flow and investigating timbre coherence with the existing encoder. Preserve code,
 contracts and frozen evidence; no timbre checker or new result is adopted here.
+
+## Descriptive prompt coherence policy — 2026-11-09
+
+Adopt TASK-038's user-selected descriptive reporting: signed/absolute/relative
+errors against duration/BPM intent, separate half/double-tempo targets, exact ties,
+competition ranks and requested-score margins. No unvalidated thresholds or overall
+musical-quality pass. Freeze two timbre descriptions per requested role with
+identical role wording before inference, reusing the pinned CPU CLAP encoder.
+Requests remain dataset labels; original abstentions, null receipts and label
+histories remain unchanged. Optional diagnostics and independent research do not
+gate reporting. [Design](design/prompt-coherence-v1.md) owns semantics;
+[experiment](experiments/2026-11-09-prompt-coherence.md) owns measured evidence.

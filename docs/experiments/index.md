@@ -52,3 +52,6 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Generated bundle contract verification](2026-11-09-generated-bundle-contracts.md) — preserved PR #75 software evidence for the record-bundle API.
 
 - [Audio generation runner](2026-11-09-audio-generation.md) — offline execution/resume and isolated FA2 CUDA checks; five-request model smoke verified; repeated PCM equal and zero-call replay.
+
+- [2026-11-09 prompt coherence](2026-11-09-prompt-coherence.md): recorded TASK-038
+  48-attempt prompt labels, deviations, role/timbre scores, replay and limitations.

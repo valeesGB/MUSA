@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-038 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-09 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md), [TASK-037](TASK-037-generated-classifier-validation.md) |
@@ -30,7 +30,7 @@ label history and unconditional role abstention unchanged. Use a separate versio
 export/sidecar rather than inserting request values into independent-label fields.
 No human acquisition, new model, training, regeneration or retrieval experiment.
 Additional scoring with the existing encoder is permitted only for a bounded,
-versioned timbre coherence check. No checker has been adopted or run by this plan.
+versioned timbre coherence check. Execution adopts the descriptive checker documented in the verification evidence below.
 
 ## Cleanup owned by this issue
 
@@ -54,8 +54,8 @@ versioned timbre coherence check. No checker has been adopted or run by this pla
 1. Record a versioned coherence policy/amendment bound to the original plan,
    protocol, collection and technical assessment. Define per-field semantics,
    units, coverage, missing/failure states and decision rules before aggregation.
-   Numeric tolerances for duration/BPM and any role-margin decision remain TODO;
-   justify and record them without choosing them to improve observed pass rates.
+   Use explicitly descriptive outcomes without duration/BPM tolerances or a
+   categorical role-margin decision; do not optimize observed pass rates.
 2. Export requested role, BPM, timbre and duration as prompt-derived labels,
    retaining exact prompt, request ID, sample/attempt ID, audio hash and provenance.
    Do not invent a requested key: v1 specifies none. Retain labels for failed
@@ -95,39 +95,40 @@ versioned timbre coherence check. No checker has been adopted or run by this pla
 
 ## Acceptance criteria
 
-- [ ] New pipeline/report flow implements the cleanup above: no human-label,
+- [x] New pipeline/report flow implements the cleanup above: no human-label,
   calibration, classifier-label-promotion or duplicate-audit requirement; historical
   code/evidence remain intact and optional diagnostics do not block completion.
-- [ ] Every frozen attempt is represented and joins to the exact request/audio;
+- [x] Every frozen attempt is represented and joins to the exact request/audio;
   prompt labels, measurements, scores and coherence outcomes remain distinct.
-- [ ] Duration and BPM comparisons include deviations, coverage and failures;
+- [x] Duration and BPM comparisons include deviations, coverage and failures;
   direct tempo agreement is separated from half/double-tempo diagnostics.
-- [ ] Requested-role scores/ranks/margins include ties and all competing scores;
+- [x] Requested-role scores/ranks/margins include ties and all competing scores;
   no forced classifier label or change to the abstention policy.
-- [ ] Timbre checker feasibility is recorded; supported scoring is versioned and
+- [x] Timbre checker feasibility is recorded; supported scoring is versioned and
   tested, or a concrete unsupported limitation and unchecked coverage are exported.
   Key stays not_requested; optional descriptors create no acceptance requirement.
   Unchecked fields cannot silently pass.
-- [ ] Policy is versioned with explicit numeric rules or explicitly descriptive
+- [x] Policy is versioned with explicit numeric rules or explicitly descriptive
   outcomes; no minimum collection pass rate is required for task completion.
-- [ ] All 48 attempts reconcile in deterministic checksummed reports; input hashes
+- [x] All 48 attempts reconcile in deterministic checksummed reports; input hashes
   and source immutability verified; relevant tests pass using `uv run pytest`.
-- [ ] Report establishes automatic prompt coherence only; independent validation
+- [x] Report establishes automatic prompt coherence only; independent validation
   receipts remain null and musical/classifier accuracy remains unassessed.
 
 ## Verification evidence
 
-Not started. Registration is planning, not execution acceptance or coherence evidence.
-Existing [technical assessment](../experiments/2026-11-09-generated-assessment.md)
-provides inputs and integrity evidence only.
+[Recorded experiment](../experiments/2026-11-09-prompt-coherence.md) and
+[design](../design/prompt-coherence-v1.md) bind the versioned policy, all 48 attempts,
+48 available results per characteristic, bounded timbre inference, byte-identical
+exports and source preservation. Nine focused tests and all 310 suite tests pass.
+No thresholds or overall musical-quality pass; original abstention/receipts unchanged.
 
 ## Blockers and next action
 
-- Blockers: no execution blocker established; numeric decision rules and timbre
-  checker feasibility remain TODO.
-- Next action: implement the scoped simplification, version the coherence policy
-  and sidecar contract, and resolve timbre-check feasibility before comparisons
-  and TASK-034 release.
+- No execution blocker. Timbre scoring is feasible with the existing pinned CPU encoder.
+- TASK-034 release follows acceptance; independent accuracy remains unassessed.
+- Issue #82 reactivated at user request; [PR #83](https://github.com/valeesGB/MUSA/pull/83) targets
+  `roadmap/rm-003-generated-audio`, open/unmerged. Keep #82 open until merge.
 
 ## Related files and memory
 
@@ -142,3 +143,5 @@ provides inputs and integrity evidence only.
 
 - 2026-11-09: User-approved cleanup removes independent-label research and optional
   diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.
+
+- 2026-11-09: Implemented and verified descriptive policy and all-48 sidecar; no numeric thresholds adopted.

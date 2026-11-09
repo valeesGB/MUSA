@@ -22,8 +22,8 @@ measurements and coherence evidence with per-field coverage and limitations.
 - [x] M2: Original generation protocol and generated-data contracts frozen.
 - [x] M3: Resumable generation and measurement/prediction pipeline verified.
 - [x] M4: All 48 generation attempts and original audio audited.
-- [ ] M5: Prompt-derived labels exported and automatic audio–prompt coherence
-  assessed. TASK-037 technical integrity is complete; TASK-038 remains todo.
+- [x] M5: Prompt-derived labels exported and automatic audio–prompt coherence
+  assessed. TASK-037 technical integrity and TASK-038 descriptive coherence are complete.
 - [ ] M6: Versioned prompt-labeled collection, coherence report and reproduction
   guide released through TASK-034.
 
@@ -48,13 +48,13 @@ future work and is not a completion gate.
 - No new model, training, listening collection, regeneration, retrieval comparisons,
   FIGMA or production retrieval integration. TASK-033 remains cancelled; earlier
   RM-001/RM-002 studies and optional listening materials remain preserved.
-- This revision authorizes planning and task publication; TASK-038 implementation
-  and new coherence measurements are pending.
+- TASK-038 implementation and measured coherence are recorded in the
+  [experiment](../experiments/2026-11-09-prompt-coherence.md).
 
 ## Active path and preserved optional work
 
-The remaining path is TASK-038 prompt-label export and coherence checks →
-TASK-034 release. Reuse TASK-032/037 integrity validation as a prerequisite; extend
+TASK-038 prompt-label export and coherence checks are verified; the remaining
+path is delivery review → TASK-034 release. Reuse TASK-032/037 integrity validation as a prerequisite; extend
 existing reporting rather than building another audit system.
 
 | Work | Disposition for this goal |
@@ -77,7 +77,7 @@ does not call for deleting working code or changing frozen records.
 | --- | --- | --- |
 | Role: bass/drums/keys/lead | Requested role, provenance prompt-derived | Requested-role CLAP score/rank and margin over strongest competitor; retain all scores and ties. Classifier continues to abstain. |
 | BPM | Requested BPM, provenance prompt-derived | Estimated BPM deviation from request; direct agreement and half/double-tempo alternatives reported separately. |
-| Timbre/instrument | Exact requested timbre text, provenance prompt-derived | Current gap: TASK-038 must assess a bounded checker using the existing encoder; document feasibility and unchecked outcomes explicitly. |
+| Timbre/instrument | Exact requested timbre text, provenance prompt-derived | Implemented bounded contrast of two frozen timbres per role with the pinned encoder; scores/ranks/margins are relative evidence. |
 | Duration | Requested seconds, provenance prompt-derived | Decoded duration and deviation from request. |
 | Key | No requested key in v1 | not_requested; current key estimator unsupported. |
 | LFER / centroid / RMS / chroma | Measured descriptors, not inherited prompt labels | Descriptive evidence; no invented request-specific expectation. |
@@ -97,13 +97,13 @@ accuracy and independently validated musical correctness remain unassessed.
   and [TASK-037 evidence](../experiments/2026-11-09-generated-assessment.md)
   retain their integrity/coverage meaning. TASK-038 adds a separately versioned
   coherence policy without changing frozen historical inputs.
-- TODO in TASK-038: justify duration/BPM tolerances, tempo ambiguity conventions,
-  role tie handling and any margin-based outcome rule before aggregation.
-  Report descriptive values when a categorical rule is not justified. No minimum
+- TASK-038 adopts descriptive deviations, separate half/double targets, exact ties,
+  competition ranks and margins, without categorical thresholds.
+  See [policy semantics](../design/prompt-coherence-v1.md). No minimum
   collection coherence score is required; mismatches are findings to retain.
-- No calibrated CLAP probability, automatic timbre verification or independent
-  accuracy reference is currently available. TASK-038 owns the timbre gap; a
-  proposed checker is not established evidence. Report those limits explicitly.
+- No calibrated CLAP probability or independent accuracy reference is available.
+  Bounded two-timbre scores are implemented; they describe relative consistency
+  without establishing instrument accuracy.
 
 ## Milestones
 
@@ -153,17 +153,12 @@ when summarizing; any aggregate must expose its field coverage.
 
 ## Progress and next action
 
-The [collection run](../experiments/2026-11-09-generated-collection.md) and
-[technical assessment](../experiments/2026-11-09-generated-assessment.md) retain
-48 usable originals, 192 measurement fields and 144 unresolved existing label
-fields; these are technical observations, not newly measured coherence results.
-TASK-037 implementation is in [PR #81](https://github.com/valeesGB/MUSA/pull/81),
-open/unmerged against `roadmap/rm-003-generated-audio`.
-
-Next: TASK-038 simplification, policy, prompt-label export and coherence implementation
-(including timbre-check feasibility), then
-TASK-034 release. No human-resource blocker under this scope. Numeric coherence
-rules are TODO; do not treat completed technical auditing as M5 completion.
+TASK-037 [PR #81](https://github.com/valeesGB/MUSA/pull/81) is merged into the
+integration branch. [TASK-038 observations](../experiments/2026-11-09-prompt-coherence.md)
+reconcile all 48 attempts with prompt-derived labels and available duration/BPM/
+role/timbre evidence; original label histories and abstention remain unchanged.
+Descriptive reporting uses no thresholds or overall pass. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is open/unmerged against the integration branch.
+TASK-034 release follows acceptance; optional listening/diagnostics remain outside completion scope.
 
 ## Change history
 
