@@ -166,4 +166,3 @@ then TASK-028/029 protocol and dataset contracts. Generation resources, independ
 annotation resources and numeric validation settings remain unresolved. TASK-033
 is cancelled for this scope; dataset release TASK-034 no longer depends on retrieval.
 Detailed settings remain proposed, and no new experiment runs in this revision.
-
