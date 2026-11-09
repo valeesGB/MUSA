@@ -53,7 +53,7 @@ from requested conditions and independent labels.
 
 - Collection blockers: none. Independent resources/validation remain deferred to TASK-035/037.
 - Next action: review the collection PR; prepare blinded independent labeling under TASK-035.
-- Delivery: Collection PR (publication pending) (open, unmerged) against `roadmap/rm-003-generated-audio`; #62 remains open until merge.
+- Delivery: [PR #79](https://github.com/valeesGB/MUSA/pull/79) (open, unmerged) against `roadmap/rm-003-generated-audio`; #62 remains open until merge.
 
 
 ## Related files and memory

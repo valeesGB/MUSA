@@ -203,5 +203,5 @@ PR #77 is now merged into the roadmap branch; prior unmerged snapshots above are
 replay and unchanged analysis replay. A checksummed read-only bundle archive remains
 outside Git. Semantic dispositions remain unassessed; no independent label or
 classifier validation is claimed. Next TASK-035 preparation, TASK-037 acquisition/
-validation and TASK-034 release. Collection PR (publication pending) is open/unmerged against the roadmap branch;
+validation and TASK-034 release. [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap branch;
 #62 remains open until merge.

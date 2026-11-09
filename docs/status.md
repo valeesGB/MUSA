@@ -6,7 +6,7 @@
 outcomes and analysis of every usable original, a manifest-bound audit, zero-call
 generation replay, unchanged analysis replay and a checksummed immutable snapshot
 outside Git. M4 acceptance complete; semantic dispositions remain unassessed and
-independent labels/validation pending. Collection PR (publication pending) is open/unmerged against the roadmap
+independent labels/validation pending. [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap
 branch; #62 remains open until merge. Next TASK-035/037, then TASK-034 release.
 
 ## Completed-issue reconciliation — 2026-11-09
