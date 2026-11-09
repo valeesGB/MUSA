@@ -167,7 +167,7 @@ remain open. Prior experiment artifacts are retained as evidence only.
 
 M1 software acceptance is complete (PR #73 merged, #69 closed). TASK-028 protocol
 acceptance is complete with [frozen v1](../evaluation/generated-audio-protocol-v1.md)
-and its hash receipt; PR #74 is open for review, #58 stays open until merge.
+and its hash receipt; PR #74 merged into `roadmap/rm-003-generated-audio`; #58 is closed.
 M2 still requires TASK-029/#59 contracts. Generator pinning belongs to TASK-030.
 Independent annotation resources are deferred to a pre-acquisition addendum in
 TASK-035/037; validation and M5/M6 remain pending. No generation or independent

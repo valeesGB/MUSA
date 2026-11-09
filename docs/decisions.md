@@ -298,3 +298,10 @@ substitute prompt/prediction labels. This releases TASK-029 contract work while
 preserving independent-evidence requirements for M5/M6. See the
 [owning protocol](evaluation/generated-audio-protocol-v1.md). Earlier draft gates
 above are superseded by this acceptance and explicit deferral.
+
+## RM-003 integration branch — 2026-11-09
+
+At the user’s request, preserve the redesigned roadmap base at `3a6f519` on
+main and integrate subsequent RM-003 work into `roadmap/rm-003-generated-audio`.
+Task PRs target this branch; final integration uses a separate PR into main.
+PR #74 was retargeted and merged there with user authorization.

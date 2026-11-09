@@ -1,5 +1,16 @@
 # Current project status
 
+## RM-003 branch integration — 2026-11-09
+
+Work now integrates into `roadmap/rm-003-generated-audio`; future RM-003 task
+PRs target that branch. `main` was reset to the pre-implementation base
+`3a6f519892b1eee3aff4a822abcf2eb88ffcaafa` at the user’s request; TASK-036
+implementation remains preserved on the roadmap branch.
+[PR #74](https://github.com/valeesGB/MUSA/pull/74) merged into the roadmap branch;
+#58 is closed. Frozen-plan validation passes (48 attempts, 24 families; receipt
+hashes unchanged). Next: TASK-029/#59. Final integration into main requires a
+separate roadmap PR. Earlier main/review-state snapshots below are historical.
+
 ## TASK-028 finalized — 2026-11-09
 
 [Protocol v1](evaluation/generated-audio-protocol-v1.md) and its 48-attempt plan

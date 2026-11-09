@@ -56,7 +56,7 @@ predictions, independent observations and final labels remain separate.
 [Verification](../experiments/2026-11-09-generation-protocol-finalization.md)
 records inventory/hash/tamper checks and full-suite results. No generated-data or
 classifier-validation evidence is claimed. [PR #74](https://github.com/valeesGB/MUSA/pull/74)
-is open for review, unmerged; #58 closes on merge.
+merged into `roadmap/rm-003-generated-audio` on 2026-11-09; #58 is closed.
 
 ## Blockers and next action
 
