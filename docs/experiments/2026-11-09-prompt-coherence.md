@@ -96,3 +96,6 @@ pass, calibrated probabilities or minimum collection acceptance rate is defined.
 Original audio, protocol/freeze, histories and null receipts remain unchanged.
 Key stays not_requested; no optional acoustic computation or annotation acquisition
 is required. TASK-034 owns the release and access/license/reproduction packaging.
+
+Delivery: [PR #83](https://github.com/valeesGB/MUSA/pull/83) targets `roadmap/rm-003-generated-audio`,
+open/unmerged. #82 remains open until merge.
