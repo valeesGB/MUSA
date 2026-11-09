@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-030 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | blocked |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-029](TASK-029-synthetic-contracts.md) |
@@ -38,21 +38,24 @@ Preserve existing studies/artifacts and final-evaluation gates.
 
 ## Acceptance criteria
 
-- [ ] Verify and pin actual source/checkpoint/runtime/access and document licensing before smoke; no unverified named model requirement.
+- [x] Verify and pin actual source/checkpoint/runtime/access and document licensing before smoke; no unverified named model requirement.
 - [x] Preserve attempts, seeds, requested role/tempo/instrument, prompts, settings, hashes, timings and errors separately from catalog/evaluation annotations.
 - [x] Verify interruption/resume without duplicate or silently replaced attempts and without promoting requested role/key/tempo to observed labels.
 
 ## Verification evidence
 
 Runner/CLI and isolated runtime are implemented. [Dated verification](../experiments/2026-11-09-audio-generation.md)
-records offline interruption/failure/portability checks and a real FA2 CUDA kernel.
+records offline interruption/failure/portability checks, a real FA2 CUDA kernel,
+five usable diagnostic outputs and a zero-generator-call real replay.
 [Design](../design/audio-generation-v1.md) owns exact reproduction commands.
-Real generation acceptance remains pending; checkpoint access is blocked.
+Pinned checkpoint hashes and licenses verified after authorized access. All five
+outputs are ten-second stereo FLOAT WAV; repeated-seed PCM matches exactly.
+Full suite: 278 passing tests; musical accuracy is unassessed.
 
 ## Blockers and next action
 
-- Blockers: pinned weights/configuration and Gemma license return HTTP 401; no cached Hugging Face authentication. TASK-029/PR #75 is merged.
-- Next action: configure authorized checkpoint access, review both licenses, retrieve the pinned snapshot and complete the separate five-request diagnostic smoke. Do not merge as accepted before real smoke evidence.
+- Blockers: none for TASK-030. Earlier gated-access blocker resolved; TASK-029/PR #75 is merged.
+- Next action: review PR #77. TASK-031 owns measurements/predictions; TASK-032 owns full collection. No merge authorization implied.
 
 ## Related files and memory
 
@@ -70,5 +73,9 @@ Register later substantive specifications in their owning indexes.
 
 - 2026-11-09: Implemented runner and CLI on `issue-60-audio-generation`; offline software and CUDA-kernel checks pass. Model smoke blocked by gated access; task remains blocked.
 
-Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), draft and unmerged
-against `roadmap/rm-003-generated-audio`; #60 remains open pending access/smoke.
+Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), unmerged
+against `roadmap/rm-003-generated-audio`; #60 remains open until merge.
+
+- 2026-11-09 follow-up: authorized access restored; pinned snapshot/license checks
+  and separate five-request smoke passed. Zero-call replay and copied-root PCM
+  verification pass. TASK-030 accepted; full collection remains unexecuted.

@@ -2,8 +2,9 @@
 
 ## State
 
-Recorded software/runtime observations. TASK-030 remains blocked on checkpoint
-access and bounded real smoke acceptance. No generated music or labels acquired.
+Recorded TASK-030 software/runtime and bounded real-smoke acceptance. Checkpoint
+access is now authorized. Five diagnostic outputs generated; no semantic labels
+or classifier validation acquired. Earlier access-blocker observations below are historical.
 
 ## Updated
 
@@ -67,7 +68,7 @@ git diff --name-only origin/roadmap/rm-003-generated-audio -- benchmarks src/mus
 - Whitespace check passes. Preservation diff over frozen benchmarks, retrieval/
   screening source, existing fixtures and tracked data is empty.
 
-## Access and license blocker
+## Initial access and license blocker (resolved)
 
 `huggingface_hub.get_token()` reports no cached authentication. HTTP GET against
 pinned-revision LICENSE.md returns 200; LICENSE_GEMMA.md, model_config.json and
@@ -83,17 +84,99 @@ Sources inspected: [pinned upstream inference interface](https://github.com/Stab
 [model card/access](https://huggingface.co/stabilityai/stable-audio-3-medium),
 [FA2 release](https://github.com/Dao-AILab/flash-attention/releases/tag/v2.8.3).
 
+## Authorized access and bounded real smoke
+
+The user configured HF_TOKEN in the ignored `.env` and completed gated access.
+The first authenticated check returned 403 GatedRepo; after the user's second
+retry, pinned LICENSE_GEMMA.md, model_config.json and model.safetensors returned
+200. No token value was printed, logged or committed. Both license files were
+retrieved/reviewed before inference. Gemma terms include use restrictions and
+redistribution conditions; this local instrumental research smoke does not publish
+weights or establish rights for a later dataset release.
+
+Downloaded all 17 snapshot files to the ignored
+`data/models/stable-audio-3/hub/` cache with the committed revision. Every
+published Git blob/LFS identity and size passed the adapter's preflight.
+Generation implementation revision: `8e96236` (unchanged during smoke).
+All inference used the pinned isolated runtime, CUDA_VISIBLE_DEVICES=0,
+HF_HUB_OFFLINE=1 and TRANSFORMERS_OFFLINE=1. No inference network downloads,
+substitute model, extra primary attempt or classifier-based filtering occurred.
+
+Reproduction (repository root; token already configured outside Git):
+
+```sh
+uv run --env-file .env --no-project --python .venv-generation/bin/python python - <<'PYCODE'
+from huggingface_hub import snapshot_download
+snapshot_download('stabilityai/stable-audio-3-medium',
+    revision='d4d3579395a8ac0df4ab13b5b1d7138ce7290f81',
+    cache_dir='data/models/stable-audio-3/hub')
+PYCODE
+uv run python scripts/generate_audio.py init data/generated/smoke-v1 --collection-id sa3-smoke
+uv run python scripts/generate_audio.py init data/generated/smoke-repeat-v1 --collection-id sa3-smoke-repeat
+```
+
+Use the snapshot path returned by download for each run. Commands below abbreviate
+it as SNAPSHOT; the actual run used the above cache's pinned snapshot directory.
+Each generation command had the offline/GPU environment controls stated above.
+
+```sh
+.venv-generation/bin/python -u scripts/generate_audio.py run data/generated/smoke-v1 --snapshot "$SNAPSHOT" --limit 1 --attempt-ids planned-001 > data/generated/smoke-v1/run-001.log 2>&1
+.venv-generation/bin/python -u scripts/generate_audio.py run data/generated/smoke-v1 --snapshot "$SNAPSHOT" --limit 3 --attempt-ids planned-013 planned-025 planned-037 > data/generated/smoke-v1/run-roles.log 2>&1
+.venv-generation/bin/python -u scripts/generate_audio.py run data/generated/smoke-repeat-v1 --snapshot "$SNAPSHOT" --limit 1 --attempt-ids planned-001 > data/generated/smoke-repeat-v1/run-repeat.log 2>&1
+.venv-generation/bin/python -u scripts/generate_audio.py run data/generated/smoke-v1 --snapshot "$SNAPSHOT" --limit 4 --attempt-ids planned-001 planned-013 planned-025 planned-037 > data/generated/smoke-v1/run-replay.log 2>&1
+uv run python scripts/report_generation_smoke.py --output docs/experiments/artifacts/generated-smoke-v1/report.json
+uv run python scripts/generate_audio.py verify data/generated/smoke-v1
+uv run python scripts/generate_audio.py verify data/generated/smoke-repeat-v1
+uv run python scripts/generate_audio.py verify data/generated/primary-v1
+```
+
+[Machine-readable report](artifacts/generated-smoke-v1/report.json) binds the
+bundle manifests, exact prompts/seeds, audio/checkpoint/configuration/environment
+hashes, runtime observations and repeated-seed comparison. Large WAVs and model
+weights stay outside Git; CLI logs and complete bundles remain under ignored data.
+The report script verifies manifest/PCM, checks diagnostic inventories and resolves
+checksummed runtime objects from CLI logs. It can regenerate the report locally.
+
+| Requested role (intent only) | Attempt | Duration | Generation/decode seconds | Peak allocated bytes | Peak reserved bytes |
+| --- | --- | --- | --- | --- | --- |
+| bass | planned-001 | 10 s | 1.537 | 5430407680 | 9841934336 |
+| drums | planned-013 | 10 s | 1.268 | 5431980544 | 9841934336 |
+| keys | planned-025 | 10 s | 0.678 | 5431980544 | 9841934336 |
+| lead | planned-037 | 10 s | 0.664 | 5431980544 | 9841934336 |
+| bass repeated, separate process | planned-001 | 10 s | 1.254 | 5430407680 | 9841934336 |
+
+Every output is FLOAT WAV, 441000 frames × two channels at 44100 Hz, with finite
+PCM and exact WAV encode/decode round-trip validation. Runtime excludes snapshot
+verification/model loading and includes generation, decoding and CPU transfer.
+CUDA allocation/reservation are torch allocator peaks after model loading, not
+whole-system memory or a complete startup peak. Loading emitted the upstream
+weight_norm deprecation warning; no missing-key error or generation failure.
+
+The repeated prompt/seed in a fresh process has exactly identical decoded PCM:
+maximum absolute sample difference 0; decoded PCM SHA-256
+`ca6f467a43cdcd96c7503b7a374f59279c417b08ae0bba7666209c93f0163450`.
+WAV SHA-256 differs: the only differing container byte is offset 60, inside the
+libsndfile PEAK timestamp (1794243924 versus 1794244061). No audio/header rewriting
+was applied to force file-hash equality. This is one observed repeated request on
+this pinned hardware/runtime, not a cross-platform determinism guarantee.
+
+Replaying all four completed diagnostic IDs produced **zero generator calls**.
+Original smoke: four usable, 44 scheduled, 136 records, 28 unresolved field labels.
+Repeat smoke: one usable, 47 scheduled, 106 records, seven unresolved labels.
+No running/failed/uncertain outcomes, predictions, annotations or reviews remain.
+Both bundles were copied into temporary roots and passed load_bundle plus PCM
+verification; labels are null/unresolved/ineligible and disposition unassessed.
+Primary bundle remains 48 scheduled, 96 records, zero generated audio. Frozen-plan
+hashes and tracked FSLD/retrieval/screening artifacts remain unchanged.
+
 ## Limits and next action
 
-TODO: configure authorized Hugging Face access outside Git, retrieve the pinned
-snapshot, review/accept applicable terms, then run the five-request diagnostic
-procedure in the design note. Actual model duration, peak GPU memory, inference
-runtime and repeated-seed reproducibility remain unmeasured. No musical accuracy,
-independent label evidence, classifier validation or complete collection is
-claimed. Smoke bundles must remain separate; TASK-032 owns full collection.
-No LaTeX changes; no thesis build needed.
+TASK-030 acceptance is met by software checks plus bounded real smoke. Actual
+musical role/timbre/tempo adherence and musical accuracy are unassessed; prompt
+intent and file integrity are not semantic validation. TASK-031 owns descriptor/
+prediction processing; TASK-032 owns the complete primary collection. Independent
+labels/validation remain TASK-035/037. No LaTeX changes or thesis build.
 
-Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), draft/unmerged against
-`roadmap/rm-003-generated-audio`. Issue #60 stays open; do not merge until real
-smoke acceptance. Visible-device UUID availability was checked in the isolated
-runtime and is bound in environment provenance to distinguish the two A6000s.
+Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), unmerged against
+`roadmap/rm-003-generated-audio`, ready for review after this evidence update.
+Issue #60 remains open until merge; merging is left to the user.

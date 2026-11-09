@@ -2,8 +2,8 @@
 
 ## State
 
-Implemented runner with offline verification; real model acceptance blocked by
-checkpoint authentication. No model smoke or musical-quality evidence yet.
+Implemented runner verified with offline checks and a five-request real diagnostic
+smoke. Checkpoint access is authorized; musical accuracy remains unassessed.
 
 ## Updated
 
@@ -42,7 +42,8 @@ its bundled `t5gemma-b-b-ul2` encoder/tokenizer. No floating model download is u
 by the adapter. Review both LICENSE.md and LICENSE_GEMMA.md before inference;
 terms include the Stability AI Community License, incorporated acceptable-use
 policy and Gemma terms. Research use is provided for in the Community License;
-this note does not establish completion of gated terms acceptance or release rights.
+the bounded smoke retrieved/reviewed both license files after authorized gated
+access. Later release rights must be assessed within TASK-034.
 
 The upstream inference interface is documented at
 https://github.com/Stability-AI/stable-audio-3/blob/790793b89ddceea612be9ce42ff6830d18f6fa57/docs/workflows/inference.md.
@@ -94,7 +95,7 @@ Every usable original has seven explicit unresolved field labels, empty evidence
 no eligibility and unassessed semantic disposition. No classifier records or
 validation receipts are invented. TASK-031 owns measurements/predictions.
 
-## Separate diagnostic smoke (pending access)
+## Separate diagnostic smoke (verified)
 
 Initialize `data/generated/smoke-v1` and `data/generated/smoke-repeat-v1` with
 collection IDs `sa3-smoke` and `sa3-smoke-repeat`. Execute only planned-001,
@@ -106,3 +107,8 @@ bundles, never merged with the primary collection. Import/verify both, compare
 repeated seed PCM and hashes, and record duration, runtime, GPU memory and observed
 reproducibility. Do not infer musical accuracy from file integrity or equality.
 The complete primary collection remains TASK-032.
+
+The [recorded smoke](../experiments/2026-11-09-audio-generation.md) completed all
+five requests and a zero-call replay. Reproduce the portable-bundle audit with
+`uv run python scripts/report_generation_smoke.py --output /path/to/report.json`.
+Decoded repeated-seed PCM matched exactly; WAV container timestamps differed.
