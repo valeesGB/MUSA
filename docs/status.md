@@ -1,5 +1,18 @@
 # Current project status
 
+## RM-003 repurposed for prompt labels and audio coherence — 2026-11-09
+
+The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now targets generation
+with prompt-derived labels and automatic audio–prompt coherence. TASK-037 technical
+acceptance stands; M5 awaits new [TASK-038](tasks/TASK-038-prompt-coherence.md)
+([#82](https://github.com/valeesGB/MUSA/issues/82), todo), then TASK-034 release. Planning only: no new coherence results or numeric
+tolerances adopted. No human acquisition gate. [PR #81](https://github.com/valeesGB/MUSA/pull/81)
+remains open/unmerged against the roadmap branch and includes this scope update.
+
+## Historical status snapshots
+
+Earlier scope/next-action statements below are superseded by the current roadmap.
+
 ## TASK-037 automatic assessment complete — 2026-11-09
 
 [Amendment v1](evaluation/generated-automatic-assessment-v1.md) replaces independent

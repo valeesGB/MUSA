@@ -8,7 +8,7 @@
 | Created | 2026-11-09 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md), [TASK-035](TASK-035-listening-preparation.md), [TASK-036](TASK-036-benchmark-classifier-redesign.md) |
-| Enables | [TASK-034](TASK-034-synthetic-report.md) |
+| Enables | [TASK-038](TASK-038-prompt-coherence.md), then [TASK-034](TASK-034-synthetic-report.md) |
 | GitHub issue | [70](https://github.com/valeesGB/MUSA/issues/70) |
 | Milestone | M5 |
 
@@ -44,7 +44,8 @@ Software/technical acceptance only; no musical correctness or independent validi
 ## Blockers and next action
 
 No blocker under amended scope. [PR #81](https://github.com/valeesGB/MUSA/pull/81) open/unmerged against `roadmap/rm-003-generated-audio`; #70 stays open until merge.
-Next: TASK-034 release of the automatically assessed collection.
+Next: TASK-038 prompt-label export and audio coherence checks, then TASK-034 release.
+Technical acceptance remains complete; it does not fulfill the repurposed M5 coherence gate.
 
 ## Change history
 

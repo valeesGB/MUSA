@@ -6,6 +6,11 @@ Adopted 2026-11-09 by the user-selected #70 implementation plan. Supersedes
 independent annotation acquisition and accuracy assessment as RM-003 M5/M6 gates.
 The original frozen protocol and receipt remain unchanged.
 
+Current roadmap clarification adds [TASK-038](../tasks/TASK-038-prompt-coherence.md)
+prompt-derived labels and coherence assessment before release. This amendment
+continues to own technical integrity only; it no longer suffices for full M5/M6.
+Original frozen inputs and machine amendment are preserved.
+
 ## Updated
 
 2026-11-09.

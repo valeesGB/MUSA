@@ -130,3 +130,14 @@ with automatic technical assessment and release of existing evidence. No new mod
 training or listening collection. Musical accuracy remains unassessed. The
 [amendment](evaluation/generated-automatic-assessment-v1.md) supersedes earlier
 independent-resource gates for this delivery; optional listening materials remain.
+
+## Current RM-003 prompt-label and coherence scope — 2026-11-09
+
+The user confirms the intended pipeline: prompts specify characteristics; those
+characteristics supply prompt-derived dataset labels; automatic analysis checks
+audio coherence with them. Independent human labels are not required. Preserve
+request provenance, measurements and coherence states separately. The
+[repurposed roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) supersedes earlier
+RM-003 completion scope: TASK-037 establishes integrity, TASK-038 adds prompt-label
+export/coherence, and TASK-034 releases both. No new execution is part of this
+planning update; existing independent validation receipts remain null.
