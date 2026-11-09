@@ -1,29 +1,33 @@
 # Current status
 
-## Branch cleanup — 2026-11-07
+## RM-002 retirement reconciled — 2026-11-09
 
-Deleted 38 local and 21 remote obsolete branches after preservation ancestry
-checks. Worktrees remain detached in place; local files/artifacts retained.
-[Cleanup inventory and verification](archive/2026-11-07-rm-002-retirement.md#branch-cleanup-and-verification--2026-11-07).
-Delivery: [PR #67](https://github.com/valeesGB/MUSA/pull/67), open for review against main; unmerged.
+[PR #67](https://github.com/valeesGB/MUSA/pull/67) records RM-002 retirement and
+preserved branch cleanup. Its obsolete RM-003 edits were removed; the generated-
+sample roadmap and TASK-027–037 rows match current main. RM-002 evidence remains
+on its preservation branch, without importing its implementation. Earlier RM-002
+planning summaries below are historical; no further judge work is scheduled.
 
-## RM-002 retirement — 2026-11-07
+PR #68 is to be closed without merge after preserving its exact head on
+`archive/classifier-research-pr-68-2026-11-09`; implementation and experiments
+remain outside main. No current RM-003 milestone is completed by this cleanup.
 
-The user discontinued RM-002. Its 10 implementation PRs (#42–47, #49, #51,
-#53, #55) are closed without merging; tracker/task issues #31–39, #48, #50,
-#52 and #54 are closed as not planned. This cancels further delivery to main,
-not the completed implementation evidence. Five RM-002 milestones are retired
-without asserting milestone acceptance. Planning PR #40 remains merged.
+## RM-003 current generated-sample plan — 2026-11-09
 
-[Preserved implementation and evidence](https://github.com/valeesGB/MUSA/tree/archive/rm-002-research-2026-11-07)
-include all original branch histories and 14 uncommitted snapshots. See the
-[preservation inventory](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/archive/2026-11-07-rm-002-preservation.md).
-TASK-015–020 and TASK-023–026 retain completed archived evidence; TASK-021–022
-are cancelled. RM-003 remains draft, with #56–65 open and PR #66 merged.
-Continue from main. Any FIGMA reuse must be extracted in a scoped change;
-closed RM-002 PRs and their dependency chain are not integration prerequisites.
-Earlier planning and review-state text below is historical where superseded here.
+The active [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) delivers generation,
+labeling and validation of artificial samples. Default M1 is TASK-036 interfaces;
+TASK-037 validates generated audio and finalizes labels; TASK-034 releases the
+collection. Active tasks are todo. TASK-027 is retired from active planning and
+TASK-033 is cancelled. No experiment acceptance is claimed by this adoption.
 
+Adopted on main via [PR #72](https://github.com/valeesGB/MUSA/pull/72), merged
+2026-11-09. Superseded mixed-scope PR #71 is closed without merge. GitHub issue
+links now target main. The merged diff contains only docs/; PR #68 commits are
+not ancestors of main. Markdown-link and diff checks passed.
+
+This main-based documentation change excludes PR #68 implementation, evidence and
+experimental artifacts. PR #68 remains open/unmerged. GitHub tracker #56 and
+milestones reflect the current plan; #69/#70 own the new tasks. Next: TASK-036.
 
 ## Synthetic benchmark planning — 2026-11-07
 

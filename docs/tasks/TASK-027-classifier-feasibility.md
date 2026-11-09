@@ -4,15 +4,22 @@
 | --- | --- |
 | ID | TASK-027 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | cancelled |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
+| Updated | 2026-11-09 |
 | Dependencies | none |
-| Enables | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-031](TASK-031-audio-screening.md) |
-| Milestone | M1 |
+| Enables | none |
+| Milestone | outside active roadmap |
 | GitHub issue | [57](https://github.com/valeesGB/MUSA/issues/57) |
 
 GitHub dependencies: none. Enables: [TASK-028](https://github.com/valeesGB/MUSA/issues/58), [TASK-031](https://github.com/valeesGB/MUSA/issues/61).
+
+## Current disposition
+
+Retired from the active roadmap; default M1 is TASK-036. Experimental work remains
+separately in [PR #68](https://github.com/valeesGB/MUSA/pull/68), unmerged and not
+imported into main. The original planning text below is historical. Cancellation
+here describes the removed roadmap work, not the state or outcome of PR #68.
 
 ## Objective
 

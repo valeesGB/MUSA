@@ -1,167 +1,171 @@
-# RM-003: Synthetic audio benchmark with automatic label screening
-
-## Scope clarification — 2026-11-07
-
-RM-002 is discontinued; its closed PR chain is not a dependency for execution.
-Any planned FIGMA comparison requires a separately scoped extraction from the
-[preserved implementation](https://github.com/valeesGB/MUSA/tree/archive/rm-002-research-2026-11-07)
-into main, without importing judge defaults or reopening the discontinued study.
-All protocol and feasibility gates remain in force; no experiment has started.
-
+# RM-003: Generation, labeling and validation of artificial audio samples
 
 | Field | Value |
 | --- | --- |
 | ID | RM-003 |
-| Status | draft |
+| Status | active |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
-| Supersedes | none |
+| Updated | 2026-11-09 |
+| Supersedes | none (refocused in place; permanent task IDs retained) |
 | Replaced by | none |
 | GitHub tracker | [#56](https://github.com/valeesGB/MUSA/issues/56) |
-| Documentation PR | [PR #66](https://github.com/valeesGB/MUSA/pull/66) (merged) |
+| Original planning PR | [#66](https://github.com/valeesGB/MUSA/pull/66) (recorded merged) |
 
 ## Goal and completion criteria
 
-Evaluate MUSA retrieval using generated audio, pretrained music classifiers and
-acoustic measurements. Start with automatic silver labels and prepare independent
-human listening validation for later. All six milestones require evidence;
-M6 completes preparation only and never establishes human-validated labels.
+Produce a reproducible collection of artificially generated audio samples with
+traceable generation requests, measured attributes, classifier predictions,
+independent audio-based validation and versioned final labels. Keep the current
+compatible MUSA fields so the collection can support later retrieval work.
 
-- [ ] M1: Independent reference evidence identifies eligible classes or records an explicit no-go.
-- [ ] M2: Protocol is frozen before outcomes and versioned provenance/state fixtures validate.
-- [ ] M3: Pinned generation and screening pass bounded smoke, resume, cache and failure checks.
-- [ ] M4: Every fixed-budget attempt and screening disposition is exported and audited.
-- [ ] M5: Common-input comparisons and automatic-phase summaries reproduce from saved artifacts with limitations.
-- [ ] M6: Blinded stratified package, instructions and annotation import fixtures are complete; no human validation is implied.
+- [ ] M1: Compatible classifier interfaces and experimental producer pass software checks.
+- [ ] M2: Generation, labeling and generated-sound validation protocol/contracts frozen.
+- [ ] M3: Resumable generation and measurement/prediction/labeling pipeline verified.
+- [ ] M4: Fixed-budget generated collection and full attempt ledger audited.
+- [ ] M5: Labels reviewed/finalized and classifiers assessed against generated sounds, with uncertainty and unknowns retained.
+- [ ] M6: Versioned labeled collection, validation report and reproduction guide published as artifacts.
+
+No active milestone is complete yet. Dataset publication means reproducible release
+artifacts and documentation; distribution/access decisions must respect the selected
+generator and audio licenses. It does not imply uploading large audio into Git.
 
 ## Scope and requirements
 
-- Confirmed: publish this draft, nine todo tasks and matching GitHub organization.
-  This delivery covers documentation only; it starts no downloads, generation,
-  classifier inference, retrieval experiments or participant collection.
-- Planned execution: feasibility, frozen protocol/contracts, resumable generation,
-  screening, fixed pilot, A/B/D and standalone FIGMA comparison, reporting and
-  blinded listening preparation. Execution acceptance remains entirely unchecked.
-- Preserve existing FSLD artifacts, retrieval defaults, previous judge evidence
-  and final-evaluation gates. This roadmap neither replaces RM-001/RM-002 nor
-  lifts TASK-021 restrictions. Genre and mood remain exploratory; exact key,
-  instrument exclusivity and seamless loopability are not certified.
+- Generate artificial samples, measure their properties, export compatible
+  classifier outputs, prepare independent annotations, validate the actual audio
+  and finalize labels with explicit provenance/eligibility.
+- Preserve compatible Role/Query/Descriptors and prediction fields: four musical
+  roles, BPM, exact key, LFER, centroid and RMS, with native instrument diagnostics
+  separate. No new classifier validation campaign on another benchmark.
+- Keep requested attributes, measurements, model predictions, independent
+  annotations and final label decisions separate. A generation prompt or classifier
+  agreement is never reference truth.
+- Retrieval ranking, CLAP/BM25/RRF comparisons, FIGMA, engine/CLI integration and
+  query-level evaluation are outside this roadmap's completion criteria.
+  [TASK-033](../tasks/TASK-033-synthetic-retrieval.md) is cancelled in this scope;
+  future retrieval work needs its own plan. Preserve RM-001/RM-002 and their artifacts.
+- This revision changes planning only. It starts no generation, inference,
+  annotation collection, production relabeling or external publication.
+
+## Label fields and evidence
+
+| Field | Planned source | Final-label rule |
+| --- | --- | --- |
+| Role: bass/drums/keys/lead | Compatible classifier scores and later independent role annotations | Musical function, not instrument identity. Predictions stay provisional until the frozen generated-sound policy supports a label; ambiguous/multiple/unknown remain explicit. |
+| Instrument/timbre text | Native instrument diagnostics or independent descriptions | Keep instrument tags separate from role values; retain source and validation state. |
+| BPM | Existing MUSA estimator, plus independent tempo labels where available | Estimated and annotated BPM remain distinct; requested tempo is intent only. |
+| Exact key | Independent supported annotation; optional future estimator | Preserve exact Key normalization/spelling. No implemented key fallback; unsupported/missing labels remain null. |
+| LFER / centroid Hz / mean RMS | Existing MUSA descriptor extraction | Values, units, preprocessing and failures retained; numerical measurements do not establish perceptual correctness. |
+
+Unknown labels do not make technically usable audio disappear. Release sample-level
+and field-level eligibility, coverage and exclusions; distinguish automatic/silver,
+independently supported and unresolved labels. Unsupported fields need no fabricated
+label to satisfy a generation quota.
 
 ## Assumptions, proposed defaults, and open questions
 
-All settings below are proposals until TASK-028 freezes them after feasibility:
-
-- Pilot: 120 candidates = six instruments × two requested tempos × ten seeds;
-  12-second clips. Instruments: piano, guitar, bass, drums, strings, synthesizer,
-  conditional on supported classes and independent classifier performance.
-- Requested tempos: 90 and 120 BPM; allow unknown estimates and explicitly
-  handle half/double-time ambiguity. Tolerances: TODO in TASK-028.
-- Generator: Stable Audio 3 Medium, subject to local compatibility. Source,
-  checkpoint identity, availability, access, license and runtime: TODO; these
-  are not verified product capabilities. Document any replacement before batches.
-- Screening candidates: Essentia instrument tagging, PANNs cross-check where
-  vocabularies overlap, and existing librosa descriptors. Supported classes,
-  reference availability, licensing, thresholds and runtime: TODO in TASK-027.
-- Derive class-specific thresholds from independent development references and
-  check on held-out references. Agreement between classifiers alone is not
-  correctness; retain negative feasibility findings and an explicit no-go path.
-- TODO in TASK-028: finalize generation matrix, independent reference splits,
-  screening thresholds, acoustic tolerances, queries, metrics and failure policy
-  before evaluation outcomes. Freeze changes as new versions, never tune on results.
+- Proposed generation strata: four role intents with bounded tempo/instrument
+  variation. Counts, seeds, duration, exact instruments/tempos and sample budgets:
+  TODO in TASK-028; the former six-instrument/120-candidate quota is not adopted.
+- Generator/source/checkpoint, access/license and local runtime: TODO in TASK-030.
+  No named generator is selected by a past suggestion.
+- Compatible classifier/prediction behavior follows the
+  [v2 design](https://github.com/valeesGB/MUSA/blob/main/docs/design/benchmark-classifiers-v2.md). M1 checks software behavior,
+  not accuracy. New model training or external-reference confirmation is not a
+  prerequisite; classifiers are validated against generated sounds later in M5.
+- TASK-028 predeclares annotation resources/method, validation sample selection,
+  grouped development/confirmation if tuning is used, metrics, numeric acceptance
+  rules and explicit insufficient-evidence outcomes before assessment. Sizes and
+  thresholds remain TODO; absence of validation labels does not block generation.
+- Independent labels must be established from actual audio. If resources or support
+  are insufficient, report unresolved fields and limited conclusions rather than
+  replacing them with prompt labels or inherited classifier thresholds.
 
 ## Milestones
 
 | Order | Milestone | Work and deliverables | Exit criterion | Dependencies / tasks |
 | --- | --- | --- | --- | --- |
-| 1 | M1: Classifier feasibility | [TASK-027](../tasks/TASK-027-classifier-feasibility.md) | Independent reference evidence identifies eligible classes or records an explicit no-go. |  |
-| 2 | M2: Frozen protocol and contracts | [TASK-028](../tasks/TASK-028-synthetic-protocol.md), [TASK-029](../tasks/TASK-029-synthetic-contracts.md) | Protocol is frozen before outcomes and versioned provenance/state fixtures validate. | TASK-027, TASK-028 |
-| 3 | M3: Reproducible pipeline | [TASK-030](../tasks/TASK-030-audio-generation.md), [TASK-031](../tasks/TASK-031-audio-screening.md) | Pinned generation and screening pass bounded smoke, resume, cache and failure checks. | TASK-027, TASK-029 |
-| 4 | M4: Screened pilot dataset | [TASK-032](../tasks/TASK-032-synthetic-pilot.md) | Every fixed-budget attempt and screening disposition is exported and audited. | TASK-028, TASK-030, TASK-031 |
-| 5 | M5: Retrieval evaluation and reporting | [TASK-033](../tasks/TASK-033-synthetic-retrieval.md), [TASK-034](../tasks/TASK-034-synthetic-report.md) | Common-input comparisons and automatic-phase summaries reproduce from saved artifacts with limitations. | TASK-032, TASK-033 |
-| 6 | M6: Listening preparation | [TASK-035](../tasks/TASK-035-listening-preparation.md) | Blinded stratified package, instructions and annotation import fixtures are complete; no human validation is implied. | TASK-032 |
+| 1 | M1: Classifier interfaces and software readiness | [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) | Compatible prediction fields, schema/replay/failure checks and experimental producer provenance verified; no accuracy claim. | none |
+| 2 | M2: Generation/labeling protocol and contracts | [TASK-028](../tasks/TASK-028-synthetic-protocol.md), [TASK-029](../tasks/TASK-029-synthetic-contracts.md) | Attempt budget, field provenance, label states and later generated validation frozen. | TASK-036, TASK-028 |
+| 3 | M3: Generation and labeling pipeline | [TASK-030](../tasks/TASK-030-audio-generation.md), [TASK-031](../tasks/TASK-031-audio-screening.md) | Verified generator, resumable ledger, descriptor/prediction exports and label-state handling pass bounded checks. | TASK-029, TASK-036 |
+| 4 | M4: Generate and audit samples | [TASK-032](../tasks/TASK-032-synthetic-pilot.md) | Every attempt/audio outcome accounted for, hashes/groups checked and provisional field coverage exported. | TASK-028, TASK-030, TASK-031 |
+| 5 | M5: Label and validate generated audio | [TASK-035](../tasks/TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) | Independent annotations acquired under protocol, classifier/sample evidence reported and final label states/unknowns exported. | TASK-032, TASK-035, TASK-036 |
+| 6 | M6: Release labeled collection and evidence | [TASK-034](../tasks/TASK-034-synthetic-report.md) | Versioned sample/label inventory, validation report and exact reproduction commands reconcile with all attempts. | TASK-032, TASK-037 |
 
 ## Interfaces and behavior
 
-- Keep requested labels, acoustic measurements, classifier-supported silver
-  labels and future human annotations separate, with complete scores and
-  provenance. Classifier scores are not assumed calibrated probabilities.
-- Classifier inputs are prompt-blind. Primary retrieval uses audio-derived
-  inputs, excluding generation prompts and screening labels. Any metadata-assisted
-  A/B/D comparison must be separate, disclose all supplied metadata, and define
-  what B can do without label leakage in TASK-028; no hidden synthetic tags.
-- Reuse [MUSA acoustic extraction](../design/acoustic-descriptors-v1.md).
-  Numerical compliance measures estimates, not independent musical correctness.
-- Version specifications, candidate manifests, classifier outputs, measurements,
-  screening and future annotation records. Preserve full scores, hashes, seeds,
-  model/source/runtime identities, timestamps and every attempt/error.
-- Group related specification families and derived clips within one split;
-  keep independent references separate from generated evaluation data. Write
-  query paraphrases before observing retrieval outcomes.
-- Preserve unknown labels, failed attempts and fixed top-five slots. Export
-  accepted, uncertain and rejected clips; no silent replacement to meet quotas.
-  Report known-label coverage beside conditional silver-label precision@5,
-  numeric acoustic compliance, class balance, selection bias and attrition.
-- Keep large audio outside Git; record immutable inventories and artifact locations.
-  Pin generation in an isolated locked uv environment and verify bounded smoke,
-  interruption/resume, cache invalidation and explicit failures before the pilot.
+Generation specifications → fixed attempt ledger → immutable audio → descriptor
+and classifier records → independent annotation/review → final field-level label
+ledger → versioned dataset release.
+
+- Bind every record to authoritative sample identity/audio SHA-256 and versioned
+  source/checkpoint/configuration/policy. Keep large audio outside Git.
+- Retain compatible fields, units and nullable prediction/validation receipts.
+  Native instrument vectors and legacy raw sums remain separate diagnostics.
+  Inference failure is null/error, not zero or apparent absence.
+- TASK-029 defines source-aware dataset identities and unknown-label states.
+  Existing production Sample/Membership contracts require FSLD IDs, proxy/full
+  membership and non-null roles. Do not fabricate FSLD IDs or force those contracts
+  onto synthetic samples. A standalone compatible dataset/sidecar schema is sufficient
+  here; production engine ingestion is deferred to later retrieval work.
+- Reuse existing MUSA acoustic computation/configuration where compatible. Keep
+  estimated BPM in its measured field, distinct from annotated BPM. Chroma is not
+  an independently validated key. No production Query/Response changes are required.
+- Save all classifier predictions before validation as explicitly experimental.
+  Final labels record value/null, source, review/validation evidence, policy and
+  eligibility; preserve superseded provisional values and disagreements.
+- Export accepted, uncertain and rejected semantic dispositions and generation/
+  decoding/inference failures. Never silently regenerate or replace attempts to
+  fill a successful-label quota; distinguish technical usability from semantic fit.
 
 ## Validation strategy
 
-TASK-027 validates classifier feasibility on independently labeled references,
-not on generator requests. TASK-028 predeclares all rules; TASK-029 validates
-provenance and unknown/error fixtures. TASK-030/031 own real smoke, resume and
-cache/failure evidence. TASK-032 audits the full fixed attempt ledger. TASK-033/034
-reproduce retrieval summaries from saved artifacts, retaining conditional metrics
-and coverage. TASK-035 checks blinding, stratification and annotation imports
-without collecting participants. Store measured evidence in dated experiment
-notes and register later source/specification records in their owning indexes.
+1. TASK-036 checks contracts and software with fixtures/bounded smoke. It requires
+   no external-reference performance gate and supplies no classifier accuracy claim.
+2. TASK-030/031 verify pinned resources, atomic output, interruption/resume,
+   cache invalidation, audio/hash joins, native preservation and explicit failures.
+3. TASK-032 audits the entire fixed attempt inventory, technically usable audio,
+   duplicate/specification groups and provisional field coverage. Include all
+   semantic dispositions in later sampling to avoid classifier-selection bias.
+4. TASK-035 prepares blinded generated-audio annotation instructions/imports.
+   Preparation is not label acquisition or validation; no retrieval result pool is needed.
+5. TASK-037 obtains independent audio-based labels, validates classifiers and sample
+   attributes, and exports final label decisions under TASK-028's policy. Preserve
+   ambiguous/multiple/unknown labels, disagreements and unsupported fields.
+6. If models/thresholds/calibration are fitted, use generated development groups
+   only and freeze the final policy before generated confirmation. Report fixed-policy
+   assessment when no fitting occurs. Do not use predictions as their own reference.
+7. Report sample/field support, known-label/prediction coverage, per-role metrics
+   where defined, abstention, uncertainty, failures and attrition. Distinguish
+   numerical acoustic measurements from independently validated musical properties.
+   No perceived-relevance or retrieval-quality claim is part of this release.
+8. TASK-034 reproduces sample/label/validation counts and artifacts, recording
+   exact uv commands, environments, hashes, seeds and evidence locations.
 
 ## Related memory
 
 [Context](../context.md), [decisions](../decisions.md), [status](../status.md),
-[roadmap registry](index.md), [task registry](../tasks/index.md),
+[task registry](../tasks/index.md), [design](../design/index.md),
 [datasets](../datasets/index.md), [evaluation](../evaluation/index.md),
-[literature](../literature/index.md), [experiments](../experiments/index.md).
-Existing [retrieval roadmap](RM-001-multimodal-retrieval.md) and
-[judge roadmap](RM-002-audio-language-judges.md) retain their scope and evidence.
+[experiments](../experiments/index.md), [RM-001](RM-001-multimodal-retrieval.md),
+[RM-002](RM-002-audio-language-judges.md).
 
-## Publication base and future implementation prerequisites
+## Authoritative GitHub plan
 
-Documentation branch `docs/rm-003-synthetic-benchmark` starts from main `29add68`,
-not the working implementation branch. It has no prerequisite implementation PR.
-The inspected source checkout was `task-026-figma-retrieval` at `839508d`.
-Future reuse of standalone FIGMA may need [PR #55](https://github.com/valeesGB/MUSA/pull/55)
-and its unmerged #53/#51/#49/#47/#42–#46 chain. Those changes and their judge
-evidence remain untouched; audit integration before TASK-033. TASK-023–026 IDs
-are already allocated on those branches and must never be reused.
+Adopted on main through [PR #72](https://github.com/valeesGB/MUSA/pull/72),
+merged 2026-11-09. PR #68 remains separate and unmerged.
 
-## GitHub organization
-
-Use `roadmap:rm-003` on all ten issues, `epic` on the tracker, and existing
-relevant area labels. Six open milestones have no due dates. All issues remain
-open and unassigned; the tracker has no milestone. Planning PR references issues
-without closing implementation work. 
-
-- [M1: Classifier feasibility](https://github.com/valeesGB/MUSA/milestone/11) — [TASK-027 / #57](https://github.com/valeesGB/MUSA/issues/57)
-- [M2: Frozen protocol and contracts](https://github.com/valeesGB/MUSA/milestone/12) — [TASK-028 / #58](https://github.com/valeesGB/MUSA/issues/58), [TASK-029 / #59](https://github.com/valeesGB/MUSA/issues/59)
-- [M3: Reproducible pipeline](https://github.com/valeesGB/MUSA/milestone/13) — [TASK-030 / #60](https://github.com/valeesGB/MUSA/issues/60), [TASK-031 / #61](https://github.com/valeesGB/MUSA/issues/61)
-- [M4: Screened pilot dataset](https://github.com/valeesGB/MUSA/milestone/14) — [TASK-032 / #62](https://github.com/valeesGB/MUSA/issues/62)
-- [M5: Retrieval evaluation and reporting](https://github.com/valeesGB/MUSA/milestone/15) — [TASK-033 / #63](https://github.com/valeesGB/MUSA/issues/63), [TASK-034 / #64](https://github.com/valeesGB/MUSA/issues/64)
-- [M6: Listening preparation](https://github.com/valeesGB/MUSA/milestone/16) — [TASK-035 / #65](https://github.com/valeesGB/MUSA/issues/65)
+[Tracker #56](https://github.com/valeesGB/MUSA/issues/56) and milestones M1–M6
+use this roadmap. [TASK-036 / #69](https://github.com/valeesGB/MUSA/issues/69) is
+the default first task; [TASK-037 / #70](https://github.com/valeesGB/MUSA/issues/70)
+owns generated-sound labeling and validation. TASK-027 work remains separately in unmerged PR #68 and has no
+active milestone; TASK-033/#63 is closed as not planned. Other execution issues
+remain open. Prior experiment artifacts are retained as evidence only.
 
 ## Progress and next action
 
-- Planning evidence (2026-11-07): unique IDs, registries, acyclic reciprocal
-  dependencies, local Markdown targets and exact local/GitHub task deliverables
-  and acceptance checklists verified. GitHub readback: ten open unassigned issues,
-  correct labels, nine task assignments across six open milestones, no due dates,
-  tracker without milestone. `git diff --check` passes. Published documentation
-  readback is part of final delivery verification. No implementation evidence.
-- Blockers: classifier feasibility, reference coverage and generator compatibility
-  remain unknown until their tasks execute; no claimed technical go.
-- Next action: review the draft, then begin [TASK-027](../tasks/TASK-027-classifier-feasibility.md)
-  when execution is requested. RM-003 remains draft and all nine tasks todo.
-
-## Change history
-
-- 2026-11-07: Created draft and nine todo tasks; technical settings remain proposed.
+No current milestone has acceptance evidence. TASK-036 is the default next task,
+then TASK-028/029 protocol and dataset contracts. Generation resources, independent
+annotation resources and numeric validation settings remain unresolved. TASK-033
+is cancelled for this scope; dataset release TASK-034 no longer depends on retrieval.
+Detailed settings remain proposed, and no new experiment runs in this revision.

@@ -12,7 +12,8 @@ without asserting milestone acceptance. Planning PR #40 remains merged.
 include all original branch histories and 14 uncommitted snapshots. See the
 [preservation inventory](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/archive/2026-11-07-rm-002-preservation.md).
 TASK-015–020 and TASK-023–026 retain completed archived evidence; TASK-021–022
-are cancelled. RM-003 remains draft, with #56–65 open and PR #66 merged.
+are cancelled. At retirement on 2026-11-07, RM-003 was draft with #56–65 open and PR #66 merged.
+The current RM-003 plan on main supersedes that historical snapshot.
 Continue from main. Any FIGMA reuse must be extracted in a scoped change;
 closed RM-002 PRs and their dependency chain are not integration prerequisites.
 Earlier planning and review-state text below is historical where superseded here.
@@ -249,3 +250,11 @@ Publish planning without closing execution issues. No generator, threshold,
 instrument matrix or runtime is adopted by registration; those remain proposals.
 Preserve earlier studies and final gates. Use a branch from main to keep this PR
 documentation-only; audit unmerged FIGMA prerequisites before later integration.
+
+## Adopt generated-sample roadmap — 2026-11-09
+
+The user replaces former M1 with classifier-interface readiness, now default M1,
+and focuses RM-003 on generation, labeling and validation. Keep compatible fields;
+validate classifiers on actual generated sounds later. TASK-033 is cancelled;
+TASK-034 releases dataset/label evidence. Publish this planning independently of
+PR #68: its implementation and experimental artifacts must not enter main here.

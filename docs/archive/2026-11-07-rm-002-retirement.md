@@ -25,7 +25,8 @@ without asserting milestone acceptance. Planning PR #40 remains merged.
 include all original branch histories and 14 uncommitted snapshots. See the
 [preservation inventory](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/archive/2026-11-07-rm-002-preservation.md).
 TASK-015–020 and TASK-023–026 retain completed archived evidence; TASK-021–022
-are cancelled. RM-003 remains draft, with #56–65 open and PR #66 merged.
+are cancelled. At retirement on 2026-11-07, RM-003 was draft with #56–65 open and PR #66 merged.
+Its current generated-sample plan is owned by [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md).
 Continue from main. Any FIGMA reuse must be extracted in a scoped change;
 closed RM-002 PRs and their dependency chain are not integration prerequisites.
 Earlier planning and review-state text below is historical where superseded here.

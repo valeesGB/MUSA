@@ -12,7 +12,8 @@ without asserting milestone acceptance. Planning PR #40 remains merged.
 include all original branch histories and 14 uncommitted snapshots. See the
 [preservation inventory](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/archive/2026-11-07-rm-002-preservation.md).
 TASK-015–020 and TASK-023–026 retain completed archived evidence; TASK-021–022
-are cancelled. RM-003 remains draft, with #56–65 open and PR #66 merged.
+are cancelled. At retirement on 2026-11-07, RM-003 was draft with #56–65 open and PR #66 merged.
+The current RM-003 plan on main supersedes that historical snapshot.
 Continue from main. Any FIGMA reuse must be extracted in a scoped change;
 closed RM-002 PRs and their dependency chain are not integration prerequisites.
 Earlier planning and review-state text below is historical where superseded here.
@@ -98,3 +99,10 @@ retrieval defaults, previous judge evidence and final-evaluation gates. Listenin
 preparation supplies no human-validated labels. The roadmap owns detailed settings.
 Follow-up judge/FIGMA work lives in unmerged [PR #55](https://github.com/valeesGB/MUSA/pull/55)
 and its disclosed prerequisites; main's older RM-002 summary is a branch snapshot.
+
+## Current RM-003 scope — 2026-11-09
+
+RM-003 delivers generation, labeling and validation of artificial audio samples.
+TASK-036 is default M1; compatible fields remain intact and classifier validation
+happens later on generated sounds in TASK-037. Retrieval comparisons and validation
+on other benchmarks are outside scope. PR #68 remains separate and unmerged.
