@@ -1,5 +1,16 @@
 # Current project status
 
+## TASK-035 blinded preparation complete — 2026-11-09
+
+Prepared and verified a private offline census package for all 48 usable originals;
+no listener responses were acquired. The [package design](design/generated-listening-v1.md)
+and [verification record](experiments/2026-11-09-listening-preparation.md) cover
+opaque randomized IDs, byte-identical WAVs, response conversion, resource gating
+and synthetic review-import checks. TASK-035/#65 is complete; approved listener
+resources and actual annotations remain TASK-037 gates. Next: TASK-037, then
+TASK-034 release. [PR #80](https://github.com/valeesGB/MUSA/pull/80) is open for
+review against the roadmap branch; #65 remains open until merge.
+
 ## TASK-032 collection audited — 2026-11-09
 
 [Collection evidence](experiments/2026-11-09-generated-collection.md) records 48 terminal

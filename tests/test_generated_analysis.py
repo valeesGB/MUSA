@@ -8,6 +8,7 @@ import numpy as np
 import pytest
 
 from musa.generated.analysis import process, import_reviews, POLICY
+from musa.generated.listening import convert_responses, empty_response
 from musa.generated.artifacts import load_bundle
 from musa.generated.models import Generator, Annotation, Review
 from musa.generated.runner import initialize, execute, object_file
@@ -133,6 +134,39 @@ def test_missing_resources_and_mismatched_hash(bundle):
     (root/incoming[0]['resource_addendum']['path']).unlink()
     with pytest.raises(OSError):
         import_reviews(root, incoming)
+
+
+def test_blinded_fixture_conversion_and_conflicting_review(bundle):
+    root, cache, encoder = bundle
+    process(root, cache, encoder)
+    _, records = load_bundle(root/'manifest.json')
+    audios = [r for r in records.values() if r.kind == 'audio']
+    mapping = {'items': [dict(opaque_id=f'clip-{i:016x}', source_sample_id=a.sample_id,
+        source_audio_id=a.record_id, sha256=a.file.sha256) for i, a in enumerate(audios, 1)]}
+    resource = object_file(root, b'TEST ONLY annotation resource addendum', '.json')
+    resource_ref = {'path': resource.path, 'sha256': resource.sha256}
+    converted = []
+    for index, observer in enumerate(('test-listener-a', 'test-listener-b'), 1):
+        response = empty_response(mapping['items'][0]['opaque_id'])
+        response['observed_at'] = '2026-11-09T12:00:00+00:00'
+        role = response['observations']['role']
+        role['state'] = 'known'
+        role['presence'] = {'bass': 'present', 'drums': 'absent', 'keys': 'absent', 'lead': 'unknown'}
+        response['observations']['instrument'].update(description='bass guitar', state='known')
+        response['observations']['bpm'].update(value=100. if index == 1 else 120., state='known')
+        response['observations']['key'].update(value=None, state='unknown')
+        converted.extend(convert_responses([response], mapping, resource_ref, observer, 'fixture-audio-only'))
+    annotations = [row for row in converted if row['field'] == 'bpm']
+    audio = audios[0]
+    review = Review(record_id='fixture-listening-disagreement-review', sample_id=audio.sample_id,
+        audio_id=audio.record_id, audio_sha256=audio.file.sha256,
+        annotation_ids=[row['record_id'] for row in annotations], reviewer='fixture-adjudicator',
+        reviewed_at=datetime.now(timezone.utc), policy=object_file(root, POLICY.read_bytes(), '.json'),
+        disposition='accepted', reason='TEST ONLY: conflicting fixture observations remain unresolved')
+    import_reviews(root, converted + [review.model_dump(mode='json')])
+    _, after = load_bundle(root/'manifest.json')
+    latest = max((r for r in after.values() if r.kind == 'label' and r.audio_id == audio.record_id and r.field == 'bpm'), key=lambda r:r.version)
+    assert latest.state == 'unresolved' and latest.value is None
 
 
 def test_success_cache_corruption_and_automatic_supersession(bundle, monkeypatch):

@@ -346,3 +346,13 @@ accepted review. Processing preserves independent labels; deterministic immutabl
 records and consecutive versions preserve prior evidence without replay churn.
 Resource addenda remain mandatory before acquisition. [Verification](experiments/2026-11-09-generated-analysis.md)
 binds the policy checksum and tests; no classifier threshold or silver promotion.
+
+## TASK-035 blinded response boundary — 2026-11-09
+
+Prepare a census of every usable generated original with opaque randomized IDs and
+keep source mapping, requests, model details and the seed in owner-only analysis
+artifacts. Encode each role's presence explicitly as present, absent or unknown so
+unselected does not imply absent. Response conversion creates observations only;
+accepted review remains a separate explicit act. Require a completed approved
+resource addendum before conversion and preserve original response files/checksums.
+[Design](design/generated-listening-v1.md), [verification](experiments/2026-11-09-listening-preparation.md).

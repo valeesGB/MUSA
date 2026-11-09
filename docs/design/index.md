@@ -15,6 +15,7 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 | [Lexical/fusion v1](lexical-fusion-v1.md) | Exact catalog BM25 and complete eligible RRF ranks | Adopted; implementation verified |
 | --- | --- | --- |
 | [Generated analysis v1](generated-analysis-v1.md) | Original descriptor/scoring cache, review import and frozen label transitions | Implemented; diagnostic verification only |
+| [Generated listening package v1](generated-listening-v1.md) | Blinded 48-clip census export, response validation and gated conversion | Prepared and verified; no responses acquired |
 | [Retrieval reproduction and report](retrieval-reproduction-v1.md) | End-to-end extraction, transfer, query, evaluation and roadmap assessment | Implemented workflow; final scaling evidence pending |
 | [Dense retrieval v1](dense-retrieval-v1.md) | Resumable extraction, portable import and exact cosine API | Implemented; evidence in TASK-006 |
 | [CLAP encoder v1](clap-candidate-v1.md) | Pinned encoder, deterministic preprocessing and portable compatibility protocol | Adopted; GPU/CPU compatibility verified |

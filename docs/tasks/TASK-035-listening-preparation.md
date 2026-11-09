@@ -4,13 +4,14 @@
 | --- | --- |
 | ID | TASK-035 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md) |
 | Enables | [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) |
 | Milestone | M5 |
-| GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65) |
+| GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65), open pending PR review |
+| Pull request | [#80](https://github.com/valeesGB/MUSA/pull/80), open/unmerged against `roadmap/rm-003-generated-audio` |
 
 ## Objective
 
@@ -19,11 +20,11 @@ Prepare blinded generated-audio annotation instructions, sampling and import fix
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). This task is
-unstarted. Current edits change planning only; no experiment or collection starts
-here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+and [classifier design](../design/benchmark-classifiers-v2.md). Preparation is
+implemented and verified in the [design](../design/generated-listening-v1.md) and
+[verification record](../experiments/2026-11-09-listening-preparation.md).
+Compatible MUSA fields remain intact; external-benchmark validation and retrieval
+comparison are outside this deliverable.
 
 ## Implementation steps
 
@@ -38,20 +39,21 @@ yet synchronized with these local task records.
 
 ## Acceptance criteria
 
-- [ ] Prepare reproducible audio-based labeling materials across all four role intents and unknowns without classifier-selected positive-only sampling.
-- [ ] Allow ambiguous/multiple/unknown labels and preserve original annotations and disagreements.
-- [ ] Verify blinding, ID/audio hashes and import validation; no retrieval query/result pool is needed.
-- [ ] Collect no annotations in this preparation task; TASK-037 owns actual independent labeling and generated-sound validation.
+- [x] Prepare reproducible census materials across all four intents and unknowns; each usable original has inclusion probability 1.
+- [x] Allow ambiguous/multiple/unknown labels and explicit per-role present/absent/unknown observations; preserve source responses and disagreement evidence.
+- [x] Verify blinding, opaque IDs, audio hashes, response validation and synthetic imports; no retrieval query/result pool is used.
+- [x] Acquire no annotations; TASK-037 owns approved resources, independent labeling and generated-sound validation.
 
 ## Verification evidence
 
-Not started. Documentation checks are not execution acceptance or measured
-validation evidence. Record commands/outcomes in dated experiment notes.
+Preparation acceptance evidence is recorded in
+[2026-11-09-listening-preparation.md](../experiments/2026-11-09-listening-preparation.md).
+No acquired annotations or classifier-validation evidence is claimed.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then freeze sampling across role intents, instrument/tempo conditions and every classifier disposition; record sampling counts/probabilities.
+- Blockers for this preparation task: none. Listener/resource approval remains a gate before acquisition.
+- Next action: TASK-037 obtains approved resources before collecting independent labels and validating classifiers.
 
 ## Related files and memory
 
@@ -70,3 +72,7 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   generated sounds in TASK-037 after generation, with no external-benchmark gate.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+- 2026-11-09: Implemented the blinded 48-clip census package, response/import
+  contract, synthetic review fixtures and unapproved resource addendum. No real
+  responses were collected. [PR #80](https://github.com/valeesGB/MUSA/pull/80)
+  is open for review; issue #65 remains open until merge.
