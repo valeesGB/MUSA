@@ -8,6 +8,11 @@ TASK-037 validates generated audio and finalizes labels; TASK-034 releases the
 collection. Active tasks are todo. TASK-027 is retired from active planning and
 TASK-033 is cancelled. No experiment acceptance is claimed by this adoption.
 
+Adopted on main via [PR #72](https://github.com/valeesGB/MUSA/pull/72), merged
+2026-11-09. Superseded mixed-scope PR #71 is closed without merge. GitHub issue
+links now target main. The merged diff contains only docs/; PR #68 commits are
+not ancestors of main. Markdown-link and diff checks passed.
+
 This main-based documentation change excludes PR #68 implementation, evidence and
 experimental artifacts. PR #68 remains open/unmerged. GitHub tracker #56 and
 milestones reflect the current plan; #69/#70 own the new tasks. Next: TASK-036.

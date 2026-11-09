@@ -152,6 +152,9 @@ ledger → versioned dataset release.
 
 ## Authoritative GitHub plan
 
+Adopted on main through [PR #72](https://github.com/valeesGB/MUSA/pull/72),
+merged 2026-11-09. PR #68 remains separate and unmerged.
+
 [Tracker #56](https://github.com/valeesGB/MUSA/issues/56) and milestones M1–M6
 use this roadmap. [TASK-036 / #69](https://github.com/valeesGB/MUSA/issues/69) is
 the default first task; [TASK-037 / #70](https://github.com/valeesGB/MUSA/issues/70)
