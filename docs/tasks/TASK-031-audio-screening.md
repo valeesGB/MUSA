@@ -51,8 +51,8 @@ Frozen inputs, generation audio, production paths and primary collection unchang
 ## Blockers and next action
 
 No implementation blocker. TASK-032 owns full collection; TASK-035/037 own resource
-addenda, independent acquisition and validation. Delivery PR targets the roadmap
-branch, remains unmerged; #61 stays open until merge.
+addenda, independent acquisition and validation. [PR #78](https://github.com/valeesGB/MUSA/pull/78) targets the roadmap
+branch, remains open and unmerged; #61 stays open until merge.
 
 ## Related files and memory
 

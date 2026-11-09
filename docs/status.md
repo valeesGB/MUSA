@@ -11,7 +11,7 @@ Twenty measurement fields and fifteen unresolved fields; no independent annotati
 or classifier validity claimed. Primary 48-attempt collection, generation audio,
 frozen protocol and production retrieval unchanged. M3 complete; TASK-032 next.
 Independent resources/acquisition/validation remain TASK-035/037. PR #77 is merged;
-TASK-031 delivery targets the roadmap branch and remains unmerged; #61 stays open.
+[TASK-031 PR #78](https://github.com/valeesGB/MUSA/pull/78) targets the roadmap branch, open and unmerged; #61 stays open.
 
 ## TASK-030 accepted — 2026-11-09
 

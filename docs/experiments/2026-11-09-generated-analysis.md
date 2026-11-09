@@ -85,3 +85,6 @@ prior generation experiment. No thresholds, silver promotion, full 48-attempt ru
 production retrieval change, acquisition or classifier validation occurred.
 Independent acquisition/validation remain TASK-035/037; collection remains TASK-032.
 No manuscript change or thesis build.
+
+Delivery: [PR #78](https://github.com/valeesGB/MUSA/pull/78) targets `roadmap/rm-003-generated-audio`,
+open for review and unmerged. Issue #61 remains open until merge.

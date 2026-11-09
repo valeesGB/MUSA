@@ -21,13 +21,24 @@ class Encoder(BaseEncoder):
 
 
 @pytest.fixture
-def bundle(tmp_path):
+def bundle(tmp_path, monkeypatch):
     root = tmp_path / 'bundle'
     initialize(root, Path(__file__).resolve().parents[1], 'test-analysis')
     env = object_file(root, b'test only', '.lock')
     generator = Generator(identifier='test', revision='test', checkpoint_sha256='a'*64,
         license_reference='test-only', environment=env, configuration={},
         configuration_sha256=configuration_hash({}), device='cpu')
+    # Normalize only the test WAV's container timestamp so duplicates are reliable
+    # even when the two fake writes straddle a wall-clock second. PCM is unchanged.
+    from musa.generated import runner
+    original_object = runner.object_file
+    def test_object(root, data, suffix):
+        if suffix == '.wav':
+            offset = data.find(b'PEAK')
+            if offset >= 0:
+                data = data[:offset+12] + bytes(4) + data[offset+16:]
+        return original_object(root, data, suffix)
+    monkeypatch.setattr(runner, 'object_file', test_object)
     # Byte duplicates deliberately retain different synthetic IDs.
     execute(root, generator, lambda r: (np.zeros((1000, 2), np.float32), 48000), 2)
     return root, tmp_path / 'cache', Encoder()

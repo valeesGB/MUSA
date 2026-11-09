@@ -193,5 +193,5 @@ M3 still requires TASK-031; primary 48-attempt collection remains TASK-032.
 and 285 full tests plus real analysis/replay on five diagnostic clips. Descriptor,
 experimental score, seven-field label history and review-import software acceptance
 complete M3. No independent annotations acquired. TASK-032 full collection is next;
-TASK-035/037 retain resource and validation gates. Delivery remains under PR review.
+TASK-035/037 retain resource and validation gates. [PR #78](https://github.com/valeesGB/MUSA/pull/78) is open for review, unmerged; #61 remains open.
 PR #77 is now merged into the roadmap branch; prior unmerged snapshots above are historical.
