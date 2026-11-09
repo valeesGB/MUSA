@@ -51,7 +51,7 @@ The user selected the 48-attempt proposal and reported annotation resources as
 unconfirmed. [Planning verification](../experiments/2026-11-09-generation-protocol-draft.md)
 checks 48 ordered attempts, 12 per role, 24 two-seed families and invalid inventories.
 This is planning/software evidence, not generated-data or validation evidence.
-Acceptance remains open until the protocol's resource and design gates are resolved.
+[Draft PR #74](https://github.com/valeesGB/MUSA/pull/74) is open and unmerged. Acceptance remains open until the protocol's resource and design gates are resolved.
 
 ## Blockers and next action
 

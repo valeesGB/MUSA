@@ -10,7 +10,7 @@ fixed-policy assessment and proposed support/uncertainty rules. The user selecte
 the 48-attempt proposal and confirmed annotation resources are unconfirmed.
 [Planning verification](experiments/2026-11-09-generation-protocol-draft.md) records
 inventory checks. Final freeze awaits resource/review and design decisions; #58
-remains open. No generation or label collection occurred.
+remains open. [Draft PR #74](https://github.com/valeesGB/MUSA/pull/74) is open and unmerged. No generation or label collection occurred.
 
 ## TASK-036 implementation — 2026-11-09
 
