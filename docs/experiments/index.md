@@ -44,3 +44,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Generated contracts](2026-11-09-generated-contracts.md): schema, evidence/history and frozen-plan software verification; no generation or annotation acquisition.
 
 - [Generated bundle contract verification](2026-11-09-generated-bundle-contracts.md) — preserved PR #75 software evidence for the record-bundle API.
+
+- [Audio generation runner](2026-11-09-audio-generation.md) — offline execution/resume and isolated FA2 CUDA checks; five-request model smoke verified; repeated PCM equal and zero-call replay.

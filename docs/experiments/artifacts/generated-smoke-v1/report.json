@@ -1,0 +1,208 @@
+{
+  "schema_version": "musa-generation-smoke-report-1",
+  "recorded_at": "2026-11-09T17:10:33.483289+00:00",
+  "smoke": {
+    "collection_id": "sa3-smoke",
+    "manifest_sha256": "5b9cd841b4050859845d0753acf31c351795d6751b2a9e1b628919e7f9e8cb93",
+    "records": 136,
+    "states": {
+      "scheduled": 44,
+      "running": 0,
+      "usable": 4,
+      "generation_failed": 0,
+      "decode_failed": 0,
+      "interrupted_uncertain": 0
+    },
+    "generator_calls_by_invocation": [
+      {
+        "log": "run-001.log",
+        "generator_calls": 1
+      },
+      {
+        "log": "run-replay.log",
+        "generator_calls": 0
+      },
+      {
+        "log": "run-roles.log",
+        "generator_calls": 3
+      }
+    ],
+    "audio": [
+      {
+        "attempt_id": "planned-001",
+        "sample_id": "synthetic:sa3-smoke:planned-001",
+        "requested_role": "bass",
+        "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+        "seed": 42,
+        "audio_sha256": "1fd14be94dbb392ba3bccbb20ab033613b12f668eac5e5a9491b2afb321a495f",
+        "audio_path": "objects/1fd14be94dbb392ba3bccbb20ab033613b12f668eac5e5a9491b2afb321a495f.wav",
+        "duration_seconds": 10.0,
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100,
+        "configuration_sha256": "09a0023aaadb54dbd9ce9a8a4684b5541db7a94a7307e41d27fe54507f434c1b",
+        "environment_sha256": "f14158e19e38845ae2744739a7b5c0eb717e0e92e0e598ecc575bacadcb5eb6f",
+        "checkpoint_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "runtime": {
+          "attempt_id": "planned-001",
+          "seconds": 1.5366262320894748,
+          "peak_allocated_bytes": 5430407680,
+          "peak_reserved_bytes": 9841934336,
+          "frames": 441000,
+          "sample_rate": 44100
+        }
+      },
+      {
+        "attempt_id": "planned-013",
+        "sample_id": "synthetic:sa3-smoke:planned-013",
+        "requested_role": "drums",
+        "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+        "seed": 42,
+        "audio_sha256": "ea286435aab549c6c112b6a89a631d4ca046fbcbd45b3390022932e3edd178b5",
+        "audio_path": "objects/ea286435aab549c6c112b6a89a631d4ca046fbcbd45b3390022932e3edd178b5.wav",
+        "duration_seconds": 10.0,
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100,
+        "configuration_sha256": "09a0023aaadb54dbd9ce9a8a4684b5541db7a94a7307e41d27fe54507f434c1b",
+        "environment_sha256": "f14158e19e38845ae2744739a7b5c0eb717e0e92e0e598ecc575bacadcb5eb6f",
+        "checkpoint_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "runtime": {
+          "attempt_id": "planned-013",
+          "seconds": 1.2679582410492003,
+          "peak_allocated_bytes": 5431980544,
+          "peak_reserved_bytes": 9841934336,
+          "frames": 441000,
+          "sample_rate": 44100
+        }
+      },
+      {
+        "attempt_id": "planned-025",
+        "sample_id": "synthetic:sa3-smoke:planned-025",
+        "requested_role": "keys",
+        "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+        "seed": 42,
+        "audio_sha256": "503cbeb245e1024b7100f094afc0756f69f1ab8345065248cabcd715af8c8179",
+        "audio_path": "objects/503cbeb245e1024b7100f094afc0756f69f1ab8345065248cabcd715af8c8179.wav",
+        "duration_seconds": 10.0,
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100,
+        "configuration_sha256": "09a0023aaadb54dbd9ce9a8a4684b5541db7a94a7307e41d27fe54507f434c1b",
+        "environment_sha256": "f14158e19e38845ae2744739a7b5c0eb717e0e92e0e598ecc575bacadcb5eb6f",
+        "checkpoint_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "runtime": {
+          "attempt_id": "planned-025",
+          "seconds": 0.6776680659968406,
+          "peak_allocated_bytes": 5431980544,
+          "peak_reserved_bytes": 9841934336,
+          "frames": 441000,
+          "sample_rate": 44100
+        }
+      },
+      {
+        "attempt_id": "planned-037",
+        "sample_id": "synthetic:sa3-smoke:planned-037",
+        "requested_role": "lead",
+        "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+        "seed": 42,
+        "audio_sha256": "95c0be01148df5f3b1844b5b6615d81ce10cf9ec99774bf69a112caaa62fd703",
+        "audio_path": "objects/95c0be01148df5f3b1844b5b6615d81ce10cf9ec99774bf69a112caaa62fd703.wav",
+        "duration_seconds": 10.0,
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100,
+        "configuration_sha256": "09a0023aaadb54dbd9ce9a8a4684b5541db7a94a7307e41d27fe54507f434c1b",
+        "environment_sha256": "f14158e19e38845ae2744739a7b5c0eb717e0e92e0e598ecc575bacadcb5eb6f",
+        "checkpoint_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "runtime": {
+          "attempt_id": "planned-037",
+          "seconds": 0.6638930400367826,
+          "peak_allocated_bytes": 5431980544,
+          "peak_reserved_bytes": 9841934336,
+          "frames": 441000,
+          "sample_rate": 44100
+        }
+      }
+    ]
+  },
+  "repeat": {
+    "collection_id": "sa3-smoke-repeat",
+    "manifest_sha256": "3345c2db9dc63d8ec3778962847b3218a843ff5ed3f14c00649941136961bf42",
+    "records": 106,
+    "states": {
+      "scheduled": 47,
+      "running": 0,
+      "usable": 1,
+      "generation_failed": 0,
+      "decode_failed": 0,
+      "interrupted_uncertain": 0
+    },
+    "generator_calls_by_invocation": [
+      {
+        "log": "run-repeat.log",
+        "generator_calls": 1
+      }
+    ],
+    "audio": [
+      {
+        "attempt_id": "planned-001",
+        "sample_id": "synthetic:sa3-smoke-repeat:planned-001",
+        "requested_role": "bass",
+        "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+        "seed": 42,
+        "audio_sha256": "cae0e6814c912df03edd0606a2f5d7c9b9d993f152c93bfbda9ca9184887758f",
+        "audio_path": "objects/cae0e6814c912df03edd0606a2f5d7c9b9d993f152c93bfbda9ca9184887758f.wav",
+        "duration_seconds": 10.0,
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100,
+        "configuration_sha256": "09a0023aaadb54dbd9ce9a8a4684b5541db7a94a7307e41d27fe54507f434c1b",
+        "environment_sha256": "f14158e19e38845ae2744739a7b5c0eb717e0e92e0e598ecc575bacadcb5eb6f",
+        "checkpoint_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "runtime": {
+          "attempt_id": "planned-001",
+          "seconds": 1.2541551019530743,
+          "peak_allocated_bytes": 5430407680,
+          "peak_reserved_bytes": 9841934336,
+          "frames": 441000,
+          "sample_rate": 44100
+        }
+      }
+    ]
+  },
+  "primary": {
+    "collection_id": "sa3-medium-v1",
+    "manifest_sha256": "381944e95bfb36e5799fa248d81c7e744bb63e8ad628a6fc4a7501f94df560ef",
+    "records": 96,
+    "states": {
+      "scheduled": 48,
+      "running": 0,
+      "usable": 0,
+      "generation_failed": 0,
+      "decode_failed": 0,
+      "interrupted_uncertain": 0
+    },
+    "generator_calls_by_invocation": [],
+    "audio": []
+  },
+  "repeated_seed": {
+    "attempt_id": "planned-001",
+    "seed": 42,
+    "original_peak_timestamp_unix": 1794243924,
+    "repeated_peak_timestamp_unix": 1794244061,
+    "differing_container_byte_offsets": [
+      60
+    ],
+    "decoded_pcm_sha256": "ca6f467a43cdcd96c7503b7a374f59279c417b08ae0bba7666209c93f0163450",
+    "equal_wav_sha256": false,
+    "equal_decoded_pcm": true,
+    "maximum_absolute_pcm_difference": 0.0
+  },
+  "scope": "Technical diagnostic only; no musical accuracy, semantic labels or classifier validation."
+}

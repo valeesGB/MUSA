@@ -1,5 +1,22 @@
 # Current project status
 
+## TASK-030 accepted — 2026-11-09
+
+Authorized Hugging Face access now works. Pinned source/checkpoint/license and
+isolated runtime checks passed; five real diagnostic outputs are usable ten-second
+stereo FLOAT WAV. [Verification](experiments/2026-11-09-audio-generation.md) and
+[machine report](experiments/artifacts/generated-smoke-v1/report.json) record exact
+hashes, timings, GPU memory and identical repeated-seed decoded PCM (container
+PEAK timestamps differ). Completed-ID replay makes zero generator calls; copied
+bundles pass importer/PCM checks. Full suite passes 278 tests.
+
+TASK-030 is done; [PR #77](https://github.com/valeesGB/MUSA/pull/77) is unmerged
+against the roadmap branch, ready for review after this evidence update. #60 stays
+open until merge. Next: TASK-031 measurements/predictions; full collection remains
+TASK-032. Primary bundle still has all 48 attempts scheduled, no audio. Frozen
+protocol/FSLD artifacts unchanged; independent labels/validation remain pending.
+PR #75 merged; PR #76 remains separate and unmerged.
+
 ## PR #76 conflict resolution — 2026-11-09
 
 Integrated the roadmap branch including merged PR #75 into

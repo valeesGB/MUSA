@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+stable-audio-3 @ git+https://github.com/Stability-AI/stable-audio-3.git@790793b89ddceea612be9ce42ff6830d18f6fa57
+pydantic==2.12.4
+# Flash Attention is installed separately after torch (its build imports torch).
+pandas==2.3.3
+pyarrow==22.0.0
+requests==2.32.5

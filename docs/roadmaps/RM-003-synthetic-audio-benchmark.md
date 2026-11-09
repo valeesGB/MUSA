@@ -67,8 +67,8 @@ label to satisfy a generation quota.
 - [Frozen protocol v1](../evaluation/generated-audio-protocol-v1.md): 48 attempts,
   four roles × three tempos × two timbres × two seeds; 10 seconds per attempt.
   The former six-instrument/120-candidate quota is not adopted.
-- Generator/source/checkpoint, access/license and local runtime: TODO in TASK-030.
-  No named generator is selected by a past suggestion.
+- Generator selected by the user: Stable Audio 3 Medium. [TASK-030](../tasks/TASK-030-audio-generation.md)
+  pins source/checkpoint/runtime and verifies access/license plus bounded smoke.
 - Compatible classifier/prediction behavior follows the
   [v2 design](https://github.com/valeesGB/MUSA/blob/main/docs/design/benchmark-classifiers-v2.md). M1 checks software behavior,
   not accuracy. New model training or external-reference confirmation is not a
@@ -172,3 +172,17 @@ M2 contracts are implemented in TASK-029/#59; see the [contract specification](.
 Independent annotation resources are deferred to a pre-acquisition addendum in
 TASK-035/037; validation and M5/M6 remain pending. No generation or independent
 annotation has occurred. TASK-033 remains cancelled; TASK-034 owns final release.
+
+### TASK-030 progress — 2026-11-09
+
+Stable Audio 3 Medium selected by the user plan; runner/CLI and isolated runtime
+implemented with offline resume verification and an FA2 kernel on one A6000.
+[Verification](../experiments/2026-11-09-audio-generation.md) records the blocker:
+gated checkpoint/configuration access (HTTP 401), with no cached authentication.
+TASK-030 remains blocked pending real diagnostic smoke. The primary 48-attempt
+bundle is initialized only; no inference or independent labels. PR #75 is merged.
+
+TASK-030 follow-up (2026-11-09): authorized checkpoint access restored; five-request
+real smoke, repeated-seed PCM equality, zero-call replay and portable import pass.
+TASK-030 accepted; [PR #77](https://github.com/valeesGB/MUSA/pull/77) remains unmerged.
+M3 still requires TASK-031; primary 48-attempt collection remains TASK-032.
