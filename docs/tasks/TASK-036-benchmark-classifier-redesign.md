@@ -8,7 +8,7 @@
 | Created | 2026-11-08 |
 | Updated | 2026-11-09 |
 | Dependencies | none |
-| Enables | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-031](TASK-031-audio-screening.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md) |
+| Enables | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-031](TASK-031-audio-screening.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) |
 | GitHub issue | [69](https://github.com/valeesGB/MUSA/issues/69) |
 | Milestone | M1 |
 
@@ -77,7 +77,7 @@ classifier accuracy. No model/policy is adopted by this task's redesign.
 [Design](../design/benchmark-classifiers-v2.md), [task registry](index.md),
 [prior role assessment](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/experiments/2026-11-08-fsld-role-score-validation.md),
 [legacy API](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/src/musa/screening/roles.py),
-[generated validation](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md).
+[generated validation](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md).
 
 ## Change history
 

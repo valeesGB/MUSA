@@ -8,7 +8,7 @@
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-030](TASK-030-audio-generation.md), [TASK-031](TASK-031-audio-screening.md) |
-| Enables | [TASK-035](TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md), [TASK-034](TASK-034-synthetic-report.md) |
+| Enables | [TASK-035](TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md), [TASK-034](TASK-034-synthetic-report.md) |
 | Milestone | M4 |
 | GitHub issue | [62](https://github.com/valeesGB/MUSA/issues/62) |
 

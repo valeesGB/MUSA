@@ -18,8 +18,8 @@ and semantics are retained; software checks do not establish classifier accuracy
 ## Related records
 
 [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md),
-[TASK-036](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-036-benchmark-classifier-redesign.md),
-[TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md),
+[TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md),
+[TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md),
 [Query and metadata contracts](retrieval-contracts-v1.md),
 [implemented models](../../src/musa/retrieval/contracts/models.py),
 [benchmark v1](../../benchmarks/v1/protocol.md),

@@ -8,7 +8,7 @@
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md) |
-| Enables | [TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md) |
+| Enables | [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) |
 | Milestone | M5 |
 | GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65) |
 

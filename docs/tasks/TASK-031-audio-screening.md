@@ -7,7 +7,7 @@
 | Status | todo |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
-| Dependencies | [TASK-029](TASK-029-synthetic-contracts.md), [TASK-036](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-036-benchmark-classifier-redesign.md) |
+| Dependencies | [TASK-029](TASK-029-synthetic-contracts.md), [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) |
 | Enables | [TASK-032](TASK-032-synthetic-pilot.md) |
 | Milestone | M3 |
 | GitHub issue | [61](https://github.com/valeesGB/MUSA/issues/61) |

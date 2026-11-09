@@ -12,7 +12,7 @@
 | Milestone | outside current scope |
 | GitHub issue | [63](https://github.com/valeesGB/MUSA/issues/63) |
 
-Additional local dependency: [TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md); GitHub wording pending sync.
+Additional local dependency: [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md); GitHub wording pending sync.
 
 Previously published GitHub dependencies: [TASK-032](https://github.com/valeesGB/MUSA/issues/62). Enables: [TASK-034](https://github.com/valeesGB/MUSA/issues/64).
 

@@ -70,7 +70,7 @@ label to satisfy a generation quota.
 - Generator/source/checkpoint, access/license and local runtime: TODO in TASK-030.
   No named generator is selected by a past suggestion.
 - Compatible classifier/prediction behavior follows the
-  [v2 design](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/design/benchmark-classifiers-v2.md). M1 checks software behavior,
+  [v2 design](https://github.com/valeesGB/MUSA/blob/main/docs/design/benchmark-classifiers-v2.md). M1 checks software behavior,
   not accuracy. New model training or external-reference confirmation is not a
   prerequisite; classifiers are validated against generated sounds later in M5.
 - TASK-028 predeclares annotation resources/method, validation sample selection,
@@ -85,11 +85,11 @@ label to satisfy a generation quota.
 
 | Order | Milestone | Work and deliverables | Exit criterion | Dependencies / tasks |
 | --- | --- | --- | --- | --- |
-| 1 | M1: Classifier interfaces and software readiness | [TASK-036](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-036-benchmark-classifier-redesign.md) | Compatible prediction fields, schema/replay/failure checks and experimental producer provenance verified; no accuracy claim. | none |
+| 1 | M1: Classifier interfaces and software readiness | [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) | Compatible prediction fields, schema/replay/failure checks and experimental producer provenance verified; no accuracy claim. | none |
 | 2 | M2: Generation/labeling protocol and contracts | [TASK-028](../tasks/TASK-028-synthetic-protocol.md), [TASK-029](../tasks/TASK-029-synthetic-contracts.md) | Attempt budget, field provenance, label states and later generated validation frozen. | TASK-036, TASK-028 |
 | 3 | M3: Generation and labeling pipeline | [TASK-030](../tasks/TASK-030-audio-generation.md), [TASK-031](../tasks/TASK-031-audio-screening.md) | Verified generator, resumable ledger, descriptor/prediction exports and label-state handling pass bounded checks. | TASK-029, TASK-036 |
 | 4 | M4: Generate and audit samples | [TASK-032](../tasks/TASK-032-synthetic-pilot.md) | Every attempt/audio outcome accounted for, hashes/groups checked and provisional field coverage exported. | TASK-028, TASK-030, TASK-031 |
-| 5 | M5: Label and validate generated audio | [TASK-035](../tasks/TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md) | Independent annotations acquired under protocol, classifier/sample evidence reported and final label states/unknowns exported. | TASK-032, TASK-035, TASK-036 |
+| 5 | M5: Label and validate generated audio | [TASK-035](../tasks/TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) | Independent annotations acquired under protocol, classifier/sample evidence reported and final label states/unknowns exported. | TASK-032, TASK-035, TASK-036 |
 | 6 | M6: Release labeled collection and evidence | [TASK-034](../tasks/TASK-034-synthetic-report.md) | Versioned sample/label inventory, validation report and exact reproduction commands reconcile with all attempts. | TASK-032, TASK-037 |
 
 ## Interfaces and behavior
