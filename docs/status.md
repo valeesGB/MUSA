@@ -1,15 +1,23 @@
 # Current project status
 
-## TASK-029 contracts — 2026-11-09
+## PR #76 conflict resolution — 2026-11-09
 
-Standalone generated-sample contracts and offline JSON bundle validator implemented;
-[verification](experiments/2026-11-09-generated-contracts.md) records 33 focused
-and 222 total passing tests, unchanged frozen plan/protocol and preserved FSLD
-artifacts. M2 software/protocol acceptance is complete; [PR #75](https://github.com/valeesGB/MUSA/pull/75) is open,
-unmerged, targeting `roadmap/rm-003-generated-audio`.
-Next: TASK-030 generator pinning/execution and TASK-031 sidecar pipeline. Annotation
-resources remain deferred to TASK-035/037; independent validation and M5/M6 pending.
-No generation, inference or annotation acquisition occurred. #59 stays open until merge.
+Integrated the roadmap branch including merged PR #75 into
+[PR #76](https://github.com/valeesGB/MUSA/pull/76). Preserve the merged record-bundle
+API and isolate the additional inventory models in `inventory_models.py`; both
+validators remain available. PR #76 remains open and unmerged. Verification is
+recorded in the [inventory experiment](experiments/2026-11-09-generated-contracts.md).
+
+## TASK-029 contracts complete — 2026-11-09
+
+Standalone generated-data contracts, checksummed inventory IO, schemas, fixtures
+and offline validation are implemented. [Verification](experiments/2026-11-09-generated-contracts.md)
+records software checks; frozen plan/protocol and existing FSLD artifacts remain
+unchanged. M2 is complete; next TASK-030/031 pipelines. Generator configuration
+and annotation resources remain deferred to their owners; no generation, acquired
+annotations or classifier validation occurred.
+[PR #76](https://github.com/valeesGB/MUSA/pull/76) targets the roadmap branch;
+open for review, unmerged. Issue #59 remains open.
 
 ## RM-003 branch integration — 2026-11-09
 

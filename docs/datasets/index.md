@@ -14,6 +14,7 @@ musical correctness remains independently unvalidated.
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Generated contracts v1](generated-contracts-v1.md) | Synthetic identities, evidence/label states, checksummed inventory and offline validation | Implemented software contracts; no acquired labels |
 | [FSLD](fsld.md) | Primary library, annotation questions and proposed catalog fields | Audited provenance/policy; historical count discrepancy unresolved |
 | [Alternatives](alternatives.md) | MedleyDB, MusicCaps, SDD and historical priority table | Deferred; source claims need verification before reuse |
 

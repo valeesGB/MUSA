@@ -13,7 +13,7 @@ annotations; fixtures contain placeholder bytes and invented **test-only** obser
 
 [TASK-029](../tasks/TASK-029-synthetic-contracts.md),
 [protocol](../evaluation/generated-audio-protocol-v1.md),
-[verification](../experiments/2026-11-09-generated-contracts.md),
+[verification](../experiments/2026-11-09-generated-bundle-contracts.md),
 [design index](index.md).
 
 ## Identity and layout

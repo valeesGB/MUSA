@@ -19,10 +19,10 @@ Define source-aware dataset identities, label states and provenance records for 
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). TASK-028 is
-complete; generator pinning belongs to TASK-030 and annotation resources to the
-TASK-035/037 pre-acquisition addendum. Neither blocks these software contracts.
-Production ingestion and classifier accuracy remain outside this deliverable.
+and [classifier design](../design/benchmark-classifiers-v2.md). TASK-028's frozen protocol and plan release this contract task. Generator
+configuration remains unbound until TASK-030; annotation resources remain deferred
+to TASK-035/037. Neither blocks schema implementation. Production ingestion and
+retrieval comparisons remain outside this deliverable.
 
 ## Implementation steps
 
@@ -45,17 +45,17 @@ Production ingestion and classifier accuracy remain outside this deliverable.
 
 ## Verification evidence
 
-[Design](../design/generated-contracts-v1.md) and
-[dated verification](../experiments/2026-11-09-generated-contracts.md): 33 focused
-checks and 222 full-suite tests pass. Frozen plan/protocol validation and
-preservation diff pass. Source: `src/musa/generated/`; offline validator:
-`scripts/validate_generated_contracts.py`. Software acceptance is complete;
-[PR #75](https://github.com/valeesGB/MUSA/pull/75) targets `roadmap/rm-003-generated-audio` and is open, unmerged. No generated labels are validated.
+[Dated verification](../experiments/2026-11-09-generated-contracts.md) records
+contract tests, full suite, frozen receipts and artifact preservation checks.
+[Contract specification](../datasets/generated-contracts-v1.md) owns the API,
+schemas, fixtures and offline command. [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets `roadmap/rm-003-generated-audio`; open for review, unmerged. Issue #59 remains open.
 
 ## Blockers and next action
 
-- Contract blockers: none. TASK-028 is complete; resource gates remain with execution owners.
-- Next: review this task PR, then TASK-030/031 implementation. Keep #59 open until merge.
+- Contract implementation has no blockers. No generated audio or acquired labels.
+- Next: TASK-030 pins generator/resources and implements execution; TASK-031
+  integrates screening. TASK-035/037 own resource verification and acquisition.
+
 
 ## Related files and memory
 
@@ -63,6 +63,13 @@ preservation diff pass. Source: `src/musa/generated/`; offline validator:
 [compatible fields](../design/retrieval-contracts-v1.md),
 [classifier design](../design/benchmark-classifiers-v2.md),
 [experiment index](../experiments/index.md).
+
+## PR #76 integration
+
+Merged PR #75 supplies the record-bundle API; PR #76 adds the separate inventory
+API. Conflict resolution preserves both formats and their validators. Inventory
+models live in `musa.generated.inventory_models`; existing bundle exports remain
+compatible. PR #76 remains open and unmerged.
 
 ## Change history
 
@@ -72,4 +79,4 @@ preservation diff pass. Source: `src/musa/generated/`; offline validator:
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
 
-- 2026-11-09: Implemented and verified standalone generated contracts; software acceptance complete, PR review pending.
+- 2026-11-09: Implemented standalone generated contracts and offline validation; acceptance evidence linked above.

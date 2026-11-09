@@ -306,13 +306,21 @@ main and integrate subsequent RM-003 work into `roadmap/rm-003-generated-audio`.
 Task PRs target this branch; final integration uses a separate PR into main.
 PR #74 was retargeted and merged there with user authorization.
 
-## Generated contracts v1 — 2026-11-09
+## Generated dataset contract boundary — 2026-11-09
 
-Use standalone versioned JSON records and a checksummed manifest for TASK-029;
-retain existing FSLD envelopes. Identity binds collection and scheduled attempt,
-not audio bytes. Require explicit unresolved per-field labels, independent
-annotation plus review for eligible semantic references, and immutable label
-history. This preserves failures and prevents requests/experimental predictions
-from becoming independent truth. [Design](design/generated-contracts-v1.md)
-owns the schema; [verification](experiments/2026-11-09-generated-contracts.md)
-records software evidence. Generation and validation stay with later tasks.
+Adopt standalone `musa.generated` inventory v1 with synthetic source identity and
+hash-bound evidence; reuse existing field domains, measurement provenance and
+prediction components. Preserve production FSLD contracts because they require
+FSLD IDs and non-null roles. Independent labels require annotation-backed review;
+unknown/multiple/disputed fields stay explicit and history is retained.
+[Specification](datasets/generated-contracts-v1.md), [evidence](experiments/2026-11-09-generated-contracts.md).
+
+## Preserve both generated contract APIs — 2026-11-09
+
+Resolve PR #76 against merged PR #75 by retaining the record-bundle models and
+public exports in `musa.generated.models`, with inventory models isolated in
+`musa.generated.inventory_models`. Inventory helpers use only inventory models;
+shared plan validation and frozen inputs remain unchanged. The
+[record-bundle design](design/generated-contracts-v1.md) and
+[inventory specification](datasets/generated-contracts-v1.md) describe distinct
+formats; neither format is silently converted to the other.

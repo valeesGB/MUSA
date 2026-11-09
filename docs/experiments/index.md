@@ -41,4 +41,6 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Generated-audio protocol proposal checks](2026-11-09-generation-protocol-draft.md) — recorded planning/software checks; final protocol and annotation resources unresolved.
 - [Generated-audio protocol v1 freeze verification](2026-11-09-generation-protocol-finalization.md) — frozen plan/protocol checks; annotation resources deferred, validation pending.
 
-- [Generated contract verification](2026-11-09-generated-contracts.md) — recorded software checks; no generated-audio validation.
+- [Generated contracts](2026-11-09-generated-contracts.md): schema, evidence/history and frozen-plan software verification; no generation or annotation acquisition.
+
+- [Generated bundle contract verification](2026-11-09-generated-bundle-contracts.md) — preserved PR #75 software evidence for the record-bundle API.
