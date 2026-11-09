@@ -8,8 +8,8 @@ ranks, ties and margins. All four characteristics have complete evidence coverag
 no thresholds or overall musical-quality pass. Timbre scoring is feasible with the
 pinned CPU CLAP encoder. Repeated exports are byte-identical and source files
 unchanged; all 310 tests pass. Original abstentions and null receipts remain intact.
-TASK-037 PR #81 is merged; #82 reactivated. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is open/unmerged
-against the roadmap integration branch. TASK-034 release follows acceptance. Earlier planning/status snapshots below are historical.
+TASK-037 PR #81 is merged; #82 reactivated. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is merged
+into the roadmap integration branch with user approval; #82 is closed. TASK-034 release is next. Earlier planning/status snapshots below are historical.
 
 ## RM-003 scope cleanup assigned to TASK-038/#82 — 2026-11-09
 

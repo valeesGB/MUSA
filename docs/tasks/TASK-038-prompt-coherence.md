@@ -128,7 +128,7 @@ No thresholds or overall musical-quality pass; original abstention/receipts unch
 - No execution blocker. Timbre scoring is feasible with the existing pinned CPU encoder.
 - TASK-034 release follows acceptance; independent accuracy remains unassessed.
 - Issue #82 reactivated at user request; [PR #83](https://github.com/valeesGB/MUSA/pull/83) targets
-  `roadmap/rm-003-generated-audio`, open/unmerged. Keep #82 open until merge.
+  `roadmap/rm-003-generated-audio`, merged with user approval. #82 is closed; TASK-034 release is next.
 
 ## Related files and memory
 

@@ -157,8 +157,8 @@ TASK-037 [PR #81](https://github.com/valeesGB/MUSA/pull/81) is merged into the
 integration branch. [TASK-038 observations](../experiments/2026-11-09-prompt-coherence.md)
 reconcile all 48 attempts with prompt-derived labels and available duration/BPM/
 role/timbre evidence; original label histories and abstention remain unchanged.
-Descriptive reporting uses no thresholds or overall pass. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is open/unmerged against the integration branch.
-TASK-034 release follows acceptance; optional listening/diagnostics remain outside completion scope.
+Descriptive reporting uses no thresholds or overall pass. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is merged into the integration branch with user approval.
+TASK-034 release is next; optional listening/diagnostics remain outside completion scope.
 
 ## Change history
 
