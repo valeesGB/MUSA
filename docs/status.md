@@ -8,6 +8,8 @@ records software checks; frozen plan/protocol and existing FSLD artifacts remain
 unchanged. M2 is complete; next TASK-030/031 pipelines. Generator configuration
 and annotation resources remain deferred to their owners; no generation, acquired
 annotations or classifier validation occurred.
+[PR #76](https://github.com/valeesGB/MUSA/pull/76) targets the roadmap branch;
+open for review, unmerged. Issue #59 remains open until merge.
 
 ## RM-003 branch integration — 2026-11-09
 

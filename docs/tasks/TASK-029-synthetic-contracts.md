@@ -48,7 +48,7 @@ retrieval comparisons remain outside this deliverable.
 [Dated verification](../experiments/2026-11-09-generated-contracts.md) records
 contract tests, full suite, frozen receipts and artifact preservation checks.
 [Contract specification](../datasets/generated-contracts-v1.md) owns the API,
-schemas, fixtures and offline command. PR publication/review state is recorded below.
+schemas, fixtures and offline command. [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets `roadmap/rm-003-generated-audio`; open for review, unmerged. Issue #59 remains open until merge.
 
 ## Blockers and next action
 

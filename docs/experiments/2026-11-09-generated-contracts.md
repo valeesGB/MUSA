@@ -78,3 +78,6 @@ TASK-030 must pin and exercise execution/recovery. TASK-035/037 must verify the
 resource addendum and acquire blinded independent observations. Generated-domain
 validation receipts remain null in fixtures; M5/M6 remain pending. Production
 retrieval integration and pipeline execution are outside #59.
+
+Delivery: [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets `roadmap/rm-003-generated-audio`,
+open for review and unmerged. Issue #59 remains open.
