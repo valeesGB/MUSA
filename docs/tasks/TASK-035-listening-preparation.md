@@ -10,7 +10,8 @@
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md) |
 | Enables | [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) |
 | Milestone | M5 |
-| GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65) |
+| GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65), open pending PR review |
+| Pull request | [#80](https://github.com/valeesGB/MUSA/pull/80), open/unmerged against `roadmap/rm-003-generated-audio` |
 
 ## Objective
 
@@ -73,4 +74,5 @@ No acquired annotations or classifier-validation evidence is claimed.
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
 - 2026-11-09: Implemented the blinded 48-clip census package, response/import
   contract, synthetic review fixtures and unapproved resource addendum. No real
-  responses were collected.
+  responses were collected. [PR #80](https://github.com/valeesGB/MUSA/pull/80)
+  is open for review; issue #65 remains open until merge.

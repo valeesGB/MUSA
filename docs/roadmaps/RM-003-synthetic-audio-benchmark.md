@@ -207,4 +207,6 @@ classifier validation is claimed. TASK-035 blinded preparation is complete; see 
 [verification](../experiments/2026-11-09-listening-preparation.md). Next TASK-037
 resource approval/acquisition/validation, then TASK-034 release.
 [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap branch;
-#62 remains open until merge.
+#62 remains open until merge. TASK-035/#65 preparation is recorded complete; its
+[PR #80](https://github.com/valeesGB/MUSA/pull/80) is open/unmerged against this branch;
+#65 remains open until merge.
