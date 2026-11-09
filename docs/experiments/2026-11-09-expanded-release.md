@@ -19,6 +19,8 @@ Package verification is recorded in the linked receipt.
 ## Question and reproducibility context
 
 Branch `issue-64-expanded-release` starts from the roadmap integration branch.
+Implementation/evidence commit: `3558a5f`; [PR #84](https://github.com/valeesGB/MUSA/pull/84)
+is open/unmerged against `roadmap/rm-003-generated-audio`. Issue #64 remains open.
 The accepted plan preserves all original audio/records and expands to 192 attempts.
 48 original A/42–43 outputs are reused; 144 new A/44–45 and B/42–45 slots are
 initialized in `data/generated/expansion-v1`, collection `sa3-expansion-v1`.

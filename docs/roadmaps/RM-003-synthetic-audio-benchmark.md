@@ -188,5 +188,5 @@ collection remain immutable. See TASK-034 for execution and release acceptance.
 
 TASK-034 completes the expanded local release: 192/192 usable outputs with
 source preservation, complete descriptive evidence and portable replay/relocation.
-[Measured evidence](../experiments/2026-11-09-expanded-release.md). PR review and
-final integration remain pending; no audio upload or public redistribution.
+[Measured evidence](../experiments/2026-11-09-expanded-release.md). [PR #84](https://github.com/valeesGB/MUSA/pull/84) is open/unmerged against the
+roadmap branch; final integration remains pending. No audio upload or public redistribution.

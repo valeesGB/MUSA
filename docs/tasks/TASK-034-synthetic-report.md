@@ -104,5 +104,6 @@ source immutability and inference-free report replay. PR targets the roadmap bra
 
 ## Delivery state
 
-Implementation and local release verified. PR link/review state: TODO (record after opening).
+Implementation and local release verified. [PR #84](https://github.com/valeesGB/MUSA/pull/84) targets
+`roadmap/rm-003-generated-audio`: open for review, unmerged.
 Issue #64 remains open until linked PR merge.
