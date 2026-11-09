@@ -19,7 +19,7 @@ independent audio-based validation and versioned final labels. Keep the current
 compatible MUSA fields so the collection can support later retrieval work.
 
 - [x] M1: Compatible classifier interfaces and experimental producer pass software checks.
-- [ ] M2: Generation, labeling and generated-sound validation protocol/contracts frozen.
+- [x] M2: Generation, labeling and generated-sound validation protocol/contracts frozen.
 - [ ] M3: Resumable generation and measurement/prediction/labeling pipeline verified.
 - [ ] M4: Fixed-budget generated collection and full attempt ledger audited.
 - [ ] M5: Labels reviewed/finalized and classifiers assessed against generated sounds, with uncertainty and unknowns retained.
@@ -168,7 +168,7 @@ remain open. Prior experiment artifacts are retained as evidence only.
 M1 software acceptance is complete (PR #73 merged, #69 closed). TASK-028 protocol
 acceptance is complete with [frozen v1](../evaluation/generated-audio-protocol-v1.md)
 and its hash receipt; PR #74 merged into `roadmap/rm-003-generated-audio`; #58 is closed.
-M2 still requires TASK-029/#59 contracts. Generator pinning belongs to TASK-030.
+M2 contracts are implemented in TASK-029/#59; see the [contract specification](../datasets/generated-contracts-v1.md) and [verification](../experiments/2026-11-09-generated-contracts.md). Next: TASK-030/031 pipelines. Generator pinning belongs to TASK-030.
 Independent annotation resources are deferred to a pre-acquisition addendum in
 TASK-035/037; validation and M5/M6 remain pending. No generation or independent
 annotation has occurred. TASK-033 remains cancelled; TASK-034 owns final release.

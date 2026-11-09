@@ -1,5 +1,14 @@
 # Current project status
 
+## TASK-029 contracts complete — 2026-11-09
+
+Standalone generated-data contracts, checksummed inventory IO, schemas, fixtures
+and offline validation are implemented. [Verification](experiments/2026-11-09-generated-contracts.md)
+records software checks; frozen plan/protocol and existing FSLD artifacts remain
+unchanged. M2 is complete; next TASK-030/031 pipelines. Generator configuration
+and annotation resources remain deferred to their owners; no generation, acquired
+annotations or classifier validation occurred.
+
 ## RM-003 branch integration — 2026-11-09
 
 Work now integrates into `roadmap/rm-003-generated-audio`; future RM-003 task

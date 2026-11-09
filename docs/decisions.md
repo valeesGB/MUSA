@@ -305,3 +305,12 @@ At the user’s request, preserve the redesigned roadmap base at `3a6f519` on
 main and integrate subsequent RM-003 work into `roadmap/rm-003-generated-audio`.
 Task PRs target this branch; final integration uses a separate PR into main.
 PR #74 was retargeted and merged there with user authorization.
+
+## Generated dataset contract boundary — 2026-11-09
+
+Adopt standalone `musa.generated` inventory v1 with synthetic source identity and
+hash-bound evidence; reuse existing field domains, measurement provenance and
+prediction components. Preserve production FSLD contracts because they require
+FSLD IDs and non-null roles. Independent labels require annotation-backed review;
+unknown/multiple/disputed fields stay explicit and history is retained.
+[Specification](datasets/generated-contracts-v1.md), [evidence](experiments/2026-11-09-generated-contracts.md).

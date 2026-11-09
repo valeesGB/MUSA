@@ -1,0 +1,1338 @@
+{
+  "schema_version": "musa-generated-envelope-1",
+  "inventory_sha256": "238aa0dd54c7d11710ab836e981808a35470866910832cca4c1467fdaf3faf97",
+  "inventory": {
+    "schema_version": "musa-generated-inventory-1.0.0",
+    "collection_id": "fixture",
+    "plan_sha256": "9bdf11f03a6161dd811e172d73098f3cbe537d970370235606b7e439b72cf81d",
+    "protocol_sha256": "65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed",
+    "attempts": [
+      {
+        "request": {
+          "attempt_id": "planned-001",
+          "family_id": "bass-80-A",
+          "requested_role": "bass",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric bass",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-0",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          },
+          {
+            "id": "running-1",
+            "sequence": 1,
+            "kind": "running",
+            "timestamp": "2026-11-09T00:00:01Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": {
+              "configuration": {
+                "generator": "fixture-only"
+              },
+              "configuration_sha256": "7da7046f2e3dbe2e06ce3008b0b792342023c62a84d0d4fc8869512a99739827",
+              "runtime": {},
+              "sample_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+              "descriptor_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          },
+          {
+            "id": "usable-2",
+            "sequence": 2,
+            "kind": "usable",
+            "timestamp": "2026-11-09T00:00:02Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-002",
+          "family_id": "bass-80-A",
+          "requested_role": "bass",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric bass",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-1",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-003",
+          "family_id": "bass-80-B",
+          "requested_role": "bass",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesized bass",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-2",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-004",
+          "family_id": "bass-80-B",
+          "requested_role": "bass",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesized bass",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-3",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-005",
+          "family_id": "bass-110-A",
+          "requested_role": "bass",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric bass",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-4",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-006",
+          "family_id": "bass-110-A",
+          "requested_role": "bass",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric bass",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-5",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-007",
+          "family_id": "bass-110-B",
+          "requested_role": "bass",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesized bass",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-6",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-008",
+          "family_id": "bass-110-B",
+          "requested_role": "bass",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesized bass",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-7",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-009",
+          "family_id": "bass-140-A",
+          "requested_role": "bass",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric bass",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-8",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-010",
+          "family_id": "bass-140-A",
+          "requested_role": "bass",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric bass",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-9",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-011",
+          "family_id": "bass-140-B",
+          "requested_role": "bass",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesized bass",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-10",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-012",
+          "family_id": "bass-140-B",
+          "requested_role": "bass",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesized bass",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-11",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-013",
+          "family_id": "drums-80-A",
+          "requested_role": "drums",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "acoustic drum kit",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-12",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-014",
+          "family_id": "drums-80-A",
+          "requested_role": "drums",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "acoustic drum kit",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-13",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-015",
+          "family_id": "drums-80-B",
+          "requested_role": "drums",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "electronic drum kit",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-14",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-016",
+          "family_id": "drums-80-B",
+          "requested_role": "drums",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "electronic drum kit",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-15",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-017",
+          "family_id": "drums-110-A",
+          "requested_role": "drums",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "acoustic drum kit",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-16",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-018",
+          "family_id": "drums-110-A",
+          "requested_role": "drums",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "acoustic drum kit",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-17",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-019",
+          "family_id": "drums-110-B",
+          "requested_role": "drums",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "electronic drum kit",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-18",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-020",
+          "family_id": "drums-110-B",
+          "requested_role": "drums",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "electronic drum kit",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-19",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-021",
+          "family_id": "drums-140-A",
+          "requested_role": "drums",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "acoustic drum kit",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-20",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-022",
+          "family_id": "drums-140-A",
+          "requested_role": "drums",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "acoustic drum kit",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-21",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-023",
+          "family_id": "drums-140-B",
+          "requested_role": "drums",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "electronic drum kit",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-22",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-024",
+          "family_id": "drums-140-B",
+          "requested_role": "drums",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "electronic drum kit",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-23",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-025",
+          "family_id": "keys-80-A",
+          "requested_role": "keys",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "piano",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-24",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-026",
+          "family_id": "keys-80-A",
+          "requested_role": "keys",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "piano",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-25",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-027",
+          "family_id": "keys-80-B",
+          "requested_role": "keys",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesizer pad",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-26",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-028",
+          "family_id": "keys-80-B",
+          "requested_role": "keys",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesizer pad",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-27",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-029",
+          "family_id": "keys-110-A",
+          "requested_role": "keys",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "piano",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-28",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-030",
+          "family_id": "keys-110-A",
+          "requested_role": "keys",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "piano",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-29",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-031",
+          "family_id": "keys-110-B",
+          "requested_role": "keys",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesizer pad",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-30",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-032",
+          "family_id": "keys-110-B",
+          "requested_role": "keys",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesizer pad",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-31",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-033",
+          "family_id": "keys-140-A",
+          "requested_role": "keys",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "piano",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-32",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-034",
+          "family_id": "keys-140-A",
+          "requested_role": "keys",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "piano",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-33",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-035",
+          "family_id": "keys-140-B",
+          "requested_role": "keys",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesizer pad",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-34",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-036",
+          "family_id": "keys-140-B",
+          "requested_role": "keys",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "synthesizer pad",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-35",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-037",
+          "family_id": "lead-80-A",
+          "requested_role": "lead",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric guitar",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-36",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-038",
+          "family_id": "lead-80-A",
+          "requested_role": "lead",
+          "requested_bpm": 80.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric guitar",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-37",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-039",
+          "family_id": "lead-80-B",
+          "requested_role": "lead",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "monophonic synthesizer",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-38",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-040",
+          "family_id": "lead-80-B",
+          "requested_role": "lead",
+          "requested_bpm": 80.0,
+          "timbre_condition": "B",
+          "requested_timbre": "monophonic synthesizer",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-39",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-041",
+          "family_id": "lead-110-A",
+          "requested_role": "lead",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric guitar",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-40",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-042",
+          "family_id": "lead-110-A",
+          "requested_role": "lead",
+          "requested_bpm": 110.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric guitar",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-41",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-043",
+          "family_id": "lead-110-B",
+          "requested_role": "lead",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "monophonic synthesizer",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-42",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-044",
+          "family_id": "lead-110-B",
+          "requested_role": "lead",
+          "requested_bpm": 110.0,
+          "timbre_condition": "B",
+          "requested_timbre": "monophonic synthesizer",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-43",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-045",
+          "family_id": "lead-140-A",
+          "requested_role": "lead",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric guitar",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-44",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-046",
+          "family_id": "lead-140-A",
+          "requested_role": "lead",
+          "requested_bpm": 140.0,
+          "timbre_condition": "A",
+          "requested_timbre": "electric guitar",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-45",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-047",
+          "family_id": "lead-140-B",
+          "requested_role": "lead",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "monophonic synthesizer",
+          "seed": 42,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-46",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      },
+      {
+        "request": {
+          "attempt_id": "planned-048",
+          "family_id": "lead-140-B",
+          "requested_role": "lead",
+          "requested_bpm": 140.0,
+          "timbre_condition": "B",
+          "requested_timbre": "monophonic synthesizer",
+          "seed": 43,
+          "requested_duration_seconds": 10.0,
+          "prompt": null
+        },
+        "events": [
+          {
+            "id": "event-47",
+            "sequence": 0,
+            "kind": "scheduled",
+            "timestamp": "2026-11-09T00:00:00Z",
+            "reason": null,
+            "recovery_receipt": null,
+            "generator": null
+          }
+        ]
+      }
+    ],
+    "audio": [
+      {
+        "sample_id": "synthetic:fixture:planned-001:0",
+        "attempt_id": "planned-001",
+        "output_index": 0,
+        "audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "path": "audio/one.wav",
+        "technical_state": "usable",
+        "sample_rate": 8000,
+        "channels": 1,
+        "frames": 800,
+        "duration_seconds": 0.1,
+        "failure_reason": null,
+        "parent_id": null,
+        "conversion": null
+      }
+    ],
+    "measurements": [
+      {
+        "sample_id": "synthetic:fixture:planned-001:0",
+        "audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "estimated_bpm": {
+          "value": 110.0,
+          "provenance": {
+            "source": "fixture",
+            "reference": "fixture-code",
+            "row": 0,
+            "transformation": "fixture-preprocessing",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "lfer": {
+          "value": 0.4,
+          "provenance": {
+            "source": "fixture",
+            "reference": "fixture-code",
+            "row": 0,
+            "transformation": "fixture-preprocessing",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "spectral_centroid_hz": {
+          "value": null,
+          "provenance": {
+            "source": "fixture",
+            "reference": "fixture-code",
+            "row": 0,
+            "transformation": "fixture-preprocessing",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": "fixture_failure"
+        },
+        "rms_mean": {
+          "value": 2.0,
+          "provenance": {
+            "source": "fixture",
+            "reference": "fixture-code",
+            "row": 0,
+            "transformation": "fixture-preprocessing",
+            "evaluation_eligible": null,
+            "exclusion_reasons": [],
+            "policy_version": null
+          },
+          "failure_reason": null
+        },
+        "chroma": null,
+        "id": "measure-1"
+      }
+    ],
+    "predictions": [
+      {
+        "id": "predict-1",
+        "sample_id": "synthetic:fixture:planned-001:0",
+        "audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "producer": {
+          "configuration": {
+            "generator": "fixture-only"
+          },
+          "configuration_sha256": "7da7046f2e3dbe2e06ce3008b0b792342023c62a84d0d4fc8869512a99739827",
+          "runtime": {},
+          "sample_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "descriptor_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "measurements_id": "measure-1",
+        "role": {
+          "scores": {
+            "bass": 0.1,
+            "drums": 0.1,
+            "keys": 0.1,
+            "lead": 0.1
+          },
+          "score_semantics": "cosine",
+          "decision": null,
+          "status": "abstained",
+          "reason": "experimental",
+          "reference_domain_validation_receipt": null,
+          "generated_domain_validation_receipt": null
+        },
+        "key_estimate": {
+          "value": null,
+          "status": "unsupported",
+          "reason": "No validated key estimator is implemented; chroma is not a key prediction.",
+          "producer_reference": "musa-screening/key-unsupported-v1",
+          "evidence_reference": null
+        },
+        "native_diagnostics": {
+          "instrument_scores": null,
+          "vocabulary_reference": null,
+          "mapping_reference": null,
+          "legacy_sums": null,
+          "errors": []
+        }
+      }
+    ],
+    "annotations": [],
+    "reviews": [],
+    "labels": [
+      {
+        "field": "role",
+        "value": null,
+        "id": "label-1",
+        "sample_id": "synthetic:fixture:planned-001:0",
+        "audio_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "source": "none",
+        "state": "unresolved",
+        "evidence_ids": [],
+        "policy": "frozen-v1",
+        "eligible": false,
+        "reason": "annotation_resources_unavailable",
+        "supersedes": null
+      }
+    ],
+    "dispositions": [
+      {
+        "sample_id": "synthetic:fixture:planned-001:0",
+        "state": "uncertain",
+        "policy": "fixture",
+        "reason": "unassessed"
+      }
+    ]
+  }
+}

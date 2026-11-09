@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-029 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-028](TASK-028-synthetic-protocol.md) |
@@ -19,11 +19,10 @@ Define source-aware dataset identities, label states and provenance records for 
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). This task is
-unstarted. Current edits change planning only; no experiment or collection starts
-here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+and [classifier design](../design/benchmark-classifiers-v2.md). TASK-028's frozen protocol and plan release this contract task. Generator
+configuration remains unbound until TASK-030; annotation resources remain deferred
+to TASK-035/037. Neither blocks schema implementation. Production ingestion and
+retrieval comparisons remain outside this deliverable.
 
 ## Implementation steps
 
@@ -39,20 +38,24 @@ yet synchronized with these local task records.
 
 ## Acceptance criteria
 
-- [ ] Retain compatible role/BPM/key/acoustic fields, units and prediction semantics; do not fabricate FSLD IDs or fill unknown roles.
-- [ ] Keep requested, measured, predicted, independent and final labels separate with exact joins and immutable hashes.
-- [ ] Record all attempts/failures and field-level eligibility; preserve disagreements and superseded provisional labels.
-- [ ] Verify schema round trips, portable paths and current FSLD artifact preservation; production retrieval integration is not an acceptance requirement.
+- [x] Retain compatible role/BPM/key/acoustic fields, units and prediction semantics; do not fabricate FSLD IDs or fill unknown roles.
+- [x] Keep requested, measured, predicted, independent and final labels separate with exact joins and immutable hashes.
+- [x] Record all attempts/failures and field-level eligibility; preserve disagreements and superseded provisional labels.
+- [x] Verify schema round trips, portable paths and current FSLD artifact preservation; production retrieval integration is not an acceptance requirement.
 
 ## Verification evidence
 
-Not started. Documentation checks are not execution acceptance or measured
-validation evidence. Record commands/outcomes in dated experiment notes.
+[Dated verification](../experiments/2026-11-09-generated-contracts.md) records
+contract tests, full suite, frozen receipts and artifact preservation checks.
+[Contract specification](../datasets/generated-contracts-v1.md) owns the API,
+schemas, fixtures and offline command. PR publication/review state is recorded below.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then specify generation requests, attempts, immutable audio, descriptors, prediction sidecars, annotations, review decisions and final labels.
+- Contract implementation has no blockers. No generated audio or acquired labels.
+- Next: TASK-030 pins generator/resources and implements execution; TASK-031
+  integrates screening. TASK-035/037 own resource verification and acquisition.
+
 
 ## Related files and memory
 
@@ -68,3 +71,5 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+
+- 2026-11-09: Implemented standalone generated contracts and offline validation; acceptance evidence linked above.

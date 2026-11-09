@@ -23,7 +23,7 @@ Implement M3 generation against the frozen role-intent and retrieval-coverage sp
 Follow the [redesigned roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md),
 [engine contract](../design/engine-cli-v1.md) and [benchmark definitions](../../benchmarks/v1/protocol.md).
 This is an unstarted execution task: the redesign changes planning only, not
-execution authorization. Detailed settings remain proposed until TASK-028.
+execution authorization. TASK-028 has frozen the [48-attempt protocol](../evaluation/generated-audio-protocol-v1.md); generator configuration remains unbound until this task.
 Preserve existing studies/artifacts and final-evaluation gates.
 
 ## Implementation steps

@@ -1,0 +1,1367 @@
+{
+  "$defs": {
+    "Annotation": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "enum": [
+            "role",
+            "bpm",
+            "key",
+            "lfer",
+            "spectral_centroid_hz",
+            "rms_mean"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "source": {
+          "const": "independent_audio",
+          "default": "independent_audio",
+          "title": "Source",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "known",
+            "unknown",
+            "ambiguous",
+            "multiple",
+            "out_of_taxonomy",
+            "disputed"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "roles": {
+          "items": {
+            "enum": [
+              "bass",
+              "drums",
+              "keys",
+              "lead"
+            ],
+            "type": "string"
+          },
+          "title": "Roles",
+          "type": "array"
+        },
+        "role_presence": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "propertyNames": {
+            "enum": [
+              "bass",
+              "drums",
+              "keys",
+              "lead"
+            ]
+          },
+          "title": "Role Presence",
+          "type": "object"
+        },
+        "annotator": {
+          "minLength": 1,
+          "title": "Annotator",
+          "type": "string"
+        },
+        "method": {
+          "minLength": 1,
+          "title": "Method",
+          "type": "string"
+        },
+        "timestamp": {
+          "minLength": 1,
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "resource_addendum": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Resource Addendum",
+          "type": "string"
+        },
+        "blinded": {
+          "const": true,
+          "default": true,
+          "title": "Blinded",
+          "type": "boolean"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        }
+      },
+      "required": [
+        "field",
+        "value",
+        "id",
+        "sample_id",
+        "audio_sha256",
+        "state",
+        "annotator",
+        "method",
+        "timestamp",
+        "resource_addendum"
+      ],
+      "title": "Annotation",
+      "type": "object"
+    },
+    "Attempt": {
+      "additionalProperties": false,
+      "properties": {
+        "request": {
+          "$ref": "#/$defs/Request"
+        },
+        "events": {
+          "items": {
+            "$ref": "#/$defs/Event"
+          },
+          "minItems": 1,
+          "title": "Events",
+          "type": "array"
+        }
+      },
+      "required": [
+        "request",
+        "events"
+      ],
+      "title": "Attempt",
+      "type": "object"
+    },
+    "Audio": {
+      "additionalProperties": false,
+      "properties": {
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "attempt_id": {
+          "pattern": "^[a-zA-Z0-9_-]+$",
+          "title": "Attempt Id",
+          "type": "string"
+        },
+        "output_index": {
+          "minimum": 0,
+          "title": "Output Index",
+          "type": "integer"
+        },
+        "audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "technical_state": {
+          "enum": [
+            "usable",
+            "decode_failed",
+            "unverified"
+          ],
+          "title": "Technical State",
+          "type": "string"
+        },
+        "sample_rate": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sample Rate"
+        },
+        "channels": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channels"
+        },
+        "frames": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Frames"
+        },
+        "duration_seconds": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration Seconds"
+        },
+        "failure_reason": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Failure Reason"
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Id"
+        },
+        "conversion": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Producer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "sample_id",
+        "attempt_id",
+        "output_index",
+        "audio_sha256",
+        "path",
+        "technical_state"
+      ],
+      "title": "Audio",
+      "type": "object"
+    },
+    "ChromaMeasurement": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "items": {
+                "minimum": 0,
+                "type": "number"
+              },
+              "maxItems": 12,
+              "minItems": 12,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "failure_reason": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Failure Reason"
+        }
+      },
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "title": "ChromaMeasurement",
+      "type": "object"
+    },
+    "Disposition": {
+      "additionalProperties": false,
+      "properties": {
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "accepted",
+            "uncertain",
+            "rejected"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "policy": {
+          "minLength": 1,
+          "title": "Policy",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sample_id",
+        "state",
+        "policy",
+        "reason"
+      ],
+      "title": "Disposition",
+      "type": "object"
+    },
+    "Event": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "sequence": {
+          "minimum": 0,
+          "title": "Sequence",
+          "type": "integer"
+        },
+        "kind": {
+          "enum": [
+            "scheduled",
+            "running",
+            "usable",
+            "generation_failed",
+            "decode_failed",
+            "interrupted",
+            "recovered",
+            "diagnostic_retry"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "timestamp": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?Z$",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "recovery_receipt": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Recovery Receipt"
+        },
+        "generator": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Producer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "id",
+        "sequence",
+        "kind",
+        "timestamp"
+      ],
+      "title": "Event",
+      "type": "object"
+    },
+    "GeneratedPrediction": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "producer": {
+          "$ref": "#/$defs/Producer"
+        },
+        "measurements_id": {
+          "minLength": 1,
+          "title": "Measurements Id",
+          "type": "string"
+        },
+        "role": {
+          "$ref": "#/$defs/RolePrediction"
+        },
+        "key_estimate": {
+          "$ref": "#/$defs/KeyEstimate"
+        },
+        "native_diagnostics": {
+          "$ref": "#/$defs/NativeDiagnostics"
+        }
+      },
+      "required": [
+        "id",
+        "sample_id",
+        "audio_sha256",
+        "producer",
+        "measurements_id",
+        "role"
+      ],
+      "title": "GeneratedPrediction",
+      "type": "object"
+    },
+    "Inventory": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "musa-generated-inventory-1.0.0",
+          "default": "musa-generated-inventory-1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "collection_id": {
+          "pattern": "^[a-zA-Z0-9_-]+$",
+          "title": "Collection Id",
+          "type": "string"
+        },
+        "plan_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Plan Sha256",
+          "type": "string"
+        },
+        "protocol_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Protocol Sha256",
+          "type": "string"
+        },
+        "attempts": {
+          "items": {
+            "$ref": "#/$defs/Attempt"
+          },
+          "title": "Attempts",
+          "type": "array"
+        },
+        "audio": {
+          "items": {
+            "$ref": "#/$defs/Audio"
+          },
+          "title": "Audio",
+          "type": "array"
+        },
+        "measurements": {
+          "items": {
+            "$ref": "#/$defs/Measurements"
+          },
+          "title": "Measurements",
+          "type": "array"
+        },
+        "predictions": {
+          "items": {
+            "$ref": "#/$defs/GeneratedPrediction"
+          },
+          "title": "Predictions",
+          "type": "array"
+        },
+        "annotations": {
+          "items": {
+            "$ref": "#/$defs/Annotation"
+          },
+          "title": "Annotations",
+          "type": "array"
+        },
+        "reviews": {
+          "items": {
+            "$ref": "#/$defs/Review"
+          },
+          "title": "Reviews",
+          "type": "array"
+        },
+        "labels": {
+          "items": {
+            "$ref": "#/$defs/Label"
+          },
+          "title": "Labels",
+          "type": "array"
+        },
+        "dispositions": {
+          "items": {
+            "$ref": "#/$defs/Disposition"
+          },
+          "title": "Dispositions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "collection_id",
+        "plan_sha256",
+        "protocol_sha256",
+        "attempts"
+      ],
+      "title": "Inventory",
+      "type": "object"
+    },
+    "KeyEstimate": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "default": null,
+          "title": "Value",
+          "type": "null"
+        },
+        "status": {
+          "const": "unsupported",
+          "default": "unsupported",
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "default": "No validated key estimator is implemented; chroma is not a key prediction.",
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "producer_reference": {
+          "default": "musa-screening/key-unsupported-v1",
+          "minLength": 1,
+          "title": "Producer Reference",
+          "type": "string"
+        },
+        "evidence_reference": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence Reference"
+        }
+      },
+      "title": "KeyEstimate",
+      "type": "object"
+    },
+    "Label": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "enum": [
+            "role",
+            "bpm",
+            "key",
+            "lfer",
+            "spectral_centroid_hz",
+            "rms_mean"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "measurement",
+            "prediction",
+            "independent",
+            "none"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "measurement",
+            "provisional",
+            "silver",
+            "independent",
+            "unresolved",
+            "failed"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "policy": {
+          "minLength": 1,
+          "title": "Policy",
+          "type": "string"
+        },
+        "eligible": {
+          "title": "Eligible",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "supersedes": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supersedes"
+        }
+      },
+      "required": [
+        "field",
+        "value",
+        "id",
+        "sample_id",
+        "audio_sha256",
+        "source",
+        "state",
+        "evidence_ids",
+        "policy",
+        "eligible"
+      ],
+      "title": "Label",
+      "type": "object"
+    },
+    "Measurement": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "failure_reason": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Failure Reason"
+        }
+      },
+      "required": [
+        "value",
+        "provenance"
+      ],
+      "title": "Measurement",
+      "type": "object"
+    },
+    "Measurements": {
+      "additionalProperties": false,
+      "description": "Reuse every descriptor component and domain, replacing only source identity.",
+      "properties": {
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "estimated_bpm": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "lfer": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "spectral_centroid_hz": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "rms_mean": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "chroma": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ChromaMeasurement"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sample_id",
+        "audio_sha256",
+        "estimated_bpm",
+        "lfer",
+        "spectral_centroid_hz",
+        "rms_mean",
+        "id"
+      ],
+      "title": "Measurements",
+      "type": "object"
+    },
+    "NativeDiagnostics": {
+      "additionalProperties": false,
+      "properties": {
+        "instrument_scores": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "propertyNames": {
+                "minLength": 1
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Instrument Scores"
+        },
+        "vocabulary_reference": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Vocabulary Reference"
+        },
+        "mapping_reference": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mapping Reference"
+        },
+        "legacy_sums": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "propertyNames": {
+                "minLength": 1
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Legacy Sums"
+        },
+        "errors": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Errors",
+          "type": "array"
+        }
+      },
+      "title": "NativeDiagnostics",
+      "type": "object"
+    },
+    "Producer": {
+      "additionalProperties": false,
+      "properties": {
+        "configuration": {
+          "additionalProperties": true,
+          "title": "Configuration",
+          "type": "object"
+        },
+        "configuration_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Configuration Sha256",
+          "type": "string"
+        },
+        "runtime": {
+          "additionalProperties": true,
+          "title": "Runtime",
+          "type": "object"
+        },
+        "sample_manifest_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sample Manifest Sha256",
+          "type": "string"
+        },
+        "descriptor_manifest_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Descriptor Manifest Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "configuration",
+        "configuration_sha256",
+        "runtime",
+        "sample_manifest_sha256",
+        "descriptor_manifest_sha256"
+      ],
+      "title": "Producer",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "title": "Reference",
+          "type": "string"
+        },
+        "row": {
+          "minimum": 0,
+          "title": "Row",
+          "type": "integer"
+        },
+        "transformation": {
+          "minLength": 1,
+          "title": "Transformation",
+          "type": "string"
+        },
+        "evaluation_eligible": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evaluation Eligible"
+        },
+        "exclusion_reasons": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Exclusion Reasons",
+          "type": "array"
+        },
+        "policy_version": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Policy Version"
+        }
+      },
+      "required": [
+        "source",
+        "reference",
+        "row",
+        "transformation"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Request": {
+      "additionalProperties": false,
+      "properties": {
+        "attempt_id": {
+          "pattern": "^[a-zA-Z0-9_-]+$",
+          "title": "Attempt Id",
+          "type": "string"
+        },
+        "family_id": {
+          "minLength": 1,
+          "title": "Family Id",
+          "type": "string"
+        },
+        "requested_role": {
+          "enum": [
+            "bass",
+            "drums",
+            "keys",
+            "lead"
+          ],
+          "title": "Requested Role",
+          "type": "string"
+        },
+        "requested_bpm": {
+          "exclusiveMinimum": 0,
+          "title": "Requested Bpm",
+          "type": "number"
+        },
+        "timbre_condition": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "title": "Timbre Condition",
+          "type": "string"
+        },
+        "requested_timbre": {
+          "minLength": 1,
+          "title": "Requested Timbre",
+          "type": "string"
+        },
+        "seed": {
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "requested_duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Requested Duration Seconds",
+          "type": "number"
+        },
+        "prompt": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt"
+        }
+      },
+      "required": [
+        "attempt_id",
+        "family_id",
+        "requested_role",
+        "requested_bpm",
+        "timbre_condition",
+        "requested_timbre",
+        "seed",
+        "requested_duration_seconds"
+      ],
+      "title": "Request",
+      "type": "object"
+    },
+    "Review": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "enum": [
+            "role",
+            "bpm",
+            "key",
+            "lfer",
+            "spectral_centroid_hz",
+            "rms_mean"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "sample_id": {
+          "pattern": "^synthetic:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:(0|[1-9][0-9]*)$",
+          "title": "Sample Id",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "annotation_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Annotation Ids",
+          "type": "array"
+        },
+        "reviewer": {
+          "minLength": 1,
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "policy": {
+          "minLength": 1,
+          "title": "Policy",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "resolved",
+            "unresolved"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "supersedes": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Supersedes"
+        }
+      },
+      "required": [
+        "field",
+        "value",
+        "id",
+        "sample_id",
+        "audio_sha256",
+        "annotation_ids",
+        "reviewer",
+        "policy",
+        "state",
+        "reason"
+      ],
+      "title": "Review",
+      "type": "object"
+    },
+    "RolePrediction": {
+      "additionalProperties": false,
+      "properties": {
+        "scores": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "propertyNames": {
+            "enum": [
+              "bass",
+              "drums",
+              "keys",
+              "lead"
+            ]
+          },
+          "title": "Scores",
+          "type": "object"
+        },
+        "score_semantics": {
+          "minLength": 1,
+          "title": "Score Semantics",
+          "type": "string"
+        },
+        "decision": {
+          "anyOf": [
+            {
+              "enum": [
+                "bass",
+                "drums",
+                "keys",
+                "lead"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Decision"
+        },
+        "status": {
+          "enum": [
+            "predicted",
+            "abstained",
+            "unsupported",
+            "failed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        },
+        "reference_domain_validation_receipt": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference Domain Validation Receipt"
+        },
+        "generated_domain_validation_receipt": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Generated Domain Validation Receipt"
+        }
+      },
+      "required": [
+        "scores",
+        "score_semantics",
+        "decision",
+        "status",
+        "reason"
+      ],
+      "title": "RolePrediction",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "musa-generated-envelope-1",
+      "default": "musa-generated-envelope-1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "inventory_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Inventory Sha256",
+      "type": "string"
+    },
+    "inventory": {
+      "$ref": "#/$defs/Inventory"
+    }
+  },
+  "required": [
+    "inventory_sha256",
+    "inventory"
+  ],
+  "title": "Envelope",
+  "type": "object"
+}

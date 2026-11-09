@@ -40,3 +40,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Experimental musical-role interface](2026-11-09-screening-interface.md) — recorded software verification; no classifier-quality claim.
 - [Generated-audio protocol proposal checks](2026-11-09-generation-protocol-draft.md) — recorded planning/software checks; final protocol and annotation resources unresolved.
 - [Generated-audio protocol v1 freeze verification](2026-11-09-generation-protocol-finalization.md) — frozen plan/protocol checks; annotation resources deferred, validation pending.
+
+- [Generated contracts](2026-11-09-generated-contracts.md): schema, evidence/history and frozen-plan software verification; no generation or annotation acquisition.
