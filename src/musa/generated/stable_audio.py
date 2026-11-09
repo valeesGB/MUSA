@@ -74,7 +74,8 @@ def prepare(root: Path, snapshot: Path):
         source_revision=SOURCE_REVISION, checkpoint_revision=MODEL_REVISION, snapshot_files=hashes,
         driver=subprocess.check_output(['nvidia-smi', '--query-gpu=name,uuid,driver_version',
                                         '--format=csv,noheader'], text=True).strip(),
-        cuda_runtime=torch.version.cuda, device=torch.cuda.get_device_name(0))
+        cuda_runtime=torch.version.cuda, device=torch.cuda.get_device_name(0),
+        visible_device_uuid=str(torch.cuda.get_device_properties(0).uuid))
     ref = object_file(root, json.dumps(environment, sort_keys=True).encode(), '.json')
     implementation = {name: file_hash(Path(__file__).with_name(name))
                       for name in ('runner.py', 'stable_audio.py', 'models.py', 'artifacts.py')}

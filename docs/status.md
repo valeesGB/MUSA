@@ -10,7 +10,8 @@ TASK-030 is blocked: no cached Hugging Face authentication; pinned weights/confi
 and Gemma license return HTTP 401. Next: authorized access and separate five-request
 smoke, then acceptance. TASK-031 measurements and TASK-032 collection remain later
 work. Frozen protocol/FSLD artifacts unchanged; semantic labels/validation pending.
-PR #75 merged into roadmap branch; PR #76 remains open/unmerged.
+Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), draft/unmerged against
+the roadmap branch; #60 remains open. PR #75 merged; PR #76 remains open/unmerged.
 
 ## PR #76 conflict resolution — 2026-11-09
 

@@ -69,3 +69,6 @@ Register later substantive specifications in their owning indexes.
   assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.
 
 - 2026-11-09: Implemented runner and CLI on `issue-60-audio-generation`; offline software and CUDA-kernel checks pass. Model smoke blocked by gated access; task remains blocked.
+
+Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), draft and unmerged
+against `roadmap/rm-003-generated-audio`; #60 remains open pending access/smoke.

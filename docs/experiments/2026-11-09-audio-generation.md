@@ -92,3 +92,8 @@ runtime and repeated-seed reproducibility remain unmeasured. No musical accuracy
 independent label evidence, classifier validation or complete collection is
 claimed. Smoke bundles must remain separate; TASK-032 owns full collection.
 No LaTeX changes; no thesis build needed.
+
+Delivery: [PR #77](https://github.com/valeesGB/MUSA/pull/77), draft/unmerged against
+`roadmap/rm-003-generated-audio`. Issue #60 stays open; do not merge until real
+smoke acceptance. Visible-device UUID availability was checked in the isolated
+runtime and is bound in environment provenance to distinguish the two A6000s.
