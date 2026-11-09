@@ -70,3 +70,7 @@ M5/M6 remain pending. No production ingestion or LaTeX edit/build is involved.
 
 Delivery: [PR #75](https://github.com/valeesGB/MUSA/pull/75), open and unmerged against
 `roadmap/rm-003-generated-audio`. Issue #59 remains open during review.
+
+Delivery-state update (2026-11-09): PR #75 merged into the roadmap branch at
+15:49:50Z; issue #59 was closed by that merge. The earlier open-review description
+above is historical. TASK-030 reuses the merged record-bundle API.

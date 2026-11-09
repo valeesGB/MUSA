@@ -1,5 +1,17 @@
 # Current project status
 
+## TASK-030 generation runner — 2026-11-09
+
+Implemented Stable Audio 3 Medium runner/CLI, isolated pinned runtime and atomic
+portable bundles. [Verification](experiments/2026-11-09-audio-generation.md) records
+offline interruption/resume/failure tests and a real FA2 CUDA kernel on one A6000.
+Primary bundle initialized with all 48 attempts scheduled; no model inference.
+TASK-030 is blocked: no cached Hugging Face authentication; pinned weights/config
+and Gemma license return HTTP 401. Next: authorized access and separate five-request
+smoke, then acceptance. TASK-031 measurements and TASK-032 collection remain later
+work. Frozen protocol/FSLD artifacts unchanged; semantic labels/validation pending.
+PR #75 merged into roadmap branch; PR #76 remains open/unmerged.
+
 ## PR #76 conflict resolution — 2026-11-09
 
 Integrated the roadmap branch including merged PR #75 into

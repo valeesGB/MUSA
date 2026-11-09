@@ -324,3 +324,14 @@ shared plan validation and frozen inputs remain unchanged. The
 [record-bundle design](design/generated-contracts-v1.md) and
 [inventory specification](datasets/generated-contracts-v1.md) describe distinct
 formats; neither format is silently converted to the other.
+
+## TASK-030 generator selection — 2026-11-09
+
+The user-selected plan adopts `stabilityai/stable-audio-3-medium`, isolated Python
+3.12, one A6000, eight steps, batch one, explicit plan seeds and ten-second requests.
+[Design](design/audio-generation-v1.md) owns pinned source/checkpoint/runtime and
+reproduction. Preserve upstream returned PCM as FLOAT WAV with no added processing.
+Use immutable objects and atomic manifest publication; interrupted running attempts
+become terminal uncertainty rather than automatic retries. Missing checkpoint access
+is a blocker; no model substitution or completion claim. Diagnostic smoke is separate
+from TASK-032 collection; independent labels and receipts remain unresolved.

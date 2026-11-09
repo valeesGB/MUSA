@@ -115,3 +115,10 @@ reporting rules. Explicitly defer unconfirmed independent annotation resources t
 TASK-035/037's resource addendum before acquisition. This completes protocol
 readiness while generated-audio validation stays pending; M5/M6 still require
 independent evidence. Generator selection remains TASK-030, contracts TASK-029.
+
+## TASK-030 execution scope — 2026-11-09
+
+The user-selected implementation plan adopts Stable Audio 3 Medium for resumable
+generation and a separate bounded diagnostic smoke. Full 48-attempt collection
+remains TASK-032. [Design](design/audio-generation-v1.md) owns runtime pins and
+reproduction; missing checkpoint access is a blocker, with no model substitution.

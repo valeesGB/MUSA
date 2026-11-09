@@ -29,3 +29,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Benchmark-aligned classifier interfaces](benchmark-classifiers-v2.md): proposed compatible outputs and software readiness; generated-sound labeling/validation later. No replacement model is implemented by this plan.
 
 - [Generated contracts v1](generated-contracts-v1.md) — implemented standalone identities, evidence/state rules and portable bundle format.
+
+- [Audio generation v1](audio-generation-v1.md) — pinned runtime, atomic runner and resume/smoke reproduction; software verified, real smoke blocked by access.

@@ -172,3 +172,12 @@ M2 contracts are implemented in TASK-029/#59; see the [contract specification](.
 Independent annotation resources are deferred to a pre-acquisition addendum in
 TASK-035/037; validation and M5/M6 remain pending. No generation or independent
 annotation has occurred. TASK-033 remains cancelled; TASK-034 owns final release.
+
+### TASK-030 progress — 2026-11-09
+
+Stable Audio 3 Medium selected by the user plan; runner/CLI and isolated runtime
+implemented with offline resume verification and an FA2 kernel on one A6000.
+[Verification](../experiments/2026-11-09-audio-generation.md) records the blocker:
+gated checkpoint/configuration access (HTTP 401), with no cached authentication.
+TASK-030 remains blocked pending real diagnostic smoke. The primary 48-attempt
+bundle is initialized only; no inference or independent labels. PR #75 is merged.
