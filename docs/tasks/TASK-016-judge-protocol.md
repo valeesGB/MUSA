@@ -4,16 +4,22 @@
 | --- | --- |
 | ID | TASK-016 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-06 |
-| Updated | 2026-11-06 |
+| Updated | 2026-11-07 |
 | Dependencies | [TASK-015](TASK-015-judge-survey.md) |
 | GitHub issue | [#33](https://github.com/valeesGB/MUSA/issues/33) |
 | GitHub tracker | [#31](https://github.com/valeesGB/MUSA/issues/31) |
 | GitHub milestone | [M1: Evidence and protocol](https://github.com/valeesGB/MUSA/milestone/6) |
 | GitHub labels | `roadmap:rm-002`, `area:evaluation`, `documentation` |
 
-## Objective
+## Retirement — 2026-11-07
+
+RM-002 discontinued; issue closed as not planned because further delivery to
+main is cancelled. Completed acceptance evidence is retained in the [preserved task record](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/tasks/TASK-016-judge-protocol.md).
+The original planning body below is historical; no further execution is planned.
+
+## Historical objective
 
 Freeze a versioned development/pilot/final protocol before final judge outputs are inspected. Parent milestone: M1.
 

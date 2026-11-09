@@ -1,5 +1,17 @@
 # Current status
 
+## RM-002 retirement reconciled — 2026-11-09
+
+[PR #67](https://github.com/valeesGB/MUSA/pull/67) records RM-002 retirement and
+preserved branch cleanup. Its obsolete RM-003 edits were removed; the generated-
+sample roadmap and TASK-027–037 rows match current main. RM-002 evidence remains
+on its preservation branch, without importing its implementation. Earlier RM-002
+planning summaries below are historical; no further judge work is scheduled.
+
+PR #68 is to be closed without merge after preserving its exact head on
+`archive/classifier-research-pr-68-2026-11-09`; implementation and experiments
+remain outside main. No current RM-003 milestone is completed by this cleanup.
+
 ## RM-003 current generated-sample plan — 2026-11-09
 
 The active [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) delivers generation,

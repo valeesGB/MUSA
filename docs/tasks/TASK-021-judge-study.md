@@ -4,16 +4,22 @@
 | --- | --- |
 | ID | TASK-021 |
 | Parent roadmap | [RM-002](../roadmaps/RM-002-audio-language-judges.md) |
-| Status | todo |
+| Status | cancelled |
 | Created | 2026-11-06 |
-| Updated | 2026-11-06 |
+| Updated | 2026-11-07 |
 | Dependencies | [TASK-020](TASK-020-judge-pilot.md) |
 | GitHub issue | [#38](https://github.com/valeesGB/MUSA/issues/38) |
 | GitHub tracker | [#31](https://github.com/valeesGB/MUSA/issues/31) |
 | GitHub milestone | [M4: Reliability and retrieval study](https://github.com/valeesGB/MUSA/milestone/9) |
 | GitHub labels | `roadmap:rm-002`, `area:evaluation` |
 
-## Objective
+## Retirement — 2026-11-07
+
+RM-002 discontinued; issue closed as not planned because further delivery to
+main is cancelled. This task was not completed. Historical planning is retained in the [preserved task record](https://github.com/valeesGB/MUSA/blob/archive/rm-002-research-2026-11-07/docs/tasks/TASK-021-judge-study.md).
+The original planning body below is historical; no further execution is planned.
+
+## Historical objective
 
 Run the frozen retrieval evaluation and assess judge behavior and retrieval rankings, with human agreement claims conditional on usable human data. Parent milestone: M4.
 

@@ -80,7 +80,7 @@ raw data belong in these notes.
    Record material plan changes with dates; do not erase prior results.
 
 Roadmap statuses: `draft` (proposed), `active` (adopted for execution),
-`completed` (exit criteria met), `superseded` (replaced).
+`completed` (exit criteria met), `superseded` (replaced), `cancelled` (discontinued).
 Task statuses: `todo`, `in_progress`, `blocked`, `done`, `cancelled`.
 Use `blocked` with a reason and an unblocking action. A draft roadmap can have
 `todo` tasks; neither status authorizes unrelated work.
