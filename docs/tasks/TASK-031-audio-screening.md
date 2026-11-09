@@ -76,3 +76,5 @@ branch, remains open and unmerged; #61 stays open until merge.
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
 
 - 2026-11-09: Implemented record-bundle analysis/review imports and frozen transitions; offline and five-clip real inference acceptance recorded.
+
+- 2026-11-09 reconciliation: PR #78 merged into `roadmap/rm-003-generated-audio`; issue #61 closed as completed after GitHub readback. Earlier review-state snapshots are historical. Next: TASK-032 collection.

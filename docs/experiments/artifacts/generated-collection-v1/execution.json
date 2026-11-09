@@ -1,0 +1,434 @@
+{
+  "manifest_sha256": "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+  "generation": {
+    "generator_calls": 48,
+    "states": {
+      "scheduled": 0,
+      "running": 0,
+      "usable": 48,
+      "generation_failed": 0,
+      "decode_failed": 0,
+      "interrupted_uncertain": 0
+    },
+    "runtime_observations": {
+      "path": "objects/501af417898ac5399580a879f18c6e7b52a9f0ce9098a35ba3370d17a041fbc0.json",
+      "sha256": "501af417898ac5399580a879f18c6e7b52a9f0ce9098a35ba3370d17a041fbc0"
+    }
+  },
+  "generation_replay": {
+    "generator_calls": 0,
+    "states": {
+      "scheduled": 0,
+      "running": 0,
+      "usable": 48,
+      "generation_failed": 0,
+      "decode_failed": 0,
+      "interrupted_uncertain": 0
+    },
+    "runtime_observations": {
+      "path": "objects/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "runtime_observations": [
+    {
+      "attempt_id": "planned-001",
+      "seconds": 1.270947182085365,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-002",
+      "seconds": 0.6616771719418466,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-003",
+      "seconds": 0.6722168931737542,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-004",
+      "seconds": 0.6604386458639055,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-005",
+      "seconds": 0.6642805330920964,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-006",
+      "seconds": 0.6641171220690012,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-007",
+      "seconds": 0.6650223310571164,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-008",
+      "seconds": 0.6622664080932736,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-009",
+      "seconds": 0.6621274270582944,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-010",
+      "seconds": 0.6589255169965327,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-011",
+      "seconds": 0.6570912979077548,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-012",
+      "seconds": 0.6626163159962744,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-013",
+      "seconds": 0.6624510318506509,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-014",
+      "seconds": 0.666373822838068,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-015",
+      "seconds": 0.6585824941284955,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-016",
+      "seconds": 0.6525877469684929,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-017",
+      "seconds": 0.6715957429260015,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-018",
+      "seconds": 0.6608370610047132,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-019",
+      "seconds": 0.6647562659345567,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-020",
+      "seconds": 0.6684953039512038,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-021",
+      "seconds": 0.6649536099284887,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-022",
+      "seconds": 0.6921025770716369,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-023",
+      "seconds": 0.674965295009315,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-024",
+      "seconds": 0.6751498561352491,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-025",
+      "seconds": 0.673670964082703,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-026",
+      "seconds": 0.6674939352087677,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-027",
+      "seconds": 0.670091280946508,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-028",
+      "seconds": 0.6719789700582623,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-029",
+      "seconds": 0.6737895680125803,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-030",
+      "seconds": 0.6554737419355661,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-031",
+      "seconds": 0.6529751198831946,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-032",
+      "seconds": 0.6658539189957082,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-033",
+      "seconds": 0.6663184349890798,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-034",
+      "seconds": 0.6645712268073112,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-035",
+      "seconds": 0.667761042015627,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-036",
+      "seconds": 0.6699093729257584,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-037",
+      "seconds": 0.655365435872227,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-038",
+      "seconds": 0.6642313811462373,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-039",
+      "seconds": 0.6777164060622454,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-040",
+      "seconds": 0.6651243830565363,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-041",
+      "seconds": 0.666105377022177,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-042",
+      "seconds": 0.6665821529459208,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-043",
+      "seconds": 0.6667089969851077,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-044",
+      "seconds": 0.6665285201743245,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-045",
+      "seconds": 0.6581982620991766,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-046",
+      "seconds": 0.6852806999813765,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-047",
+      "seconds": 0.7067340870853513,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    },
+    {
+      "attempt_id": "planned-048",
+      "seconds": 0.6965358939487487,
+      "peak_allocated_bytes": 5431980544,
+      "peak_reserved_bytes": 9841934336,
+      "frames": 441000,
+      "sample_rate": 44100
+    }
+  ],
+  "analysis": {
+    "originals": 48,
+    "descriptor_hits": 0,
+    "role_hits": 0,
+    "descriptor_failures": 0,
+    "role_failures": 0
+  },
+  "analysis_replay": {
+    "originals": 48,
+    "descriptor_hits": 48,
+    "role_hits": 48,
+    "descriptor_failures": 0,
+    "role_failures": 0
+  },
+  "analysis_replay_manifest_unchanged": true
+}

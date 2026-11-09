@@ -79,3 +79,5 @@ against `roadmap/rm-003-generated-audio`; #60 remains open until merge.
 - 2026-11-09 follow-up: authorized access restored; pinned snapshot/license checks
   and separate five-request smoke passed. Zero-call replay and copied-root PCM
   verification pass. TASK-030 accepted; full collection remains unexecuted.
+
+- 2026-11-09 reconciliation: PR #77 merged into `roadmap/rm-003-generated-audio`; issue #60 closed as completed after GitHub readback. Earlier review-state snapshots are historical. Next: TASK-032 collection.
