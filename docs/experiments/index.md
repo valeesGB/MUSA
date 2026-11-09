@@ -18,6 +18,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 | Note | Purpose | State |
 | [BM25/fusion](2026-11-05-bm25-fusion.md) | Formula, all-eligible ranks and real proxy repeatability | Recorded verification |
 | --- | --- | --- |
+| [Automatic generated assessment](2026-11-09-generated-assessment.md) | Deterministic 48-attempt technical report, source preservation and tests | Recorded observations |
 | [Generated analysis](2026-11-09-generated-analysis.md) | TASK-031 offline checks and five real diagnostic clips | Recorded software acceptance; no classifier validation |
 | [Dense retrieval](2026-11-05-dense-retrieval.md) | Real 400-loop GPU extraction, resume/cache reuse and copied CPU exact search | Recorded TASK-006 acceptance; no semantic relevance claim |
 | [CLAP GPU acceptance](2026-11-05-clap-gpu-validation.md) | Two GPU runs, both-GPU readiness, portable CPU checks | Recorded acceptance; encoder settings adopted |

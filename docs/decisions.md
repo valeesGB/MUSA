@@ -356,3 +356,12 @@ unselected does not imply absent. Response conversion creates observations only;
 accepted review remains a separate explicit act. Require a completed approved
 resource addendum before conversion and preserve original response files/checksums.
 [Design](design/generated-listening-v1.md), [verification](experiments/2026-11-09-listening-preparation.md).
+
+## Automatic assessment amendment — 2026-11-09
+
+Adopt the user-selected #70 plan: reuse existing automatic evidence to establish
+pipeline integrity and coverage, preserving the frozen protocol/receipt and original
+collection. Independent resources are unnecessary under amended M5/M6 scope. Keep
+measurements, experimental scores and unresolved states distinct; never treat
+requested BPM as reference truth. [Amendment](evaluation/generated-automatic-assessment-v1.md)
+owns acceptance; [experiment](experiments/2026-11-09-generated-assessment.md) owns evidence.

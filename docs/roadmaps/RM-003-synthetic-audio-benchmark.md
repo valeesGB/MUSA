@@ -15,14 +15,14 @@
 
 Produce a reproducible collection of artificially generated audio samples with
 traceable generation requests, measured attributes, classifier predictions,
-independent audio-based validation and versioned final labels. Keep the current
+automatic technical assessment and versioned field states. Keep the current
 compatible MUSA fields so the collection can support later retrieval work.
 
 - [x] M1: Compatible classifier interfaces and experimental producer pass software checks.
 - [x] M2: Generation, labeling and generated-sound validation protocol/contracts frozen.
 - [x] M3: Resumable generation and measurement/prediction/labeling pipeline verified.
-- [ ] M4: Fixed-budget generated collection and full attempt ledger audited.
-- [ ] M5: Labels reviewed/finalized and classifiers assessed against generated sounds, with uncertainty and unknowns retained.
+- [x] M4: Fixed-budget generated collection and full attempt ledger audited.
+- [x] M5: Automatic technical assessment and full field-state export verified under amendment v1; musical accuracy unassessed.
 - [ ] M6: Versioned labeled collection, validation report and reproduction guide published as artifacts.
 
 M1 software readiness is verified in [TASK-036](../tasks/TASK-036-benchmark-classifier-redesign.md); PR #73 merged on 2026-11-09 and issue #69 is closed. Dataset publication means reproducible release
@@ -32,8 +32,8 @@ generator and audio licenses. It does not imply uploading large audio into Git.
 ## Scope and requirements
 
 - Generate artificial samples, measure their properties, export compatible
-  classifier outputs, prepare independent annotations, validate the actual audio
-  and finalize labels with explicit provenance/eligibility.
+  classifier outputs, automatically assess the actual audio and existing evidence,
+  and export field states with explicit provenance/eligibility under amendment v1.
 - Preserve compatible Role/Query/Descriptors and prediction fields: four musical
   roles, BPM, exact key, LFER, centroid and RMS, with native instrument diagnostics
   separate. No new classifier validation campaign on another benchmark.
@@ -90,13 +90,13 @@ label to satisfy a generation quota.
 | 2 | M2: Generation/labeling protocol and contracts | [TASK-028](../tasks/TASK-028-synthetic-protocol.md), [TASK-029](../tasks/TASK-029-synthetic-contracts.md) | Attempt budget, field provenance, label states and later generated validation frozen. | TASK-036, TASK-028 |
 | 3 | M3: Generation and labeling pipeline | [TASK-030](../tasks/TASK-030-audio-generation.md), [TASK-031](../tasks/TASK-031-audio-screening.md) | Verified generator, resumable ledger, descriptor/prediction exports and label-state handling pass bounded checks. | TASK-029, TASK-036 |
 | 4 | M4: Generate and audit samples | [TASK-032](../tasks/TASK-032-synthetic-pilot.md) | Every attempt/audio outcome accounted for, hashes/groups checked and provisional field coverage exported. | TASK-028, TASK-030, TASK-031 |
-| 5 | M5: Label and validate generated audio | [TASK-035](../tasks/TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) | Independent annotations acquired under protocol, classifier/sample evidence reported and final label states/unknowns exported. | TASK-032, TASK-035, TASK-036 |
+| 5 | M5: Automatically assess generated audio | [TASK-035](../tasks/TASK-035-listening-preparation.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) | Automatic integrity/coverage assessment reconciles all attempts with checksummed evidence, scores, histories and unresolved states; no accuracy claim. | TASK-032, TASK-035, TASK-036 |
 | 6 | M6: Release labeled collection and evidence | [TASK-034](../tasks/TASK-034-synthetic-report.md) | Versioned sample/label inventory, validation report and exact reproduction commands reconcile with all attempts. | TASK-032, TASK-037 |
 
 ## Interfaces and behavior
 
 Generation specifications → fixed attempt ledger → immutable audio → descriptor
-and classifier records → independent annotation/review → final field-level label
+and classifier records → automatic technical assessment → final field-level label
 ledger → versioned dataset release.
 
 - Bind every record to authoritative sample identity/audio SHA-256 and versioned
@@ -130,9 +130,9 @@ ledger → versioned dataset release.
    semantic dispositions in later sampling to avoid classifier-selection bias.
 4. TASK-035 prepares blinded generated-audio annotation instructions/imports.
    Preparation is not label acquisition or validation; no retrieval result pool is needed.
-5. TASK-037 obtains independent audio-based labels, validates classifiers and sample
-   attributes, and exports final label decisions under TASK-028's policy. Preserve
-   ambiguous/multiple/unknown labels, disagreements and unsupported fields.
+5. TASK-037 automatically audits existing evidence and exports field states under
+   [amendment v1](../evaluation/generated-automatic-assessment-v1.md). Independent
+   reference metrics remain unassessed; unsupported fields stay unresolved.
 6. If models/thresholds/calibration are fitted, use generated development groups
    only and freeze the final policy before generated confirmation. Report fixed-policy
    assessment when no fitting occurs. Do not use predictions as their own reference.
@@ -210,3 +210,13 @@ resource approval/acquisition/validation, then TASK-034 release.
 #62 remains open until merge. TASK-035/#65 preparation is recorded complete; its
 [PR #80](https://github.com/valeesGB/MUSA/pull/80) is open/unmerged against this branch;
 #65 remains open until merge.
+
+### Current scope amendment and M5 acceptance — 2026-11-09
+
+The user-selected [amendment v1](../evaluation/generated-automatic-assessment-v1.md)
+supersedes independent acquisition/accuracy gates throughout this roadmap and
+M6 release. Earlier resource/acquisition requirements above are historical for
+optional future listening work. Existing classifier policies and label contracts
+remain unchanged. [TASK-037 evidence](../experiments/2026-11-09-generated-assessment.md)
+completes M5 with 48 reconciled attempts; musical accuracy remains unassessed.
+Next TASK-034 release; no human resources required. TASK-037 PR pending review.

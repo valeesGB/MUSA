@@ -122,3 +122,11 @@ The user-selected implementation plan adopts Stable Audio 3 Medium for resumable
 generation and a separate bounded diagnostic smoke. Full 48-attempt collection
 remains TASK-032. [Design](design/audio-generation-v1.md) owns runtime pins and
 reproduction; missing checkpoint access is a blocker, with no model substitution.
+
+## RM-003 automatic assessment scope — 2026-11-09
+
+The user-selected #70 plan replaces independent annotation requirements for M5/M6
+with automatic technical assessment and release of existing evidence. No new model,
+training or listening collection. Musical accuracy remains unassessed. The
+[amendment](evaluation/generated-automatic-assessment-v1.md) supersedes earlier
+independent-resource gates for this delivery; optional listening materials remain.

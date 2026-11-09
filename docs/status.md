@@ -1,5 +1,15 @@
 # Current project status
 
+## TASK-037 automatic assessment complete — 2026-11-09
+
+[Amendment v1](evaluation/generated-automatic-assessment-v1.md) replaces independent
+acquisition gates for M5/M6. The [recorded assessment](experiments/2026-11-09-generated-assessment.md)
+reconciles all 48 attempts with deterministic checksummed exports and unchanged
+source evidence. Musical accuracy remains unassessed; independent receipts null.
+TASK-037 PR pending review; #70 remains open until merge. Next TASK-034 release.
+Earlier acquisition/resource requirements below are superseded for this delivery.
+
+
 ## TASK-035 blinded preparation complete — 2026-11-09
 
 Prepared and verified a private offline census package for all 48 usable originals;

@@ -1,0 +1,24 @@
+{
+  "acceptance": [
+    "all 48 attempts reconciled",
+    "hashes, PCM, evidence joins, measurement domains and label histories validated",
+    "deterministic checksummed report outside source bundle"
+  ],
+  "collection_manifest_sha256": "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+  "date": "2026-11-09",
+  "exclusions": [
+    "new models",
+    "training",
+    "listening collection",
+    "musical accuracy claims"
+  ],
+  "label_policy": "unchanged; measurements remain measurements; role abstains; key and instrument unresolved; independent validation receipts null",
+  "plan_sha256": "9bdf11f03a6161dd811e172d73098f3cbe537d970370235606b7e439b72cf81d",
+  "protocol_sha256": "65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed",
+  "reference_metrics": {
+    "reason": "no_independent_reference",
+    "status": "not_assessed"
+  },
+  "schema_version": "musa-generated-protocol-amendment-1",
+  "scope": "automatic technical assessment and export of existing evidence; supersedes independent annotation requirement for M5/M6"
+}
