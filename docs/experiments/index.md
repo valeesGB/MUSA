@@ -55,3 +55,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [2026-11-09 prompt coherence](2026-11-09-prompt-coherence.md): recorded TASK-038
   48-attempt prompt labels, deviations, role/timbre scores, replay and limitations.
+
+- [Expanded release](2026-11-09-expanded-release.md): TASK-034 expansion execution, local package and verification.

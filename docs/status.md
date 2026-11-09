@@ -1,5 +1,17 @@
 # Current project status
 
+## TASK-034 expanded local release complete — 2026-11-09
+
+[Recorded evidence](experiments/2026-11-09-expanded-release.md): 192/192 usable
+outputs, exactly 48 preserved and 144 new, with complete duration/BPM/role/timbre
+coverage. 96 matched template pairs and 48 four-seed groups retain descriptive
+comparisons. The local package `data/releases/generated-192-v1/` passes checksums,
+PCM/import checks, saved-evidence replay, source preservation and relocation.
+All 316 tests and whitespace/original-freeze checks pass. No musical-accuracy
+claim or audio upload. [PR #84](https://github.com/valeesGB/MUSA/pull/84) is open/unmerged against
+`roadmap/rm-003-generated-audio`; #64 stays open until merge.
+Earlier status snapshots below are historical where superseded.
+
 ## TASK-038 prompt labels and descriptive coherence complete — 2026-11-09
 
 [Recorded evidence](experiments/2026-11-09-prompt-coherence.md) reconciles all 48

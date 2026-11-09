@@ -15,6 +15,7 @@ def main():
     init = commands.add_parser('init')
     init.add_argument('bundle', type=Path)
     init.add_argument('--collection-id', required=True)
+    init.add_argument('--expansion', action='store_true')
     init.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[1])
     run = commands.add_parser('run')
     run.add_argument('bundle', type=Path)
@@ -25,8 +26,8 @@ def main():
     verify.add_argument('bundle', type=Path)
     args = parser.parse_args()
     if args.command == 'init':
-        initialize(args.bundle, args.repo, args.collection_id)
-        print(json.dumps({'scheduled': 48}))
+        initialize(args.bundle, args.repo, args.collection_id, expansion=args.expansion)
+        print(json.dumps({'scheduled': 144 if args.expansion else 48}))
     elif args.command == 'verify':
         with writer(args.bundle):
             _, records = load_bundle(args.bundle / 'manifest.json')

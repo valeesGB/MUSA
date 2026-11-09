@@ -25,6 +25,11 @@ FIELDS = ('role', 'bpm', 'key', 'instrument', 'lfer', 'spectral_centroid_hz', 'r
 
 
 def prompt(row):
+    if row.get('prompt_template', 'A') == 'B':
+        return (f"Create ten seconds of instrumental music at {row['requested_bpm']} BPM. "
+                f"Use only one isolated {row['requested_timbre']} part, performing "
+                f"{FUNCTIONS[row['requested_role']]}. No singing or speech; "
+                "exclude all other instruments and accompaniment.")
     return (f"Instrumental only. A single isolated {row['requested_timbre']} part: "
             f"{FUNCTIONS[row['requested_role']]}. Tempo: {row['requested_bpm']} BPM. "
             'No vocals, no other instruments, no full arrangement.')
@@ -85,12 +90,17 @@ def commit(root, manifest, records):
     return candidate
 
 
-def initialize(root: Path, repo: Path, collection_id: str):
+def initialize(root: Path, repo: Path, collection_id: str, *, expansion=False):
     with writer(root):
         if (root / 'manifest.json').exists():
             raise FileExistsError('bundle already initialized; use resume')
-        plan = repo / 'benchmarks/generated-v1/attempt-plan.json'
-        validate(plan)
+        plan = repo / ('benchmarks/generated-expansion-v1/attempt-plan.json' if expansion else 'benchmarks/generated-v1/attempt-plan.json')
+        if expansion:
+            from .artifacts import EXPANSION_PLAN_SHA256
+            if file_hash(plan) != EXPANSION_PLAN_SHA256:
+                raise ValueError('expansion plan checksum mismatch')
+        else:
+            validate(plan)
         plan_ref = object_file(root, plan.read_bytes(), '.json')
         protocol = object_file(root, (repo / 'docs/evaluation/generated-audio-protocol-v1.md').read_bytes(), '.md')
         records = {}

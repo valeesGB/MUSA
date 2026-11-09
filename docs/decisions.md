@@ -400,3 +400,11 @@ Requests remain dataset labels; original abstentions, null receipts and label
 histories remain unchanged. Optional diagnostics and independent research do not
 gate reporting. [Design](design/prompt-coherence-v1.md) owns semantics;
 [experiment](experiments/2026-11-09-prompt-coherence.md) owns measured evidence.
+
+## Expanded generated release — 2026-11-09
+
+Adopt the user-selected #64 plan: preserve original A/42–43 and add A/44–45
+and B/42–45 for 192 attempts. Freeze alternative wording before generation;
+keep generator/runtime unchanged. Compare phrasing within matched musical
+conditions and seeds descriptively, without thresholds or independent accuracy
+claims. Release locally only; retain failures and all unresolved histories.

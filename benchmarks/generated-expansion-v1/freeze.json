@@ -1,0 +1,13 @@
+{
+  "schema_version": "musa-generated-expansion-freeze-1",
+  "plan_sha256": "74bdc2946b7f0e9894715816b186df24fbeea4fdbc8e4da152fc8b61ee60f8ce",
+  "original_plan_sha256": "9bdf11f03a6161dd811e172d73098f3cbe537d970370235606b7e439b72cf81d",
+  "preserved_attempts": 48,
+  "new_attempts": 144,
+  "combined_attempts": 192,
+  "prompts_sha256": "ce514ee669ab194deb97b033af7319e6ac142ccb7a602b9a00868254eb8f52eb",
+  "prompt_freeze_basis": "Exact requests stored as immutable objects during initialization before generation; generator configuration binds runner source.",
+  "original_collection_id": "sa3-medium-v1",
+  "original_manifest_sha256": "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+  "expansion_collection_id": "sa3-expansion-v1"
+}

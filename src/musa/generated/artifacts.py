@@ -16,6 +16,9 @@ PLAN_SHA256 = '9bdf11f03a6161dd811e172d73098f3cbe537d970370235606b7e439b72cf81d'
 PROTOCOL_SHA256 = '65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed'
 
 
+EXPANSION_PLAN_SHA256 = '74bdc2946b7f0e9894715816b186df24fbeea4fdbc8e4da152fc8b61ee60f8ce'
+
+
 class Manifest(Contract):
     schema_version: Literal['musa-generated-bundle-1.0.0'] = 'musa-generated-bundle-1.0.0'
     collection_id: Token
@@ -26,7 +29,7 @@ class Manifest(Contract):
 
     @model_validator(mode='after')
     def frozen(self):
-        if self.plan.sha256 != PLAN_SHA256 or self.protocol.sha256 != PROTOCOL_SHA256:
+        if self.plan.sha256 not in (PLAN_SHA256, EXPANSION_PLAN_SHA256) or self.protocol.sha256 != PROTOCOL_SHA256:
             raise ValueError('collection must bind frozen v1 plan and protocol')
         paths = [r.path for r in self.records.values()]
         if len(paths) != len(set(paths)):
@@ -77,9 +80,9 @@ def validate_records(manifest, records, plan, root):
     requests = [r for r in records.values() if isinstance(r, Request)]
     attempts = [r for r in records.values() if isinstance(r, Attempt)]
     planned = {p['attempt_id']: p for p in plan['attempts']}
-    if len(attempts) != 48 or {a.attempt_id for a in attempts} != set(planned):
-        raise ValueError('all 48 planned attempts required, exactly once')
-    if len(requests) != 48 or {r.attempt_id for r in requests} != set(planned):
+    if len(attempts) != len(planned) or {a.attempt_id for a in attempts} != set(planned):
+        raise ValueError('all planned attempts required, exactly once')
+    if len(requests) != len(planned) or {r.attempt_id for r in requests} != set(planned):
         raise ValueError('exact request inventory required')
     samples = {a.sample_id: a for a in attempts}
     if len(samples) != len(attempts):

@@ -25,6 +25,7 @@ class Request(Record):
     kind: Literal['request'] = 'request'
     attempt_id: Token
     family_id: Token
+    prompt_template: Literal['A', 'B'] = 'A'
     requested_role: Role
     requested_bpm: Positive
     requested_key: Key | None = None

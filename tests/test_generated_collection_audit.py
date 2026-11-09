@@ -39,7 +39,7 @@ def test_missing_attempt_and_corrupt_audio(bundle):
     raw = json.loads((root/'manifest.json').read_text())
     del raw['records']['attempt-planned-048']
     (root/'manifest.json').write_text(json.dumps(raw))
-    with pytest.raises(ValueError, match='48 planned'):
+    with pytest.raises(ValueError, match='all planned'):
         audit(root)
 
 
