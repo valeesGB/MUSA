@@ -37,3 +37,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 
 - [Prompt coherence v1](prompt-coherence-v1.md): implemented sidecar semantics,
   descriptive deviations/ranks and bounded pinned-CLAP timbre scoring (TASK-038).
+
+- [Expanded local release](generated-release-v1.md): versioned 192-slot collection, portable packaging and inference-free replay.

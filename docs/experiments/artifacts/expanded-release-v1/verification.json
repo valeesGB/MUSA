@@ -1,0 +1,13 @@
+{
+  "attempts": 192,
+  "bytes": 692252059,
+  "files": 4258,
+  "inference_free_replay": true,
+  "release_checksums_sha256": "6b3ae1b2d334f39aca89f25e5fe9c878f3de88efcc555f8810ed86ffdef587ec",
+  "relocation_verified": true,
+  "source_unchanged": true,
+  "states": {
+    "usable": 192
+  },
+  "verified": true
+}

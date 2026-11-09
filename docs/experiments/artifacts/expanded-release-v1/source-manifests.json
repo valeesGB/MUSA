@@ -1,0 +1,32 @@
+{
+  "expansion": {
+    "collection_id": "sa3-expansion-v1",
+    "manifest_sha256": "f2b55031eb1d374c6db1cc802f0f1c80a48eb29532e6c47f9b906e4f506f8f85",
+    "plan": {
+      "path": "objects/74bdc2946b7f0e9894715816b186df24fbeea4fdbc8e4da152fc8b61ee60f8ce.json",
+      "sha256": "74bdc2946b7f0e9894715816b186df24fbeea4fdbc8e4da152fc8b61ee60f8ce"
+    },
+    "protocol": {
+      "path": "objects/65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed.md",
+      "sha256": "65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed"
+    },
+    "record_count": 3024,
+    "release_version": "generation-v1",
+    "schema_version": "musa-generated-bundle-1.0.0"
+  },
+  "original": {
+    "collection_id": "sa3-medium-v1",
+    "manifest_sha256": "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+    "plan": {
+      "path": "objects/9bdf11f03a6161dd811e172d73098f3cbe537d970370235606b7e439b72cf81d.json",
+      "sha256": "9bdf11f03a6161dd811e172d73098f3cbe537d970370235606b7e439b72cf81d"
+    },
+    "protocol": {
+      "path": "objects/65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed.md",
+      "sha256": "65eae1563ca032e9ab051d6a581f69c53819c7a48c17a8a362d1c3dc8e1442ed"
+    },
+    "record_count": 1008,
+    "release_version": "generation-v1",
+    "schema_version": "musa-generated-bundle-1.0.0"
+  }
+}

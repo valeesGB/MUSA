@@ -1,0 +1,3458 @@
+[
+  {
+    "attempt_id": "planned-001",
+    "audio_path": "bundles/original/objects/d4a0ba4853f9a0bf0a80b4b87cfee85a25d44f976b3584a8b1842ae90006d8b7.wav",
+    "audio_sha256": "d4a0ba4853f9a0bf0a80b4b87cfee85a25d44f976b3584a8b1842ae90006d8b7",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-001",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-002",
+    "audio_path": "bundles/original/objects/d16106ea2c0964ab7422327270ef8b2636bb93ae7608b2569f94874dc24630c6.wav",
+    "audio_sha256": "d16106ea2c0964ab7422327270ef8b2636bb93ae7608b2569f94874dc24630c6",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-002",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-003",
+    "audio_path": "bundles/original/objects/8427dc38d77eeae308b7539a17dd23c54ced0919dba9419984cdb136217ea8c8.wav",
+    "audio_sha256": "8427dc38d77eeae308b7539a17dd23c54ced0919dba9419984cdb136217ea8c8",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-003",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-004",
+    "audio_path": "bundles/original/objects/0177be9cfab96e45e93fae3577f74f95648834365ee05710694c8062e9e86542.wav",
+    "audio_sha256": "0177be9cfab96e45e93fae3577f74f95648834365ee05710694c8062e9e86542",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-004",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-005",
+    "audio_path": "bundles/original/objects/b7082820d5e671f950fe93823dd111aad04769a41dd52c3efc8061d75f06bdda.wav",
+    "audio_sha256": "b7082820d5e671f950fe93823dd111aad04769a41dd52c3efc8061d75f06bdda",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-005",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-006",
+    "audio_path": "bundles/original/objects/3c2a3b1491d62fec560c46693ec8ecd1e138e550e06947cc254f291a3f697097.wav",
+    "audio_sha256": "3c2a3b1491d62fec560c46693ec8ecd1e138e550e06947cc254f291a3f697097",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-006",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-007",
+    "audio_path": "bundles/original/objects/6412cd4761ab8e38b0b569060bef21e69a74a6e70cafeb3329391d16c2964220.wav",
+    "audio_sha256": "6412cd4761ab8e38b0b569060bef21e69a74a6e70cafeb3329391d16c2964220",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-007",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-008",
+    "audio_path": "bundles/original/objects/d2ac8cc6c0789996397508adbff4e0efe94c53177b512de0d9d2408f7c9a6521.wav",
+    "audio_sha256": "d2ac8cc6c0789996397508adbff4e0efe94c53177b512de0d9d2408f7c9a6521",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-008",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-009",
+    "audio_path": "bundles/original/objects/c4cd559d6b190d9bed4ee73a7c5325873bdb9e7a257d5cae063ec5a150f753b2.wav",
+    "audio_sha256": "c4cd559d6b190d9bed4ee73a7c5325873bdb9e7a257d5cae063ec5a150f753b2",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-009",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-010",
+    "audio_path": "bundles/original/objects/58a4142290bcf4cbef8238df6645f527de7c3033ed8968bd843b38b8d2fbd507.wav",
+    "audio_sha256": "58a4142290bcf4cbef8238df6645f527de7c3033ed8968bd843b38b8d2fbd507",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-010",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-011",
+    "audio_path": "bundles/original/objects/e069039056f06174a8601e354e577ce0aa7dc84bcda2e830dd95d5eb887ba03b.wav",
+    "audio_sha256": "e069039056f06174a8601e354e577ce0aa7dc84bcda2e830dd95d5eb887ba03b",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-011",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-012",
+    "audio_path": "bundles/original/objects/a5476d1b93d99daa7ca6e770aac713a8eef880af8c16b62e23e90796f5c7b0b1.wav",
+    "audio_sha256": "a5476d1b93d99daa7ca6e770aac713a8eef880af8c16b62e23e90796f5c7b0b1",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-012",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-013",
+    "audio_path": "bundles/original/objects/4f8f46a8b8873740a70bfb370a9d2e2e9b80d8594c865514cbb3484a30038f6d.wav",
+    "audio_sha256": "4f8f46a8b8873740a70bfb370a9d2e2e9b80d8594c865514cbb3484a30038f6d",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-013",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-014",
+    "audio_path": "bundles/original/objects/29532597092034aa38691fb6365801026541073e4b4df3f249aa8e61b253fac3.wav",
+    "audio_sha256": "29532597092034aa38691fb6365801026541073e4b4df3f249aa8e61b253fac3",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-014",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-015",
+    "audio_path": "bundles/original/objects/0f0996a2183d9dc1668740af9b749bac32c9ff2a1f8c34aac0746484e1a8aee4.wav",
+    "audio_sha256": "0f0996a2183d9dc1668740af9b749bac32c9ff2a1f8c34aac0746484e1a8aee4",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-015",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-016",
+    "audio_path": "bundles/original/objects/5c326646eaea090e53dddf9b018b39c0e2f76d52531ed1a8e0c276e5782dacd3.wav",
+    "audio_sha256": "5c326646eaea090e53dddf9b018b39c0e2f76d52531ed1a8e0c276e5782dacd3",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-016",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-017",
+    "audio_path": "bundles/original/objects/6c933da53dc84226f4f0644d1162d32fd80f2726623f1d2572a06c751503c084.wav",
+    "audio_sha256": "6c933da53dc84226f4f0644d1162d32fd80f2726623f1d2572a06c751503c084",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-017",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-018",
+    "audio_path": "bundles/original/objects/95e5265a83e81bf8ff16fdc6169bc93ba809ddec2d4c3461e6071e16ced80b22.wav",
+    "audio_sha256": "95e5265a83e81bf8ff16fdc6169bc93ba809ddec2d4c3461e6071e16ced80b22",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-018",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-019",
+    "audio_path": "bundles/original/objects/0dd7c7f65c5532bd2e95a93160b865d082b41c49c98b4680f6e5a634f99ff8a8.wav",
+    "audio_sha256": "0dd7c7f65c5532bd2e95a93160b865d082b41c49c98b4680f6e5a634f99ff8a8",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-019",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-020",
+    "audio_path": "bundles/original/objects/7ea212452b8d46626f49feb3db22f08216c09d1ca8e8ef11ab639b76463b8ac1.wav",
+    "audio_sha256": "7ea212452b8d46626f49feb3db22f08216c09d1ca8e8ef11ab639b76463b8ac1",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-020",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-021",
+    "audio_path": "bundles/original/objects/c63ba2e6ddd0af55a9f1e43713585002dfd8a0b47db3e128d4613832bb8f2bdd.wav",
+    "audio_sha256": "c63ba2e6ddd0af55a9f1e43713585002dfd8a0b47db3e128d4613832bb8f2bdd",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-021",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-022",
+    "audio_path": "bundles/original/objects/3284a330db95deaec70ad6376e598d4c3de31f97f3609e68780e6469de73cee7.wav",
+    "audio_sha256": "3284a330db95deaec70ad6376e598d4c3de31f97f3609e68780e6469de73cee7",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-022",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-023",
+    "audio_path": "bundles/original/objects/a0beb18a26890d8f66c51e02542064bd44386ada867a56930585d4e50c17286c.wav",
+    "audio_sha256": "a0beb18a26890d8f66c51e02542064bd44386ada867a56930585d4e50c17286c",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-023",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-024",
+    "audio_path": "bundles/original/objects/35b7935a5885f53a19a4406b88ab26f3b200068d5eb01338ee5cec2b4c063166.wav",
+    "audio_sha256": "35b7935a5885f53a19a4406b88ab26f3b200068d5eb01338ee5cec2b4c063166",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-024",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-025",
+    "audio_path": "bundles/original/objects/ee32a0f572bfd2c8784d0e84291003cb88764e5f8261739a0563aabe1c0c2592.wav",
+    "audio_sha256": "ee32a0f572bfd2c8784d0e84291003cb88764e5f8261739a0563aabe1c0c2592",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-025",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-026",
+    "audio_path": "bundles/original/objects/3b1ae474525902dfa62cc0392740f727f4678285fd64e752715a7b169e7cd77b.wav",
+    "audio_sha256": "3b1ae474525902dfa62cc0392740f727f4678285fd64e752715a7b169e7cd77b",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-026",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-027",
+    "audio_path": "bundles/original/objects/923fe3d8184f5ea219f552cc14369f4c7da00214a9c2b3ea8f3376a23bb86884.wav",
+    "audio_sha256": "923fe3d8184f5ea219f552cc14369f4c7da00214a9c2b3ea8f3376a23bb86884",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-027",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-028",
+    "audio_path": "bundles/original/objects/0d23ce2868be366e12597ed03cc167a67134f8bac8c21baec0724b2889348c5b.wav",
+    "audio_sha256": "0d23ce2868be366e12597ed03cc167a67134f8bac8c21baec0724b2889348c5b",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-028",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-029",
+    "audio_path": "bundles/original/objects/c2320f03aca87771b601cd8ce08da2a57de8228d72ea6492d3a50849fffc3e12.wav",
+    "audio_sha256": "c2320f03aca87771b601cd8ce08da2a57de8228d72ea6492d3a50849fffc3e12",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-029",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-030",
+    "audio_path": "bundles/original/objects/8eb82958e7ba376c059b8faa8a042d93dc682847d18d87a910bcb3fefdd0a03b.wav",
+    "audio_sha256": "8eb82958e7ba376c059b8faa8a042d93dc682847d18d87a910bcb3fefdd0a03b",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-030",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-031",
+    "audio_path": "bundles/original/objects/2b1728ca1f3ad7c82b01bcc92e1e17c12bd4779264fa0d887ab706c4286d48a3.wav",
+    "audio_sha256": "2b1728ca1f3ad7c82b01bcc92e1e17c12bd4779264fa0d887ab706c4286d48a3",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-031",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-032",
+    "audio_path": "bundles/original/objects/cf48dc34ec559951b9a24f0df8645122d9111d1213398d5f9ffb1b59228121cf.wav",
+    "audio_sha256": "cf48dc34ec559951b9a24f0df8645122d9111d1213398d5f9ffb1b59228121cf",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-032",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-033",
+    "audio_path": "bundles/original/objects/96d75f38864de070e0770236b66bef39296067e1a584fa16555f0a02b39e6f6a.wav",
+    "audio_sha256": "96d75f38864de070e0770236b66bef39296067e1a584fa16555f0a02b39e6f6a",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-033",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-034",
+    "audio_path": "bundles/original/objects/368a3875b431cf65fca8c4008f4e10aff1b99dc2eb9da8e1710775b5435158b1.wav",
+    "audio_sha256": "368a3875b431cf65fca8c4008f4e10aff1b99dc2eb9da8e1710775b5435158b1",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-034",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-035",
+    "audio_path": "bundles/original/objects/57848666ae82c9544fd60650bbb753cab15349ba2576cce01e9fbd5fb3132d9a.wav",
+    "audio_sha256": "57848666ae82c9544fd60650bbb753cab15349ba2576cce01e9fbd5fb3132d9a",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-035",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-036",
+    "audio_path": "bundles/original/objects/4be139ba98b27b405ae399c589bf8bef37544c19c5dab24245a2050a2bb6a1fa.wav",
+    "audio_sha256": "4be139ba98b27b405ae399c589bf8bef37544c19c5dab24245a2050a2bb6a1fa",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-036",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-037",
+    "audio_path": "bundles/original/objects/0c8c0072e5e877b2fb3918483ce7e1d0391c5a5617dc571d783c997a06731009.wav",
+    "audio_sha256": "0c8c0072e5e877b2fb3918483ce7e1d0391c5a5617dc571d783c997a06731009",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-037",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-038",
+    "audio_path": "bundles/original/objects/8b9ab7f284df147cf2cb3fdbe1398f7b9a9afa678565bf7f0ed369f6d62a499a.wav",
+    "audio_sha256": "8b9ab7f284df147cf2cb3fdbe1398f7b9a9afa678565bf7f0ed369f6d62a499a",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-038",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-039",
+    "audio_path": "bundles/original/objects/c1f78baaafe4b86cb772fec6c1786fb92f0cbd6a9ed98bb5ce2656b9412d275b.wav",
+    "audio_sha256": "c1f78baaafe4b86cb772fec6c1786fb92f0cbd6a9ed98bb5ce2656b9412d275b",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-039",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-040",
+    "audio_path": "bundles/original/objects/09ffc83a5ef9c1d67616c1559790625484c7c4f938c24e3836dc3aeda23ae2d8.wav",
+    "audio_sha256": "09ffc83a5ef9c1d67616c1559790625484c7c4f938c24e3836dc3aeda23ae2d8",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-040",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-041",
+    "audio_path": "bundles/original/objects/fb40a821c44d00f5d229f8d07b763ebd40e96a850e5d63acd5947dc45e239c07.wav",
+    "audio_sha256": "fb40a821c44d00f5d229f8d07b763ebd40e96a850e5d63acd5947dc45e239c07",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-041",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-042",
+    "audio_path": "bundles/original/objects/37573ae05ab8ca1173807e5fb1900b3a34986a641097f26ae629fddd1a9e7033.wav",
+    "audio_sha256": "37573ae05ab8ca1173807e5fb1900b3a34986a641097f26ae629fddd1a9e7033",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-042",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-043",
+    "audio_path": "bundles/original/objects/cba46350c1851322410846d69665e8a4e41a6ba2413b47d0d125ecaf6411be52.wav",
+    "audio_sha256": "cba46350c1851322410846d69665e8a4e41a6ba2413b47d0d125ecaf6411be52",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-043",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-044",
+    "audio_path": "bundles/original/objects/a2699d578b0a23c59eabdcd8583b7543fe59573e3e3a5ba394d93bba8e3d5a5b.wav",
+    "audio_sha256": "a2699d578b0a23c59eabdcd8583b7543fe59573e3e3a5ba394d93bba8e3d5a5b",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-044",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-045",
+    "audio_path": "bundles/original/objects/0311257eb3bd21390a800ee93372a2840013068f148e18b73ec05d577a22d86f.wav",
+    "audio_sha256": "0311257eb3bd21390a800ee93372a2840013068f148e18b73ec05d577a22d86f",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-045",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-046",
+    "audio_path": "bundles/original/objects/a53dfc7d4cddb7d0d124cfeaad47514cc02bd9137240e1eb65ad5aada337e5c1.wav",
+    "audio_sha256": "a53dfc7d4cddb7d0d124cfeaad47514cc02bd9137240e1eb65ad5aada337e5c1",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-046",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-047",
+    "audio_path": "bundles/original/objects/6cc0d2e67c9eeac5321116dd9514bab91e94e09ea4c16e5d9695b36f8d4ccff6.wav",
+    "audio_sha256": "6cc0d2e67c9eeac5321116dd9514bab91e94e09ea4c16e5d9695b36f8d4ccff6",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-047",
+    "seed": 42,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "planned-048",
+    "audio_path": "bundles/original/objects/d717258dd236190354788268c1a711db511dfd058308044ef4e00f8c11fe5f84.wav",
+    "audio_sha256": "d717258dd236190354788268c1a711db511dfd058308044ef4e00f8c11fe5f84",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-medium-v1:planned-048",
+    "seed": 43,
+    "source_collection": "sa3-medium-v1"
+  },
+  {
+    "attempt_id": "expanded-001",
+    "audio_path": "bundles/expansion/objects/90ed21ec99f7b08c06a9a1d8abdec8bddbd571877f114b8a175997bda86eda04.wav",
+    "audio_sha256": "90ed21ec99f7b08c06a9a1d8abdec8bddbd571877f114b8a175997bda86eda04",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-001",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-002",
+    "audio_path": "bundles/expansion/objects/495e286b404ed31134ee33cd0f8861aaa93de2d23bf8f86763b8e9a5f1ae3a10.wav",
+    "audio_sha256": "495e286b404ed31134ee33cd0f8861aaa93de2d23bf8f86763b8e9a5f1ae3a10",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-002",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-003",
+    "audio_path": "bundles/expansion/objects/423b22ef04d7f31918caad0a4c8ecaa000ffbc5d4de4d6dafa166bb369d72ac2.wav",
+    "audio_sha256": "423b22ef04d7f31918caad0a4c8ecaa000ffbc5d4de4d6dafa166bb369d72ac2",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-003",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-004",
+    "audio_path": "bundles/expansion/objects/55372afd31bbf4c40fafb533ecf8a40436eb0500ede5e1a7404facec3e0e65ca.wav",
+    "audio_sha256": "55372afd31bbf4c40fafb533ecf8a40436eb0500ede5e1a7404facec3e0e65ca",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-004",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-005",
+    "audio_path": "bundles/expansion/objects/d14a930143573018f16ca15d8ebc43a78920788419e1ae04bcdcff76a9a667aa.wav",
+    "audio_sha256": "d14a930143573018f16ca15d8ebc43a78920788419e1ae04bcdcff76a9a667aa",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-005",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-006",
+    "audio_path": "bundles/expansion/objects/7ecd4b713583d4d1a2e0eba3e123a6a35a68c79aadd463c66dcc91493e46f115.wav",
+    "audio_sha256": "7ecd4b713583d4d1a2e0eba3e123a6a35a68c79aadd463c66dcc91493e46f115",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-006",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-007",
+    "audio_path": "bundles/expansion/objects/a276ac744bc6f9690194d1b1ea76fd957a516221142c78856e866c4be0b581ff.wav",
+    "audio_sha256": "a276ac744bc6f9690194d1b1ea76fd957a516221142c78856e866c4be0b581ff",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-007",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-008",
+    "audio_path": "bundles/expansion/objects/b2c32c7d0dde5474fa5eb72a9bc964555021c0aad19e85c5d563fff99d83c2a7.wav",
+    "audio_sha256": "b2c32c7d0dde5474fa5eb72a9bc964555021c0aad19e85c5d563fff99d83c2a7",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-008",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-009",
+    "audio_path": "bundles/expansion/objects/374c3628d991464454cb28a27d9d1285b9e252d8b6c16dccbeb5acbf3e41c618.wav",
+    "audio_sha256": "374c3628d991464454cb28a27d9d1285b9e252d8b6c16dccbeb5acbf3e41c618",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-009",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-010",
+    "audio_path": "bundles/expansion/objects/92617562e85c31a52e79f6f34ace1815a80e4965cfdb2e627928ea83659fa8c8.wav",
+    "audio_sha256": "92617562e85c31a52e79f6f34ace1815a80e4965cfdb2e627928ea83659fa8c8",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-010",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-011",
+    "audio_path": "bundles/expansion/objects/e2d3a549b765e57d4696200424b92fbaecaeb76fca6b842c650f334ce0414fc8.wav",
+    "audio_sha256": "e2d3a549b765e57d4696200424b92fbaecaeb76fca6b842c650f334ce0414fc8",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-011",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-012",
+    "audio_path": "bundles/expansion/objects/f2021dedfc6c8e3a632dfec1481eecdcdf91b3d7802f000b40b6728c27d77df9.wav",
+    "audio_sha256": "f2021dedfc6c8e3a632dfec1481eecdcdf91b3d7802f000b40b6728c27d77df9",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-012",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-013",
+    "audio_path": "bundles/expansion/objects/d20c06b03251bcdcd44d5730ae8fe28f98100601b094227e00503450baf8f62a.wav",
+    "audio_sha256": "d20c06b03251bcdcd44d5730ae8fe28f98100601b094227e00503450baf8f62a",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-013",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-014",
+    "audio_path": "bundles/expansion/objects/dbe59a451d2938cbdbac33de158ae1bcf4548c153b02b0e0b93d8658d7ad38f3.wav",
+    "audio_sha256": "dbe59a451d2938cbdbac33de158ae1bcf4548c153b02b0e0b93d8658d7ad38f3",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-014",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-015",
+    "audio_path": "bundles/expansion/objects/8e73047fa35337e56ae33b157a674c248faafe58a5496a4623866e0364a909d2.wav",
+    "audio_sha256": "8e73047fa35337e56ae33b157a674c248faafe58a5496a4623866e0364a909d2",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-015",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-016",
+    "audio_path": "bundles/expansion/objects/acbfe13eb7982c2f0f1293279d81a8b3050b87997fa38177be4432b125d09dc0.wav",
+    "audio_sha256": "acbfe13eb7982c2f0f1293279d81a8b3050b87997fa38177be4432b125d09dc0",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-016",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-017",
+    "audio_path": "bundles/expansion/objects/31e31a283462fcf7ee8f0bc78e7d38d67900694b83fd5b133835dc816bdca89e.wav",
+    "audio_sha256": "31e31a283462fcf7ee8f0bc78e7d38d67900694b83fd5b133835dc816bdca89e",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-017",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-018",
+    "audio_path": "bundles/expansion/objects/cf52e6a0ca5c66faf2177f4a31798377f3041ae1672fab2ebe10962fbcf2fdd9.wav",
+    "audio_sha256": "cf52e6a0ca5c66faf2177f4a31798377f3041ae1672fab2ebe10962fbcf2fdd9",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-018",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-019",
+    "audio_path": "bundles/expansion/objects/178a8666046a6736d2e3d2635ce70994973d27df8be8ec45f3b6f355e03cec8c.wav",
+    "audio_sha256": "178a8666046a6736d2e3d2635ce70994973d27df8be8ec45f3b6f355e03cec8c",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-019",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-020",
+    "audio_path": "bundles/expansion/objects/9ed1f6d5c967d7a5b1b497c53f7471c616bf50ff59f1750a8aa514a9cc93b4a1.wav",
+    "audio_sha256": "9ed1f6d5c967d7a5b1b497c53f7471c616bf50ff59f1750a8aa514a9cc93b4a1",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-020",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-021",
+    "audio_path": "bundles/expansion/objects/443b5a813ef418079844a6643daaf6bf0b438a29c0602a84a9034d2492818b63.wav",
+    "audio_sha256": "443b5a813ef418079844a6643daaf6bf0b438a29c0602a84a9034d2492818b63",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-021",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-022",
+    "audio_path": "bundles/expansion/objects/7c71b14d85015323deda92f1db178a7f09dbc0b99a133e1cf37a515e9e395547.wav",
+    "audio_sha256": "7c71b14d85015323deda92f1db178a7f09dbc0b99a133e1cf37a515e9e395547",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-022",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-023",
+    "audio_path": "bundles/expansion/objects/ee676c251db219f5840f30a9a8d0afc6d886a7ffdd3f803f3c07ec5e08add38d.wav",
+    "audio_sha256": "ee676c251db219f5840f30a9a8d0afc6d886a7ffdd3f803f3c07ec5e08add38d",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-023",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-024",
+    "audio_path": "bundles/expansion/objects/b5bad42085e9bcff62f38918a61275fb37c48970fadb732ffe10bdfd9e722a3d.wav",
+    "audio_sha256": "b5bad42085e9bcff62f38918a61275fb37c48970fadb732ffe10bdfd9e722a3d",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-024",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-025",
+    "audio_path": "bundles/expansion/objects/dc326d57312ccf919e9ee691bb99768c5b7744b9956dc76832a73d2c757325b2.wav",
+    "audio_sha256": "dc326d57312ccf919e9ee691bb99768c5b7744b9956dc76832a73d2c757325b2",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-025",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-026",
+    "audio_path": "bundles/expansion/objects/2046a4c93b2cda1fc6465d78976545aef6dadb84828d06e1589b31033ace9307.wav",
+    "audio_sha256": "2046a4c93b2cda1fc6465d78976545aef6dadb84828d06e1589b31033ace9307",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-026",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-027",
+    "audio_path": "bundles/expansion/objects/3fbcb4bc84765a47a1335dd3b501910c878278df667bfea0b23ba635742ab115.wav",
+    "audio_sha256": "3fbcb4bc84765a47a1335dd3b501910c878278df667bfea0b23ba635742ab115",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-027",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-028",
+    "audio_path": "bundles/expansion/objects/3f21efc328d0e630b0a20619dcac31218cfc4d66daf3f4daf6b5bce174ad22ae.wav",
+    "audio_sha256": "3f21efc328d0e630b0a20619dcac31218cfc4d66daf3f4daf6b5bce174ad22ae",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-028",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-029",
+    "audio_path": "bundles/expansion/objects/905042947953275382424b530e8b092119d1523e6193ff5b5b7a8916ea161085.wav",
+    "audio_sha256": "905042947953275382424b530e8b092119d1523e6193ff5b5b7a8916ea161085",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-029",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-030",
+    "audio_path": "bundles/expansion/objects/4fd9e35dfc2b6a3cf19d06ec902fd691a6ed02c99c059a1adf704765df4214e8.wav",
+    "audio_sha256": "4fd9e35dfc2b6a3cf19d06ec902fd691a6ed02c99c059a1adf704765df4214e8",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "electric bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-030",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-031",
+    "audio_path": "bundles/expansion/objects/8069c12bff0565dc7df7bf15f6e326770a33083f6fbad872b682d26bec4b69d9.wav",
+    "audio_sha256": "8069c12bff0565dc7df7bf15f6e326770a33083f6fbad872b682d26bec4b69d9",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-031",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-032",
+    "audio_path": "bundles/expansion/objects/3ee6ef672aafdaa3a1d1402fbd04b485f4e13546b9909c688b2a04c6ed66a56e.wav",
+    "audio_sha256": "3ee6ef672aafdaa3a1d1402fbd04b485f4e13546b9909c688b2a04c6ed66a56e",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesized bass part: a low-register bass line providing the harmonic foundation. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-032",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-033",
+    "audio_path": "bundles/expansion/objects/beda161ca6dc1a7393af806e0f47053e05d1085759e8752ac7903c602c8e0188.wav",
+    "audio_sha256": "beda161ca6dc1a7393af806e0f47053e05d1085759e8752ac7903c602c8e0188",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-033",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-034",
+    "audio_path": "bundles/expansion/objects/d2c434ddbe7d6d4ea8074f507a7aad25baa3ea65d3a737f8c7f5b98e24e2853a.wav",
+    "audio_sha256": "d2c434ddbe7d6d4ea8074f507a7aad25baa3ea65d3a737f8c7f5b98e24e2853a",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-034",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-035",
+    "audio_path": "bundles/expansion/objects/5d6821ea8183af600243ed3b73f8efa14f744d7853af1047834fb030376ebd47.wav",
+    "audio_sha256": "5d6821ea8183af600243ed3b73f8efa14f744d7853af1047834fb030376ebd47",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-035",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-036",
+    "audio_path": "bundles/expansion/objects/778d0351513709171fb6fc3ed29e9687f15e15b3f53a7a27582932a22fedf0d0.wav",
+    "audio_sha256": "778d0351513709171fb6fc3ed29e9687f15e15b3f53a7a27582932a22fedf0d0",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesized bass part, performing a low-register bass line providing the harmonic foundation. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "bass",
+      "timbre": "synthesized bass"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-036",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-037",
+    "audio_path": "bundles/expansion/objects/06c77d081373d3ffa4fd69b834beeaa4d542c160d58c8f335439ffabd30071d6.wav",
+    "audio_sha256": "06c77d081373d3ffa4fd69b834beeaa4d542c160d58c8f335439ffabd30071d6",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-037",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-038",
+    "audio_path": "bundles/expansion/objects/21d1c91525a9d4b25d71f1a62d80bc0d21048a9830cfc740acd4dc0fd6f9ed3a.wav",
+    "audio_sha256": "21d1c91525a9d4b25d71f1a62d80bc0d21048a9830cfc740acd4dc0fd6f9ed3a",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-038",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-039",
+    "audio_path": "bundles/expansion/objects/aad3df9e56a610fab80ae738c0631887b3c9306e919bf883aa6e8087e511915b.wav",
+    "audio_sha256": "aad3df9e56a610fab80ae738c0631887b3c9306e919bf883aa6e8087e511915b",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-039",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-040",
+    "audio_path": "bundles/expansion/objects/10256d0e8ce113a428a079d9ad544fec45da255371cde8272c6e8b4fea53608f.wav",
+    "audio_sha256": "10256d0e8ce113a428a079d9ad544fec45da255371cde8272c6e8b4fea53608f",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-040",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-041",
+    "audio_path": "bundles/expansion/objects/081696bb0733b8c144d3441b1c882afe8771e516f241b9012bf2b7c7d656ceae.wav",
+    "audio_sha256": "081696bb0733b8c144d3441b1c882afe8771e516f241b9012bf2b7c7d656ceae",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-041",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-042",
+    "audio_path": "bundles/expansion/objects/55a0cdc168902a195a63c0c7c2563b85f4e2076e4a20ff01ed844c6c2b23e657.wav",
+    "audio_sha256": "55a0cdc168902a195a63c0c7c2563b85f4e2076e4a20ff01ed844c6c2b23e657",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-042",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-043",
+    "audio_path": "bundles/expansion/objects/ddf3b529b25a4f49790730fa6dae319bdee689d8e00bdfe1179a168577fa867b.wav",
+    "audio_sha256": "ddf3b529b25a4f49790730fa6dae319bdee689d8e00bdfe1179a168577fa867b",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-043",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-044",
+    "audio_path": "bundles/expansion/objects/2f102dabf76a8d20281e1468a7aeadf968d3ab7ef410ca515962f98ad59a924a.wav",
+    "audio_sha256": "2f102dabf76a8d20281e1468a7aeadf968d3ab7ef410ca515962f98ad59a924a",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-044",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-045",
+    "audio_path": "bundles/expansion/objects/e5c71d4d3729a39c64705f3d38c9fb04b63a1837289b39f9095a023edd1d695d.wav",
+    "audio_sha256": "e5c71d4d3729a39c64705f3d38c9fb04b63a1837289b39f9095a023edd1d695d",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-045",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-046",
+    "audio_path": "bundles/expansion/objects/d4efcf4dfeeb5dff337c2c48857c1867d7e188d8c64460cfb6c98e85feb1c8e0.wav",
+    "audio_sha256": "d4efcf4dfeeb5dff337c2c48857c1867d7e188d8c64460cfb6c98e85feb1c8e0",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-046",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-047",
+    "audio_path": "bundles/expansion/objects/60ccb69da220f71a56653f87b490f81537ed5be9d92050c188ccd1f91ebf2cad.wav",
+    "audio_sha256": "60ccb69da220f71a56653f87b490f81537ed5be9d92050c188ccd1f91ebf2cad",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-047",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-048",
+    "audio_path": "bundles/expansion/objects/d8ef30e62163d859d3901f003acceb9e0089cc076b4edd09a60080815c5e8e56.wav",
+    "audio_sha256": "d8ef30e62163d859d3901f003acceb9e0089cc076b4edd09a60080815c5e8e56",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-048",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-049",
+    "audio_path": "bundles/expansion/objects/1d971162ef3f5464acc02b40061cc089a62c2eff4fee73d3dd3af4ce3e44781f.wav",
+    "audio_sha256": "1d971162ef3f5464acc02b40061cc089a62c2eff4fee73d3dd3af4ce3e44781f",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-049",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-050",
+    "audio_path": "bundles/expansion/objects/4b23e0c5811ad7bbd2e5b24ec832ccfe38de5cb6ce30ac6a623243ce9622ddd7.wav",
+    "audio_sha256": "4b23e0c5811ad7bbd2e5b24ec832ccfe38de5cb6ce30ac6a623243ce9622ddd7",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-050",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-051",
+    "audio_path": "bundles/expansion/objects/2383f3081ec4a109b0387314beabd7980458475741c965d7734b4d8a905b5dc6.wav",
+    "audio_sha256": "2383f3081ec4a109b0387314beabd7980458475741c965d7734b4d8a905b5dc6",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-051",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-052",
+    "audio_path": "bundles/expansion/objects/0858760b00cbe0798eb7926b03391489105f7b621b20d4abb0b2237f75796a06.wav",
+    "audio_sha256": "0858760b00cbe0798eb7926b03391489105f7b621b20d4abb0b2237f75796a06",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-052",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-053",
+    "audio_path": "bundles/expansion/objects/7c64f65a02fe535190ae417ec1e2eafb4ec21455671194c0584bba525b45e9b2.wav",
+    "audio_sha256": "7c64f65a02fe535190ae417ec1e2eafb4ec21455671194c0584bba525b45e9b2",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-053",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-054",
+    "audio_path": "bundles/expansion/objects/889bec1f870e304a16a98a40d14d6af870ac5a59d1abfeb058a1f1cdf4aa3f82.wav",
+    "audio_sha256": "889bec1f870e304a16a98a40d14d6af870ac5a59d1abfeb058a1f1cdf4aa3f82",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-054",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-055",
+    "audio_path": "bundles/expansion/objects/685613499f7f0d70b97885d87ebf0e3f3590cdcb9353581a041882b259b3ac89.wav",
+    "audio_sha256": "685613499f7f0d70b97885d87ebf0e3f3590cdcb9353581a041882b259b3ac89",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-055",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-056",
+    "audio_path": "bundles/expansion/objects/6c6ad97ab6df0b1b9dd3b2e42570e6754d4634916a7efb25aa989c6963a9c511.wav",
+    "audio_sha256": "6c6ad97ab6df0b1b9dd3b2e42570e6754d4634916a7efb25aa989c6963a9c511",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-056",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-057",
+    "audio_path": "bundles/expansion/objects/aab206d552009624eeb69a1146bdf145cfb7e5981ca2b95270d496041332b9b3.wav",
+    "audio_sha256": "aab206d552009624eeb69a1146bdf145cfb7e5981ca2b95270d496041332b9b3",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-057",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-058",
+    "audio_path": "bundles/expansion/objects/07371f86ca6f77b0dd4182684b954af4b72922c7964640d0e9e746daa64f1a9c.wav",
+    "audio_sha256": "07371f86ca6f77b0dd4182684b954af4b72922c7964640d0e9e746daa64f1a9c",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-058",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-059",
+    "audio_path": "bundles/expansion/objects/cbaeda7063b6fe3b55ad28b6d18344779a627ac7a4eb5426dd27b6125d656e25.wav",
+    "audio_sha256": "cbaeda7063b6fe3b55ad28b6d18344779a627ac7a4eb5426dd27b6125d656e25",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-059",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-060",
+    "audio_path": "bundles/expansion/objects/6e8688febdb0ea916499458c0f01042bcd0676ac0ca77c611a092a82d97d7762.wav",
+    "audio_sha256": "6e8688febdb0ea916499458c0f01042bcd0676ac0ca77c611a092a82d97d7762",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-060",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-061",
+    "audio_path": "bundles/expansion/objects/e72a1cc314aa67f1e70574e0bf19545e591d199b6dda0995e5f33a0fc467704e.wav",
+    "audio_sha256": "e72a1cc314aa67f1e70574e0bf19545e591d199b6dda0995e5f33a0fc467704e",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-061",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-062",
+    "audio_path": "bundles/expansion/objects/ede8ed5ef99f6fc155d3ccafd3eb4b65fe7e507a73aa3a3da5d6f600494f5f2f.wav",
+    "audio_sha256": "ede8ed5ef99f6fc155d3ccafd3eb4b65fe7e507a73aa3a3da5d6f600494f5f2f",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated acoustic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-062",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-063",
+    "audio_path": "bundles/expansion/objects/9e5258cf242e873d6f07b312086fee31dee76d1e1a6806c951b7aaf2564f0a83.wav",
+    "audio_sha256": "9e5258cf242e873d6f07b312086fee31dee76d1e1a6806c951b7aaf2564f0a83",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-063",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-064",
+    "audio_path": "bundles/expansion/objects/001c1d893067f63cb2fc82d25dd559164ef3544b19d2fbbed63ed3ca53d0df8f.wav",
+    "audio_sha256": "001c1d893067f63cb2fc82d25dd559164ef3544b19d2fbbed63ed3ca53d0df8f",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-064",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-065",
+    "audio_path": "bundles/expansion/objects/c7bce99c9a3deeb5bfa2b47bc1f1e768a05e8308cd2d3ab46ae2398baa3ac442.wav",
+    "audio_sha256": "c7bce99c9a3deeb5bfa2b47bc1f1e768a05e8308cd2d3ab46ae2398baa3ac442",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-065",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-066",
+    "audio_path": "bundles/expansion/objects/1b6a0e6a9bf67b392c4c4e6347c134bf3ed7343864b996cee59f01665c216724.wav",
+    "audio_sha256": "1b6a0e6a9bf67b392c4c4e6347c134bf3ed7343864b996cee59f01665c216724",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated acoustic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "acoustic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-066",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-067",
+    "audio_path": "bundles/expansion/objects/9285eaa0dc98a9f3cb7563267d125b4daa8dc16458bd743288dfd9e692931c4d.wav",
+    "audio_sha256": "9285eaa0dc98a9f3cb7563267d125b4daa8dc16458bd743288dfd9e692931c4d",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-067",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-068",
+    "audio_path": "bundles/expansion/objects/12a3e1633c8c8de27a55150cf9375af89cac923cb95110aa85f2cfab3d2e5233.wav",
+    "audio_sha256": "12a3e1633c8c8de27a55150cf9375af89cac923cb95110aa85f2cfab3d2e5233",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electronic drum kit part: a percussion pattern providing the rhythmic pulse. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-068",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-069",
+    "audio_path": "bundles/expansion/objects/46fcd8a1f7d31bd8b61762043698535c8e187a748ade38830ae42a8b5609cffc.wav",
+    "audio_sha256": "46fcd8a1f7d31bd8b61762043698535c8e187a748ade38830ae42a8b5609cffc",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-069",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-070",
+    "audio_path": "bundles/expansion/objects/62ce654403d603b392ed1d5c38094fe18615a13cfaa096d92d697d4c80bb9d9e.wav",
+    "audio_sha256": "62ce654403d603b392ed1d5c38094fe18615a13cfaa096d92d697d4c80bb9d9e",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-070",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-071",
+    "audio_path": "bundles/expansion/objects/66053a9e50f0b05e9df9d27b06cd9e1d9aaf1596b42ce9dacc5cbc90236d46ea.wav",
+    "audio_sha256": "66053a9e50f0b05e9df9d27b06cd9e1d9aaf1596b42ce9dacc5cbc90236d46ea",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-071",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-072",
+    "audio_path": "bundles/expansion/objects/8bb310f52f17bdc7e064a3be4880bf277ad674dbbaed713442aa0794ebcc38e9.wav",
+    "audio_sha256": "8bb310f52f17bdc7e064a3be4880bf277ad674dbbaed713442aa0794ebcc38e9",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electronic drum kit part, performing a percussion pattern providing the rhythmic pulse. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "drums",
+      "timbre": "electronic drum kit"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-072",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-073",
+    "audio_path": "bundles/expansion/objects/99bf8da17bdc231f9dbb6ef5f179a915d5d3795b531a0447ab029e06d2a7d9ee.wav",
+    "audio_sha256": "99bf8da17bdc231f9dbb6ef5f179a915d5d3795b531a0447ab029e06d2a7d9ee",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-073",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-074",
+    "audio_path": "bundles/expansion/objects/285e3d033dbabe2e1a0aa354dd2ff3055b679459ad081d687510ac094bc452fe.wav",
+    "audio_sha256": "285e3d033dbabe2e1a0aa354dd2ff3055b679459ad081d687510ac094bc452fe",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-074",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-075",
+    "audio_path": "bundles/expansion/objects/b550f1644824df97f398090bbfdb69adb85a086476d6a0c5c89236fc7af88d81.wav",
+    "audio_sha256": "b550f1644824df97f398090bbfdb69adb85a086476d6a0c5c89236fc7af88d81",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-075",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-076",
+    "audio_path": "bundles/expansion/objects/935e8848a35144698117e35d087b797a481ab58da123995f599652537de467d8.wav",
+    "audio_sha256": "935e8848a35144698117e35d087b797a481ab58da123995f599652537de467d8",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-076",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-077",
+    "audio_path": "bundles/expansion/objects/c6c4b981d82c034434176c7a601468cf4e664e866e1c35127c12fe28e1989ce9.wav",
+    "audio_sha256": "c6c4b981d82c034434176c7a601468cf4e664e866e1c35127c12fe28e1989ce9",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-077",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-078",
+    "audio_path": "bundles/expansion/objects/bb032ce7522d46840dce193499622a9039fc0beae76a6829050ddf7436572d28.wav",
+    "audio_sha256": "bb032ce7522d46840dce193499622a9039fc0beae76a6829050ddf7436572d28",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-078",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-079",
+    "audio_path": "bundles/expansion/objects/c63d3a67f4a5d47fac054e1b4fa8565242fb62a102ee40e9ccf64f60d8af63bc.wav",
+    "audio_sha256": "c63d3a67f4a5d47fac054e1b4fa8565242fb62a102ee40e9ccf64f60d8af63bc",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-079",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-080",
+    "audio_path": "bundles/expansion/objects/25a76e4997ef34c9e103dfe5354b6645cacbfad5a01a3d2ad5f44c6a3367f4bd.wav",
+    "audio_sha256": "25a76e4997ef34c9e103dfe5354b6645cacbfad5a01a3d2ad5f44c6a3367f4bd",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-080",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-081",
+    "audio_path": "bundles/expansion/objects/1781b1a2449774da17d8a41579bf3158a0d93b64e3023ea573285c702888817c.wav",
+    "audio_sha256": "1781b1a2449774da17d8a41579bf3158a0d93b64e3023ea573285c702888817c",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-081",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-082",
+    "audio_path": "bundles/expansion/objects/f5d662659e6bbb32e14f7cb503a2e159d9c8a441b98078efe5bb527e87ef4bd6.wav",
+    "audio_sha256": "f5d662659e6bbb32e14f7cb503a2e159d9c8a441b98078efe5bb527e87ef4bd6",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-082",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-083",
+    "audio_path": "bundles/expansion/objects/8e6cfec7087e574be6b580c426024b135e47c5aa0f862728e9a76fa68a2faa66.wav",
+    "audio_sha256": "8e6cfec7087e574be6b580c426024b135e47c5aa0f862728e9a76fa68a2faa66",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-083",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-084",
+    "audio_path": "bundles/expansion/objects/7c9178a2b21e7d1d5813bd1da0d81a49ba93a41b75d3bae5d5dcd923794f9b47.wav",
+    "audio_sha256": "7c9178a2b21e7d1d5813bd1da0d81a49ba93a41b75d3bae5d5dcd923794f9b47",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-084",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-085",
+    "audio_path": "bundles/expansion/objects/c1319850cfc5701df187128d87da412dd0b0bdc3cefb3d8786a405bebad16d0b.wav",
+    "audio_sha256": "c1319850cfc5701df187128d87da412dd0b0bdc3cefb3d8786a405bebad16d0b",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-085",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-086",
+    "audio_path": "bundles/expansion/objects/4efdc312054bc2e810c15aca47e814ed17e4b066a03e3e4ffa2980d62026b610.wav",
+    "audio_sha256": "4efdc312054bc2e810c15aca47e814ed17e4b066a03e3e4ffa2980d62026b610",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-086",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-087",
+    "audio_path": "bundles/expansion/objects/358db24180371a8ed68926adc1cdcea43ddfb3414d6f3f585a400217634d1687.wav",
+    "audio_sha256": "358db24180371a8ed68926adc1cdcea43ddfb3414d6f3f585a400217634d1687",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-087",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-088",
+    "audio_path": "bundles/expansion/objects/e96ec98ab0cc9c30532a9ffd6f33c8bbed66c9be4e8bdab34e7f5f6d4cbf4191.wav",
+    "audio_sha256": "e96ec98ab0cc9c30532a9ffd6f33c8bbed66c9be4e8bdab34e7f5f6d4cbf4191",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-088",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-089",
+    "audio_path": "bundles/expansion/objects/0550a910fbbe350e46d74f3d26e0305427e9e076fa38675393271a2898b5ee24.wav",
+    "audio_sha256": "0550a910fbbe350e46d74f3d26e0305427e9e076fa38675393271a2898b5ee24",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-089",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-090",
+    "audio_path": "bundles/expansion/objects/f2c602e163352ee78756b7f900195ee45a888b7c005aa4821f98cdb7d6640c6d.wav",
+    "audio_sha256": "f2c602e163352ee78756b7f900195ee45a888b7c005aa4821f98cdb7d6640c6d",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-090",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-091",
+    "audio_path": "bundles/expansion/objects/f527ffeee78a8ee155dde2870d652d051ba29f3344131bb0c4f66c5b0eb27d03.wav",
+    "audio_sha256": "f527ffeee78a8ee155dde2870d652d051ba29f3344131bb0c4f66c5b0eb27d03",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-091",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-092",
+    "audio_path": "bundles/expansion/objects/1641275edbb5a9c1c2c0d4e8dfa986ef8f7b45a34f396302c910aef130fba99e.wav",
+    "audio_sha256": "1641275edbb5a9c1c2c0d4e8dfa986ef8f7b45a34f396302c910aef130fba99e",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-092",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-093",
+    "audio_path": "bundles/expansion/objects/45349c093bee7c54a9038d1fb2e9f1cdee95b1a960a05f23a6b58b8b698a9f03.wav",
+    "audio_sha256": "45349c093bee7c54a9038d1fb2e9f1cdee95b1a960a05f23a6b58b8b698a9f03",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-093",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-094",
+    "audio_path": "bundles/expansion/objects/eddfd736f0c3cd824567f2958c0b5e64c9002d4e974ebf4a39a530899c3ea6f7.wav",
+    "audio_sha256": "eddfd736f0c3cd824567f2958c0b5e64c9002d4e974ebf4a39a530899c3ea6f7",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-094",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-095",
+    "audio_path": "bundles/expansion/objects/0c8685115d893e18be8ad00aaa5f145469343cb1619aabaa8be5d3a060426130.wav",
+    "audio_sha256": "0c8685115d893e18be8ad00aaa5f145469343cb1619aabaa8be5d3a060426130",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-095",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-096",
+    "audio_path": "bundles/expansion/objects/2505423c45dd6c10ec3cc32953c0f62eb4cd27e1387086d381c6dac72c531596.wav",
+    "audio_sha256": "2505423c45dd6c10ec3cc32953c0f62eb4cd27e1387086d381c6dac72c531596",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-096",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-097",
+    "audio_path": "bundles/expansion/objects/e4fcaaef41fcef61478433835c6a9f25e6848e9ec15f8944c94144a98f9588b3.wav",
+    "audio_sha256": "e4fcaaef41fcef61478433835c6a9f25e6848e9ec15f8944c94144a98f9588b3",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-097",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-098",
+    "audio_path": "bundles/expansion/objects/12386db94642bb0aa6e131a87f3ef11c1cbae932812dd41db994f8d2b2f43e27.wav",
+    "audio_sha256": "12386db94642bb0aa6e131a87f3ef11c1cbae932812dd41db994f8d2b2f43e27",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated piano part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-098",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-099",
+    "audio_path": "bundles/expansion/objects/06fd9bfcfc773fa68b3cd0624afe141e3fa2a9eaee4fc2a049509909718ef08e.wav",
+    "audio_sha256": "06fd9bfcfc773fa68b3cd0624afe141e3fa2a9eaee4fc2a049509909718ef08e",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-099",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-100",
+    "audio_path": "bundles/expansion/objects/b7b22b0f115247fa97d6c5114b5be05ffe7d23728e82644d096f0dc1356635d5.wav",
+    "audio_sha256": "b7b22b0f115247fa97d6c5114b5be05ffe7d23728e82644d096f0dc1356635d5",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-100",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-101",
+    "audio_path": "bundles/expansion/objects/4265523465358ac8c921206ff5916f851c15f8f86e209ed1368f88fad9ea1dfc.wav",
+    "audio_sha256": "4265523465358ac8c921206ff5916f851c15f8f86e209ed1368f88fad9ea1dfc",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-101",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-102",
+    "audio_path": "bundles/expansion/objects/bbd0bea021eb5884c0e0ec4bc21246d70c72e3fbe0ec8453c78b3b2dc087b8a1.wav",
+    "audio_sha256": "bbd0bea021eb5884c0e0ec4bc21246d70c72e3fbe0ec8453c78b3b2dc087b8a1",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated piano part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "piano"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-102",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-103",
+    "audio_path": "bundles/expansion/objects/14721b253b5afee8825321924b2ebe6647260b8c1e4c5b61dd2c20816706820a.wav",
+    "audio_sha256": "14721b253b5afee8825321924b2ebe6647260b8c1e4c5b61dd2c20816706820a",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-103",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-104",
+    "audio_path": "bundles/expansion/objects/00b23357529c6dda453c8da3d9bec89716ad7c262cf2ecd51e7b6fa69317d84b.wav",
+    "audio_sha256": "00b23357529c6dda453c8da3d9bec89716ad7c262cf2ecd51e7b6fa69317d84b",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated synthesizer pad part: chordal accompaniment providing harmonic support. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-104",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-105",
+    "audio_path": "bundles/expansion/objects/c77f2e4900e95881b388ce26b8ea5896082e9fdc5071a93ce860cd8a84f5556e.wav",
+    "audio_sha256": "c77f2e4900e95881b388ce26b8ea5896082e9fdc5071a93ce860cd8a84f5556e",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-105",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-106",
+    "audio_path": "bundles/expansion/objects/a2e765149167ac8008d7a6dd84c9aca2ed70958505c5672fc7c6a1be79c55cc7.wav",
+    "audio_sha256": "a2e765149167ac8008d7a6dd84c9aca2ed70958505c5672fc7c6a1be79c55cc7",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-106",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-107",
+    "audio_path": "bundles/expansion/objects/1b5a64d485b482ab823b7764205502f2c814521ee17998d205c3ebbe52038c25.wav",
+    "audio_sha256": "1b5a64d485b482ab823b7764205502f2c814521ee17998d205c3ebbe52038c25",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-107",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-108",
+    "audio_path": "bundles/expansion/objects/bc69fcd3126a6bed4e25bce1fcb8c03bad5c5d4f27d9d2d883ae4b6ea94b76f9.wav",
+    "audio_sha256": "bc69fcd3126a6bed4e25bce1fcb8c03bad5c5d4f27d9d2d883ae4b6ea94b76f9",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated synthesizer pad part, performing chordal accompaniment providing harmonic support. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "keys",
+      "timbre": "synthesizer pad"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-108",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-109",
+    "audio_path": "bundles/expansion/objects/b072f6464b7b3aeeba6121a5e4244c7f697c702b6c0f526bc73e685761bd437d.wav",
+    "audio_sha256": "b072f6464b7b3aeeba6121a5e4244c7f697c702b6c0f526bc73e685761bd437d",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-109",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-110",
+    "audio_path": "bundles/expansion/objects/4a22e13f2f6c883052e9ad1a8daf96ef9dc1407b30a19dac2e2916742a05ec5a.wav",
+    "audio_sha256": "4a22e13f2f6c883052e9ad1a8daf96ef9dc1407b30a19dac2e2916742a05ec5a",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-110",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-111",
+    "audio_path": "bundles/expansion/objects/cded9570ef50832e4ec0a52ac9f9eeafb891b8fee45090c76cd124975481599e.wav",
+    "audio_sha256": "cded9570ef50832e4ec0a52ac9f9eeafb891b8fee45090c76cd124975481599e",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-111",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-112",
+    "audio_path": "bundles/expansion/objects/061c662bdbf8cd3fb9036a29ed9100cca5243c081913004d348332302f367641.wav",
+    "audio_sha256": "061c662bdbf8cd3fb9036a29ed9100cca5243c081913004d348332302f367641",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-112",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-113",
+    "audio_path": "bundles/expansion/objects/cbc6e6ea80207ff05791b8f6934e735506a41aec17421b992533df0543b1b201.wav",
+    "audio_sha256": "cbc6e6ea80207ff05791b8f6934e735506a41aec17421b992533df0543b1b201",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-113",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-114",
+    "audio_path": "bundles/expansion/objects/64681f3f49375308fd2876638886384f8b78f76fdd11a0d841cadd169a9bfd3d.wav",
+    "audio_sha256": "64681f3f49375308fd2876638886384f8b78f76fdd11a0d841cadd169a9bfd3d",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-114",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-115",
+    "audio_path": "bundles/expansion/objects/4fe69e72e007ed4dcf35f2307ce99762df8092168a12a30d82a8030109106c1c.wav",
+    "audio_sha256": "4fe69e72e007ed4dcf35f2307ce99762df8092168a12a30d82a8030109106c1c",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-115",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-116",
+    "audio_path": "bundles/expansion/objects/b92dcd8923e841898d7b6d71a676209ab5c03b5e51f32aa389e19f855f7b58ef.wav",
+    "audio_sha256": "b92dcd8923e841898d7b6d71a676209ab5c03b5e51f32aa389e19f855f7b58ef",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 80 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-116",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-117",
+    "audio_path": "bundles/expansion/objects/cdc678fa4e7e54fe6ea01e88d7186464bd1c866819a6cbddecda2c584392b165.wav",
+    "audio_sha256": "cdc678fa4e7e54fe6ea01e88d7186464bd1c866819a6cbddecda2c584392b165",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-117",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-118",
+    "audio_path": "bundles/expansion/objects/761e1db97858519276eb505dc1a111cd49f772726aff0d4be8ecb5d2413f18db.wav",
+    "audio_sha256": "761e1db97858519276eb505dc1a111cd49f772726aff0d4be8ecb5d2413f18db",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-118",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-119",
+    "audio_path": "bundles/expansion/objects/1e8eee5c869e0b4442841d6fe45746ba51c752097df917659792ead18002b539.wav",
+    "audio_sha256": "1e8eee5c869e0b4442841d6fe45746ba51c752097df917659792ead18002b539",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-119",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-120",
+    "audio_path": "bundles/expansion/objects/79f7dbca60bc4405f6a3315b7d9252ec26566b0f87629079b05e2e47598bcb27.wav",
+    "audio_sha256": "79f7dbca60bc4405f6a3315b7d9252ec26566b0f87629079b05e2e47598bcb27",
+    "labels": {
+      "bpm": 80.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 80 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-120",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-121",
+    "audio_path": "bundles/expansion/objects/03c3c2ff8bd3bb8acab0a2c95417ec6ad2d6dfb5a1e930de855c229b90063e18.wav",
+    "audio_sha256": "03c3c2ff8bd3bb8acab0a2c95417ec6ad2d6dfb5a1e930de855c229b90063e18",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-121",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-122",
+    "audio_path": "bundles/expansion/objects/0f4513bc899e0b54643b9bc0f432b312974935d81c63bb2f62e595812de71db3.wav",
+    "audio_sha256": "0f4513bc899e0b54643b9bc0f432b312974935d81c63bb2f62e595812de71db3",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-122",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-123",
+    "audio_path": "bundles/expansion/objects/d0d6f1b7d3d5764c6b34d8c65c80e07cbf137292a0eda11dfb6d2ea1c4bee40a.wav",
+    "audio_sha256": "d0d6f1b7d3d5764c6b34d8c65c80e07cbf137292a0eda11dfb6d2ea1c4bee40a",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-123",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-124",
+    "audio_path": "bundles/expansion/objects/ab000cf9fd14217cdad34f1573d74649947bb7000c21088431780f3f02735e34.wav",
+    "audio_sha256": "ab000cf9fd14217cdad34f1573d74649947bb7000c21088431780f3f02735e34",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-124",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-125",
+    "audio_path": "bundles/expansion/objects/e52e9dae1c3f519dfbbcea3ca954006434bfa8f767012504788ce39f5a4b54fc.wav",
+    "audio_sha256": "e52e9dae1c3f519dfbbcea3ca954006434bfa8f767012504788ce39f5a4b54fc",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-125",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-126",
+    "audio_path": "bundles/expansion/objects/62cf837410f9f0424d8fffbdedeb4a3a63085352671d0f86eb3fb69b1595694b.wav",
+    "audio_sha256": "62cf837410f9f0424d8fffbdedeb4a3a63085352671d0f86eb3fb69b1595694b",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-126",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-127",
+    "audio_path": "bundles/expansion/objects/62cb8bec43cc5fe36eb65abe5a1b97ff901c66432947868c79e160f8ce808f74.wav",
+    "audio_sha256": "62cb8bec43cc5fe36eb65abe5a1b97ff901c66432947868c79e160f8ce808f74",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-127",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-128",
+    "audio_path": "bundles/expansion/objects/6f3e2b8e5876e0351655f590a4bfb57aa5773b985c1685ca1ea407d4897290e1.wav",
+    "audio_sha256": "6f3e2b8e5876e0351655f590a4bfb57aa5773b985c1685ca1ea407d4897290e1",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 110 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-128",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-129",
+    "audio_path": "bundles/expansion/objects/1c04596163b1a58531bc6f9051ffd8e30f34f607a0bd9c50225d79921924955c.wav",
+    "audio_sha256": "1c04596163b1a58531bc6f9051ffd8e30f34f607a0bd9c50225d79921924955c",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-129",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-130",
+    "audio_path": "bundles/expansion/objects/ad997ee1c055b82e2c7ec4399d121e6bd395002ef1cec692a0a8cac11a5bb244.wav",
+    "audio_sha256": "ad997ee1c055b82e2c7ec4399d121e6bd395002ef1cec692a0a8cac11a5bb244",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-130",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-131",
+    "audio_path": "bundles/expansion/objects/6492de7cdfae70e550c034226e7b571bf359b9bbac259a480f046a56adb70470.wav",
+    "audio_sha256": "6492de7cdfae70e550c034226e7b571bf359b9bbac259a480f046a56adb70470",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-131",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-132",
+    "audio_path": "bundles/expansion/objects/589315c1b9075561c1a7b86701cd92d98613b705a6ac7b736684718c1ba06cc3.wav",
+    "audio_sha256": "589315c1b9075561c1a7b86701cd92d98613b705a6ac7b736684718c1ba06cc3",
+    "labels": {
+      "bpm": 110.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 110 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-132",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-133",
+    "audio_path": "bundles/expansion/objects/1601a2f951d35897a7403d0892a2a71e51ff795a5428e44105f81bb4975b3154.wav",
+    "audio_sha256": "1601a2f951d35897a7403d0892a2a71e51ff795a5428e44105f81bb4975b3154",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-133",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-134",
+    "audio_path": "bundles/expansion/objects/4d9cffd220d2c5bdbbdd13e92128595dd1522235d21c379c8a8167982c5fa44a.wav",
+    "audio_sha256": "4d9cffd220d2c5bdbbdd13e92128595dd1522235d21c379c8a8167982c5fa44a",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated electric guitar part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-134",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-135",
+    "audio_path": "bundles/expansion/objects/e7f1bb14b92c47e102acc69d4f1089cf0e0f00069d2634783988762a799aa5f6.wav",
+    "audio_sha256": "e7f1bb14b92c47e102acc69d4f1089cf0e0f00069d2634783988762a799aa5f6",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-135",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-136",
+    "audio_path": "bundles/expansion/objects/fc4d54b46bf57b553607f7ab74d55ec1736773ebf0d11c3d18ea6424b4f205aa.wav",
+    "audio_sha256": "fc4d54b46bf57b553607f7ab74d55ec1736773ebf0d11c3d18ea6424b4f205aa",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-136",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-137",
+    "audio_path": "bundles/expansion/objects/18c4a3756a84319b78514e30c9eed760a9b3c26b3c40a5fed25adced8ba090f9.wav",
+    "audio_sha256": "18c4a3756a84319b78514e30c9eed760a9b3c26b3c40a5fed25adced8ba090f9",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-137",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-138",
+    "audio_path": "bundles/expansion/objects/7d3c92cdfa771e50904f0ccb90ec45ea51898b061e2852371ae962bdc7b24a0b.wav",
+    "audio_sha256": "7d3c92cdfa771e50904f0ccb90ec45ea51898b061e2852371ae962bdc7b24a0b",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated electric guitar part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "electric guitar"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-138",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-139",
+    "audio_path": "bundles/expansion/objects/c6c654fb957b8b2f1fd709867557f7b29ebb82d8cd5975be63b6c0d18be8cdfd.wav",
+    "audio_sha256": "c6c654fb957b8b2f1fd709867557f7b29ebb82d8cd5975be63b6c0d18be8cdfd",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-139",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-140",
+    "audio_path": "bundles/expansion/objects/82b305072ccbe13a57d3b39ab4897d6e099ab97260d9b8a3bb2cd28931e0f9fe.wav",
+    "audio_sha256": "82b305072ccbe13a57d3b39ab4897d6e099ab97260d9b8a3bb2cd28931e0f9fe",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Instrumental only. A single isolated monophonic synthesizer part: a foreground melodic line carrying the main melody. Tempo: 140 BPM. No vocals, no other instruments, no full arrangement.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "A",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-140",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-141",
+    "audio_path": "bundles/expansion/objects/7492a736a17efeb6c49b3a8560cd1948c8368cbb89ba844009bfcb78e7b32dd8.wav",
+    "audio_sha256": "7492a736a17efeb6c49b3a8560cd1948c8368cbb89ba844009bfcb78e7b32dd8",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-141",
+    "seed": 42,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-142",
+    "audio_path": "bundles/expansion/objects/2c8c74b00fe8689fdb1c15ffaac304aa186394e8ced430e8cfe42d15170d7969.wav",
+    "audio_sha256": "2c8c74b00fe8689fdb1c15ffaac304aa186394e8ced430e8cfe42d15170d7969",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-142",
+    "seed": 43,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-143",
+    "audio_path": "bundles/expansion/objects/aa03cd8be855eb3c69e1cba179a04f5e5b214cc10cf29a02c0ff715b6b6a6819.wav",
+    "audio_sha256": "aa03cd8be855eb3c69e1cba179a04f5e5b214cc10cf29a02c0ff715b6b6a6819",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-143",
+    "seed": 44,
+    "source_collection": "sa3-expansion-v1"
+  },
+  {
+    "attempt_id": "expanded-144",
+    "audio_path": "bundles/expansion/objects/2969b86d727ee24c38a377f4d272b6bdb32273714f2fcacf97315ba792dfe292.wav",
+    "audio_sha256": "2969b86d727ee24c38a377f4d272b6bdb32273714f2fcacf97315ba792dfe292",
+    "labels": {
+      "bpm": 140.0,
+      "duration_seconds": 10.0,
+      "prompt": "Create ten seconds of instrumental music at 140 BPM. Use only one isolated monophonic synthesizer part, performing a foreground melodic line carrying the main melody. No singing or speech; exclude all other instruments and accompaniment.",
+      "prompt_status": "available",
+      "provenance": "prompt-derived",
+      "role": "lead",
+      "timbre": "monophonic synthesizer"
+    },
+    "prompt_template": "B",
+    "sample_id": "synthetic:sa3-expansion-v1:expanded-144",
+    "seed": 45,
+    "source_collection": "sa3-expansion-v1"
+  }
+]

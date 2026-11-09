@@ -1,0 +1,1752 @@
+{
+  "attempts": [
+    {
+      "attempt_id": "expanded-001",
+      "audio_id": "audio-expanded-001",
+      "audio_sha256": "90ed21ec99f7b08c06a9a1d8abdec8bddbd571877f114b8a175997bda86eda04",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-001",
+      "scores": {
+        "electric bass": 0.37088805728595303,
+        "synthesized bass": 0.3153221172617725
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-002",
+      "audio_id": "audio-expanded-002",
+      "audio_sha256": "495e286b404ed31134ee33cd0f8861aaa93de2d23bf8f86763b8e9a5f1ae3a10",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-002",
+      "scores": {
+        "electric bass": 0.38178420941863517,
+        "synthesized bass": 0.3017036985200572
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-003",
+      "audio_id": "audio-expanded-003",
+      "audio_sha256": "423b22ef04d7f31918caad0a4c8ecaa000ffbc5d4de4d6dafa166bb369d72ac2",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-003",
+      "scores": {
+        "electric bass": 0.36601045059474113,
+        "synthesized bass": 0.29973412919122466
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-004",
+      "audio_id": "audio-expanded-004",
+      "audio_sha256": "55372afd31bbf4c40fafb533ecf8a40436eb0500ede5e1a7404facec3e0e65ca",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-004",
+      "scores": {
+        "electric bass": 0.36569052807215346,
+        "synthesized bass": 0.29575246279996287
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-005",
+      "audio_id": "audio-expanded-005",
+      "audio_sha256": "d14a930143573018f16ca15d8ebc43a78920788419e1ae04bcdcff76a9a667aa",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-005",
+      "scores": {
+        "electric bass": 0.32879493318536795,
+        "synthesized bass": 0.2711787678584687
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-006",
+      "audio_id": "audio-expanded-006",
+      "audio_sha256": "7ecd4b713583d4d1a2e0eba3e123a6a35a68c79aadd463c66dcc91493e46f115",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-006",
+      "scores": {
+        "electric bass": 0.3929606938328183,
+        "synthesized bass": 0.3190086501017465
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-007",
+      "audio_id": "audio-expanded-007",
+      "audio_sha256": "a276ac744bc6f9690194d1b1ea76fd957a516221142c78856e866c4be0b581ff",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-007",
+      "scores": {
+        "electric bass": 0.28090180988848756,
+        "synthesized bass": 0.26241613255169594
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-008",
+      "audio_id": "audio-expanded-008",
+      "audio_sha256": "b2c32c7d0dde5474fa5eb72a9bc964555021c0aad19e85c5d563fff99d83c2a7",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-008",
+      "scores": {
+        "electric bass": 0.2562706776819835,
+        "synthesized bass": 0.22916725737943455
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-009",
+      "audio_id": "audio-expanded-009",
+      "audio_sha256": "374c3628d991464454cb28a27d9d1285b9e252d8b6c16dccbeb5acbf3e41c618",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-009",
+      "scores": {
+        "electric bass": 0.36636980796781315,
+        "synthesized bass": 0.33410866727669664
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-010",
+      "audio_id": "audio-expanded-010",
+      "audio_sha256": "92617562e85c31a52e79f6f34ace1815a80e4965cfdb2e627928ea83659fa8c8",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-010",
+      "scores": {
+        "electric bass": 0.2750086094650738,
+        "synthesized bass": 0.2649454418552463
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-011",
+      "audio_id": "audio-expanded-011",
+      "audio_sha256": "e2d3a549b765e57d4696200424b92fbaecaeb76fca6b842c650f334ce0414fc8",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-011",
+      "scores": {
+        "electric bass": 0.3084474045216247,
+        "synthesized bass": 0.2965198956034419
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-012",
+      "audio_id": "audio-expanded-012",
+      "audio_sha256": "f2021dedfc6c8e3a632dfec1481eecdcdf91b3d7802f000b40b6728c27d77df9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-012",
+      "scores": {
+        "electric bass": 0.27002506164739515,
+        "synthesized bass": 0.2580396470084023
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-013",
+      "audio_id": "audio-expanded-013",
+      "audio_sha256": "d20c06b03251bcdcd44d5730ae8fe28f98100601b094227e00503450baf8f62a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-013",
+      "scores": {
+        "electric bass": 0.30233608699772097,
+        "synthesized bass": 0.22757051774967538
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-014",
+      "audio_id": "audio-expanded-014",
+      "audio_sha256": "dbe59a451d2938cbdbac33de158ae1bcf4548c153b02b0e0b93d8658d7ad38f3",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-014",
+      "scores": {
+        "electric bass": 0.3813637491892965,
+        "synthesized bass": 0.30357214096398966
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-015",
+      "audio_id": "audio-expanded-015",
+      "audio_sha256": "8e73047fa35337e56ae33b157a674c248faafe58a5496a4623866e0364a909d2",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-015",
+      "scores": {
+        "electric bass": 0.349887085179296,
+        "synthesized bass": 0.27923572877635333
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-016",
+      "audio_id": "audio-expanded-016",
+      "audio_sha256": "acbfe13eb7982c2f0f1293279d81a8b3050b87997fa38177be4432b125d09dc0",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-016",
+      "scores": {
+        "electric bass": 0.36646978153627896,
+        "synthesized bass": 0.3104257910552181
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-017",
+      "audio_id": "audio-expanded-017",
+      "audio_sha256": "31e31a283462fcf7ee8f0bc78e7d38d67900694b83fd5b133835dc816bdca89e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-017",
+      "scores": {
+        "electric bass": 0.32933503013750953,
+        "synthesized bass": 0.2526969274969233
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-018",
+      "audio_id": "audio-expanded-018",
+      "audio_sha256": "cf52e6a0ca5c66faf2177f4a31798377f3041ae1672fab2ebe10962fbcf2fdd9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-018",
+      "scores": {
+        "electric bass": 0.30285925571797595,
+        "synthesized bass": 0.24997525112419483
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-019",
+      "audio_id": "audio-expanded-019",
+      "audio_sha256": "178a8666046a6736d2e3d2635ce70994973d27df8be8ec45f3b6f355e03cec8c",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-019",
+      "scores": {
+        "electric bass": 0.2674141162521833,
+        "synthesized bass": 0.250253943642561
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-020",
+      "audio_id": "audio-expanded-020",
+      "audio_sha256": "9ed1f6d5c967d7a5b1b497c53f7471c616bf50ff59f1750a8aa514a9cc93b4a1",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-020",
+      "scores": {
+        "electric bass": 0.3078891061494747,
+        "synthesized bass": 0.2985528505298313
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-021",
+      "audio_id": "audio-expanded-021",
+      "audio_sha256": "443b5a813ef418079844a6643daaf6bf0b438a29c0602a84a9034d2492818b63",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-021",
+      "scores": {
+        "electric bass": 0.30687468845625826,
+        "synthesized bass": 0.2643900342748092
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-022",
+      "audio_id": "audio-expanded-022",
+      "audio_sha256": "7c71b14d85015323deda92f1db178a7f09dbc0b99a133e1cf37a515e9e395547",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-022",
+      "scores": {
+        "electric bass": 0.22040254620075084,
+        "synthesized bass": 0.20595355593681638
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-023",
+      "audio_id": "audio-expanded-023",
+      "audio_sha256": "ee676c251db219f5840f30a9a8d0afc6d886a7ffdd3f803f3c07ec5e08add38d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-023",
+      "scores": {
+        "electric bass": 0.2633044675555578,
+        "synthesized bass": 0.2643866052034932
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-024",
+      "audio_id": "audio-expanded-024",
+      "audio_sha256": "b5bad42085e9bcff62f38918a61275fb37c48970fadb732ffe10bdfd9e722a3d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-024",
+      "scores": {
+        "electric bass": 0.25830115501300643,
+        "synthesized bass": 0.23411782191271563
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-025",
+      "audio_id": "audio-expanded-025",
+      "audio_sha256": "dc326d57312ccf919e9ee691bb99768c5b7744b9956dc76832a73d2c757325b2",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-025",
+      "scores": {
+        "electric bass": 0.37606116129658324,
+        "synthesized bass": 0.31950316766081543
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-026",
+      "audio_id": "audio-expanded-026",
+      "audio_sha256": "2046a4c93b2cda1fc6465d78976545aef6dadb84828d06e1589b31033ace9307",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-026",
+      "scores": {
+        "electric bass": 0.3969962865678988,
+        "synthesized bass": 0.31946004936977834
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-027",
+      "audio_id": "audio-expanded-027",
+      "audio_sha256": "3fbcb4bc84765a47a1335dd3b501910c878278df667bfea0b23ba635742ab115",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-027",
+      "scores": {
+        "electric bass": 0.31923392105415993,
+        "synthesized bass": 0.24941224061183592
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-028",
+      "audio_id": "audio-expanded-028",
+      "audio_sha256": "3f21efc328d0e630b0a20619dcac31218cfc4d66daf3f4daf6b5bce174ad22ae",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-028",
+      "scores": {
+        "electric bass": 0.3496871660330032,
+        "synthesized bass": 0.2785622540738152
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-029",
+      "audio_id": "audio-expanded-029",
+      "audio_sha256": "905042947953275382424b530e8b092119d1523e6193ff5b5b7a8916ea161085",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-029",
+      "scores": {
+        "electric bass": 0.3407025056743395,
+        "synthesized bass": 0.2681104714505937
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-030",
+      "audio_id": "audio-expanded-030",
+      "audio_sha256": "4fd9e35dfc2b6a3cf19d06ec902fd691a6ed02c99c059a1adf704765df4214e8",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-030",
+      "scores": {
+        "electric bass": 0.3552720175273709,
+        "synthesized bass": 0.2711031619490461
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-031",
+      "audio_id": "audio-expanded-031",
+      "audio_sha256": "8069c12bff0565dc7df7bf15f6e326770a33083f6fbad872b682d26bec4b69d9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-031",
+      "scores": {
+        "electric bass": 0.3029428792912685,
+        "synthesized bass": 0.28338909920157307
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-032",
+      "audio_id": "audio-expanded-032",
+      "audio_sha256": "3ee6ef672aafdaa3a1d1402fbd04b485f4e13546b9909c688b2a04c6ed66a56e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-032",
+      "scores": {
+        "electric bass": 0.3190121973776973,
+        "synthesized bass": 0.24584963644293137
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-033",
+      "audio_id": "audio-expanded-033",
+      "audio_sha256": "beda161ca6dc1a7393af806e0f47053e05d1085759e8752ac7903c602c8e0188",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-033",
+      "scores": {
+        "electric bass": 0.11034173637989836,
+        "synthesized bass": 0.10941833324670397
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-034",
+      "audio_id": "audio-expanded-034",
+      "audio_sha256": "d2c434ddbe7d6d4ea8074f507a7aad25baa3ea65d3a737f8c7f5b98e24e2853a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-034",
+      "scores": {
+        "electric bass": 0.1660092393759916,
+        "synthesized bass": 0.17199154588470356
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-035",
+      "audio_id": "audio-expanded-035",
+      "audio_sha256": "5d6821ea8183af600243ed3b73f8efa14f744d7853af1047834fb030376ebd47",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-035",
+      "scores": {
+        "electric bass": 0.2581332456243883,
+        "synthesized bass": 0.27965795383811703
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-036",
+      "audio_id": "audio-expanded-036",
+      "audio_sha256": "778d0351513709171fb6fc3ed29e9687f15e15b3f53a7a27582932a22fedf0d0",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-036",
+      "scores": {
+        "electric bass": 0.2499905927107728,
+        "synthesized bass": 0.2207560907548887
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-037",
+      "audio_id": "audio-expanded-037",
+      "audio_sha256": "06c77d081373d3ffa4fd69b834beeaa4d542c160d58c8f335439ffabd30071d6",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-037",
+      "scores": {
+        "acoustic drum kit": 0.29807018800651736,
+        "electronic drum kit": 0.21666487572288431
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-038",
+      "audio_id": "audio-expanded-038",
+      "audio_sha256": "21d1c91525a9d4b25d71f1a62d80bc0d21048a9830cfc740acd4dc0fd6f9ed3a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-038",
+      "scores": {
+        "acoustic drum kit": 0.24265030961606654,
+        "electronic drum kit": 0.20695733804367655
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-039",
+      "audio_id": "audio-expanded-039",
+      "audio_sha256": "aad3df9e56a610fab80ae738c0631887b3c9306e919bf883aa6e8087e511915b",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-039",
+      "scores": {
+        "acoustic drum kit": 0.33727543923889824,
+        "electronic drum kit": 0.27676596411428717
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-040",
+      "audio_id": "audio-expanded-040",
+      "audio_sha256": "10256d0e8ce113a428a079d9ad544fec45da255371cde8272c6e8b4fea53608f",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-040",
+      "scores": {
+        "acoustic drum kit": 0.28176223815327534,
+        "electronic drum kit": 0.2222339222409594
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-041",
+      "audio_id": "audio-expanded-041",
+      "audio_sha256": "081696bb0733b8c144d3441b1c882afe8771e516f241b9012bf2b7c7d656ceae",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-041",
+      "scores": {
+        "acoustic drum kit": 0.36969502782936775,
+        "electronic drum kit": 0.3109733623184796
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-042",
+      "audio_id": "audio-expanded-042",
+      "audio_sha256": "55a0cdc168902a195a63c0c7c2563b85f4e2076e4a20ff01ed844c6c2b23e657",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-042",
+      "scores": {
+        "acoustic drum kit": 0.27460459245567814,
+        "electronic drum kit": 0.22632926023967198
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-043",
+      "audio_id": "audio-expanded-043",
+      "audio_sha256": "ddf3b529b25a4f49790730fa6dae319bdee689d8e00bdfe1179a168577fa867b",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-043",
+      "scores": {
+        "acoustic drum kit": 0.3235649073407656,
+        "electronic drum kit": 0.37792868690482373
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-044",
+      "audio_id": "audio-expanded-044",
+      "audio_sha256": "2f102dabf76a8d20281e1468a7aeadf968d3ab7ef410ca515962f98ad59a924a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-044",
+      "scores": {
+        "acoustic drum kit": 0.3599645446343995,
+        "electronic drum kit": 0.3664806311268911
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-045",
+      "audio_id": "audio-expanded-045",
+      "audio_sha256": "e5c71d4d3729a39c64705f3d38c9fb04b63a1837289b39f9095a023edd1d695d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-045",
+      "scores": {
+        "acoustic drum kit": 0.3540466350094499,
+        "electronic drum kit": 0.3501634885286581
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-046",
+      "audio_id": "audio-expanded-046",
+      "audio_sha256": "d4efcf4dfeeb5dff337c2c48857c1867d7e188d8c64460cfb6c98e85feb1c8e0",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-046",
+      "scores": {
+        "acoustic drum kit": 0.38852897126090447,
+        "electronic drum kit": 0.29624207957295984
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-047",
+      "audio_id": "audio-expanded-047",
+      "audio_sha256": "60ccb69da220f71a56653f87b490f81537ed5be9d92050c188ccd1f91ebf2cad",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-047",
+      "scores": {
+        "acoustic drum kit": 0.3725005087466495,
+        "electronic drum kit": 0.4480297597656463
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-048",
+      "audio_id": "audio-expanded-048",
+      "audio_sha256": "d8ef30e62163d859d3901f003acceb9e0089cc076b4edd09a60080815c5e8e56",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-048",
+      "scores": {
+        "acoustic drum kit": 0.34336439187312007,
+        "electronic drum kit": 0.31758834958042004
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-049",
+      "audio_id": "audio-expanded-049",
+      "audio_sha256": "1d971162ef3f5464acc02b40061cc089a62c2eff4fee73d3dd3af4ce3e44781f",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-049",
+      "scores": {
+        "acoustic drum kit": 0.2843617300393997,
+        "electronic drum kit": 0.2247437711548613
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-050",
+      "audio_id": "audio-expanded-050",
+      "audio_sha256": "4b23e0c5811ad7bbd2e5b24ec832ccfe38de5cb6ce30ac6a623243ce9622ddd7",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-050",
+      "scores": {
+        "acoustic drum kit": 0.32347936424036006,
+        "electronic drum kit": 0.2660289848174475
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-051",
+      "audio_id": "audio-expanded-051",
+      "audio_sha256": "2383f3081ec4a109b0387314beabd7980458475741c965d7734b4d8a905b5dc6",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-051",
+      "scores": {
+        "acoustic drum kit": 0.23840106818460766,
+        "electronic drum kit": 0.19415211253289041
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-052",
+      "audio_id": "audio-expanded-052",
+      "audio_sha256": "0858760b00cbe0798eb7926b03391489105f7b621b20d4abb0b2237f75796a06",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-052",
+      "scores": {
+        "acoustic drum kit": 0.2954881805882077,
+        "electronic drum kit": 0.25353635118935236
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-053",
+      "audio_id": "audio-expanded-053",
+      "audio_sha256": "7c64f65a02fe535190ae417ec1e2eafb4ec21455671194c0584bba525b45e9b2",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-053",
+      "scores": {
+        "acoustic drum kit": 0.270838539901103,
+        "electronic drum kit": 0.19426665762341755
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-054",
+      "audio_id": "audio-expanded-054",
+      "audio_sha256": "889bec1f870e304a16a98a40d14d6af870ac5a59d1abfeb058a1f1cdf4aa3f82",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-054",
+      "scores": {
+        "acoustic drum kit": 0.32895429629989104,
+        "electronic drum kit": 0.2738969268233742
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-055",
+      "audio_id": "audio-expanded-055",
+      "audio_sha256": "685613499f7f0d70b97885d87ebf0e3f3590cdcb9353581a041882b259b3ac89",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-055",
+      "scores": {
+        "acoustic drum kit": 0.33884682711719166,
+        "electronic drum kit": 0.26569010810566995
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-056",
+      "audio_id": "audio-expanded-056",
+      "audio_sha256": "6c6ad97ab6df0b1b9dd3b2e42570e6754d4634916a7efb25aa989c6963a9c511",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-056",
+      "scores": {
+        "acoustic drum kit": 0.35403844202782986,
+        "electronic drum kit": 0.4073801724983337
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-057",
+      "audio_id": "audio-expanded-057",
+      "audio_sha256": "aab206d552009624eeb69a1146bdf145cfb7e5981ca2b95270d496041332b9b3",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-057",
+      "scores": {
+        "acoustic drum kit": 0.3980675438889,
+        "electronic drum kit": 0.40862554597670564
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-058",
+      "audio_id": "audio-expanded-058",
+      "audio_sha256": "07371f86ca6f77b0dd4182684b954af4b72922c7964640d0e9e746daa64f1a9c",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-058",
+      "scores": {
+        "acoustic drum kit": 0.39085591867365455,
+        "electronic drum kit": 0.33711727031164296
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-059",
+      "audio_id": "audio-expanded-059",
+      "audio_sha256": "cbaeda7063b6fe3b55ad28b6d18344779a627ac7a4eb5426dd27b6125d656e25",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-059",
+      "scores": {
+        "acoustic drum kit": 0.35679471968269855,
+        "electronic drum kit": 0.3788048994567553
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-060",
+      "audio_id": "audio-expanded-060",
+      "audio_sha256": "6e8688febdb0ea916499458c0f01042bcd0676ac0ca77c611a092a82d97d7762",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-060",
+      "scores": {
+        "acoustic drum kit": 0.4359057815925833,
+        "electronic drum kit": 0.4567765267792007
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-061",
+      "audio_id": "audio-expanded-061",
+      "audio_sha256": "e72a1cc314aa67f1e70574e0bf19545e591d199b6dda0995e5f33a0fc467704e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-061",
+      "scores": {
+        "acoustic drum kit": 0.3172374704747793,
+        "electronic drum kit": 0.2576802417473489
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-062",
+      "audio_id": "audio-expanded-062",
+      "audio_sha256": "ede8ed5ef99f6fc155d3ccafd3eb4b65fe7e507a73aa3a3da5d6f600494f5f2f",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-062",
+      "scores": {
+        "acoustic drum kit": 0.32416899769687313,
+        "electronic drum kit": 0.283664662771956
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-063",
+      "audio_id": "audio-expanded-063",
+      "audio_sha256": "9e5258cf242e873d6f07b312086fee31dee76d1e1a6806c951b7aaf2564f0a83",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-063",
+      "scores": {
+        "acoustic drum kit": 0.29619854213386937,
+        "electronic drum kit": 0.2375774346903354
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-064",
+      "audio_id": "audio-expanded-064",
+      "audio_sha256": "001c1d893067f63cb2fc82d25dd559164ef3544b19d2fbbed63ed3ca53d0df8f",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-064",
+      "scores": {
+        "acoustic drum kit": 0.3493871946179411,
+        "electronic drum kit": 0.2900208197774251
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-065",
+      "audio_id": "audio-expanded-065",
+      "audio_sha256": "c7bce99c9a3deeb5bfa2b47bc1f1e768a05e8308cd2d3ab46ae2398baa3ac442",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-065",
+      "scores": {
+        "acoustic drum kit": 0.37576108823100657,
+        "electronic drum kit": 0.3231999909590536
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-066",
+      "audio_id": "audio-expanded-066",
+      "audio_sha256": "1b6a0e6a9bf67b392c4c4e6347c134bf3ed7343864b996cee59f01665c216724",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-066",
+      "scores": {
+        "acoustic drum kit": 0.31184792412962414,
+        "electronic drum kit": 0.2801604785172687
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-067",
+      "audio_id": "audio-expanded-067",
+      "audio_sha256": "9285eaa0dc98a9f3cb7563267d125b4daa8dc16458bd743288dfd9e692931c4d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-067",
+      "scores": {
+        "acoustic drum kit": 0.3235568054223308,
+        "electronic drum kit": 0.435523016742014
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-068",
+      "audio_id": "audio-expanded-068",
+      "audio_sha256": "12a3e1633c8c8de27a55150cf9375af89cac923cb95110aa85f2cfab3d2e5233",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-068",
+      "scores": {
+        "acoustic drum kit": 0.30732425545895103,
+        "electronic drum kit": 0.37373419624341603
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-069",
+      "audio_id": "audio-expanded-069",
+      "audio_sha256": "46fcd8a1f7d31bd8b61762043698535c8e187a748ade38830ae42a8b5609cffc",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-069",
+      "scores": {
+        "acoustic drum kit": 0.2714276084258101,
+        "electronic drum kit": 0.3524724043171678
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-070",
+      "audio_id": "audio-expanded-070",
+      "audio_sha256": "62ce654403d603b392ed1d5c38094fe18615a13cfaa096d92d697d4c80bb9d9e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-070",
+      "scores": {
+        "acoustic drum kit": 0.2786297229942226,
+        "electronic drum kit": 0.3329851570080189
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-071",
+      "audio_id": "audio-expanded-071",
+      "audio_sha256": "66053a9e50f0b05e9df9d27b06cd9e1d9aaf1596b42ce9dacc5cbc90236d46ea",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-071",
+      "scores": {
+        "acoustic drum kit": 0.3261828212226361,
+        "electronic drum kit": 0.4259160061387147
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-072",
+      "audio_id": "audio-expanded-072",
+      "audio_sha256": "8bb310f52f17bdc7e064a3be4880bf277ad674dbbaed713442aa0794ebcc38e9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-072",
+      "scores": {
+        "acoustic drum kit": 0.38701034382475014,
+        "electronic drum kit": 0.4425075794406794
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-073",
+      "audio_id": "audio-expanded-073",
+      "audio_sha256": "99bf8da17bdc231f9dbb6ef5f179a915d5d3795b531a0447ab029e06d2a7d9ee",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-073",
+      "scores": {
+        "piano": 0.3547180673109142,
+        "synthesizer pad": 0.22165457913323194
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-074",
+      "audio_id": "audio-expanded-074",
+      "audio_sha256": "285e3d033dbabe2e1a0aa354dd2ff3055b679459ad081d687510ac094bc452fe",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-074",
+      "scores": {
+        "piano": 0.37469825077765384,
+        "synthesizer pad": 0.27115019033943405
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-075",
+      "audio_id": "audio-expanded-075",
+      "audio_sha256": "b550f1644824df97f398090bbfdb69adb85a086476d6a0c5c89236fc7af88d81",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-075",
+      "scores": {
+        "piano": 0.36130617745055704,
+        "synthesizer pad": 0.2135176293587573
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-076",
+      "audio_id": "audio-expanded-076",
+      "audio_sha256": "935e8848a35144698117e35d087b797a481ab58da123995f599652537de467d8",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-076",
+      "scores": {
+        "piano": 0.3784891211703794,
+        "synthesizer pad": 0.23528040883247603
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-077",
+      "audio_id": "audio-expanded-077",
+      "audio_sha256": "c6c4b981d82c034434176c7a601468cf4e664e866e1c35127c12fe28e1989ce9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-077",
+      "scores": {
+        "piano": 0.4013462745269585,
+        "synthesizer pad": 0.2532963226223706
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-078",
+      "audio_id": "audio-expanded-078",
+      "audio_sha256": "bb032ce7522d46840dce193499622a9039fc0beae76a6829050ddf7436572d28",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-078",
+      "scores": {
+        "piano": 0.41462846400094266,
+        "synthesizer pad": 0.26161313134315967
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-079",
+      "audio_id": "audio-expanded-079",
+      "audio_sha256": "c63d3a67f4a5d47fac054e1b4fa8565242fb62a102ee40e9ccf64f60d8af63bc",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-079",
+      "scores": {
+        "piano": 0.2359241296821845,
+        "synthesizer pad": 0.39983193958772745
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-080",
+      "audio_id": "audio-expanded-080",
+      "audio_sha256": "25a76e4997ef34c9e103dfe5354b6645cacbfad5a01a3d2ad5f44c6a3367f4bd",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-080",
+      "scores": {
+        "piano": 0.17350939689150205,
+        "synthesizer pad": 0.36097535989097135
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-081",
+      "audio_id": "audio-expanded-081",
+      "audio_sha256": "1781b1a2449774da17d8a41579bf3158a0d93b64e3023ea573285c702888817c",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-081",
+      "scores": {
+        "piano": 0.18104954285135466,
+        "synthesizer pad": 0.33256802907840693
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-082",
+      "audio_id": "audio-expanded-082",
+      "audio_sha256": "f5d662659e6bbb32e14f7cb503a2e159d9c8a441b98078efe5bb527e87ef4bd6",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-082",
+      "scores": {
+        "piano": 0.19445412443980115,
+        "synthesizer pad": 0.3451504224607066
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-083",
+      "audio_id": "audio-expanded-083",
+      "audio_sha256": "8e6cfec7087e574be6b580c426024b135e47c5aa0f862728e9a76fa68a2faa66",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-083",
+      "scores": {
+        "piano": 0.20599738302827678,
+        "synthesizer pad": 0.3979934939840959
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-084",
+      "audio_id": "audio-expanded-084",
+      "audio_sha256": "7c9178a2b21e7d1d5813bd1da0d81a49ba93a41b75d3bae5d5dcd923794f9b47",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-084",
+      "scores": {
+        "piano": 0.1875742675080581,
+        "synthesizer pad": 0.29797439916420776
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-085",
+      "audio_id": "audio-expanded-085",
+      "audio_sha256": "c1319850cfc5701df187128d87da412dd0b0bdc3cefb3d8786a405bebad16d0b",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-085",
+      "scores": {
+        "piano": 0.34762083524739495,
+        "synthesizer pad": 0.24372847495997943
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-086",
+      "audio_id": "audio-expanded-086",
+      "audio_sha256": "4efdc312054bc2e810c15aca47e814ed17e4b066a03e3e4ffa2980d62026b610",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-086",
+      "scores": {
+        "piano": 0.36801504133402163,
+        "synthesizer pad": 0.24838031611732247
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-087",
+      "audio_id": "audio-expanded-087",
+      "audio_sha256": "358db24180371a8ed68926adc1cdcea43ddfb3414d6f3f585a400217634d1687",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-087",
+      "scores": {
+        "piano": 0.4560919763972394,
+        "synthesizer pad": 0.3203408915916371
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-088",
+      "audio_id": "audio-expanded-088",
+      "audio_sha256": "e96ec98ab0cc9c30532a9ffd6f33c8bbed66c9be4e8bdab34e7f5f6d4cbf4191",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-088",
+      "scores": {
+        "piano": 0.433805620103065,
+        "synthesizer pad": 0.2718819432991531
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-089",
+      "audio_id": "audio-expanded-089",
+      "audio_sha256": "0550a910fbbe350e46d74f3d26e0305427e9e076fa38675393271a2898b5ee24",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-089",
+      "scores": {
+        "piano": 0.4316834823162653,
+        "synthesizer pad": 0.31655588461621775
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-090",
+      "audio_id": "audio-expanded-090",
+      "audio_sha256": "f2c602e163352ee78756b7f900195ee45a888b7c005aa4821f98cdb7d6640c6d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-090",
+      "scores": {
+        "piano": 0.3981463616054389,
+        "synthesizer pad": 0.22143885318612208
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-091",
+      "audio_id": "audio-expanded-091",
+      "audio_sha256": "f527ffeee78a8ee155dde2870d652d051ba29f3344131bb0c4f66c5b0eb27d03",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-091",
+      "scores": {
+        "piano": 0.2528499901662319,
+        "synthesizer pad": 0.4183892156495954
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-092",
+      "audio_id": "audio-expanded-092",
+      "audio_sha256": "1641275edbb5a9c1c2c0d4e8dfa986ef8f7b45a34f396302c910aef130fba99e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-092",
+      "scores": {
+        "piano": 0.1486237718469596,
+        "synthesizer pad": 0.32675201727619135
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-093",
+      "audio_id": "audio-expanded-093",
+      "audio_sha256": "45349c093bee7c54a9038d1fb2e9f1cdee95b1a960a05f23a6b58b8b698a9f03",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-093",
+      "scores": {
+        "piano": 0.1412247773311442,
+        "synthesizer pad": 0.273959941407802
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-094",
+      "audio_id": "audio-expanded-094",
+      "audio_sha256": "eddfd736f0c3cd824567f2958c0b5e64c9002d4e974ebf4a39a530899c3ea6f7",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-094",
+      "scores": {
+        "piano": 0.18190367159782617,
+        "synthesizer pad": 0.31900290436752765
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-095",
+      "audio_id": "audio-expanded-095",
+      "audio_sha256": "0c8685115d893e18be8ad00aaa5f145469343cb1619aabaa8be5d3a060426130",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-095",
+      "scores": {
+        "piano": 0.22144535413048336,
+        "synthesizer pad": 0.40160268027625035
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-096",
+      "audio_id": "audio-expanded-096",
+      "audio_sha256": "2505423c45dd6c10ec3cc32953c0f62eb4cd27e1387086d381c6dac72c531596",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-096",
+      "scores": {
+        "piano": 0.14324836343798925,
+        "synthesizer pad": 0.28499933622415863
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-097",
+      "audio_id": "audio-expanded-097",
+      "audio_sha256": "e4fcaaef41fcef61478433835c6a9f25e6848e9ec15f8944c94144a98f9588b3",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-097",
+      "scores": {
+        "piano": 0.3828158088688807,
+        "synthesizer pad": 0.2551297122500542
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-098",
+      "audio_id": "audio-expanded-098",
+      "audio_sha256": "12386db94642bb0aa6e131a87f3ef11c1cbae932812dd41db994f8d2b2f43e27",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-098",
+      "scores": {
+        "piano": 0.40536745214550696,
+        "synthesizer pad": 0.293003164890888
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-099",
+      "audio_id": "audio-expanded-099",
+      "audio_sha256": "06fd9bfcfc773fa68b3cd0624afe141e3fa2a9eaee4fc2a049509909718ef08e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-099",
+      "scores": {
+        "piano": 0.37419695621536075,
+        "synthesizer pad": 0.22378456229352023
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-100",
+      "audio_id": "audio-expanded-100",
+      "audio_sha256": "b7b22b0f115247fa97d6c5114b5be05ffe7d23728e82644d096f0dc1356635d5",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-100",
+      "scores": {
+        "piano": 0.4387392051432187,
+        "synthesizer pad": 0.28757811579270964
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-101",
+      "audio_id": "audio-expanded-101",
+      "audio_sha256": "4265523465358ac8c921206ff5916f851c15f8f86e209ed1368f88fad9ea1dfc",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-101",
+      "scores": {
+        "piano": 0.354087807114709,
+        "synthesizer pad": 0.20291612847652135
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-102",
+      "audio_id": "audio-expanded-102",
+      "audio_sha256": "bbd0bea021eb5884c0e0ec4bc21246d70c72e3fbe0ec8453c78b3b2dc087b8a1",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-102",
+      "scores": {
+        "piano": 0.39408662753578594,
+        "synthesizer pad": 0.24507995049283182
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-103",
+      "audio_id": "audio-expanded-103",
+      "audio_sha256": "14721b253b5afee8825321924b2ebe6647260b8c1e4c5b61dd2c20816706820a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-103",
+      "scores": {
+        "piano": 0.23029080220400872,
+        "synthesizer pad": 0.3958638183679501
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-104",
+      "audio_id": "audio-expanded-104",
+      "audio_sha256": "00b23357529c6dda453c8da3d9bec89716ad7c262cf2ecd51e7b6fa69317d84b",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-104",
+      "scores": {
+        "piano": 0.18829206286717798,
+        "synthesizer pad": 0.38296482179427094
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-105",
+      "audio_id": "audio-expanded-105",
+      "audio_sha256": "c77f2e4900e95881b388ce26b8ea5896082e9fdc5071a93ce860cd8a84f5556e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-105",
+      "scores": {
+        "piano": 0.19383159388600466,
+        "synthesizer pad": 0.3905960738588613
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-106",
+      "audio_id": "audio-expanded-106",
+      "audio_sha256": "a2e765149167ac8008d7a6dd84c9aca2ed70958505c5672fc7c6a1be79c55cc7",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-106",
+      "scores": {
+        "piano": 0.23920071464782527,
+        "synthesizer pad": 0.40586328954157735
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-107",
+      "audio_id": "audio-expanded-107",
+      "audio_sha256": "1b5a64d485b482ab823b7764205502f2c814521ee17998d205c3ebbe52038c25",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-107",
+      "scores": {
+        "piano": 0.22362244461243955,
+        "synthesizer pad": 0.4275010407876505
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-108",
+      "audio_id": "audio-expanded-108",
+      "audio_sha256": "bc69fcd3126a6bed4e25bce1fcb8c03bad5c5d4f27d9d2d883ae4b6ea94b76f9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-108",
+      "scores": {
+        "piano": 0.2243646643674962,
+        "synthesizer pad": 0.4168875594199955
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-109",
+      "audio_id": "audio-expanded-109",
+      "audio_sha256": "b072f6464b7b3aeeba6121a5e4244c7f697c702b6c0f526bc73e685761bd437d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-109",
+      "scores": {
+        "electric guitar": 0.4901334251308461,
+        "monophonic synthesizer": 0.25527788608745405
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-110",
+      "audio_id": "audio-expanded-110",
+      "audio_sha256": "4a22e13f2f6c883052e9ad1a8daf96ef9dc1407b30a19dac2e2916742a05ec5a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-110",
+      "scores": {
+        "electric guitar": 0.5157589727406795,
+        "monophonic synthesizer": 0.27494343550292677
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-111",
+      "audio_id": "audio-expanded-111",
+      "audio_sha256": "cded9570ef50832e4ec0a52ac9f9eeafb891b8fee45090c76cd124975481599e",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-111",
+      "scores": {
+        "electric guitar": 0.45226998075168734,
+        "monophonic synthesizer": 0.11824904331550365
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-112",
+      "audio_id": "audio-expanded-112",
+      "audio_sha256": "061c662bdbf8cd3fb9036a29ed9100cca5243c081913004d348332302f367641",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-112",
+      "scores": {
+        "electric guitar": 0.48157354077772585,
+        "monophonic synthesizer": 0.18137235569356325
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-113",
+      "audio_id": "audio-expanded-113",
+      "audio_sha256": "cbc6e6ea80207ff05791b8f6934e735506a41aec17421b992533df0543b1b201",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-113",
+      "scores": {
+        "electric guitar": 0.4621804906908897,
+        "monophonic synthesizer": 0.12806089977266122
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-114",
+      "audio_id": "audio-expanded-114",
+      "audio_sha256": "64681f3f49375308fd2876638886384f8b78f76fdd11a0d841cadd169a9bfd3d",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-114",
+      "scores": {
+        "electric guitar": 0.471424007543065,
+        "monophonic synthesizer": 0.13166295922197405
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-115",
+      "audio_id": "audio-expanded-115",
+      "audio_sha256": "4fe69e72e007ed4dcf35f2307ce99762df8092168a12a30d82a8030109106c1c",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-115",
+      "scores": {
+        "electric guitar": 0.3226561417796909,
+        "monophonic synthesizer": 0.4560371616803607
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-116",
+      "audio_id": "audio-expanded-116",
+      "audio_sha256": "b92dcd8923e841898d7b6d71a676209ab5c03b5e51f32aa389e19f855f7b58ef",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-116",
+      "scores": {
+        "electric guitar": 0.34274450723042216,
+        "monophonic synthesizer": 0.42447315299929966
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-117",
+      "audio_id": "audio-expanded-117",
+      "audio_sha256": "cdc678fa4e7e54fe6ea01e88d7186464bd1c866819a6cbddecda2c584392b165",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-117",
+      "scores": {
+        "electric guitar": 0.33394519928228517,
+        "monophonic synthesizer": 0.31623146946064035
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-118",
+      "audio_id": "audio-expanded-118",
+      "audio_sha256": "761e1db97858519276eb505dc1a111cd49f772726aff0d4be8ecb5d2413f18db",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-118",
+      "scores": {
+        "electric guitar": 0.3010191863975429,
+        "monophonic synthesizer": 0.44533560365275465
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-119",
+      "audio_id": "audio-expanded-119",
+      "audio_sha256": "1e8eee5c869e0b4442841d6fe45746ba51c752097df917659792ead18002b539",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-119",
+      "scores": {
+        "electric guitar": 0.30567059969540944,
+        "monophonic synthesizer": 0.43939365795024876
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-120",
+      "audio_id": "audio-expanded-120",
+      "audio_sha256": "79f7dbca60bc4405f6a3315b7d9252ec26566b0f87629079b05e2e47598bcb27",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-120",
+      "scores": {
+        "electric guitar": 0.37180913849235886,
+        "monophonic synthesizer": 0.40500251115961583
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-121",
+      "audio_id": "audio-expanded-121",
+      "audio_sha256": "03c3c2ff8bd3bb8acab0a2c95417ec6ad2d6dfb5a1e930de855c229b90063e18",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-121",
+      "scores": {
+        "electric guitar": 0.44087686726986663,
+        "monophonic synthesizer": 0.23960025033828686
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-122",
+      "audio_id": "audio-expanded-122",
+      "audio_sha256": "0f4513bc899e0b54643b9bc0f432b312974935d81c63bb2f62e595812de71db3",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-122",
+      "scores": {
+        "electric guitar": 0.540375020739976,
+        "monophonic synthesizer": 0.2937497637977299
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-123",
+      "audio_id": "audio-expanded-123",
+      "audio_sha256": "d0d6f1b7d3d5764c6b34d8c65c80e07cbf137292a0eda11dfb6d2ea1c4bee40a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-123",
+      "scores": {
+        "electric guitar": 0.5002823126124403,
+        "monophonic synthesizer": 0.17273669930006424
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-124",
+      "audio_id": "audio-expanded-124",
+      "audio_sha256": "ab000cf9fd14217cdad34f1573d74649947bb7000c21088431780f3f02735e34",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-124",
+      "scores": {
+        "electric guitar": 0.4864955000122498,
+        "monophonic synthesizer": 0.17870296480488165
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-125",
+      "audio_id": "audio-expanded-125",
+      "audio_sha256": "e52e9dae1c3f519dfbbcea3ca954006434bfa8f767012504788ce39f5a4b54fc",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-125",
+      "scores": {
+        "electric guitar": 0.4916771068004743,
+        "monophonic synthesizer": 0.20210572759178225
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-126",
+      "audio_id": "audio-expanded-126",
+      "audio_sha256": "62cf837410f9f0424d8fffbdedeb4a3a63085352671d0f86eb3fb69b1595694b",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-126",
+      "scores": {
+        "electric guitar": 0.47956127709533536,
+        "monophonic synthesizer": 0.1654886611354477
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-127",
+      "audio_id": "audio-expanded-127",
+      "audio_sha256": "62cb8bec43cc5fe36eb65abe5a1b97ff901c66432947868c79e160f8ce808f74",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-127",
+      "scores": {
+        "electric guitar": 0.3149883022674316,
+        "monophonic synthesizer": 0.5048101731175143
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-128",
+      "audio_id": "audio-expanded-128",
+      "audio_sha256": "6f3e2b8e5876e0351655f590a4bfb57aa5773b985c1685ca1ea407d4897290e1",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-128",
+      "scores": {
+        "electric guitar": 0.3477185824200123,
+        "monophonic synthesizer": 0.43165665800562614
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-129",
+      "audio_id": "audio-expanded-129",
+      "audio_sha256": "1c04596163b1a58531bc6f9051ffd8e30f34f607a0bd9c50225d79921924955c",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-129",
+      "scores": {
+        "electric guitar": 0.31400623293282937,
+        "monophonic synthesizer": 0.4295642223627078
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-130",
+      "audio_id": "audio-expanded-130",
+      "audio_sha256": "ad997ee1c055b82e2c7ec4399d121e6bd395002ef1cec692a0a8cac11a5bb244",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-130",
+      "scores": {
+        "electric guitar": 0.3094422284418973,
+        "monophonic synthesizer": 0.4351278285703488
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-131",
+      "audio_id": "audio-expanded-131",
+      "audio_sha256": "6492de7cdfae70e550c034226e7b571bf359b9bbac259a480f046a56adb70470",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-131",
+      "scores": {
+        "electric guitar": 0.1905697652542682,
+        "monophonic synthesizer": 0.27905386431569584
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-132",
+      "audio_id": "audio-expanded-132",
+      "audio_sha256": "589315c1b9075561c1a7b86701cd92d98613b705a6ac7b736684718c1ba06cc3",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-132",
+      "scores": {
+        "electric guitar": 0.2888078921058501,
+        "monophonic synthesizer": 0.36776065234634014
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-133",
+      "audio_id": "audio-expanded-133",
+      "audio_sha256": "1601a2f951d35897a7403d0892a2a71e51ff795a5428e44105f81bb4975b3154",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-133",
+      "scores": {
+        "electric guitar": 0.4932906737781453,
+        "monophonic synthesizer": 0.283837273140074
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-134",
+      "audio_id": "audio-expanded-134",
+      "audio_sha256": "4d9cffd220d2c5bdbbdd13e92128595dd1522235d21c379c8a8167982c5fa44a",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-134",
+      "scores": {
+        "electric guitar": 0.4990303183699418,
+        "monophonic synthesizer": 0.2822021763195859
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-135",
+      "audio_id": "audio-expanded-135",
+      "audio_sha256": "e7f1bb14b92c47e102acc69d4f1089cf0e0f00069d2634783988762a799aa5f6",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-135",
+      "scores": {
+        "electric guitar": 0.42515124407541016,
+        "monophonic synthesizer": 0.1339700707291747
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-136",
+      "audio_id": "audio-expanded-136",
+      "audio_sha256": "fc4d54b46bf57b553607f7ab74d55ec1736773ebf0d11c3d18ea6424b4f205aa",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-136",
+      "scores": {
+        "electric guitar": 0.5087789813953607,
+        "monophonic synthesizer": 0.1902675730100482
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-137",
+      "audio_id": "audio-expanded-137",
+      "audio_sha256": "18c4a3756a84319b78514e30c9eed760a9b3c26b3c40a5fed25adced8ba090f9",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-137",
+      "scores": {
+        "electric guitar": 0.398173485577202,
+        "monophonic synthesizer": 0.11614309643220387
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-138",
+      "audio_id": "audio-expanded-138",
+      "audio_sha256": "7d3c92cdfa771e50904f0ccb90ec45ea51898b061e2852371ae962bdc7b24a0b",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-138",
+      "scores": {
+        "electric guitar": 0.47466715020442773,
+        "monophonic synthesizer": 0.11761633029248539
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-139",
+      "audio_id": "audio-expanded-139",
+      "audio_sha256": "c6c654fb957b8b2f1fd709867557f7b29ebb82d8cd5975be63b6c0d18be8cdfd",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-139",
+      "scores": {
+        "electric guitar": 0.3038817225815962,
+        "monophonic synthesizer": 0.4495173707092986
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-140",
+      "audio_id": "audio-expanded-140",
+      "audio_sha256": "82b305072ccbe13a57d3b39ab4897d6e099ab97260d9b8a3bb2cd28931e0f9fe",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-140",
+      "scores": {
+        "electric guitar": 0.36909268383200455,
+        "monophonic synthesizer": 0.5147242931531109
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-141",
+      "audio_id": "audio-expanded-141",
+      "audio_sha256": "7492a736a17efeb6c49b3a8560cd1948c8368cbb89ba844009bfcb78e7b32dd8",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-141",
+      "scores": {
+        "electric guitar": 0.2974929207569227,
+        "monophonic synthesizer": 0.4308316443096263
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-142",
+      "audio_id": "audio-expanded-142",
+      "audio_sha256": "2c8c74b00fe8689fdb1c15ffaac304aa186394e8ced430e8cfe42d15170d7969",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-142",
+      "scores": {
+        "electric guitar": 0.28708261225823384,
+        "monophonic synthesizer": 0.46452637296469823
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-143",
+      "audio_id": "audio-expanded-143",
+      "audio_sha256": "aa03cd8be855eb3c69e1cba179a04f5e5b214cc10cf29a02c0ff715b6b6a6819",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-143",
+      "scores": {
+        "electric guitar": 0.35549837285649155,
+        "monophonic synthesizer": 0.4086893050290938
+      },
+      "status": "available"
+    },
+    {
+      "attempt_id": "expanded-144",
+      "audio_id": "audio-expanded-144",
+      "audio_sha256": "2969b86d727ee24c38a377f4d272b6bdb32273714f2fcacf97315ba792dfe292",
+      "sample_id": "synthetic:sa3-expansion-v1:expanded-144",
+      "scores": {
+        "electric guitar": 0.23369831485414036,
+        "monophonic synthesizer": 0.38482164828507964
+      },
+      "status": "available"
+    }
+  ],
+  "configuration_sha256": "fc0353d6909d4852980b90dd1f18a2e25eaf877c8d56877740d0daa93a30554a",
+  "encoder_implementation_sha256": "654b06bb5092b897e7eeac775a877c9911479e50e7cdd737efb5f27013c7ff7d",
+  "implementation_sha256": "477820359ff2a5f119eccf86645e757fb45dfc734053b7f461070097221340f0",
+  "manifest_sha256": "f2b55031eb1d374c6db1cc802f0f1c80a48eb29532e6c47f9b906e4f506f8f85",
+  "runtime": {
+    "clap_source": {
+      "url": "https://github.com/LAION-AI/CLAP.git",
+      "vcs_info": {
+        "commit_id": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+        "requested_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+        "vcs": "git"
+      }
+    },
+    "cuda_runtime": "12.4",
+    "cudnn": 90100,
+    "device": "cpu",
+    "model_configuration": {
+      "audio_cfg": {
+        "audio_length": 1024,
+        "class_num": 527,
+        "clip_samples": 480000,
+        "fmax": 14000,
+        "fmin": 50,
+        "hop_size": 480,
+        "mel_bins": 64,
+        "model_name": "base",
+        "model_type": "HTSAT",
+        "sample_rate": 48000,
+        "window_size": 1024
+      },
+      "embed_dim": 1024,
+      "enable_fusion": false,
+      "fusion_type": "None",
+      "text_cfg": {
+        "context_length": 77,
+        "heads": 8,
+        "layers": 12,
+        "model_type": "roberta",
+        "vocab_size": 49408,
+        "width": 512
+      }
+    },
+    "packages": {
+      "GitPython": "3.2.1",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "Pygments": "2.21.0",
+      "annotated-doc": "0.0.5",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "audioread": "3.1.0",
+      "autocommand": "2.2.2",
+      "backports.tarfile": "1.2.0",
+      "braceexpand": "0.1.7",
+      "certifi": "2026.10.23",
+      "cffi": "2.1.1",
+      "charset-normalizer": "3.5.2",
+      "click": "8.5.0",
+      "cloudpickle": "3.1.2",
+      "decorator": "5.3.1",
+      "docker-pycreds": "0.4.0",
+      "fastapi": "0.162.0",
+      "filelock": "4.2.9",
+      "fsspec": "2026.9.0",
+      "ftfy": "6.3.1",
+      "gitdb": "4.0.12",
+      "h11": "0.16.0",
+      "h5py": "3.16.0",
+      "hf-xet": "1.8.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "huggingface_hub": "0.36.2",
+      "idna": "3.20",
+      "importlib_metadata": "8.0.0",
+      "inflect": "7.3.1",
+      "iniconfig": "2.3.1",
+      "jaraco.collections": "5.1.0",
+      "jaraco.context": "5.3.0",
+      "jaraco.functools": "4.0.1",
+      "jaraco.text": "3.12.1",
+      "joblib": "1.6.0",
+      "laion_clap": "1.1.6",
+      "lazy-loader": "0.6",
+      "librosa": "0.11.0",
+      "llvmlite": "0.44.0",
+      "more-itertools": "10.3.0",
+      "mpmath": "1.3.0",
+      "msgpack": "1.2.4",
+      "musa": "0.1.0",
+      "networkx": "3.7",
+      "numba": "0.61.2",
+      "numpy": "1.26.4",
+      "nvidia-cublas-cu12": "12.4.5.8",
+      "nvidia-cuda-cupti-cu12": "12.4.127",
+      "nvidia-cuda-nvrtc-cu12": "12.4.127",
+      "nvidia-cuda-runtime-cu12": "12.4.127",
+      "nvidia-cudnn-cu12": "9.1.0.70",
+      "nvidia-cufft-cu12": "11.2.1.3",
+      "nvidia-curand-cu12": "10.3.5.147",
+      "nvidia-cusolver-cu12": "11.6.1.9",
+      "nvidia-cusparse-cu12": "12.3.1.170",
+      "nvidia-nccl-cu12": "2.21.5",
+      "nvidia-nvjitlink-cu12": "12.4.127",
+      "nvidia-nvtx-cu12": "12.4.127",
+      "opentelemetry-api": "1.45.2",
+      "packaging": "24.2",
+      "pandas": "2.2.3",
+      "pillow": "13.0.0",
+      "platformdirs": "4.2.2",
+      "pluggy": "1.7.0",
+      "pooch": "1.9.0",
+      "progressbar": "2.5",
+      "protobuf": "6.33.6",
+      "psutil": "7.2.2",
+      "pyarrow": "19.0.1",
+      "pycparser": "3.12",
+      "pydantic": "2.14.3",
+      "pydantic_core": "2.50.4",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "regex": "2026.9.29",
+      "requests": "2.34.2",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.2",
+      "sentry-sdk": "2.74.0",
+      "setproctitle": "1.3.8",
+      "setuptools": "75.8.0",
+      "six": "1.17.0",
+      "smmap": "5.0.3",
+      "soundfile": "0.13.1",
+      "soxr": "1.1.0",
+      "starlette": "1.10.0",
+      "sympy": "1.13.1",
+      "threadpoolctl": "3.8.0",
+      "tokenizers": "0.21.4",
+      "tomli": "2.0.1",
+      "torch": "2.5.1",
+      "torchaudio": "2.5.1",
+      "torchlibrosa": "0.1.0",
+      "torchvision": "0.20.1",
+      "tqdm": "4.70.1",
+      "transformers": "4.51.3",
+      "triton": "3.1.0",
+      "typeguard": "4.3.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.12.2",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "uvicorn": "0.54.0",
+      "wandb": "0.19.10",
+      "wcwidth": "0.9.4",
+      "webdataset": "1.0.2",
+      "wget": "3.2",
+      "wheel": "0.43.0",
+      "zipp": "3.19.2"
+    },
+    "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+    "python": "3.12.14",
+    "tokenizer_fingerprint": "8755019bd9597afc5c9e191a0a5d87ab56f99199695a53ef761f792f7e1ae0c3"
+  },
+  "schema_version": "musa-timbre-evidence-1"
+}

@@ -141,3 +141,10 @@ request provenance, measurements and coherence states separately. The
 RM-003 completion scope: TASK-037 establishes integrity, TASK-038 adds prompt-label
 export/coherence, and TASK-034 releases both. No new execution is part of this
 planning update; existing independent validation receipts remain null.
+
+## Expanded local release scope — 2026-11-09
+
+The user authorizes TASK-034/#64 execution at 192 attempts: preserve the original
+48 and generate 144 separate attempts with two frozen phrasings and seeds 42–45.
+Keep original generation settings and descriptive coherence rules. Package locally
+without audio upload/public redistribution. [Release design](design/generated-release-v1.md).

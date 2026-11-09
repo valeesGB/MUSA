@@ -24,7 +24,7 @@ measurements and coherence evidence with per-field coverage and limitations.
 - [x] M4: All 48 generation attempts and original audio audited.
 - [x] M5: Prompt-derived labels exported and automatic audio–prompt coherence
   assessed. TASK-037 technical integrity and TASK-038 descriptive coherence are complete.
-- [ ] M6: Versioned prompt-labeled collection, coherence report and reproduction
+- [x] M6: Versioned prompt-labeled collection, coherence report and reproduction
   guide released through TASK-034.
 
 This 2026-11-09 clarification supersedes earlier classifier-accuracy and technical-
@@ -45,7 +45,7 @@ future work and is not a completion gate.
 - Preserve production Role/Query/Descriptors contracts, source bundle and existing
   label-state history. Add a versioned sidecar/export for prompt labels/coherence;
   do not populate independent-label fields or validation receipts from requests.
-- No new model, training, listening collection, regeneration, retrieval comparisons,
+- No new model, training, listening collection, regeneration of originals, retrieval comparisons,
   FIGMA or production retrieval integration. TASK-033 remains cancelled; earlier
   RM-001/RM-002 studies and optional listening materials remain preserved.
 - TASK-038 implementation and measured coherence are recorded in the
@@ -53,8 +53,8 @@ future work and is not a completion gate.
 
 ## Active path and preserved optional work
 
-TASK-038 prompt-label export and coherence checks are verified; the remaining
-path is delivery review → TASK-034 release. Reuse TASK-032/037 integrity validation as a prerequisite; extend
+TASK-038 and the expanded TASK-034 local release are verified; the remaining
+path is scoped PR review → final roadmap integration. Reuse TASK-032/037 integrity validation as a prerequisite; extend
 existing reporting rather than building another audit system.
 
 | Work | Disposition for this goal |
@@ -90,7 +90,9 @@ accuracy and independently validated musical correctness remain unassessed.
 
 - Preserve the [frozen protocol](../evaluation/generated-audio-protocol-v1.md):
   four roles × three BPM values (80/110/140) × two timbres × seeds 42/43,
-  48 attempts with ten-second requests. No expansion of the collection.
+  48 attempts with ten-second requests, unchanged. TASK-034 adds a separately
+  frozen 144-attempt expansion for 192 combined slots, two prompt templates
+  and seeds 42–45; original A/42–43 outputs are reused.
 - Stable Audio 3 Medium and runtime pins remain owned by
   [TASK-030](../tasks/TASK-030-audio-generation.md) and its design.
 - [Technical amendment v1](../evaluation/generated-automatic-assessment-v1.md)
@@ -137,8 +139,8 @@ when summarizing; any aggregate must expose its field coverage.
 1. Retain TASK-032/037 bundle, PCM, measurement-domain and evidence-join checks.
 2. TASK-038 verifies request-label provenance, direct/ambiguous tempo comparisons,
    duration deviations, role ranks/margins/ties and unsupported fields with fixtures.
-3. Run the frozen comparisons over all 48 attempts; summarize per requested role,
-   tempo and timbre, retaining every failure/mismatch and avoiding outcome-selected
+3. Run frozen comparisons over all 192 combined attempts; summarize per requested role,
+   tempo, timbre, template and seed, retaining every failure/mismatch and avoiding outcome-selected
    tolerances. Report all scores and numerical deviations alongside any decisions.
 4. Verify deterministic replay, source immutability and relevant `uv run pytest`
    tests; record actual observations in dated experiments. No invented pass rates.
@@ -158,7 +160,8 @@ integration branch. [TASK-038 observations](../experiments/2026-11-09-prompt-coh
 reconcile all 48 attempts with prompt-derived labels and available duration/BPM/
 role/timbre evidence; original label histories and abstention remain unchanged.
 Descriptive reporting uses no thresholds or overall pass. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is merged into the integration branch with user approval.
-TASK-034 release is next; optional listening/diagnostics remain outside completion scope.
+TASK-034 local release is complete; review and final integration remain pending.
+Optional listening/diagnostics remain outside completion scope.
 
 ## Change history
 
@@ -174,3 +177,16 @@ TASK-034 release is next; optional listening/diagnostics remain outside completi
 
 - 2026-11-09: User-approved cleanup removes independent-label research and optional
   diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.
+
+## Expanded M6 scope — 2026-11-09
+
+TASK-034 now releases 192 planned attempts (48 preserved plus 144 new), using
+two frozen equivalent prompt phrasings and seeds 42–45. Original protocol and
+collection remain immutable. See TASK-034 for execution and release acceptance.
+
+## M6 acceptance — 2026-11-09
+
+TASK-034 completes the expanded local release: 192/192 usable outputs with
+source preservation, complete descriptive evidence and portable replay/relocation.
+[Measured evidence](../experiments/2026-11-09-expanded-release.md). PR review and
+final integration remain pending; no audio upload or public redistribution.
