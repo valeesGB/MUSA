@@ -106,3 +106,12 @@ RM-003 delivers generation, labeling and validation of artificial audio samples.
 TASK-036 is default M1; compatible fields remain intact and classifier validation
 happens later on generated sounds in TASK-037. Retrieval comparisons and validation
 on other benchmarks are outside scope. PR #68 remains separate and unmerged.
+
+## Generated-audio protocol acceptance — 2026-11-09
+
+The user requested finalization of TASK-028's 48-attempt proposal. Adopt the
+[protocol v1](evaluation/generated-audio-protocol-v1.md) settings and descriptive
+reporting rules. Explicitly defer unconfirmed independent annotation resources to
+TASK-035/037's resource addendum before acquisition. This completes protocol
+readiness while generated-audio validation stays pending; M5/M6 still require
+independent evidence. Generator selection remains TASK-030, contracts TASK-029.

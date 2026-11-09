@@ -38,3 +38,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
 
 - [Experimental musical-role interface](2026-11-09-screening-interface.md) — recorded software verification; no classifier-quality claim.
+- [Generated-audio protocol proposal checks](2026-11-09-generation-protocol-draft.md) — recorded planning/software checks; final protocol and annotation resources unresolved.
+- [Generated-audio protocol v1 freeze verification](2026-11-09-generation-protocol-finalization.md) — frozen plan/protocol checks; annotation resources deferred, validation pending.

@@ -71,7 +71,7 @@ abstention, no production labels. All software acceptance criteria are met.
 
 ## Blockers and next action
 
-- No implementation blocker. [PR #73](https://github.com/valeesGB/MUSA/pull/73) is open for review, unmerged; issue #69 stays open until merge.
+- No implementation blocker. [PR #73](https://github.com/valeesGB/MUSA/pull/73) merged on 2026-11-09; issue #69 is closed.
 - TASK-031 consumes the sidecar and TASK-029 owns synthetic identities.
 - TASK-037 owns generated-audio assessment and any calibrated decision policy.
 

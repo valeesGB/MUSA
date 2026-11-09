@@ -276,3 +276,25 @@ preventing premature labels. Representation is shared with retrieval. Both valid
 receipts remain null. [Design](design/benchmark-classifiers-v2.md) owns the fixed
 policy; [software observations](experiments/2026-11-09-screening-interface.md) do not
 establish quality. TASK-037 owns generated-audio validation and later policy adoption.
+
+## TASK-028 budget and resource state — 2026-11-09
+
+The user selected a 48-attempt proposal and explicitly reports that independent
+labeling resources are not confirmed. [Protocol proposal](evaluation/generated-audio-protocol-v1.md)
+owns the proposed strata, duration, seeds and analysis conventions. Keep TASK-028
+in progress until its freeze gates are resolved; do not presume annotators, collect
+labels or replace independent evidence with requests/predictions. PR #73 was merged
+at the user's request; TASK-036 is accepted and #69 closed.
+
+## Freeze protocol v1 with deferred annotation resources — 2026-11-09
+
+The user's “ok finalize it” accepts the concrete TASK-028 proposal and the offered
+explicit deferral of unconfirmed labeling resources. Freeze 48 attempts, 80/110/140
+BPM, two documented timbres per role, seeds 42/43, 10-second requests and the
+fixed-policy reporting/uncertainty rules. Record byte hashes in the freeze receipt.
+Require a TASK-035/037 resource addendum before acquisition; unavailable annotation
+means unresolved fields, null validation receipts and pending validation, never
+substitute prompt/prediction labels. This releases TASK-029 contract work while
+preserving independent-evidence requirements for M5/M6. See the
+[owning protocol](evaluation/generated-audio-protocol-v1.md). Earlier draft gates
+above are superseded by this acceptance and explicit deferral.

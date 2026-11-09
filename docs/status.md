@@ -1,16 +1,31 @@
 # Current project status
 
+## TASK-028 finalized — 2026-11-09
+
+[Protocol v1](evaluation/generated-audio-protocol-v1.md) and its 48-attempt plan
+are frozen with a checksummed receipt at the user's request. Twelve attempts per
+role, 24 two-seed families, 10-second duration, tempos/timbres and descriptive
+analysis rules are fixed. [PR #74](https://github.com/valeesGB/MUSA/pull/74) is open
+for review, unmerged; #58 remains open until merge. Protocol acceptance is complete.
+[Verification](experiments/2026-11-09-generation-protocol-finalization.md) records
+hash/inventory checks and 189 passing tests. No generation or labeling occurred.
+
+Next: TASK-029/#59 source-aware contracts. TASK-030 must pin generator/resources
+before execution. Unconfirmed independent labeling resources are explicitly deferred
+to TASK-035/037's pre-acquisition addendum; validation and M5/M6 remain pending,
+with null labels/receipts rather than invented evidence.
+
 ## TASK-036 implementation — 2026-11-09
 
 Experimental CLAP role sidecar implemented on `issue-69-role-interface`:
 [verification](experiments/2026-11-09-screening-interface.md). Eight focused tests,
 189 total tests pass; eight real proxy clips produce finite scores, all abstained,
 and identical manifest replay with eight cache hits. Software acceptance is complete;
-[PR #73](https://github.com/valeesGB/MUSA/pull/73) is open for review, unmerged; issue #69 remains open. No classifier accuracy or production
-promotion is claimed. Next: TASK-031 integration, TASK-029 synthetic contracts and
-TASK-037 generated-audio validation; key is explicitly unsupported.
+[PR #73](https://github.com/valeesGB/MUSA/pull/73) merged on 2026-11-09; issue #69 is closed. No classifier accuracy or production
+promotion is claimed. Next in dependency order: TASK-028 protocol, then TASK-029
+contracts and TASK-030/031 pipelines, followed by TASK-037 generated-audio validation; key is explicitly unsupported.
 
-# Current status
+## Earlier project snapshots
 
 ## RM-002 retirement reconciled — 2026-11-09
 
