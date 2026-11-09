@@ -219,4 +219,4 @@ M6 release. Earlier resource/acquisition requirements above are historical for
 optional future listening work. Existing classifier policies and label contracts
 remain unchanged. [TASK-037 evidence](../experiments/2026-11-09-generated-assessment.md)
 completes M5 with 48 reconciled attempts; musical accuracy remains unassessed.
-Next TASK-034 release; no human resources required. TASK-037 PR pending review.
+Next TASK-034 release; no human resources required. TASK-037 [PR #81](https://github.com/valeesGB/MUSA/pull/81) open/unmerged.

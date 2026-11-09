@@ -43,7 +43,7 @@ Software/technical acceptance only; no musical correctness or independent validi
 
 ## Blockers and next action
 
-No blocker under amended scope. PR pending review; issue stays open until merge.
+No blocker under amended scope. [PR #81](https://github.com/valeesGB/MUSA/pull/81) open/unmerged against `roadmap/rm-003-generated-audio`; #70 stays open until merge.
 Next: TASK-034 release of the automatically assessed collection.
 
 ## Change history

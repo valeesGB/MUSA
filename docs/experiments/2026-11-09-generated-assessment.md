@@ -92,3 +92,6 @@ musical-quality evidence. Original frozen protocol, receipt, source bundle,
 production contracts and classifier policies are unchanged. Listening materials
 remain optional future work. TASK-034 owns release/access/license documentation;
 this report does not publish audio or complete that task. No manuscript edit.
+
+Delivery: [PR #81](https://github.com/valeesGB/MUSA/pull/81) targets `roadmap/rm-003-generated-audio`, open/unmerged;
+#70 remains open until merge.

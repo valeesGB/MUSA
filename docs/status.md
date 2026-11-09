@@ -6,7 +6,7 @@
 acquisition gates for M5/M6. The [recorded assessment](experiments/2026-11-09-generated-assessment.md)
 reconciles all 48 attempts with deterministic checksummed exports and unchanged
 source evidence. Musical accuracy remains unassessed; independent receipts null.
-TASK-037 PR pending review; #70 remains open until merge. Next TASK-034 release.
+TASK-037 [PR #81](https://github.com/valeesGB/MUSA/pull/81) open/unmerged; #70 remains open until merge. Next TASK-034 release.
 Earlier acquisition/resource requirements below are superseded for this delivery.
 
 
