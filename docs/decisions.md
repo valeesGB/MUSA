@@ -335,3 +335,14 @@ Use immutable objects and atomic manifest publication; interrupted running attem
 become terminal uncertainty rather than automatic retries. Missing checkpoint access
 is a blocker; no model substitution or completion claim. Diagnostic smoke is separate
 from TASK-032 collection; independent labels and receipts remain unresolved.
+
+
+## Generated analysis transition policy — 2026-11-09
+
+Freeze [label transitions v1](design/generated-analysis-v1.md): acoustic successes
+remain measurements, experimental abstentions and unsupported fields unresolved,
+and independently supported labels require matching known observations plus an
+accepted review. Processing preserves independent labels; deterministic immutable
+records and consecutive versions preserve prior evidence without replay churn.
+Resource addenda remain mandatory before acquisition. [Verification](experiments/2026-11-09-generated-analysis.md)
+binds the policy checksum and tests; no classifier threshold or silver promotion.

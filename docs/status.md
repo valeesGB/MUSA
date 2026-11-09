@@ -1,5 +1,18 @@
 # Current project status
 
+## TASK-031 accepted — 2026-11-09
+
+Generated original analysis, content/configuration cache, immutable descriptor and
+prediction records, frozen seven-field transitions and review imports are implemented.
+[Verification](experiments/2026-11-09-generated-analysis.md): seven focused and 285
+full-suite tests pass; all five existing diagnostics processed with zero failures,
+then replayed with five descriptor/five role cache hits and unchanged manifests.
+Twenty measurement fields and fifteen unresolved fields; no independent annotations
+or classifier validity claimed. Primary 48-attempt collection, generation audio,
+frozen protocol and production retrieval unchanged. M3 complete; TASK-032 next.
+Independent resources/acquisition/validation remain TASK-035/037. PR #77 is merged;
+[TASK-031 PR #78](https://github.com/valeesGB/MUSA/pull/78) targets the roadmap branch, open and unmerged; #61 stays open.
+
 ## TASK-030 accepted — 2026-11-09
 
 Authorized Hugging Face access now works. Pinned source/checkpoint/license and
