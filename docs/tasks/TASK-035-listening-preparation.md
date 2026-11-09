@@ -8,10 +8,18 @@
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md) |
-| Enables | [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) |
-| Milestone | M5 |
+| Enables | Optional future independent-listening work; no active RM-003 dependency |
+| Milestone | Historical M5 preparation; outside current completion path |
 | GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65), open pending PR review |
 | Pull request | [#80](https://github.com/valeesGB/MUSA/pull/80), open/unmerged against `roadmap/rm-003-generated-audio` |
+
+## Current disposition
+
+Completed optional research, preserved with its original acceptance evidence.
+Current RM-003 uses prompt-derived labels and automatic coherence; this task is
+not a prerequisite for TASK-037/038 or release. No further annotation/review
+machinery is required. The original resource gates below apply only if optional
+independent listening is explicitly resumed.
 
 ## Objective
 
@@ -42,7 +50,8 @@ comparison are outside this deliverable.
 - [x] Prepare reproducible census materials across all four intents and unknowns; each usable original has inclusion probability 1.
 - [x] Allow ambiguous/multiple/unknown labels and explicit per-role present/absent/unknown observations; preserve source responses and disagreement evidence.
 - [x] Verify blinding, opaque IDs, audio hashes, response validation and synthetic imports; no retrieval query/result pool is used.
-- [x] Acquire no annotations; TASK-037 owns approved resources, independent labeling and generated-sound validation.
+- [x] Acquired no annotations. Historical acquisition ownership is superseded by
+  the current prompt-coherence roadmap; no independent collection is scheduled.
 
 ## Verification evidence
 
@@ -53,7 +62,7 @@ No acquired annotations or classifier-validation evidence is claimed.
 ## Blockers and next action
 
 - Blockers for this preparation task: none. Listener/resource approval remains a gate before acquisition.
-- Next action: TASK-037 obtains approved resources before collecting independent labels and validating classifiers.
+- Next action: none under current scope; retain artifacts for optional future work.
 
 ## Related files and memory
 
@@ -76,3 +85,6 @@ No acquired annotations or classifier-validation evidence is claimed.
   contract, synthetic review fixtures and unapproved resource addendum. No real
   responses were collected. [PR #80](https://github.com/valeesGB/MUSA/pull/80)
   is open for review; issue #65 remains open until merge.
+
+- 2026-11-09: User-approved cleanup removes independent-label research and optional
+  diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.

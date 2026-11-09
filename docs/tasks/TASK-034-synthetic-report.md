@@ -1,4 +1,4 @@
-# TASK-034: Release labeled artificial samples and validation evidence
+# TASK-034: Release automatically assessed artificial samples and evidence
 
 | Field | Value |
 | --- | --- |
@@ -7,14 +7,15 @@
 | Status | todo |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
-| Dependencies | [TASK-032](TASK-032-synthetic-pilot.md), [TASK-037](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-037-generated-classifier-validation.md) |
+| Dependencies | [TASK-032](TASK-032-synthetic-pilot.md), [TASK-037](TASK-037-generated-classifier-validation.md), [TASK-038](TASK-038-prompt-coherence.md) |
 | Enables | none |
 | Milestone | M6 |
 | GitHub issue | [64](https://github.com/valeesGB/MUSA/issues/64) |
 
 ## Objective
 
-Publish reproducible dataset artifacts, final label inventories and generated-sound validation evidence independently of retrieval experiments.
+Publish the reproducible prompt-labeled collection with automatic audio–prompt
+coherence results, technical integrity evidence and explicit per-field coverage.
 
 ## Prerequisites and constraints
 
@@ -22,25 +23,35 @@ Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
 and [classifier design](../design/benchmark-classifiers-v2.md). This task is
 unstarted. Current edits change planning only; no experiment or collection starts
 here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+retrieval comparison are outside the current deliverable. The [automatic assessment amendment](../evaluation/generated-automatic-assessment-v1.md)
+retains its technical meaning. The current [roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
+adds TASK-038 coherence assessment as a release dependency; no human acquisition gate.
 
 ## Implementation steps
 
-1. Reconcile the attempt ledger, generated audio inventory, predictions, independent annotations and final field-level labels.
-2. Reproduce classifier/sample validation summaries, support/coverage, failures, disagreement, uncertainty and unresolved labels.
+1. Reconcile every attempt, original audio, prompt-derived label, measured descriptor,
+   experimental score and separate coherence outcome. Preserve request provenance and
+   distinguish existing unresolved classifier labels from supplied prompt labels.
+2. Reproduce TASK-038 duration/BPM comparisons and requested-role score/rank/margin
+   summaries and TASK-038 timbre feasibility/scoring results, with unchecked coverage,
+   failures and mismatches retained. Key metadata is not_requested; existing acoustic
+   descriptors are optional diagnostics.
 3. Publish versioned manifests, artifact locations, exact uv commands, environments/seeds/hashes and access/license notes; keep large audio outside Git.
 
 ## Deliverables
 
-- Publish reproducible dataset artifacts, final label inventories and generated-sound validation evidence independently of retrieval experiments.
+- Publish the reproducible prompt-labeled collection with automatic audio–prompt
+  coherence results, technical integrity evidence and explicit per-field coverage.
 - Versioned artifacts, provenance and reproducible verification evidence for the steps above.
 
 ## Acceptance criteria
 
 - [ ] Reproduce all generation and labeling counts from immutable artifacts and record exact commands/configurations.
-- [ ] Export versioned final labels with source, validation state, field eligibility, evidence/policy and unknown/disagreement handling.
-- [ ] Report generated-sound validation metrics/support/coverage and remaining limits separately from numerical measurements or prompt compliance.
+- [ ] Export versioned prompt-derived labels with exact request/audio provenance,
+  separate measurements/scores/coherence states, policy hashes and unchecked fields.
+- [ ] Include completed TASK-038 coherence reports and technical integrity reports;
+  reconcile counts and state timbre coverage/limits, unrequested key and unassessed
+  independent musical/classifier accuracy.
 - [ ] Preserve prior studies and source artifacts; completion requires no A/B/C/D, FIGMA or retrieval-quality evaluation.
 
 ## Verification evidence
@@ -50,8 +61,10 @@ validation evidence. Record commands/outcomes in dated experiment notes.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then reconcile the attempt ledger, generated audio inventory, predictions, independent annotations and final field-level labels.
+- Blockers: TASK-038 coherence implementation/evidence and release access/license
+  decisions remain pending.
+- Next action: complete TASK-038, then package prompt labels, coherence outputs
+  and technical evidence with reproducible access instructions.
 
 ## Related files and memory
 
@@ -67,3 +80,12 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+
+- 2026-11-09: Amendment v1 adds measurements, experimental scores and unresolved
+  fields to release; reference metrics remain not_assessed/no_independent_reference.
+
+- 2026-11-09: User clarified prompt-derived labels and audio coherence as the goal;
+  TASK-038 is now a release prerequisite. Existing technical audit alone is insufficient.
+
+- 2026-11-09: User-approved cleanup removes independent-label research and optional
+  diagnostics from the active path; TASK-038/#82 owns implementation and timbre-gap resolution.

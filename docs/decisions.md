@@ -356,3 +356,35 @@ unselected does not imply absent. Response conversion creates observations only;
 accepted review remains a separate explicit act. Require a completed approved
 resource addendum before conversion and preserve original response files/checksums.
 [Design](design/generated-listening-v1.md), [verification](experiments/2026-11-09-listening-preparation.md).
+
+## Automatic assessment amendment — 2026-11-09
+
+Adopt the user-selected #70 plan: reuse existing automatic evidence to establish
+pipeline integrity and coverage, preserving the frozen protocol/receipt and original
+collection. Independent resources are unnecessary under amended M5/M6 scope. Keep
+measurements, experimental scores and unresolved states distinct; never treat
+requested BPM as reference truth. [Amendment](evaluation/generated-automatic-assessment-v1.md)
+owns acceptance; [experiment](experiments/2026-11-09-generated-assessment.md) owns evidence.
+
+## Prompt-derived dataset labels and automatic coherence — 2026-11-09
+
+Repurpose RM-003 at the user’s request: requested role/BPM/timbre/duration are
+dataset labels with prompt-derived provenance. Check generated audio against them
+using existing duration, estimated BPM and CLAP scores. Preserve existing classifier
+abstention and measurement labels; export request labels and coherence separately.
+Reason: the intended deliverable is a generator of labeled data with consistency
+evidence, beyond TASK-037’s integrity audit. TASK-038 owns remaining implementation
+and policy choices; TASK-034 release now depends on it. Keep unchecked timbre,
+unrequested key and unassessed independent accuracy explicit. Numerical tolerances
+remain TODO; no coherence result or threshold is adopted by planning. See the
+[owning roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md).
+
+## Remove optional research from the active RM-003 path — 2026-11-09
+
+At the user's request, keep TASK-035 and independent annotation/review work as
+preserved optional research. Accuracy/calibration, classifier-label promotion and
+key estimation are outside completion scope; acoustic descriptors are optional.
+Reuse completed integrity checks rather than building another audit system.
+[TASK-038/#82](tasks/TASK-038-prompt-coherence.md) owns implementing the simplified
+flow and investigating timbre coherence with the existing encoder. Preserve code,
+contracts and frozen evidence; no timbre checker or new result is adopted here.

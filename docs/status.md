@@ -1,5 +1,39 @@
 # Current project status
 
+## RM-003 scope cleanup assigned to TASK-038/#82 — 2026-11-09
+
+The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now explicitly moves
+listening/annotation review, classifier accuracy/calibration, label promotion and
+key estimation outside the active path. Existing acoustic descriptors are optional.
+Reuse the completed integrity audit. [TASK-038/#82](tasks/TASK-038-prompt-coherence.md)
+owns this simplification in the report flow, coherence implementation and a bounded
+existing-encoder timbre-check feasibility assessment; then TASK-034 releases results.
+Historical code/evidence is preserved. Planning cleanup only; implementation remains todo.
+[PR #81](https://github.com/valeesGB/MUSA/pull/81) remains open/unmerged.
+
+## RM-003 repurposed for prompt labels and audio coherence — 2026-11-09
+
+The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now targets generation
+with prompt-derived labels and automatic audio–prompt coherence. TASK-037 technical
+acceptance stands; M5 awaits new [TASK-038](tasks/TASK-038-prompt-coherence.md)
+([#82](https://github.com/valeesGB/MUSA/issues/82), todo), then TASK-034 release. Planning only: no new coherence results or numeric
+tolerances adopted. No human acquisition gate. [PR #81](https://github.com/valeesGB/MUSA/pull/81)
+remains open/unmerged against the roadmap branch and includes this scope update.
+
+## Historical status snapshots
+
+Earlier scope/next-action statements below are superseded by the current roadmap.
+
+## TASK-037 automatic assessment complete — 2026-11-09
+
+[Amendment v1](evaluation/generated-automatic-assessment-v1.md) replaces independent
+acquisition gates for M5/M6. The [recorded assessment](experiments/2026-11-09-generated-assessment.md)
+reconciles all 48 attempts with deterministic checksummed exports and unchanged
+source evidence. Musical accuracy remains unassessed; independent receipts null.
+TASK-037 [PR #81](https://github.com/valeesGB/MUSA/pull/81) open/unmerged; #70 remains open until merge. Next TASK-034 release.
+Earlier acquisition/resource requirements below are superseded for this delivery.
+
+
 ## TASK-035 blinded preparation complete — 2026-11-09
 
 Prepared and verified a private offline census package for all 48 usable originals;

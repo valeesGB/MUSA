@@ -122,3 +122,22 @@ The user-selected implementation plan adopts Stable Audio 3 Medium for resumable
 generation and a separate bounded diagnostic smoke. Full 48-attempt collection
 remains TASK-032. [Design](design/audio-generation-v1.md) owns runtime pins and
 reproduction; missing checkpoint access is a blocker, with no model substitution.
+
+## RM-003 automatic assessment scope — 2026-11-09
+
+The user-selected #70 plan replaces independent annotation requirements for M5/M6
+with automatic technical assessment and release of existing evidence. No new model,
+training or listening collection. Musical accuracy remains unassessed. The
+[amendment](evaluation/generated-automatic-assessment-v1.md) supersedes earlier
+independent-resource gates for this delivery; optional listening materials remain.
+
+## Current RM-003 prompt-label and coherence scope — 2026-11-09
+
+The user confirms the intended pipeline: prompts specify characteristics; those
+characteristics supply prompt-derived dataset labels; automatic analysis checks
+audio coherence with them. Independent human labels are not required. Preserve
+request provenance, measurements and coherence states separately. The
+[repurposed roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) supersedes earlier
+RM-003 completion scope: TASK-037 establishes integrity, TASK-038 adds prompt-label
+export/coherence, and TASK-034 releases both. No new execution is part of this
+planning update; existing independent validation receipts remain null.
