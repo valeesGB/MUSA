@@ -80,18 +80,19 @@ def prepare(bundle: Path, output: Path, snapshot_receipt: Path, audit_path: Path
         filename = f'{opaque}.wav'
         shutil.copyfile(source, listener / filename)
         order.append(opaque)
+        request = records[attempt.request_id]
+        predictions = [r for r in records.values()
+                       if r.kind == 'prediction' and r.audio_id == audio.record_id]
         mapping.append(dict(opaque_id=opaque, source_sample_id=audio.sample_id,
                             source_attempt_id=attempt.attempt_id, source_audio_id=audio.record_id,
                             source_audio_path=audio.file.path, sha256=digest,
                             analysis_group=group_by_attempt[attempt.attempt_id],
-                            requested_role=records[attempt.request_id].requested_role,
-                            requested_bpm=records[attempt.request_id].requested_bpm,
-                            requested_timbre=records[attempt.request_id].requested_timbre,
-                            timbre_condition=records[attempt.request_id].timbre_condition,
-                            seed=records[attempt.request_id].seed,
-                            model_identity=attempt.generator.identifier if attempt.generator else None,
-                            prediction_ids=[r.record_id for r in records.values()
-                                            if r.kind == 'prediction' and r.audio_id == audio.record_id]))
+                            requested_role=request.requested_role, requested_bpm=request.requested_bpm,
+                            requested_key=request.requested_key, requested_timbre=request.requested_timbre,
+                            timbre_condition=request.timbre_condition, seed=request.seed,
+                            prompt=request.prompt,
+                            generator=attempt.generator.model_dump(mode='json') if attempt.generator else None,
+                            predictions=[r.model_dump(mode='json') for r in predictions]))
         _write(listener / f'{opaque}.response.json', empty_response(opaque))
     _write(listener / 'presentation-order.json', {'schema_version': PACKAGE_SCHEMA, 'items': order})
     (listener / 'instructions.md').write_text(INSTRUCTIONS)
