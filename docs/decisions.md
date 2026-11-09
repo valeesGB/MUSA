@@ -276,3 +276,12 @@ preventing premature labels. Representation is shared with retrieval. Both valid
 receipts remain null. [Design](design/benchmark-classifiers-v2.md) owns the fixed
 policy; [software observations](experiments/2026-11-09-screening-interface.md) do not
 establish quality. TASK-037 owns generated-audio validation and later policy adoption.
+
+## TASK-028 budget and resource state — 2026-11-09
+
+The user selected a 48-attempt proposal and explicitly reports that independent
+labeling resources are not confirmed. [Protocol proposal](evaluation/generated-audio-protocol-v1.md)
+owns the proposed strata, duration, seeds and analysis conventions. Keep TASK-028
+in progress until its freeze gates are resolved; do not presume annotators, collect
+labels or replace independent evidence with requests/predictions. PR #73 was merged
+at the user's request; TASK-036 is accepted and #69 closed.

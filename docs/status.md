@@ -1,16 +1,28 @@
 # Current project status
 
+## TASK-028 started — 2026-11-09
+
+Next issue [#58](https://github.com/valeesGB/MUSA/issues/58) is in progress on
+`issue-58-generation-protocol`, based on merged main `44ed3ba`.
+[Protocol proposal](evaluation/generated-audio-protocol-v1.md) includes an explicit
+48-attempt plan (12 per role), 24 two-seed families, separate label evidence,
+fixed-policy assessment and proposed support/uncertainty rules. The user selected
+the 48-attempt proposal and confirmed annotation resources are unconfirmed.
+[Planning verification](experiments/2026-11-09-generation-protocol-draft.md) records
+inventory checks. Final freeze awaits resource/review and design decisions; #58
+remains open. No generation or label collection occurred.
+
 ## TASK-036 implementation — 2026-11-09
 
 Experimental CLAP role sidecar implemented on `issue-69-role-interface`:
 [verification](experiments/2026-11-09-screening-interface.md). Eight focused tests,
 189 total tests pass; eight real proxy clips produce finite scores, all abstained,
 and identical manifest replay with eight cache hits. Software acceptance is complete;
-[PR #73](https://github.com/valeesGB/MUSA/pull/73) is open for review, unmerged; issue #69 remains open. No classifier accuracy or production
-promotion is claimed. Next: TASK-031 integration, TASK-029 synthetic contracts and
-TASK-037 generated-audio validation; key is explicitly unsupported.
+[PR #73](https://github.com/valeesGB/MUSA/pull/73) merged on 2026-11-09; issue #69 is closed. No classifier accuracy or production
+promotion is claimed. Next in dependency order: TASK-028 protocol, then TASK-029
+contracts and TASK-030/031 pipelines, followed by TASK-037 generated-audio validation; key is explicitly unsupported.
 
-# Current status
+## Earlier project snapshots
 
 ## RM-002 retirement reconciled — 2026-11-09
 

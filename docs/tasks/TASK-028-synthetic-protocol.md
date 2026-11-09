@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-028 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | in_progress |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) |
@@ -19,11 +19,9 @@ Freeze the fixed generation budget, compatible label fields and later validation
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). This task is
-unstarted. Current edits change planning only; no experiment or collection starts
-here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+and [classifier design](../design/benchmark-classifiers-v2.md). Started after TASK-036 merged through PR #73. The current delivery is a
+reviewable protocol proposal; no generation or annotation collection starts here. Compatible MUSA fields remain intact; external-benchmark validation and
+retrieval comparison are outside the current deliverable. Issue #58 remains open while protocol decisions are reviewed.
 
 ## Implementation steps
 
@@ -47,13 +45,22 @@ yet synchronized with these local task records.
 
 ## Verification evidence
 
-Not started. Documentation checks are not execution acceptance or measured
-validation evidence. Record commands/outcomes in dated experiment notes.
+[Protocol proposal](../evaluation/generated-audio-protocol-v1.md) and
+[48-attempt inventory](../../benchmarks/generated-v1/attempt-plan.json) are drafted.
+The user selected the 48-attempt proposal and reported annotation resources as
+unconfirmed. [Planning verification](../experiments/2026-11-09-generation-protocol-draft.md)
+checks 48 ordered attempts, 12 per role, 24 two-seed families and invalid inventories.
+This is planning/software evidence, not generated-data or validation evidence.
+Acceptance remains open until the protocol's resource and design gates are resolved.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then define role-intent/tempo/instrument strata, seeds, durations, attempt counts and technical/semantic failure policy before generation.
+- TASK-036 prerequisite is met: PR #73 merged and #69 closed on 2026-11-09.
+- Open decisions: annotation resources/review method, proposed tempo/timbre/seeds/
+  duration, and numerical reporting/uncertainty conventions. No resource is invented.
+- Next action: review the concrete proposal, confirm annotation resources and freeze
+  the protocol/plan hashes. TASK-030 pins a compatible generator before execution;
+  no production generation starts under this draft.
 
 ## Related files and memory
 
@@ -75,3 +82,5 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   generated sounds in TASK-037 after generation, with no external-benchmark gate.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+
+- 2026-11-09: Started #58 after PR #73 merge. User selected a 48-attempt proposal; independent annotation resources remain unconfirmed. Draft protocol and explicit attempt inventory prepared.

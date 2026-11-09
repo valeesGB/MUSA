@@ -25,7 +25,7 @@ compatible MUSA fields so the collection can support later retrieval work.
 - [ ] M5: Labels reviewed/finalized and classifiers assessed against generated sounds, with uncertainty and unknowns retained.
 - [ ] M6: Versioned labeled collection, validation report and reproduction guide published as artifacts.
 
-M1 software readiness is verified in [TASK-036](../tasks/TASK-036-benchmark-classifier-redesign.md); PR review is pending. Dataset publication means reproducible release
+M1 software readiness is verified in [TASK-036](../tasks/TASK-036-benchmark-classifier-redesign.md); PR #73 merged on 2026-11-09 and issue #69 is closed. Dataset publication means reproducible release
 artifacts and documentation; distribution/access decisions must respect the selected
 generator and audio licenses. It does not imply uploading large audio into Git.
 
@@ -164,8 +164,9 @@ remain open. Prior experiment artifacts are retained as evidence only.
 
 ## Progress and next action
 
-No current milestone has acceptance evidence. TASK-036 is the default next task,
-then TASK-028/029 protocol and dataset contracts. Generation resources, independent
-annotation resources and numeric validation settings remain unresolved. TASK-033
-is cancelled for this scope; dataset release TASK-034 no longer depends on retrieval.
-Detailed settings remain proposed, and no new experiment runs in this revision.
+M1 software acceptance is complete (PR #73 merged, #69 closed). TASK-028/#58 is
+in progress with a [48-attempt protocol proposal](../evaluation/generated-audio-protocol-v1.md).
+The user selected that proposal and reports annotation resources unconfirmed.
+Final protocol freeze is pending; TASK-029 contracts follow. Generator pinning
+belongs to TASK-030. No generation or independent annotation has occurred.
+TASK-033 remains cancelled; TASK-034 releases the labeled collection.
