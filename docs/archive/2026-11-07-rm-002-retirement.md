@@ -49,4 +49,4 @@ registry columns validate; all removed branch tips remain reachable.
 and thesis directories match main; application tests and thesis build were not
 rerun for this documentation-only cleanup.
 
-Retirement documentation: [PR #67](https://github.com/valeesGB/MUSA/pull/67), open for review against main, unmerged.
+Retirement documentation: [PR #67](https://github.com/valeesGB/MUSA/pull/67), merged into main on 2026-11-09 after preserving the current RM-003 plan.

@@ -2,15 +2,18 @@
 
 ## RM-002 retirement reconciled — 2026-11-09
 
-[PR #67](https://github.com/valeesGB/MUSA/pull/67) records RM-002 retirement and
+[PR #67](https://github.com/valeesGB/MUSA/pull/67), merged 2026-11-09, records RM-002 retirement and
 preserved branch cleanup. Its obsolete RM-003 edits were removed; the generated-
 sample roadmap and TASK-027–037 rows match current main. RM-002 evidence remains
 on its preservation branch, without importing its implementation. Earlier RM-002
 planning summaries below are historical; no further judge work is scheduled.
 
-PR #68 is to be closed without merge after preserving its exact head on
+[PR #68](https://github.com/valeesGB/MUSA/pull/68) is closed without merge, with its exact head preserved on
 `archive/classifier-research-pr-68-2026-11-09`; implementation and experiments
-remain outside main. No current RM-003 milestone is completed by this cleanup.
+remain outside main. No current RM-003 milestone is completed by this cleanup. GitHub readback confirms
+#67 merged and #68 closed with null mergedAt; archive head matches `14d6adf`
+exactly and is not an ancestor of main. Documentation checks and 393 local links
+pass; no implementation, benchmark, dependency or manuscript change was merged.
 
 ## RM-003 current generated-sample plan — 2026-11-09
 
@@ -26,7 +29,7 @@ links now target main. The merged diff contains only docs/; PR #68 commits are
 not ancestors of main. Markdown-link and diff checks passed.
 
 This main-based documentation change excludes PR #68 implementation, evidence and
-experimental artifacts. PR #68 remains open/unmerged. GitHub tracker #56 and
+experimental artifacts. PR #68 is closed/unmerged; its branch and archive are preserved. GitHub tracker #56 and
 milestones reflect the current plan; #69/#70 own the new tasks. Next: TASK-036.
 
 ## Synthetic benchmark planning — 2026-11-07

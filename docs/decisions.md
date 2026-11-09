@@ -258,3 +258,11 @@ and focuses RM-003 on generation, labeling and validation. Keep compatible field
 validate classifiers on actual generated sounds later. TASK-033 is cancelled;
 TASK-034 releases dataset/label evidence. Publish this planning independently of
 PR #68: its implementation and experimental artifacts must not enter main here.
+
+## PR retirement disposition — 2026-11-09
+
+User approved updating/merging PR #67 and closing PR #68 without merge. PR #67
+retains RM-002 retirement documentation while preserving current RM-003 files.
+PR #68's exact head `14d6adf052e854c06278c2e93f1c83d7593e50c8` is preserved on
+`archive/classifier-research-pr-68-2026-11-09` and the original branch; future reuse
+requires a separately scoped change. Neither retired implementation enters main.
