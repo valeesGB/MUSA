@@ -80,3 +80,10 @@ retrieval defaults, previous judge evidence and final-evaluation gates. Listenin
 preparation supplies no human-validated labels. The roadmap owns detailed settings.
 Follow-up judge/FIGMA work lives in unmerged [PR #55](https://github.com/valeesGB/MUSA/pull/55)
 and its disclosed prerequisites; main's older RM-002 summary is a branch snapshot.
+
+## Current RM-003 scope — 2026-11-09
+
+RM-003 delivers generation, labeling and validation of artificial audio samples.
+TASK-036 is default M1; compatible fields remain intact and classifier validation
+happens later on generated sounds in TASK-037. Retrieval comparisons and validation
+on other benchmarks are outside scope. PR #68 remains separate and unmerged.

@@ -231,3 +231,11 @@ Publish planning without closing execution issues. No generator, threshold,
 instrument matrix or runtime is adopted by registration; those remain proposals.
 Preserve earlier studies and final gates. Use a branch from main to keep this PR
 documentation-only; audit unmerged FIGMA prerequisites before later integration.
+
+## Adopt generated-sample roadmap — 2026-11-09
+
+The user replaces former M1 with classifier-interface readiness, now default M1,
+and focuses RM-003 on generation, labeling and validation. Keep compatible fields;
+validate classifiers on actual generated sounds later. TASK-033 is cancelled;
+TASK-034 releases dataset/label evidence. Publish this planning independently of
+PR #68: its implementation and experimental artifacts must not enter main here.

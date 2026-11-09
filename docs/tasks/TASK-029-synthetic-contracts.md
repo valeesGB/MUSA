@@ -1,4 +1,4 @@
-# TASK-029: Define dataset and analysis contracts
+# TASK-029: Define generated-sample and label contracts
 
 | Field | Value |
 | --- | --- |
@@ -6,62 +6,65 @@
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
 | Status | todo |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
+| Updated | 2026-11-09 |
 | Dependencies | [TASK-028](TASK-028-synthetic-protocol.md) |
 | Enables | [TASK-030](TASK-030-audio-generation.md), [TASK-031](TASK-031-audio-screening.md) |
 | Milestone | M2 |
 | GitHub issue | [59](https://github.com/valeesGB/MUSA/issues/59) |
 
-GitHub dependencies: [TASK-028](https://github.com/valeesGB/MUSA/issues/58). Enables: [TASK-030](https://github.com/valeesGB/MUSA/issues/60), [TASK-031](https://github.com/valeesGB/MUSA/issues/61).
-
 ## Objective
 
-Define dataset and analysis contracts for RM-003 M2. This record is planning only.
-
-Tracker: [RM-003](https://github.com/valeesGB/MUSA/issues/56).
+Define source-aware dataset identities, label states and provenance records for artificial samples while retaining compatible MUSA fields.
 
 ## Prerequisites and constraints
 
-Follow the [roadmap safeguards](../roadmaps/RM-003-synthetic-audio-benchmark.md#interfaces-and-behavior).
-Dependency acceptance evidence is required before execution. Technical defaults
-remain proposed until TASK-028 freezes them. No downloads, generation, inference,
-retrieval experiments or participant collection are part of this planning delivery.
+Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
+and [classifier design](../design/benchmark-classifiers-v2.md). This task is
+unstarted. Current edits change planning only; no experiment or collection starts
+here. Compatible MUSA fields remain intact; external-benchmark validation and
+retrieval comparison are outside the current deliverable. GitHub wording is not
+yet synchronized with these local task records.
 
 ## Implementation steps
 
-1. Define specification, attempt, clip, reference, classifier, measurement, screening and annotation schemas.
-2. Specify versioned provenance, state transitions, cache identities and error semantics.
-3. Validate representative success, unknown, rejection, failure and invalid-provenance fixtures.
+1. Specify generation requests, attempts, immutable audio, descriptors, prediction sidecars, annotations, review decisions and final labels.
+2. Use source-aware synthetic IDs and audio hashes; preserve FSLD records separately. A dataset-side schema is sufficient; production Sample/Membership migration and engine ingestion are deferred.
+3. Represent per-field value/null, label source, provisional/silver/independent/unresolved state, eligibility, evidence/policy and version history.
+4. Validate success, missing-label, ambiguity, rejection, failure, hash disagreement and invalid-provenance fixtures.
 
 ## Deliverables
 
-- Versioned specifications and fixtures for candidate manifests, classifier outputs, acoustic measurements, screening records and future human annotations.
+- Define source-aware dataset identities, label states and provenance records for artificial samples while retaining compatible MUSA fields.
+- Versioned artifacts, provenance and reproducible verification evidence for the steps above.
 
 ## Acceptance criteria
 
-- [ ] Keep requested labels, measurements, classifier-supported labels and future human annotations in separate fields with explicit provenance.
-- [ ] Validate fixtures for complete scores, versioned mappings, source/checkpoint/configuration identities, hashes, split ownership and unknown/error states.
-- [ ] Represent every generation attempt and screening disposition without dropping failures or conflating scores with calibrated probabilities.
+- [ ] Retain compatible role/BPM/key/acoustic fields, units and prediction semantics; do not fabricate FSLD IDs or fill unknown roles.
+- [ ] Keep requested, measured, predicted, independent and final labels separate with exact joins and immutable hashes.
+- [ ] Record all attempts/failures and field-level eligibility; preserve disagreements and superseded provisional labels.
+- [ ] Verify schema round trips, portable paths and current FSLD artifact preservation; production retrieval integration is not an acceptance requirement.
 
 ## Verification evidence
 
-Not started. Planning/link checks do not satisfy implementation acceptance.
-Record later commands, versions, outcomes and dated evidence in the
-[experiment index](../experiments/index.md).
+Not started. Documentation checks are not execution acceptance or measured
+validation evidence. Record commands/outcomes in dated experiment notes.
 
 ## Blockers and next action
 
-- Blockers: dependency acceptance pending.
-- Next action: complete dependencies, then Define specification, attempt, clip, reference, classifier, measurement, screening and annotation schemas.
+- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
+- Next action: complete dependencies, then specify generation requests, attempts, immutable audio, descriptors, prediction sidecars, annotations, review decisions and final labels.
 
 ## Related files and memory
 
 [Roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md), [task registry](index.md),
-[context](../context.md), [decisions](../decisions.md),
-[acoustic extractor specification](../design/acoustic-descriptors-v1.md),
-[evaluation index](../evaluation/index.md), [dataset index](../datasets/index.md).
-Register later substantive specifications in their owning indexes.
+[compatible fields](../design/retrieval-contracts-v1.md),
+[classifier design](../design/benchmark-classifiers-v2.md),
+[experiment index](../experiments/index.md).
 
 ## Change history
 
 - 2026-11-07: Created todo task under draft RM-003; no implementation evidence.
+- 2026-11-08: Redesigned in place for MUSA retrieval alignment; prior execution
+  assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.
+- 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
+  current milestone/dependencies replace earlier retrieval-oriented acceptance.

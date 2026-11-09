@@ -1,4 +1,4 @@
-# TASK-035: Prepare blinded listening validation
+# TASK-035: Prepare independent labeling of generated samples
 
 | Field | Value |
 | --- | --- |
@@ -6,62 +6,67 @@
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
 | Status | todo |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
+| Updated | 2026-11-09 |
 | Dependencies | [TASK-032](TASK-032-synthetic-pilot.md) |
-| Enables | none |
-| Milestone | M6 |
+| Enables | [TASK-037](https://github.com/valeesGB/MUSA/blob/issue-57-classifier-feasibility/docs/tasks/TASK-037-generated-classifier-validation.md) |
+| Milestone | M5 |
 | GitHub issue | [65](https://github.com/valeesGB/MUSA/issues/65) |
-
-GitHub dependencies: [TASK-032](https://github.com/valeesGB/MUSA/issues/62). Enables: none.
 
 ## Objective
 
-Prepare blinded listening validation for RM-003 M6. This record is planning only.
-
-Tracker: [RM-003](https://github.com/valeesGB/MUSA/issues/56).
+Prepare blinded generated-audio annotation instructions, sampling and import fixtures for later labeling and validation.
 
 ## Prerequisites and constraints
 
-Follow the [roadmap safeguards](../roadmaps/RM-003-synthetic-audio-benchmark.md#interfaces-and-behavior).
-Dependency acceptance evidence is required before execution. Technical defaults
-remain proposed until TASK-028 freezes them. No downloads, generation, inference,
-retrieval experiments or participant collection are part of this planning delivery.
+Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
+and [classifier design](../design/benchmark-classifiers-v2.md). This task is
+unstarted. Current edits change planning only; no experiment or collection starts
+here. Compatible MUSA fields remain intact; external-benchmark validation and
+retrieval comparison are outside the current deliverable. GitHub wording is not
+yet synchronized with these local task records.
 
 ## Implementation steps
 
-1. Freeze sample strata and deterministic sampling before observing human outcomes.
-2. Export blinded clips and keep prompts, classifier decisions and system identities outside listener-facing inputs.
-3. Write annotation instructions and validate import fixtures; register preparation evidence without collecting participants.
+1. Freeze sampling across role intents, instrument/tempo conditions and every classifier disposition; record sampling counts/probabilities.
+2. Prepare blinded audio IDs and an analysis identity map; hide prompts, requested attributes, model identities/scores and provisional decisions from annotators.
+3. Define role-function/instrument distinctions, tempo/key uncertainty, ambiguous/multiple/unknown answers and disagreement review; validate import/provenance fixtures.
 
 ## Deliverables
 
-- Blinded stratified listening package, annotation instructions and validated future annotation import contract; no participant collection.
+- Prepare blinded generated-audio annotation instructions, sampling and import fixtures for later labeling and validation.
+- Versioned artifacts, provenance and reproducible verification evidence for the steps above.
 
 ## Acceptance criteria
 
-- [ ] Export a reproducible stratified sample spanning accepted, uncertain and rejected clips with recorded selection probabilities or counts and a private identity map.
-- [ ] Provide blinded annotation instructions and an import contract with explicit unknown/disagreement states, provenance and validation fixtures.
-- [ ] Collect no participant data; preparation completion does not establish human-validated labels or complete later human listening validation.
+- [ ] Prepare reproducible audio-based labeling materials across all four role intents and unknowns without classifier-selected positive-only sampling.
+- [ ] Allow ambiguous/multiple/unknown labels and preserve original annotations and disagreements.
+- [ ] Verify blinding, ID/audio hashes and import validation; no retrieval query/result pool is needed.
+- [ ] Collect no annotations in this preparation task; TASK-037 owns actual independent labeling and generated-sound validation.
 
 ## Verification evidence
 
-Not started. Planning/link checks do not satisfy implementation acceptance.
-Record later commands, versions, outcomes and dated evidence in the
-[experiment index](../experiments/index.md).
+Not started. Documentation checks are not execution acceptance or measured
+validation evidence. Record commands/outcomes in dated experiment notes.
 
 ## Blockers and next action
 
-- Blockers: dependency acceptance pending.
-- Next action: complete dependencies, then Freeze sample strata and deterministic sampling before observing human outcomes.
+- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
+- Next action: complete dependencies, then freeze sampling across role intents, instrument/tempo conditions and every classifier disposition; record sampling counts/probabilities.
 
 ## Related files and memory
 
 [Roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md), [task registry](index.md),
-[context](../context.md), [decisions](../decisions.md),
-[acoustic extractor specification](../design/acoustic-descriptors-v1.md),
-[evaluation index](../evaluation/index.md), [dataset index](../datasets/index.md).
-Register later substantive specifications in their owning indexes.
+[compatible fields](../design/retrieval-contracts-v1.md),
+[classifier design](../design/benchmark-classifiers-v2.md),
+[experiment index](../experiments/index.md).
 
 ## Change history
 
 - 2026-11-07: Created todo task under draft RM-003; no implementation evidence.
+- 2026-11-08: Redesigned in place for MUSA retrieval alignment; prior execution
+  assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.
+
+- 2026-11-09: Retain compatible fields; classifier accuracy validation moves to
+  generated sounds in TASK-037 after generation, with no external-benchmark gate.
+- 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
+  current milestone/dependencies replace earlier retrieval-oriented acceptance.
