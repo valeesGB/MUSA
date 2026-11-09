@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-036 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-08 |
 | Updated | 2026-11-09 |
 | Dependencies | none |
@@ -24,7 +24,7 @@ in TASK-037. No validation on another benchmark is required here.
 Follow the [classifier design](../design/benchmark-classifiers-v2.md) and current
 [contracts](../design/retrieval-contracts-v1.md). Keep the four Role values, BPM/
 acoustic field names and units, provenance and explicit unknown/error semantics.
-This task is unstarted; the present delivery changes planning only.
+Implementation readiness is verified; classifier quality remains unvalidated.
 
 ## Implementation steps
 
@@ -48,29 +48,32 @@ This task is unstarted; the present delivery changes planning only.
 
 ## Acceptance criteria
 
-- [ ] Match current Role values bass/drums/keys/lead, preserve compatible fields,
+- [x] Match current Role values bass/drums/keys/lead, preserve compatible fields,
   and keep instrument tags/legacy sums separate; no forced instrument-to-role mapping.
-- [ ] Verify four named nullable scores, declared finite semantics, decision/status,
+- [x] Verify four named nullable scores, declared finite semantics, decision/status,
   provenance, native preservation and abstention/unsupported/failure cases.
-- [ ] Reuse Descriptors units and annotated-before-estimated BPM behavior; no new
+- [x] Reuse Descriptors units and annotated-before-estimated BPM behavior; no new
   key fallback, Query values, fake IDs or fabricated non-null roles.
-- [ ] Permit null validation receipts and clearly unvalidated experimental outputs;
+- [x] Permit null validation receipts and clearly unvalidated experimental outputs;
   software success must not promote predictions to independently verified labels.
-- [ ] Verify reload/replay, cache invalidation, failure isolation and ledger joins
+- [x] Verify reload/replay, cache invalidation, failure isolation and ledger joins
   using fixtures/bounded smoke, without another benchmark validation campaign.
-- [ ] Hand classifier-quality assessment to TASK-037 after generation; no external
+- [x] Hand classifier-quality assessment to TASK-037 after generation; no external
   support audit, fresh reference confirmation or trained-head gate blocks generation.
 
 ## Verification evidence
 
-Not started. Planning checks do not satisfy implementation acceptance or establish
-classifier accuracy. No model/policy is adopted by this task's redesign.
+[Verification record](../experiments/2026-11-09-screening-interface.md): 8 focused
+checks, 189 full-suite tests; eight real GPU clips with finite scores and exact
+cache replay. Fixtures preserve failures/native diagnostics and nullable receipts.
+Experimental candidate: fixed CLAP musical-function descriptions, unconditional
+abstention, no production labels. All software acceptance criteria are met.
 
 ## Blockers and next action
 
-- Blockers: candidate implementation and adapter software checks are pending.
-- Next action: implement the compatible prediction interface and experimental
-  producer; do not start external-benchmark validation.
+- No implementation blocker. PR review is pending; issue #69 stays open until merge.
+- TASK-031 consumes the sidecar and TASK-029 owns synthetic identities.
+- TASK-037 owns generated-audio assessment and any calibrated decision policy.
 
 ## Related files and memory
 
