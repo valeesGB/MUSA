@@ -314,3 +314,13 @@ prediction components. Preserve production FSLD contracts because they require
 FSLD IDs and non-null roles. Independent labels require annotation-backed review;
 unknown/multiple/disputed fields stay explicit and history is retained.
 [Specification](datasets/generated-contracts-v1.md), [evidence](experiments/2026-11-09-generated-contracts.md).
+
+## Preserve both generated contract APIs — 2026-11-09
+
+Resolve PR #76 against merged PR #75 by retaining the record-bundle models and
+public exports in `musa.generated.models`, with inventory models isolated in
+`musa.generated.inventory_models`. Inventory helpers use only inventory models;
+shared plan validation and frozen inputs remain unchanged. The
+[record-bundle design](design/generated-contracts-v1.md) and
+[inventory specification](datasets/generated-contracts-v1.md) describe distinct
+formats; neither format is silently converted to the other.

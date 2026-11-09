@@ -81,3 +81,16 @@ retrieval integration and pipeline execution are outside #59.
 
 Delivery: [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets `roadmap/rm-003-generated-audio`,
 open for review and unmerged. Issue #59 remains open.
+
+## PR #76 conflict resolution — 2026-11-09
+
+Merged the roadmap branch at `ac86bed` (including merged PR #75). Preserve
+the record-bundle models/API and validator; isolate inventory models in
+`musa.generated.inventory_models` and update the inventory helper/test imports.
+The [earlier bundle verification](2026-11-09-generated-bundle-contracts.md) is
+retained separately. Both formats remain distinct; no automatic conversion.
+
+Combined verification: `uv run pytest -q` passes 266 tests (two existing
+warnings). `uv run python scripts/validate_generated_plan.py` verifies the
+unchanged freeze; inventory CLI verification and `git diff --check` pass.
+PR #76 remains open and unmerged; live issue #59 remains open.

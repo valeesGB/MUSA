@@ -186,7 +186,7 @@ def test_disputed_review_and_history():
 @pytest.mark.parametrize('field,value', [('bpm', 0.), ('bpm', True), ('key', 'H'),
     ('key', 1.), ('lfer', -0.1), ('spectral_centroid_hz', -1.), ('rms_mean', float('inf'))])
 def test_field_domains(field, value):
-    from musa.generated.models import FieldValue
+    from musa.generated.inventory_models import FieldValue
     with pytest.raises(ValueError):
         FieldValue(field=field, value=value)
 

@@ -125,3 +125,8 @@ requiring finite nonempty PCM and matching frames/channels/sample rate/duration.
 The audio optional dependencies are needed for that mode. Unverified/decode-failed
 assets are hash checked without being misreported as usable. No generation,
 inference, label acquisition, production promotion or retrieval comparison runs.
+
+The separate [record-bundle format](../design/generated-contracts-v1.md) from
+merged PR #75 remains supported. Inventory models live in
+`musa.generated.inventory_models`; top-level record model exports follow the
+record-bundle API. Use inventory model imports for inventory child records.

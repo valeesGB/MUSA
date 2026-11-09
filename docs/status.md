@@ -1,5 +1,13 @@
 # Current project status
 
+## PR #76 conflict resolution — 2026-11-09
+
+Integrated the roadmap branch including merged PR #75 into
+[PR #76](https://github.com/valeesGB/MUSA/pull/76). Preserve the merged record-bundle
+API and isolate the additional inventory models in `inventory_models.py`; both
+validators remain available. PR #76 remains open and unmerged. Verification is
+recorded in the [inventory experiment](experiments/2026-11-09-generated-contracts.md).
+
 ## TASK-029 contracts complete — 2026-11-09
 
 Standalone generated-data contracts, checksummed inventory IO, schemas, fixtures
@@ -9,7 +17,7 @@ unchanged. M2 is complete; next TASK-030/031 pipelines. Generator configuration
 and annotation resources remain deferred to their owners; no generation, acquired
 annotations or classifier validation occurred.
 [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets the roadmap branch;
-open for review, unmerged. Issue #59 remains open until merge.
+open for review, unmerged. Issue #59 remains open.
 
 ## RM-003 branch integration — 2026-11-09
 

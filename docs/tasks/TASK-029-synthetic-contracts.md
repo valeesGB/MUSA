@@ -48,7 +48,7 @@ retrieval comparisons remain outside this deliverable.
 [Dated verification](../experiments/2026-11-09-generated-contracts.md) records
 contract tests, full suite, frozen receipts and artifact preservation checks.
 [Contract specification](../datasets/generated-contracts-v1.md) owns the API,
-schemas, fixtures and offline command. [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets `roadmap/rm-003-generated-audio`; open for review, unmerged. Issue #59 remains open until merge.
+schemas, fixtures and offline command. [PR #76](https://github.com/valeesGB/MUSA/pull/76) targets `roadmap/rm-003-generated-audio`; open for review, unmerged. Issue #59 remains open.
 
 ## Blockers and next action
 
@@ -63,6 +63,13 @@ schemas, fixtures and offline command. [PR #76](https://github.com/valeesGB/MUSA
 [compatible fields](../design/retrieval-contracts-v1.md),
 [classifier design](../design/benchmark-classifiers-v2.md),
 [experiment index](../experiments/index.md).
+
+## PR #76 integration
+
+Merged PR #75 supplies the record-bundle API; PR #76 adds the separate inventory
+API. Conflict resolution preserves both formats and their validators. Inventory
+models live in `musa.generated.inventory_models`; existing bundle exports remain
+compatible. PR #76 remains open and unmerged.
 
 ## Change history
 

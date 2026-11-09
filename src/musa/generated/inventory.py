@@ -8,7 +8,7 @@ import tempfile
 from musa.retrieval.contracts.models import resolve_path
 from typing import Literal
 from musa.retrieval.contracts.models import Contract, Sha256
-from .models import Inventory
+from .inventory_models import Inventory
 
 
 def digest(data: bytes) -> str:
