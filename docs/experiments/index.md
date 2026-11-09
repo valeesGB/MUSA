@@ -11,6 +11,8 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 ## Notes
 
+- [Generated collection](2026-11-09-generated-collection.md): TASK-032 full collection audit, replay verification and immutable snapshot; independent semantic validation pending.
+
 
 | Note | Purpose | State |
 | [BM25/fusion](2026-11-05-bm25-fusion.md) | Formula, all-eligible ranks and real proxy repeatability | Recorded verification |

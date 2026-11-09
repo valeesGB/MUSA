@@ -1,5 +1,22 @@
 # Current project status
 
+## TASK-032 collection audited — 2026-11-09
+
+[Collection evidence](experiments/2026-11-09-generated-collection.md) records 48 terminal
+outcomes and analysis of every usable original, a manifest-bound audit, zero-call
+generation replay, unchanged analysis replay and a checksummed immutable snapshot
+outside Git. M4 acceptance complete; semantic dispositions remain unassessed and
+independent labels/validation pending. [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap
+branch; #62 remains open until merge. Next TASK-035/037, then TASK-034 release.
+
+## Completed-issue reconciliation — 2026-11-09
+
+GitHub readback confirms PR #77 and PR #78 merged into
+`roadmap/rm-003-generated-audio`. Closed TASK-030/#60 and TASK-031/#61 as
+completed at the user’s request. Issues #56, #62, #64, #65 and #70 remain open
+for the active roadmap, collection, release and independent labeling/validation.
+Earlier review-state snapshots below are historical; final main integration remains pending.
+
 ## TASK-031 accepted — 2026-11-09
 
 Generated original analysis, content/configuration cache, immutable descriptor and

@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-032 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-028](TASK-028-synthetic-protocol.md), [TASK-030](TASK-030-audio-generation.md), [TASK-031](TASK-031-audio-screening.md) |
@@ -19,11 +19,9 @@ Execute the fixed attempt budget and audit generated audio, provisional labels a
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). This task is
-unstarted. Current edits change planning only; no experiment or collection starts
-here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+and [classifier design](../design/benchmark-classifiers-v2.md). Collection execution and audit are complete on the issue branch. Compatible fields
+remain intact; external-benchmark validation and retrieval comparison are outside
+this deliverable. Independent annotation acquisition remains TASK-035/037.
 
 ## Implementation steps
 
@@ -38,20 +36,25 @@ yet synchronized with these local task records.
 
 ## Acceptance criteria
 
-- [ ] Account for every frozen attempt and preserve failures without silent replacements.
-- [ ] Export all technically usable audio regardless of classifier disposition, with generation intent and provisional labels separate.
-- [ ] Audit audio/hash/group integrity, duplicate counts, requested versus observed/unknown fields and attrition.
-- [ ] Provide a complete immutable inventory for later labeling/validation; no production engine import or classifier-accuracy pass is required to complete generation.
+- [x] Account for every frozen attempt and preserve failures without silent replacements.
+- [x] Export all technically usable audio regardless of classifier disposition, with generation intent and provisional labels separate.
+- [x] Audit audio/hash/group integrity, duplicate counts, requested versus observed/unknown fields and attrition.
+- [x] Provide a complete immutable inventory for later labeling/validation; no production engine import or classifier-accuracy pass is required to complete generation.
 
 ## Verification evidence
 
-Not started. Documentation checks are not execution acceptance or measured
-validation evidence. Record commands/outcomes in dated experiment notes.
+[Recorded collection and reproducibility evidence](../experiments/2026-11-09-generated-collection.md)
+includes the versioned audit, final manifest binding, replay checks and checksummed
+read-only bundle archive outside Git. All 48 attempts are terminal and every usable
+original is included; numerical measurements and experimental scores remain separate
+from requested conditions and independent labels.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then preflight the generator, frozen protocol and dataset/measurement pipeline; independent validation labels are acquired later.
+- Collection blockers: none. Independent resources/validation remain deferred to TASK-035/037.
+- Next action: review the collection PR; prepare blinded independent labeling under TASK-035.
+- Delivery: [PR #79](https://github.com/valeesGB/MUSA/pull/79) (open, unmerged) against `roadmap/rm-003-generated-audio`; #62 remains open until merge.
+
 
 ## Related files and memory
 
@@ -70,3 +73,5 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   generated sounds in TASK-037 after generation, with no external-benchmark gate.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+
+- 2026-11-09: Executed frozen collection, audited all outcomes and retained immutable snapshot; M4 acceptance evidence recorded.

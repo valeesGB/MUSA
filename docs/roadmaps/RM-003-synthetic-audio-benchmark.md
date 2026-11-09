@@ -195,3 +195,13 @@ experimental score, seven-field label history and review-import software accepta
 complete M3. No independent annotations acquired. TASK-032 full collection is next;
 TASK-035/037 retain resource and validation gates. [PR #78](https://github.com/valeesGB/MUSA/pull/78) is open for review, unmerged; #61 remains open.
 PR #77 is now merged into the roadmap branch; prior unmerged snapshots above are historical.
+
+### TASK-032 collection acceptance — 2026-11-09
+
+[Collection evidence](../experiments/2026-11-09-generated-collection.md) completes M4:
+48 terminal attempts, every usable original analyzed and audited, zero-call generation
+replay and unchanged analysis replay. A checksummed read-only bundle archive remains
+outside Git. Semantic dispositions remain unassessed; no independent label or
+classifier validation is claimed. Next TASK-035 preparation, TASK-037 acquisition/
+validation and TASK-034 release. [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap branch;
+#62 remains open until merge.
