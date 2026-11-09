@@ -50,7 +50,7 @@ Production ingestion and classifier accuracy remain outside this deliverable.
 checks and 222 full-suite tests pass. Frozen plan/protocol validation and
 preservation diff pass. Source: `src/musa/generated/`; offline validator:
 `scripts/validate_generated_contracts.py`. Software acceptance is complete;
-PR publication/review state is recorded below. No generated labels are validated.
+[PR #75](https://github.com/valeesGB/MUSA/pull/75) targets `roadmap/rm-003-generated-audio` and is open, unmerged. No generated labels are validated.
 
 ## Blockers and next action
 

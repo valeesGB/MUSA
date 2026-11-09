@@ -5,7 +5,8 @@
 Standalone generated-sample contracts and offline JSON bundle validator implemented;
 [verification](experiments/2026-11-09-generated-contracts.md) records 33 focused
 and 222 total passing tests, unchanged frozen plan/protocol and preserved FSLD
-artifacts. M2 software/protocol acceptance is complete; contract PR review pending.
+artifacts. M2 software/protocol acceptance is complete; [PR #75](https://github.com/valeesGB/MUSA/pull/75) is open,
+unmerged, targeting `roadmap/rm-003-generated-audio`.
 Next: TASK-030 generator pinning/execution and TASK-031 sidecar pipeline. Annotation
 resources remain deferred to TASK-035/037; independent validation and M5/M6 pending.
 No generation, inference or annotation acquisition occurred. #59 stays open until merge.

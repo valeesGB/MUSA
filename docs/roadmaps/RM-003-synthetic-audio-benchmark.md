@@ -170,7 +170,7 @@ acceptance is complete with [frozen v1](../evaluation/generated-audio-protocol-v
 and its hash receipt; PR #74 merged into `roadmap/rm-003-generated-audio`; #58 is closed.
 M2 software/protocol acceptance is complete: TASK-029/#59 contracts pass 33 focused
 and 222 full-suite tests ([evidence](../experiments/2026-11-09-generated-contracts.md));
-contract PR review is pending. Generator pinning belongs to TASK-030.
+[PR #75](https://github.com/valeesGB/MUSA/pull/75) is open for review, unmerged, targeting the roadmap branch. Generator pinning belongs to TASK-030.
 Independent annotation resources are deferred to a pre-acquisition addendum in
 TASK-035/037; validation and M5/M6 remain pending. No generation or independent
 annotation has occurred. TASK-033 remains cancelled; TASK-034 owns final release.

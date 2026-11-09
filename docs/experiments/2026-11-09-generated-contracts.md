@@ -67,3 +67,6 @@ musical correctness or actual decoding. Producers must verify finite nonempty PC
 before writing usable receipts. Resource-addendum checksums do not verify listener
 competence. Labels remain unresolved without independent evidence; validation and
 M5/M6 remain pending. No production ingestion or LaTeX edit/build is involved.
+
+Delivery: [PR #75](https://github.com/valeesGB/MUSA/pull/75), open and unmerged against
+`roadmap/rm-003-generated-audio`. Issue #59 remains open during review.
