@@ -25,3 +25,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 [Knowledge base](../README.md), [context](../context.md), [RM-001](../roadmaps/RM-001-multimodal-retrieval.md).
 
 - [Engine and JSON CLI v1](engine-cli-v1.md): public API, validated inputs, strict ranking and failure behavior (implemented).
+
+- [Benchmark-aligned classifier interfaces](benchmark-classifiers-v2.md): proposed compatible outputs and software readiness; generated-sound labeling/validation later. No replacement model is implemented by this plan.

@@ -1,4 +1,4 @@
-# TASK-028: Freeze synthetic benchmark protocol
+# TASK-028: Freeze artificial-sample generation, labeling and validation protocol
 
 | Field | Value |
 | --- | --- |
@@ -6,63 +6,72 @@
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
 | Status | todo |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
-| Dependencies | [TASK-027](TASK-027-classifier-feasibility.md) |
+| Updated | 2026-11-09 |
+| Dependencies | [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) |
 | Enables | [TASK-029](TASK-029-synthetic-contracts.md), [TASK-032](TASK-032-synthetic-pilot.md) |
 | Milestone | M2 |
 | GitHub issue | [58](https://github.com/valeesGB/MUSA/issues/58) |
 
-GitHub dependencies: [TASK-027](https://github.com/valeesGB/MUSA/issues/57). Enables: [TASK-029](https://github.com/valeesGB/MUSA/issues/59), [TASK-032](https://github.com/valeesGB/MUSA/issues/62).
-
 ## Objective
 
-Freeze synthetic benchmark protocol for RM-003 M2. This record is planning only.
-
-Tracker: [RM-003](https://github.com/valeesGB/MUSA/issues/56).
+Freeze the fixed generation budget, compatible label fields and later validation against generated sounds.
 
 ## Prerequisites and constraints
 
-Follow the [roadmap safeguards](../roadmaps/RM-003-synthetic-audio-benchmark.md#interfaces-and-behavior).
-Dependency acceptance evidence is required before execution. Technical defaults
-remain proposed until TASK-028 freezes them. No downloads, generation, inference,
-retrieval experiments or participant collection are part of this planning delivery.
+Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
+and [classifier design](../design/benchmark-classifiers-v2.md). This task is
+unstarted. Current edits change planning only; no experiment or collection starts
+here. Compatible MUSA fields remain intact; external-benchmark validation and
+retrieval comparison are outside the current deliverable. GitHub wording is not
+yet synchronized with these local task records.
 
 ## Implementation steps
 
-1. Resolve class feasibility and all proposed defaults, including a no-go path.
-2. Freeze the attempt budget, split ownership, thresholds, acoustic tolerances and retrieval queries before evaluation.
-3. Specify system inputs, denominators, attrition and uncertainty reporting; hash the versioned protocol.
+1. Define role-intent/tempo/instrument strata, seeds, durations, attempt counts and technical/semantic failure policy before generation.
+2. Define requested, measured, predicted, independently annotated and final labels as separate records; freeze field eligibility, unknown/multiple-role and review rules.
+3. Predeclare generated-audio annotation resources/method, sampling across all dispositions, group ownership, metrics and numeric support/acceptance rules. Any tuning uses generated development groups only.
+4. Freeze dataset/release scope and resources; retrieval queries, rankings and external-benchmark classifier validation are outside this protocol.
 
 ## Deliverables
 
-- Versioned protocol freezing the generation matrix, independent reference splits, class-specific screening thresholds, acoustic tolerances, queries, metrics and failure accounting.
+- Freeze the fixed generation budget, compatible label fields and later validation against generated sounds.
+- Versioned artifacts, provenance and reproducible verification evidence for the steps above.
 
 ## Acceptance criteria
 
-- [ ] Derive thresholds on independent development references and check them on held-out references; classifier agreement alone is not correctness.
-- [ ] Freeze settings and query paraphrases before retrieval outcomes; group specification families and derived clips across splits.
-- [ ] Define fixed top-five denominators, conditional silver-label precision@5, known-label coverage, acoustic compliance, unknown/error handling and half/double-time tempo ambiguity.
-- [ ] Specify audio-only retrieval inputs, exclude prompts and screening labels, and disclose metadata separately for any metadata-assisted comparison.
+- [ ] Preserve four Role values, exact key syntax, existing BPM/acoustic units, nullable predictions and provenance; do not redesign compatible fields.
+- [ ] Freeze counts/seeds/duration/grouping and record every attempt without replacement quotas.
+- [ ] Keep generation intent, predictions, independent audio labels and final decisions separate; unknown/ambiguous labels remain explicit.
+- [ ] Schedule validation after generation with independent labels, declared metrics and support rules; no other-benchmark gate or retrieval experiment is required.
+- [ ] Define release inventories, field-level coverage and reproducible commands without claiming unsupported musical correctness.
 
 ## Verification evidence
 
-Not started. Planning/link checks do not satisfy implementation acceptance.
-Record later commands, versions, outcomes and dated evidence in the
-[experiment index](../experiments/index.md).
+Not started. Documentation checks are not execution acceptance or measured
+validation evidence. Record commands/outcomes in dated experiment notes.
 
 ## Blockers and next action
 
-- Blockers: dependency acceptance pending.
-- Next action: complete dependencies, then Resolve class feasibility and all proposed defaults, including a no-go path.
+- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
+- Next action: complete dependencies, then define role-intent/tempo/instrument strata, seeds, durations, attempt counts and technical/semantic failure policy before generation.
 
 ## Related files and memory
 
 [Roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md), [task registry](index.md),
-[context](../context.md), [decisions](../decisions.md),
-[acoustic extractor specification](../design/acoustic-descriptors-v1.md),
-[evaluation index](../evaluation/index.md), [dataset index](../datasets/index.md).
-Register later substantive specifications in their owning indexes.
+[compatible fields](../design/retrieval-contracts-v1.md),
+[classifier design](../design/benchmark-classifiers-v2.md),
+[experiment index](../experiments/index.md).
 
 ## Change history
 
 - 2026-11-07: Created todo task under draft RM-003; no implementation evidence.
+- 2026-11-08: Redesigned in place for MUSA retrieval alignment; prior execution
+  assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.
+
+- 2026-11-08: Added TASK-036 classifier-redesign handoff as an explicit dependency;
+  schema conformance and musical-function validation remain separate requirements.
+
+- 2026-11-09: Retain compatible fields; classifier accuracy validation moves to
+  generated sounds in TASK-037 after generation, with no external-benchmark gate.
+- 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
+  current milestone/dependencies replace earlier retrieval-oriented acceptance.

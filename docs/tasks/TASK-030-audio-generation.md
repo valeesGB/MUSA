@@ -1,4 +1,4 @@
-# TASK-030: Implement resumable audio generation
+# TASK-030: Implement resumable retrieval-candidate generation
 
 | Field | Value |
 | --- | --- |
@@ -6,7 +6,7 @@
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
 | Status | todo |
 | Created | 2026-11-07 |
-| Updated | 2026-11-07 |
+| Updated | 2026-11-08 |
 | Dependencies | [TASK-029](TASK-029-synthetic-contracts.md) |
 | Enables | [TASK-032](TASK-032-synthetic-pilot.md) |
 | Milestone | M3 |
@@ -16,43 +16,41 @@ GitHub dependencies: [TASK-029](https://github.com/valeesGB/MUSA/issues/59). Ena
 
 ## Objective
 
-Implement resumable audio generation for RM-003 M3. This record is planning only.
-
-Tracker: [RM-003](https://github.com/valeesGB/MUSA/issues/56).
+Implement M3 generation against the frozen role-intent and retrieval-coverage specifications without turning requested attributes into labels.
 
 ## Prerequisites and constraints
 
-Follow the [roadmap safeguards](../roadmaps/RM-003-synthetic-audio-benchmark.md#interfaces-and-behavior).
-Dependency acceptance evidence is required before execution. Technical defaults
-remain proposed until TASK-028 freezes them. No downloads, generation, inference,
-retrieval experiments or participant collection are part of this planning delivery.
+Follow the [redesigned roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md),
+[engine contract](../design/engine-cli-v1.md) and [benchmark definitions](../../benchmarks/v1/protocol.md).
+This is an unstarted execution task: the redesign changes planning only, not
+execution authorization. Detailed settings remain proposed until TASK-028.
+Preserve existing studies/artifacts and final-evaluation gates.
 
 ## Implementation steps
 
-1. Check local compatibility and pin the proposed Stable Audio 3 Medium or document a replacement before batch generation.
-2. Implement the fixed attempt ledger, atomic outputs and provenance-bound resume.
-3. Run bounded smoke and interruption/resume checks; record commands and evidence in experiments.
+1. Verify source/checkpoint access, license, local compatibility and runtime for the selected generator before use; the old named suggestion was never adopted.
+2. Pin the isolated uv environment and implement fixed-budget attempts, atomic outputs and provenance-bound resume.
+3. Run bounded real smoke and interruption/resume checks; retain prompts only in generation provenance, outside retrieval metadata.
 
 ## Deliverables
 
-- Isolated locked uv generation environment, pinned generator source/checkpoint, resumable attempt runner and bounded real smoke evidence.
+- Isolated locked uv environment, verified generator identity, resumable attempt runner and bounded smoke evidence for the frozen retrieval-oriented matrix.
 
 ## Acceptance criteria
 
-- [ ] Pin Stable Audio 3 source/checkpoint and runtime in an isolated locked uv environment; document compatibility and licensing before use.
-- [ ] Verify a bounded real smoke run with complete attempt provenance, seeds, prompts, settings, hashes, timings and explicit errors.
-- [ ] Verify interruption/resume without duplicate or silently replaced attempts; document any generator replacement before batch generation.
+- [ ] Verify and pin actual source/checkpoint/runtime/access and document licensing before smoke; no unverified named model requirement.
+- [ ] Preserve attempts, seeds, requested role/tempo/instrument, prompts, settings, hashes, timings and errors separately from catalog/evaluation annotations.
+- [ ] Verify interruption/resume without duplicate or silently replaced attempts and without promoting requested role/key/tempo to observed labels.
 
 ## Verification evidence
 
-Not started. Planning/link checks do not satisfy implementation acceptance.
-Record later commands, versions, outcomes and dated evidence in the
-[experiment index](../experiments/index.md).
+Not started. Documentation checks do not satisfy execution acceptance. Record
+commands, versions and measured outcomes in dated experiment notes.
 
 ## Blockers and next action
 
-- Blockers: dependency acceptance pending.
-- Next action: complete dependencies, then Check local compatibility and pin the proposed Stable Audio 3 Medium or document a replacement before batch generation.
+- Blockers: TASK-029 contracts and verified generation resources are pending.
+- Next action: Verify the selected generator resources, then implement the frozen attempt runner.
 
 ## Related files and memory
 
@@ -65,3 +63,5 @@ Register later substantive specifications in their owning indexes.
 ## Change history
 
 - 2026-11-07: Created todo task under draft RM-003; no implementation evidence.
+- 2026-11-08: Redesigned in place for MUSA retrieval alignment; prior execution
+  assumptions superseded, ID/dependencies retained and acceptance remains unfulfilled.

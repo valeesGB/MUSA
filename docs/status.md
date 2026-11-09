@@ -1,5 +1,17 @@
 # Current status
 
+## RM-003 current generated-sample plan — 2026-11-09
+
+The active [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md) delivers generation,
+labeling and validation of artificial samples. Default M1 is TASK-036 interfaces;
+TASK-037 validates generated audio and finalizes labels; TASK-034 releases the
+collection. Active tasks are todo. TASK-027 is retired from active planning and
+TASK-033 is cancelled. No experiment acceptance is claimed by this adoption.
+
+This main-based documentation change excludes PR #68 implementation, evidence and
+experimental artifacts. PR #68 remains open/unmerged. GitHub tracker #56 and
+milestones reflect the current plan; #69/#70 own the new tasks. Next: TASK-036.
+
 ## Synthetic benchmark planning — 2026-11-07
 
 Registered draft [RM-003](roadmaps/RM-003-synthetic-audio-benchmark.md), nine todo task records
