@@ -152,3 +152,7 @@ without audio upload/public redistribution. [Release design](design/generated-re
 ## RM-003 completion and automatic-only follow-up — 2026-11-10
 
 The user authorizes merging completed RM-003 into main and creating a separate roadmap to strengthen automatic evaluation without human listening. TASK-039 is explicitly removed and retained only as cancelled. No listening or participant collection is in the new scope; controlled-reference evidence and automatic agreement must remain distinct.
+
+## Automatic-only evaluation scope — 2026-11-10
+
+The user requests [RM-004](roadmaps/RM-004-automatic-assessment-validation.md) after completed RM-003 integration. Strengthen assessment with machine-verifiable references, frozen robustness tests and automatic prompt-requirement checks. Exclude human listening and manual listening annotations. Controlled-domain findings and model agreement do not establish generated-domain musical accuracy. TASK-039 stays cancelled; TASK-040–045 own the new plan.
