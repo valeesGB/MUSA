@@ -8,6 +8,7 @@
 | Updated | 2026-11-10 |
 | Supersedes | none; follows completed RM-003 |
 | Replaced by | none |
+| Planning PR | [PR #94](https://github.com/valeesGB/MUSA/pull/94) (open, unmerged against main) |
 | GitHub tracker | [#87](https://github.com/valeesGB/MUSA/issues/87) |
 
 ## Goal and completion criteria
@@ -104,7 +105,8 @@ available comparisons with correct labels.
 
 ## Progress and next action
 
-Planning registered; implementation and experiments have not started.
+Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open and unmerged against main;
+implementation and experiments have not started.
 Reference/resource suitability remains unconfirmed. Start with
 [TASK-040](../tasks/TASK-040-automatic-reference-audit.md), then freeze TASK-041.
 TASK-039 remains cancelled; no listening preparation is a dependency.

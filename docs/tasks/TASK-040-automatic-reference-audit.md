@@ -43,7 +43,8 @@ Reference suitability, numerical tolerances and runtime remain TODO until TASK-0
 
 ## Verification evidence
 
-Not started. Planning only; no new measurements, reference availability or accuracy claimed.
+Not started. Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open/unmerged against main.
+No new measurements, reference availability or accuracy claimed.
 
 ## Blockers and next action
 
