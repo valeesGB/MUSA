@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "musa-generated-listening-package-1",
+  "title": "Blinded generated audio listening package",
+  "type": "object",
+  "required": ["schema_version", "items"],
+  "properties": {
+    "schema_version": {"const": "musa-blinded-listening-package-1"},
+    "items": {"type": "array", "minItems": 48, "maxItems": 48, "uniqueItems": true, "items": {"type": "string", "pattern": "^clip-[a-f0-9]{16}$"}}
+  },
+  "additionalProperties": false
+}

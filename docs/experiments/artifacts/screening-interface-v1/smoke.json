@@ -1,0 +1,277 @@
+{
+  "configuration": {
+    "policy": "clap-musical-function-abstain-v1",
+    "reason": "Experimental scores; decision policy awaiting generated-data validation.",
+    "descriptions": {
+      "bass": "An audio loop providing the low-pitched bass foundation.",
+      "drums": "An audio loop providing the rhythmic percussion part.",
+      "keys": "An audio loop providing chordal harmonic accompaniment.",
+      "lead": "An audio loop playing the main lead melody."
+    },
+    "label_order": [
+      "bass",
+      "drums",
+      "keys",
+      "lead"
+    ],
+    "encoder": {
+      "schema_version": "clap-candidate-1",
+      "source_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+      "checkpoint": {
+        "repository": "lukewys/laion_clap",
+        "revision": "b3708341862f581175dba5c356a4ebf74a9b6651",
+        "filename": "music_audioset_epoch_15_esc_90.14.pt",
+        "sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd"
+      },
+      "architecture": "HTSAT-base",
+      "fusion": false,
+      "dimensions": 512,
+      "tokenizer": {
+        "repository": "FacebookAI/roberta-base",
+        "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+        "class_name": "RobertaTokenizer",
+        "max_length": 77,
+        "truncation": true,
+        "padding": "max_length"
+      },
+      "preprocessing": {
+        "decode": "soundfile float32 always_2d; reject empty/nonfinite",
+        "mono": "arithmetic channel mean float32",
+        "sample_rate": 48000,
+        "resample": "librosa soxr_hq; fix=True; scale=False",
+        "quantization": "clip [-1,1]; multiply 32767; int16 truncation; divide 32767 float32",
+        "clip_samples": 480000,
+        "short": "repeat floor(480000 / length) times; right zero pad remainder",
+        "long": "center crop; start=floor((length-480000)/2)"
+      },
+      "precision": "float32",
+      "normalization": "L2 rows",
+      "seed": 42,
+      "eval": true,
+      "inference_mode": true,
+      "batch_size": 1,
+      "deterministic_algorithms": true,
+      "allow_tf32": false,
+      "cpu_threads": 1,
+      "packages": {
+        "numpy": "1.26.4",
+        "torch": "2.5.1",
+        "torchaudio": "2.5.1",
+        "torchvision": "0.20.1",
+        "transformers": "4.51.3",
+        "librosa": "0.11.0",
+        "soundfile": "0.13.1",
+        "pandas": "2.2.3",
+        "pyarrow": "19.0.1"
+      }
+    },
+    "execution_device": "cuda:0",
+    "batch_implementation_sha256": "d54429245b1d45193de2cc1b08d9e0a2911ddc4611e1cb8970704fe2ad68b80a",
+    "schema_implementation_sha256": "11b2ec32c48622d9b4119e2b8cc3a9482a34ed22c5c4d4c567c005f203c78830",
+    "tokenizer_fingerprint": "8755019bd9597afc5c9e191a0a5d87ab56f99199695a53ef761f792f7e1ae0c3",
+    "implementation_sha256": "840da48d768434575c44f19d9c16f18eafeb084eda1970e2f0d7dc9ff17b94f4",
+    "encoder_implementation_sha256": "654b06bb5092b897e7eeac775a877c9911479e50e7cdd737efb5f27013c7ff7d",
+    "scoring": "float64 dot product of normalized CLAP embeddings; cosine similarity, not probability",
+    "abstention": "always; no threshold or argmax decision",
+    "shared_representation": "Uses the same CLAP representation as MUSA retrieval; not independent evaluation evidence"
+  },
+  "configuration_sha256": "d361a0c469786b93c2b4c83c0403ab3f6fcb6c3346e31e4c4589889c78604426",
+  "runtime": {
+    "python": "3.12.14",
+    "platform": "Linux-7.2.5-3-omarchy-x86_64-with-glibc2.44",
+    "device": "cuda:0",
+    "cuda_runtime": "12.4",
+    "cudnn": 90100,
+    "tokenizer_fingerprint": "8755019bd9597afc5c9e191a0a5d87ab56f99199695a53ef761f792f7e1ae0c3"
+  },
+  "packages": {
+    "librosa": "0.11.0",
+    "torch": "2.5.1",
+    "soundfile": "0.13.1",
+    "transformers": "4.51.3",
+    "numpy": "1.26.4"
+  },
+  "sample_manifest_sha256": "a2bb99a7e15fbd1980522fbdedd1161a978c5c24b6fdacfcfdbde12739c361b6",
+  "descriptor_manifest_sha256": "7569c733ba868a5b95688cc854de2739c43e9fc6523659c65258955b5d6c1f26",
+  "manifest_sha256": "40bfccb156f8838b8eb4e0bf95631a67917f0518e4132c9cfee1cb47af0c6fda",
+  "rows": [
+    {
+      "sample_id": "fsld:102011",
+      "audio_sha256": "6149fdfcbbe888eccde885949cd2f95933133e861bc4236b10d4b4d037661ff4",
+      "scores": {
+        "bass": 0.04358507447531798,
+        "drums": 0.07553203433632946,
+        "keys": -0.039562183917189415,
+        "lead": -0.031206520776872054
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:104109",
+      "audio_sha256": "5a1d15b1ca6611d81d99786ffdfeebf3e4eb2d8864fbf6cd0d16184135f89e8e",
+      "scores": {
+        "bass": -0.045376844614264784,
+        "drums": 0.13691228968965916,
+        "keys": 0.16195547709434177,
+        "lead": 0.5055811360414925
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:104310",
+      "audio_sha256": "181cc75d730d6f1edf5c65b332558b1758247e1b8b4f8230b2e0d5e956525186",
+      "scores": {
+        "bass": -0.09618316601683842,
+        "drums": 0.1399415941409219,
+        "keys": 0.14698103776809904,
+        "lead": 0.42935321850531616
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:11116",
+      "audio_sha256": "ea756009ae56e7f638727e1cba5cfa2f0e4416718e70c9949b98e9fa6f47a811",
+      "scores": {
+        "bass": 0.37762683826025906,
+        "drums": 0.30492897291729426,
+        "keys": 0.25006361506584435,
+        "lead": 0.14501501277163112
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:111301",
+      "audio_sha256": "7766fa17e448949a11950fdfa21b73453f59c964f294439fc7f5bafc8bf24c9d",
+      "scores": {
+        "bass": 0.019067789886843177,
+        "drums": 0.1908051797517754,
+        "keys": 0.01019828744084854,
+        "lead": 0.024236012610073073
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:11526",
+      "audio_sha256": "d75a67fd5501b4aa539036bba27ec9be18cab1d156a65ff52b24bf535a227636",
+      "scores": {
+        "bass": 0.37320972364633564,
+        "drums": 0.2488359973895835,
+        "keys": 0.26030973364007265,
+        "lead": 0.10345399990990167
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:121989",
+      "audio_sha256": "a4853c0109d711584e0bbdf75f98c0a9e9a56d3383c1b3d0048da42483008311",
+      "scores": {
+        "bass": 0.12885968677393497,
+        "drums": 0.1791396098528826,
+        "keys": 0.15820999580128206,
+        "lead": 0.3255172720559573
+      },
+      "status": "abstained",
+      "decision": null
+    },
+    {
+      "sample_id": "fsld:132910",
+      "audio_sha256": "dc49a013737e695eb791a918ac89cb9b189fe7b5510941b750e6dccbc714e15f",
+      "scores": {
+        "bass": 0.05642047135845382,
+        "drums": 0.10150262744314092,
+        "keys": 0.31608802316963336,
+        "lead": 0.19760304877175938
+      },
+      "status": "abstained",
+      "decision": null
+    }
+  ],
+  "input_duration_evidence": [
+    {
+      "sample_id": "fsld:102011",
+      "audio_sha256": "6149fdfcbbe888eccde885949cd2f95933133e861bc4236b10d4b4d037661ff4",
+      "path": "data/raw/fsld/proxy/audio/102011.wav",
+      "role": "drums",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 192436,
+      "duration_seconds": 4.363628117913832
+    },
+    {
+      "sample_id": "fsld:104109",
+      "audio_sha256": "5a1d15b1ca6611d81d99786ffdfeebf3e4eb2d8864fbf6cd0d16184135f89e8e",
+      "path": "data/raw/fsld/proxy/audio/104109.wav",
+      "role": "lead",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 756001,
+      "duration_seconds": 17.142879818594103
+    },
+    {
+      "sample_id": "fsld:104310",
+      "audio_sha256": "181cc75d730d6f1edf5c65b332558b1758247e1b8b4f8230b2e0d5e956525186",
+      "path": "data/raw/fsld/proxy/audio/104310.wav",
+      "role": "lead",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 378001,
+      "duration_seconds": 8.571451247165532
+    },
+    {
+      "sample_id": "fsld:11116",
+      "audio_sha256": "ea756009ae56e7f638727e1cba5cfa2f0e4416718e70c9949b98e9fa6f47a811",
+      "path": "data/raw/fsld/proxy/audio/11116.wav",
+      "role": "bass",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 1048576,
+      "duration_seconds": 23.777233560090703
+    },
+    {
+      "sample_id": "fsld:111301",
+      "audio_sha256": "7766fa17e448949a11950fdfa21b73453f59c964f294439fc7f5bafc8bf24c9d",
+      "path": "data/raw/fsld/proxy/audio/111301.wav",
+      "role": "drums",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 632772,
+      "duration_seconds": 14.348571428571429
+    },
+    {
+      "sample_id": "fsld:11526",
+      "audio_sha256": "d75a67fd5501b4aa539036bba27ec9be18cab1d156a65ff52b24bf535a227636",
+      "path": "data/raw/fsld/proxy/audio/11526.wav",
+      "role": "keys",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 176248,
+      "duration_seconds": 3.9965532879818593
+    },
+    {
+      "sample_id": "fsld:121989",
+      "audio_sha256": "a4853c0109d711584e0bbdf75f98c0a9e9a56d3383c1b3d0048da42483008311",
+      "path": "data/raw/fsld/proxy/audio/121989.wav",
+      "role": "bass",
+      "bucket": "short",
+      "source_rate": 44100,
+      "source_frames": 192437,
+      "duration_seconds": 4.363650793650794
+    },
+    {
+      "sample_id": "fsld:132910",
+      "audio_sha256": "dc49a013737e695eb791a918ac89cb9b189fe7b5510941b750e6dccbc714e15f",
+      "path": "data/raw/fsld/proxy/audio/132910.wav",
+      "role": "keys",
+      "bucket": "long",
+      "source_rate": 44100,
+      "source_frames": 604800,
+      "duration_seconds": 13.714285714285714
+    }
+  ]
+}

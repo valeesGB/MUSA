@@ -1,0 +1,4 @@
+# Official Dao-AILab release wheel, Python 3.12, CUDA 12, torch 2.7, CXX11 ABI.
+# Install with --no-deps after syncing generation.lock.
+flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3/flash_attn-2.8.3%2Bcu12torch2.7cxx11abiTRUE-cp312-cp312-linux_x86_64.whl \
+    --hash=sha256:cafd4f708725e1be95495a86cbf418cfada08e707c8a797def61488a2a3c4f72

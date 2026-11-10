@@ -106,3 +106,49 @@ RM-003 delivers generation, labeling and validation of artificial audio samples.
 TASK-036 is default M1; compatible fields remain intact and classifier validation
 happens later on generated sounds in TASK-037. Retrieval comparisons and validation
 on other benchmarks are outside scope. PR #68 remains separate and unmerged.
+
+## Generated-audio protocol acceptance — 2026-11-09
+
+The user requested finalization of TASK-028's 48-attempt proposal. Adopt the
+[protocol v1](evaluation/generated-audio-protocol-v1.md) settings and descriptive
+reporting rules. Explicitly defer unconfirmed independent annotation resources to
+TASK-035/037's resource addendum before acquisition. This completes protocol
+readiness while generated-audio validation stays pending; M5/M6 still require
+independent evidence. Generator selection remains TASK-030, contracts TASK-029.
+
+## TASK-030 execution scope — 2026-11-09
+
+The user-selected implementation plan adopts Stable Audio 3 Medium for resumable
+generation and a separate bounded diagnostic smoke. Full 48-attempt collection
+remains TASK-032. [Design](design/audio-generation-v1.md) owns runtime pins and
+reproduction; missing checkpoint access is a blocker, with no model substitution.
+
+## RM-003 automatic assessment scope — 2026-11-09
+
+The user-selected #70 plan replaces independent annotation requirements for M5/M6
+with automatic technical assessment and release of existing evidence. No new model,
+training or listening collection. Musical accuracy remains unassessed. The
+[amendment](evaluation/generated-automatic-assessment-v1.md) supersedes earlier
+independent-resource gates for this delivery; optional listening materials remain.
+
+## Current RM-003 prompt-label and coherence scope — 2026-11-09
+
+The user confirms the intended pipeline: prompts specify characteristics; those
+characteristics supply prompt-derived dataset labels; automatic analysis checks
+audio coherence with them. Independent human labels are not required. Preserve
+request provenance, measurements and coherence states separately. The
+[repurposed roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) supersedes earlier
+RM-003 completion scope: TASK-037 establishes integrity, TASK-038 adds prompt-label
+export/coherence, and TASK-034 releases both. No new execution is part of this
+planning update; existing independent validation receipts remain null.
+
+## Expanded local release scope — 2026-11-09
+
+The user authorizes TASK-034/#64 execution at 192 attempts: preserve the original
+48 and generate 144 separate attempts with two frozen phrasings and seeds 42–45.
+Keep original generation settings and descriptive coherence rules. Package locally
+without audio upload/public redistribution. [Release design](design/generated-release-v1.md).
+
+## RM-003 completion and automatic-only follow-up — 2026-11-10
+
+The user authorizes merging completed RM-003 into main and creating a separate roadmap to strengthen automatic evaluation without human listening. TASK-039 is explicitly removed and retained only as cancelled. No listening or participant collection is in the new scope; controlled-reference evidence and automatic agreement must remain distinct.

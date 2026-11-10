@@ -1,0 +1,11 @@
+{
+  "scores": {
+    "bass": 0.1
+  },
+  "score_semantics": "cosine_similarity",
+  "decision": null,
+  "status": "abstained",
+  "reason": "Experimental",
+  "reference_domain_validation_receipt": null,
+  "generated_domain_validation_receipt": null
+}

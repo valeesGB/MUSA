@@ -1,0 +1,25 @@
+{
+  "aggregation": "per-attempt coverage; numeric summaries include only attempts with one unambiguous available result; conflicts excluded explicitly",
+  "deviation": "observed - target; absolute=abs(signed); relative=signed/target (fraction)",
+  "histories": "retain every evidence comparison; conflicting values are explicit, never select by record ID",
+  "independent_accuracy": "not_assessed",
+  "key": "not_requested",
+  "labels": "prompt-derived; preserve requests regardless of evidence",
+  "margin": "requested score - maximum competing score",
+  "missing": "unavailable; preserve failure reasons; never agreement",
+  "optional_diagnostics": [
+    "lfer",
+    "spectral_centroid_hz",
+    "rms_mean",
+    "chroma"
+  ],
+  "outcomes": "descriptive only; no thresholds or overall musical-quality pass",
+  "rank": "1 + number of strictly greater scores",
+  "schema_version": "musa-prompt-coherence-policy-1",
+  "tempo_alternatives": {
+    "direct": 1,
+    "double_requested": 2,
+    "half_requested": 0.5
+  },
+  "ties": "all alternatives exactly equal to requested score"
+}

@@ -266,3 +266,149 @@ retains RM-002 retirement documentation while preserving current RM-003 files.
 PR #68's exact head `14d6adf052e854c06278c2e93f1c83d7593e50c8` is preserved on
 `archive/classifier-research-pr-68-2026-11-09` and the original branch; future reuse
 requires a separately scoped change. Neither retired implementation enters main.
+
+## Experimental role candidate — 2026-11-09
+
+For TASK-036 adopt fixed musical-function CLAP descriptions and unconditional
+abstention as an experimental software candidate. This reuses the pinned encoder
+without training or threshold selection and retains complete cosine scores while
+preventing premature labels. Representation is shared with retrieval. Both validation
+receipts remain null. [Design](design/benchmark-classifiers-v2.md) owns the fixed
+policy; [software observations](experiments/2026-11-09-screening-interface.md) do not
+establish quality. TASK-037 owns generated-audio validation and later policy adoption.
+
+## TASK-028 budget and resource state — 2026-11-09
+
+The user selected a 48-attempt proposal and explicitly reports that independent
+labeling resources are not confirmed. [Protocol proposal](evaluation/generated-audio-protocol-v1.md)
+owns the proposed strata, duration, seeds and analysis conventions. Keep TASK-028
+in progress until its freeze gates are resolved; do not presume annotators, collect
+labels or replace independent evidence with requests/predictions. PR #73 was merged
+at the user's request; TASK-036 is accepted and #69 closed.
+
+## Freeze protocol v1 with deferred annotation resources — 2026-11-09
+
+The user's “ok finalize it” accepts the concrete TASK-028 proposal and the offered
+explicit deferral of unconfirmed labeling resources. Freeze 48 attempts, 80/110/140
+BPM, two documented timbres per role, seeds 42/43, 10-second requests and the
+fixed-policy reporting/uncertainty rules. Record byte hashes in the freeze receipt.
+Require a TASK-035/037 resource addendum before acquisition; unavailable annotation
+means unresolved fields, null validation receipts and pending validation, never
+substitute prompt/prediction labels. This releases TASK-029 contract work while
+preserving independent-evidence requirements for M5/M6. See the
+[owning protocol](evaluation/generated-audio-protocol-v1.md). Earlier draft gates
+above are superseded by this acceptance and explicit deferral.
+
+## RM-003 integration branch — 2026-11-09
+
+At the user’s request, preserve the redesigned roadmap base at `3a6f519` on
+main and integrate subsequent RM-003 work into `roadmap/rm-003-generated-audio`.
+Task PRs target this branch; final integration uses a separate PR into main.
+PR #74 was retargeted and merged there with user authorization.
+
+## Generated dataset contract boundary — 2026-11-09
+
+Adopt standalone `musa.generated` inventory v1 with synthetic source identity and
+hash-bound evidence; reuse existing field domains, measurement provenance and
+prediction components. Preserve production FSLD contracts because they require
+FSLD IDs and non-null roles. Independent labels require annotation-backed review;
+unknown/multiple/disputed fields stay explicit and history is retained.
+[Specification](datasets/generated-contracts-v1.md), [evidence](experiments/2026-11-09-generated-contracts.md).
+
+## Preserve both generated contract APIs — 2026-11-09
+
+Resolve PR #76 against merged PR #75 by retaining the record-bundle models and
+public exports in `musa.generated.models`, with inventory models isolated in
+`musa.generated.inventory_models`. Inventory helpers use only inventory models;
+shared plan validation and frozen inputs remain unchanged. The
+[record-bundle design](design/generated-contracts-v1.md) and
+[inventory specification](datasets/generated-contracts-v1.md) describe distinct
+formats; neither format is silently converted to the other.
+
+## TASK-030 generator selection — 2026-11-09
+
+The user-selected plan adopts `stabilityai/stable-audio-3-medium`, isolated Python
+3.12, one A6000, eight steps, batch one, explicit plan seeds and ten-second requests.
+[Design](design/audio-generation-v1.md) owns pinned source/checkpoint/runtime and
+reproduction. Preserve upstream returned PCM as FLOAT WAV with no added processing.
+Use immutable objects and atomic manifest publication; interrupted running attempts
+become terminal uncertainty rather than automatic retries. Missing checkpoint access
+is a blocker; no model substitution or completion claim. Diagnostic smoke is separate
+from TASK-032 collection; independent labels and receipts remain unresolved.
+
+
+## Generated analysis transition policy — 2026-11-09
+
+Freeze [label transitions v1](design/generated-analysis-v1.md): acoustic successes
+remain measurements, experimental abstentions and unsupported fields unresolved,
+and independently supported labels require matching known observations plus an
+accepted review. Processing preserves independent labels; deterministic immutable
+records and consecutive versions preserve prior evidence without replay churn.
+Resource addenda remain mandatory before acquisition. [Verification](experiments/2026-11-09-generated-analysis.md)
+binds the policy checksum and tests; no classifier threshold or silver promotion.
+
+## TASK-035 blinded response boundary — 2026-11-09
+
+Prepare a census of every usable generated original with opaque randomized IDs and
+keep source mapping, requests, model details and the seed in owner-only analysis
+artifacts. Encode each role's presence explicitly as present, absent or unknown so
+unselected does not imply absent. Response conversion creates observations only;
+accepted review remains a separate explicit act. Require a completed approved
+resource addendum before conversion and preserve original response files/checksums.
+[Design](design/generated-listening-v1.md), [verification](experiments/2026-11-09-listening-preparation.md).
+
+## Automatic assessment amendment — 2026-11-09
+
+Adopt the user-selected #70 plan: reuse existing automatic evidence to establish
+pipeline integrity and coverage, preserving the frozen protocol/receipt and original
+collection. Independent resources are unnecessary under amended M5/M6 scope. Keep
+measurements, experimental scores and unresolved states distinct; never treat
+requested BPM as reference truth. [Amendment](evaluation/generated-automatic-assessment-v1.md)
+owns acceptance; [experiment](experiments/2026-11-09-generated-assessment.md) owns evidence.
+
+## Prompt-derived dataset labels and automatic coherence — 2026-11-09
+
+Repurpose RM-003 at the user’s request: requested role/BPM/timbre/duration are
+dataset labels with prompt-derived provenance. Check generated audio against them
+using existing duration, estimated BPM and CLAP scores. Preserve existing classifier
+abstention and measurement labels; export request labels and coherence separately.
+Reason: the intended deliverable is a generator of labeled data with consistency
+evidence, beyond TASK-037’s integrity audit. TASK-038 owns remaining implementation
+and policy choices; TASK-034 release now depends on it. Keep unchecked timbre,
+unrequested key and unassessed independent accuracy explicit. Numerical tolerances
+remain TODO; no coherence result or threshold is adopted by planning. See the
+[owning roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md).
+
+## Remove optional research from the active RM-003 path — 2026-11-09
+
+At the user's request, keep TASK-035 and independent annotation/review work as
+preserved optional research. Accuracy/calibration, classifier-label promotion and
+key estimation are outside completion scope; acoustic descriptors are optional.
+Reuse completed integrity checks rather than building another audit system.
+[TASK-038/#82](tasks/TASK-038-prompt-coherence.md) owns implementing the simplified
+flow and investigating timbre coherence with the existing encoder. Preserve code,
+contracts and frozen evidence; no timbre checker or new result is adopted here.
+
+## Descriptive prompt coherence policy — 2026-11-09
+
+Adopt TASK-038's user-selected descriptive reporting: signed/absolute/relative
+errors against duration/BPM intent, separate half/double-tempo targets, exact ties,
+competition ranks and requested-score margins. No unvalidated thresholds or overall
+musical-quality pass. Freeze two timbre descriptions per requested role with
+identical role wording before inference, reusing the pinned CPU CLAP encoder.
+Requests remain dataset labels; original abstentions, null receipts and label
+histories remain unchanged. Optional diagnostics and independent research do not
+gate reporting. [Design](design/prompt-coherence-v1.md) owns semantics;
+[experiment](experiments/2026-11-09-prompt-coherence.md) owns measured evidence.
+
+## Expanded generated release — 2026-11-09
+
+Adopt the user-selected #64 plan: preserve original A/42–43 and add A/44–45
+and B/42–45 for 192 attempts. Freeze alternative wording before generation;
+keep generator/runtime unchanged. Compare phrasing within matched musical
+conditions and seeds descriptively, without thresholds or independent accuracy
+claims. Release locally only; retain failures and all unresolved histories.
+
+## Close generation roadmap and remove TASK-039 — 2026-11-10
+
+Complete RM-003 at M1–M6 and integrate its verified implementation into main. Cancel TASK-039/M7 at the user’s explicit request; preserve its permanent ID. Plan automatic-only evaluation in a new roadmap, preserving original release evidence and distinguishing reference accuracy from model agreement.

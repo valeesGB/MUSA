@@ -1,0 +1,10 @@
+{
+  "schema_version": "musa-generated-snapshot-receipt-1",
+  "manifest_sha256": "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+  "archive_path": "data/generated/snapshots/primary-v1-3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff.tar",
+  "archive_sha256": "7137d7c0f6e8a8defb5bc85bb2b642b42e92f01114d2ed66603fb62ac8c4ea3c",
+  "archive_bytes": 173783040,
+  "mode": "0o444",
+  "extracted_bundle_verified": true,
+  "scope": "Local read-only archive outside Git; checksum detects modification. No remote archival durability claimed."
+}

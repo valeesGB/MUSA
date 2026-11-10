@@ -11,9 +11,15 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 ## Notes
 
+- [Generated collection](2026-11-09-generated-collection.md): TASK-032 full collection audit, replay verification and immutable snapshot; independent semantic validation pending.
+- [Listening preparation](2026-11-09-listening-preparation.md): TASK-035 real 48-clip blinded package and synthetic conversion/import verification; no labels acquired.
+
+
 | Note | Purpose | State |
 | [BM25/fusion](2026-11-05-bm25-fusion.md) | Formula, all-eligible ranks and real proxy repeatability | Recorded verification |
 | --- | --- | --- |
+| [Automatic generated assessment](2026-11-09-generated-assessment.md) | Deterministic 48-attempt technical report, source preservation and tests | Recorded observations |
+| [Generated analysis](2026-11-09-generated-analysis.md) | TASK-031 offline checks and five real diagnostic clips | Recorded software acceptance; no classifier validation |
 | [Dense retrieval](2026-11-05-dense-retrieval.md) | Real 400-loop GPU extraction, resume/cache reuse and copied CPU exact search | Recorded TASK-006 acceptance; no semantic relevance claim |
 | [CLAP GPU acceptance](2026-11-05-clap-gpu-validation.md) | Two GPU runs, both-GPU readiness, portable CPU checks | Recorded acceptance; encoder settings adopted |
 | [CLAP validation](2026-11-05-clap-validation.md) | Candidate environment, CPU smoke and portable checks | Recorded CPU development checks; final acceptance in GPU record |
@@ -36,3 +42,18 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [Engine/CLI verification](2026-11-05-engine-cli.md): 161 tests and exact real CPU Python/CLI equality (recorded observations).
 - [Frozen proxy evaluation](2026-11-05-proxy-evaluation.md): recorded observations; 175 tests, 400-loop coverage, all five ablations and 2,450 timed retrieval samples.
+
+- [Experimental musical-role interface](2026-11-09-screening-interface.md) — recorded software verification; no classifier-quality claim.
+- [Generated-audio protocol proposal checks](2026-11-09-generation-protocol-draft.md) — recorded planning/software checks; final protocol and annotation resources unresolved.
+- [Generated-audio protocol v1 freeze verification](2026-11-09-generation-protocol-finalization.md) — frozen plan/protocol checks; annotation resources deferred, validation pending.
+
+- [Generated contracts](2026-11-09-generated-contracts.md): schema, evidence/history and frozen-plan software verification; no generation or annotation acquisition.
+
+- [Generated bundle contract verification](2026-11-09-generated-bundle-contracts.md) — preserved PR #75 software evidence for the record-bundle API.
+
+- [Audio generation runner](2026-11-09-audio-generation.md) — offline execution/resume and isolated FA2 CUDA checks; five-request model smoke verified; repeated PCM equal and zero-call replay.
+
+- [2026-11-09 prompt coherence](2026-11-09-prompt-coherence.md): recorded TASK-038
+  48-attempt prompt labels, deviations, role/timbre scores, replay and limitations.
+
+- [Expanded release](2026-11-09-expanded-release.md): TASK-034 expansion execution, local package and verification.

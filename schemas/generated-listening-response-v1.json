@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "musa-blinded-listening-response-1",
+  "title": "Blinded generated audio response",
+  "type": "object",
+  "required": ["schema_version", "opaque_id", "observed_at", "observations"],
+  "properties": {
+    "schema_version": {"const": "musa-blinded-listening-response-1"},
+    "opaque_id": {"type": "string", "pattern": "^clip-[a-f0-9]{16}$"},
+    "observed_at": {"type": "string", "format": "date-time"},
+    "observations": {
+      "type": "object", "required": ["role", "instrument", "bpm", "key"], "additionalProperties": false,
+      "properties": {
+        "role": {"$ref": "#/$defs/role"},
+        "instrument": {"$ref": "#/$defs/text"},
+        "bpm": {"$ref": "#/$defs/numeric"},
+        "key": {"$ref": "#/$defs/text"}
+      }
+    }
+  },
+  "$defs": {
+    "role": {
+      "type": "object", "required": ["state", "presence", "function_description", "ambiguity", "uncertainty"], "additionalProperties": false,
+      "properties": {
+        "state": {"enum": ["known", "multiple", "ambiguous", "unknown", "out_of_taxonomy"]},
+        "presence": {"type": "object", "required": ["bass", "drums", "keys", "lead"], "additionalProperties": false,
+          "properties": {"bass": {"$ref": "#/$defs/presence"}, "drums": {"$ref": "#/$defs/presence"}, "keys": {"$ref": "#/$defs/presence"}, "lead": {"$ref": "#/$defs/presence"}}},
+        "function_description": {"type": "string"}, "ambiguity": {"type": ["string", "null"]}, "uncertainty": {"type": "string"}
+      }
+    },
+    "presence": {"enum": ["present", "absent", "unknown"]},
+    "text": {"type": "object", "required": ["description", "state", "uncertainty"], "additionalProperties": false, "properties": {"description": {"type": "string"}, "state": {"enum": ["known", "ambiguous", "unknown", "out_of_taxonomy"]}, "uncertainty": {"type": "string"}}},
+    "numeric": {"type": "object", "required": ["value", "state", "uncertainty"], "additionalProperties": false, "properties": {"value": {"type": ["number", "null"], "exclusiveMinimum": 0}, "state": {"enum": ["known", "ambiguous", "unknown", "out_of_taxonomy"]}, "uncertainty": {"type": "string"}}}
+  },
+  "additionalProperties": false
+}

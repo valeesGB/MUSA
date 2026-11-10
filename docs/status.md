@@ -1,4 +1,183 @@
-# Current status
+# Current project status
+
+## RM-003 integration authorized — 2026-11-10
+
+M1–M6 are complete; all task PRs through #84 are merged into the roadmap branch.
+Final main integration is underway. TASK-039/#85 is cancelled at the user’s request.
+A separate automatic-only evaluation roadmap is next; no human listening.
+Earlier review-state snapshots below are historical.
+
+## TASK-034 expanded local release complete — 2026-11-09
+
+[Recorded evidence](experiments/2026-11-09-expanded-release.md): 192/192 usable
+outputs, exactly 48 preserved and 144 new, with complete duration/BPM/role/timbre
+coverage. 96 matched template pairs and 48 four-seed groups retain descriptive
+comparisons. The local package `data/releases/generated-192-v1/` passes checksums,
+PCM/import checks, saved-evidence replay, source preservation and relocation.
+All 316 tests and whitespace/original-freeze checks pass. No musical-accuracy
+claim or audio upload. [PR #84](https://github.com/valeesGB/MUSA/pull/84) is open/unmerged against
+`roadmap/rm-003-generated-audio`; #64 stays open until merge.
+Earlier status snapshots below are historical where superseded.
+
+## TASK-038 prompt labels and descriptive coherence complete — 2026-11-09
+
+[Recorded evidence](experiments/2026-11-09-prompt-coherence.md) reconciles all 48
+attempts with prompt-derived labels, duration/BPM deviations and role/timbre scores,
+ranks, ties and margins. All four characteristics have complete evidence coverage;
+no thresholds or overall musical-quality pass. Timbre scoring is feasible with the
+pinned CPU CLAP encoder. Repeated exports are byte-identical and source files
+unchanged; all 310 tests pass. Original abstentions and null receipts remain intact.
+TASK-037 PR #81 is merged; #82 reactivated. [PR #83](https://github.com/valeesGB/MUSA/pull/83) is merged
+into the roadmap integration branch with user approval; #82 is closed. TASK-034 release is next. Earlier planning/status snapshots below are historical.
+
+## RM-003 scope cleanup assigned to TASK-038/#82 — 2026-11-09
+
+The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now explicitly moves
+listening/annotation review, classifier accuracy/calibration, label promotion and
+key estimation outside the active path. Existing acoustic descriptors are optional.
+Reuse the completed integrity audit. [TASK-038/#82](tasks/TASK-038-prompt-coherence.md)
+owns this simplification in the report flow, coherence implementation and a bounded
+existing-encoder timbre-check feasibility assessment; then TASK-034 releases results.
+Historical code/evidence is preserved. Planning cleanup only; implementation remains todo.
+[PR #81](https://github.com/valeesGB/MUSA/pull/81) remains open/unmerged.
+
+## RM-003 repurposed for prompt labels and audio coherence — 2026-11-09
+
+The [roadmap](roadmaps/RM-003-synthetic-audio-benchmark.md) now targets generation
+with prompt-derived labels and automatic audio–prompt coherence. TASK-037 technical
+acceptance stands; M5 awaits new [TASK-038](tasks/TASK-038-prompt-coherence.md)
+([#82](https://github.com/valeesGB/MUSA/issues/82), todo), then TASK-034 release. Planning only: no new coherence results or numeric
+tolerances adopted. No human acquisition gate. [PR #81](https://github.com/valeesGB/MUSA/pull/81)
+remains open/unmerged against the roadmap branch and includes this scope update.
+
+## Historical status snapshots
+
+Earlier scope/next-action statements below are superseded by the current roadmap.
+
+## TASK-037 automatic assessment complete — 2026-11-09
+
+[Amendment v1](evaluation/generated-automatic-assessment-v1.md) replaces independent
+acquisition gates for M5/M6. The [recorded assessment](experiments/2026-11-09-generated-assessment.md)
+reconciles all 48 attempts with deterministic checksummed exports and unchanged
+source evidence. Musical accuracy remains unassessed; independent receipts null.
+TASK-037 [PR #81](https://github.com/valeesGB/MUSA/pull/81) open/unmerged; #70 remains open until merge. Next TASK-034 release.
+Earlier acquisition/resource requirements below are superseded for this delivery.
+
+
+## TASK-035 blinded preparation complete — 2026-11-09
+
+Prepared and verified a private offline census package for all 48 usable originals;
+no listener responses were acquired. The [package design](design/generated-listening-v1.md)
+and [verification record](experiments/2026-11-09-listening-preparation.md) cover
+opaque randomized IDs, byte-identical WAVs, response conversion, resource gating
+and synthetic review-import checks. TASK-035/#65 is complete; approved listener
+resources and actual annotations remain TASK-037 gates. Next: TASK-037, then
+TASK-034 release. [PR #80](https://github.com/valeesGB/MUSA/pull/80) is open for
+review against the roadmap branch; #65 remains open until merge.
+
+## TASK-032 collection audited — 2026-11-09
+
+[Collection evidence](experiments/2026-11-09-generated-collection.md) records 48 terminal
+outcomes and analysis of every usable original, a manifest-bound audit, zero-call
+generation replay, unchanged analysis replay and a checksummed immutable snapshot
+outside Git. M4 acceptance complete; semantic dispositions remain unassessed and
+independent labels/validation pending. [PR #79](https://github.com/valeesGB/MUSA/pull/79) is open/unmerged against the roadmap
+branch; #62 remains open until merge. Next TASK-035/037, then TASK-034 release.
+
+## Completed-issue reconciliation — 2026-11-09
+
+GitHub readback confirms PR #77 and PR #78 merged into
+`roadmap/rm-003-generated-audio`. Closed TASK-030/#60 and TASK-031/#61 as
+completed at the user’s request. Issues #56, #62, #64, #65 and #70 remain open
+for the active roadmap, collection, release and independent labeling/validation.
+Earlier review-state snapshots below are historical; final main integration remains pending.
+
+## TASK-031 accepted — 2026-11-09
+
+Generated original analysis, content/configuration cache, immutable descriptor and
+prediction records, frozen seven-field transitions and review imports are implemented.
+[Verification](experiments/2026-11-09-generated-analysis.md): seven focused and 285
+full-suite tests pass; all five existing diagnostics processed with zero failures,
+then replayed with five descriptor/five role cache hits and unchanged manifests.
+Twenty measurement fields and fifteen unresolved fields; no independent annotations
+or classifier validity claimed. Primary 48-attempt collection, generation audio,
+frozen protocol and production retrieval unchanged. M3 complete; TASK-032 next.
+Independent resources/acquisition/validation remain TASK-035/037. PR #77 is merged;
+[TASK-031 PR #78](https://github.com/valeesGB/MUSA/pull/78) targets the roadmap branch, open and unmerged; #61 stays open.
+
+## TASK-030 accepted — 2026-11-09
+
+Authorized Hugging Face access now works. Pinned source/checkpoint/license and
+isolated runtime checks passed; five real diagnostic outputs are usable ten-second
+stereo FLOAT WAV. [Verification](experiments/2026-11-09-audio-generation.md) and
+[machine report](experiments/artifacts/generated-smoke-v1/report.json) record exact
+hashes, timings, GPU memory and identical repeated-seed decoded PCM (container
+PEAK timestamps differ). Completed-ID replay makes zero generator calls; copied
+bundles pass importer/PCM checks. Full suite passes 278 tests.
+
+TASK-030 is done; [PR #77](https://github.com/valeesGB/MUSA/pull/77) is unmerged
+against the roadmap branch, ready for review after this evidence update. #60 stays
+open until merge. Next: TASK-031 measurements/predictions; full collection remains
+TASK-032. Primary bundle still has all 48 attempts scheduled, no audio. Frozen
+protocol/FSLD artifacts unchanged; independent labels/validation remain pending.
+PR #75 merged; PR #76 remains separate and unmerged.
+
+## PR #76 conflict resolution — 2026-11-09
+
+Integrated the roadmap branch including merged PR #75 into
+[PR #76](https://github.com/valeesGB/MUSA/pull/76). Preserve the merged record-bundle
+API and isolate the additional inventory models in `inventory_models.py`; both
+validators remain available. PR #76 remains open and unmerged. Verification is
+recorded in the [inventory experiment](experiments/2026-11-09-generated-contracts.md).
+
+## TASK-029 contracts complete — 2026-11-09
+
+Standalone generated-data contracts, checksummed inventory IO, schemas, fixtures
+and offline validation are implemented. [Verification](experiments/2026-11-09-generated-contracts.md)
+records software checks; frozen plan/protocol and existing FSLD artifacts remain
+unchanged. M2 is complete; next TASK-030/031 pipelines. Generator configuration
+and annotation resources remain deferred to their owners; no generation, acquired
+annotations or classifier validation occurred.
+[PR #76](https://github.com/valeesGB/MUSA/pull/76) targets the roadmap branch;
+open for review, unmerged. Issue #59 remains open.
+
+## RM-003 branch integration — 2026-11-09
+
+Work now integrates into `roadmap/rm-003-generated-audio`; future RM-003 task
+PRs target that branch. `main` was reset to the pre-implementation base
+`3a6f519892b1eee3aff4a822abcf2eb88ffcaafa` at the user’s request; TASK-036
+implementation remains preserved on the roadmap branch.
+[PR #74](https://github.com/valeesGB/MUSA/pull/74) merged into the roadmap branch;
+#58 is closed. Frozen-plan validation passes (48 attempts, 24 families; receipt
+hashes unchanged). Next: TASK-029/#59. Final integration into main requires a
+separate roadmap PR. Earlier main/review-state snapshots below are historical.
+
+## TASK-028 finalized — 2026-11-09
+
+[Protocol v1](evaluation/generated-audio-protocol-v1.md) and its 48-attempt plan
+are frozen with a checksummed receipt at the user's request. Twelve attempts per
+role, 24 two-seed families, 10-second duration, tempos/timbres and descriptive
+analysis rules are fixed. [PR #74](https://github.com/valeesGB/MUSA/pull/74) is open
+for review, unmerged; #58 remains open until merge. Protocol acceptance is complete.
+[Verification](experiments/2026-11-09-generation-protocol-finalization.md) records
+hash/inventory checks and 189 passing tests. No generation or labeling occurred.
+
+Next: TASK-029/#59 source-aware contracts. TASK-030 must pin generator/resources
+before execution. Unconfirmed independent labeling resources are explicitly deferred
+to TASK-035/037's pre-acquisition addendum; validation and M5/M6 remain pending,
+with null labels/receipts rather than invented evidence.
+
+## TASK-036 implementation — 2026-11-09
+
+Experimental CLAP role sidecar implemented on `issue-69-role-interface`:
+[verification](experiments/2026-11-09-screening-interface.md). Eight focused tests,
+189 total tests pass; eight real proxy clips produce finite scores, all abstained,
+and identical manifest replay with eight cache hits. Software acceptance is complete;
+[PR #73](https://github.com/valeesGB/MUSA/pull/73) merged on 2026-11-09; issue #69 is closed. No classifier accuracy or production
+promotion is claimed. Next in dependency order: TASK-028 protocol, then TASK-029
+contracts and TASK-030/031 pipelines, followed by TASK-037 generated-audio validation; key is explicitly unsupported.
+
+## Earlier project snapshots
 
 ## RM-002 retirement reconciled — 2026-11-09
 

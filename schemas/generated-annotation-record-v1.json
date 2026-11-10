@@ -1,0 +1,196 @@
+{
+  "$defs": {
+    "FileReference": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FileReference",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "musa-generated-1.0.0",
+      "default": "musa-generated-1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "record_id": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$",
+      "title": "Record Id",
+      "type": "string"
+    },
+    "sample_id": {
+      "pattern": "^synthetic:[a-zA-Z0-9][a-zA-Z0-9_-]*:[a-zA-Z0-9][a-zA-Z0-9_-]*$",
+      "title": "Sample Id",
+      "type": "string"
+    },
+    "audio_id": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$",
+      "title": "Audio Id",
+      "type": "string"
+    },
+    "audio_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Audio Sha256",
+      "type": "string"
+    },
+    "kind": {
+      "const": "annotation",
+      "default": "annotation",
+      "title": "Kind",
+      "type": "string"
+    },
+    "field": {
+      "enum": [
+        "role",
+        "bpm",
+        "key",
+        "instrument",
+        "lfer",
+        "spectral_centroid_hz",
+        "rms_mean"
+      ],
+      "title": "Field",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Value"
+    },
+    "observer": {
+      "minLength": 1,
+      "title": "Observer",
+      "type": "string"
+    },
+    "method": {
+      "minLength": 1,
+      "title": "Method",
+      "type": "string"
+    },
+    "resource_addendum": {
+      "$ref": "#/$defs/FileReference"
+    },
+    "observed_at": {
+      "format": "date-time",
+      "title": "Observed At",
+      "type": "string"
+    },
+    "audio_only": {
+      "const": true,
+      "title": "Audio Only",
+      "type": "boolean"
+    },
+    "state": {
+      "enum": [
+        "known",
+        "multiple",
+        "ambiguous",
+        "unknown",
+        "out_of_taxonomy"
+      ],
+      "title": "State",
+      "type": "string"
+    },
+    "roles": {
+      "items": {
+        "enum": [
+          "bass",
+          "drums",
+          "keys",
+          "lead"
+        ],
+        "type": "string"
+      },
+      "title": "Roles",
+      "type": "array"
+    },
+    "role_presence": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "enum": [
+              "present",
+              "absent",
+              "unknown"
+            ],
+            "type": "string"
+          },
+          "propertyNames": {
+            "enum": [
+              "bass",
+              "drums",
+              "keys",
+              "lead"
+            ]
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Role Presence"
+    },
+    "raw_observation": {
+      "minLength": 1,
+      "title": "Raw Observation",
+      "type": "string"
+    },
+    "uncertainty": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Uncertainty"
+    }
+  },
+  "required": [
+    "record_id",
+    "sample_id",
+    "audio_id",
+    "audio_sha256",
+    "field",
+    "value",
+    "observer",
+    "method",
+    "resource_addendum",
+    "observed_at",
+    "audio_only",
+    "state",
+    "raw_observation"
+  ],
+  "title": "Annotation",
+  "type": "object"
+}

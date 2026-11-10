@@ -166,3 +166,17 @@ resumable GPU embeddings, checksummed transfer/import, exact indexing and CLI
 queries to the frozen proxy/full evaluator. It also assesses roadmap completion
 against evidence. Final full-library findings remain pending TASK-012; artifact
 integrity and constraint compliance do not validate perceived relevance.
+
+## Generated audio release
+
+The separate [expanded release workflow](docs/design/generated-release-v1.md)
+preserves the original 48 outputs and adds 144 planned attempts across two prompt
+phrasings and four seeds. Prompt-derived labels, descriptive coherence and original
+unresolved evidence remain separate. The local package stays outside Git under
+`data/releases/generated-192-v1/`; see the [execution record](docs/experiments/2026-11-09-expanded-release.md)
+for observed yield, exact commands, environment pins and access/license references.
+Verify a copied package without inference:
+
+```sh
+uv run python -m scripts.release_generated verify /path/to/generated-192-v1
+```

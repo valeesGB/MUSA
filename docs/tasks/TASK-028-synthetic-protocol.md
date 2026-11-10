@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-028 |
 | Parent roadmap | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-07 |
 | Updated | 2026-11-09 |
 | Dependencies | [TASK-036](https://github.com/valeesGB/MUSA/blob/main/docs/tasks/TASK-036-benchmark-classifier-redesign.md) |
@@ -19,11 +19,9 @@ Freeze the fixed generation budget, compatible label fields and later validation
 ## Prerequisites and constraints
 
 Follow the [refocused roadmap](../roadmaps/RM-003-synthetic-audio-benchmark.md)
-and [classifier design](../design/benchmark-classifiers-v2.md). This task is
-unstarted. Current edits change planning only; no experiment or collection starts
-here. Compatible MUSA fields remain intact; external-benchmark validation and
-retrieval comparison are outside the current deliverable. GitHub wording is not
-yet synchronized with these local task records.
+and [classifier design](../design/benchmark-classifiers-v2.md). Started after TASK-036 merged through PR #73. The current delivery is a
+frozen protocol v1; no generation or annotation collection starts here. Compatible MUSA fields remain intact; external-benchmark validation and
+retrieval comparison are outside the current deliverable. Issue #58 remains open until the linked PR merges.
 
 ## Implementation steps
 
@@ -39,21 +37,34 @@ yet synchronized with these local task records.
 
 ## Acceptance criteria
 
-- [ ] Preserve four Role values, exact key syntax, existing BPM/acoustic units, nullable predictions and provenance; do not redesign compatible fields.
-- [ ] Freeze counts/seeds/duration/grouping and record every attempt without replacement quotas.
-- [ ] Keep generation intent, predictions, independent audio labels and final decisions separate; unknown/ambiguous labels remain explicit.
-- [ ] Schedule validation after generation with independent labels, declared metrics and support rules; no other-benchmark gate or retrieval experiment is required.
-- [ ] Define release inventories, field-level coverage and reproducible commands without claiming unsupported musical correctness.
+- [x] Preserve four Role values, exact key syntax, existing BPM/acoustic units, nullable predictions and provenance; do not redesign compatible fields.
+- [x] Freeze counts/seeds/duration/grouping and record every attempt without replacement quotas.
+- [x] Keep generation intent, predictions, independent audio labels and final decisions separate; unknown/ambiguous labels remain explicit.
+- [x] Schedule validation after generation with independent labels, declared metrics and support rules; no other-benchmark gate or retrieval experiment is required.
+- [x] Define release inventories, field-level coverage and reproducible commands without claiming unsupported musical correctness.
 
 ## Verification evidence
 
-Not started. Documentation checks are not execution acceptance or measured
-validation evidence. Record commands/outcomes in dated experiment notes.
+[Frozen protocol](../evaluation/generated-audio-protocol-v1.md),
+[48-attempt inventory](../../benchmarks/generated-v1/attempt-plan.json) and
+[freeze receipt](../../benchmarks/generated-v1/freeze.json) complete protocol acceptance.
+The user requested finalization on 2026-11-09, adopting the proposed settings and
+explicit deferral of unconfirmed annotation resources. Counts, seeds, duration,
+grouping, reporting floors and bootstrap rules are fixed. Intent, measurements,
+predictions, independent observations and final labels remain separate.
+
+[Verification](../experiments/2026-11-09-generation-protocol-finalization.md)
+records inventory/hash/tamper checks and full-suite results. No generated-data or
+classifier-validation evidence is claimed. [PR #74](https://github.com/valeesGB/MUSA/pull/74)
+merged into `roadmap/rm-003-generated-audio` on 2026-11-09; #58 is closed.
 
 ## Blockers and next action
 
-- Blockers: upstream task acceptance and applicable generation/annotation resources remain pending.
-- Next action: complete dependencies, then define role-intent/tempo/instrument strata, seeds, durations, attempt counts and technical/semantic failure policy before generation.
+- No protocol blocker. TASK-029/#59 can implement source-aware contracts.
+- TASK-030 must pin a compatible generator/license/runtime before execution.
+- TASK-035/037 must confirm annotation resources and review rules in a resource
+  addendum before acquisition. Until then validation is pending, labels unresolved,
+  validation receipts null and no promotion permitted. M5/M6 remain incomplete.
 
 ## Related files and memory
 
@@ -75,3 +86,7 @@ validation evidence. Record commands/outcomes in dated experiment notes.
   generated sounds in TASK-037 after generation, with no external-benchmark gate.
 - 2026-11-09: Refocused on artificial-sample generation, labeling and validation;
   current milestone/dependencies replace earlier retrieval-oriented acceptance.
+
+- 2026-11-09: Started #58 after PR #73 merge. User selected a 48-attempt proposal; independent annotation resources remain unconfirmed. Draft protocol and explicit attempt inventory prepared.
+
+- 2026-11-09: User requested finalization. Freeze v1 settings and analysis rules; explicitly defer unconfirmed annotation resources to a pre-acquisition addendum in TASK-035/037. Protocol acceptance complete; validation remains pending.
