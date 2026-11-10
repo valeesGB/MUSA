@@ -8,7 +8,7 @@
 | Updated | 2026-11-10 |
 | Supersedes | none; follows completed RM-003 |
 | Replaced by | none |
-| Planning PR | [PR #94](https://github.com/valeesGB/MUSA/pull/94) (open, unmerged against main) |
+| Planning PR | [PR #94](https://github.com/valeesGB/MUSA/pull/94) (open, unmerged against `dev/rm-004-automatic-evaluation`) |
 | GitHub tracker | [#87](https://github.com/valeesGB/MUSA/issues/87) |
 
 ## Goal and completion criteria
@@ -105,7 +105,7 @@ available comparisons with correct labels.
 
 ## Progress and next action
 
-Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open and unmerged against main;
+Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open and unmerged against `dev/rm-004-automatic-evaluation`;
 implementation and experiments have not started.
 Reference/resource suitability remains unconfirmed. Start with
 [TASK-040](../tasks/TASK-040-automatic-reference-audit.md), then freeze TASK-041.
@@ -115,3 +115,5 @@ TASK-039 remains cancelled; no listening preparation is a dependency.
 
 - 2026-11-10: User requests merging completed RM-003 and a separate roadmap to
   strengthen evaluation without human listening; explicitly removes TASK-039.
+
+- 2026-11-10: User selects `dev/rm-004-automatic-evaluation` as the integration target for planning PR #94 and later task PRs. Final main integration requires a separate PR.

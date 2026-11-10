@@ -7,8 +7,9 @@ RM-003 M1–M6 are complete and tracker #56 is closed. TASK-039/#85 is cancelled
 and closed as not planned at the user's explicit request.
 [RM-004](roadmaps/RM-004-automatic-assessment-validation.md) registers TASK-040–045 for stronger automatic evaluation
 without human listening. [Planning PR #94](https://github.com/valeesGB/MUSA/pull/94)
-is open/unmerged against main; tracker #87 and task issues #88–93 are open.
-Next: reference/resource audit (TASK-040), then protocol
+is open/unmerged against `dev/rm-004-automatic-evaluation`; tracker #87 and task issues #88–93 are open.
+RM-004 task PRs target `dev/rm-004-automatic-evaluation`; final main integration
+uses a separate PR. Next: reference/resource audit (TASK-040), then protocol
 freeze. Planning only; no new acquisition, inference or accuracy result.
 Verification before integration: all 316 tests passed and local release verification
 passed (192 attempts, 4,258 files, saved-evidence replay). Earlier integration and
