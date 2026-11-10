@@ -200,3 +200,9 @@ integration PR. Earlier open-task-PR statements above are historical.
 The proposed TASK-039/M7 is cancelled at the user's request and is not a completion
 gate. Further automatic evaluation belongs to a separate roadmap; existing release
 bytes, prompt labels, abstentions and null validation receipts remain unchanged.
+
+## Main integration confirmed — 2026-11-10
+
+[PR #86](https://github.com/valeesGB/MUSA/pull/86) merged into main; tracker #56 is closed.
+M1–M6 are complete. Follow-up automatic-only evaluation belongs to
+[RM-004](RM-004-automatic-assessment-validation.md); TASK-039 is cancelled.
