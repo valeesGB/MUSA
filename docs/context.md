@@ -148,3 +148,7 @@ The user authorizes TASK-034/#64 execution at 192 attempts: preserve the origina
 48 and generate 144 separate attempts with two frozen phrasings and seeds 42–45.
 Keep original generation settings and descriptive coherence rules. Package locally
 without audio upload/public redistribution. [Release design](design/generated-release-v1.md).
+
+## RM-003 completion and automatic-only follow-up — 2026-11-10
+
+The user authorizes merging completed RM-003 into main and creating a separate roadmap to strengthen automatic evaluation without human listening. TASK-039 is explicitly removed and retained only as cancelled. No listening or participant collection is in the new scope; controlled-reference evidence and automatic agreement must remain distinct.

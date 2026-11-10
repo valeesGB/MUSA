@@ -3,9 +3,9 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-003 |
-| Status | active |
+| Status | completed |
 | Created | 2026-11-07 |
-| Updated | 2026-11-09 |
+| Updated | 2026-11-10 |
 | Supersedes | none (repurposed in place; permanent task IDs retained) |
 | Replaced by | none |
 | GitHub tracker | [#56](https://github.com/valeesGB/MUSA/issues/56) |
@@ -190,3 +190,13 @@ TASK-034 completes the expanded local release: 192/192 usable outputs with
 source preservation, complete descriptive evidence and portable replay/relocation.
 [Measured evidence](../experiments/2026-11-09-expanded-release.md). [PR #84](https://github.com/valeesGB/MUSA/pull/84) is open/unmerged against the
 roadmap branch; final integration remains pending. No audio upload or public redistribution.
+
+## Completion and integration — 2026-11-10
+
+M1–M6 are complete with the linked experiment evidence. All task PRs through
+[#84](https://github.com/valeesGB/MUSA/pull/84) are merged into the integration
+branch. Final integration into main is authorized by the user and pending the
+integration PR. Earlier open-task-PR statements above are historical.
+The proposed TASK-039/M7 is cancelled at the user's request and is not a completion
+gate. Further automatic evaluation belongs to a separate roadmap; existing release
+bytes, prompt labels, abstentions and null validation receipts remain unchanged.

@@ -408,3 +408,7 @@ and B/42–45 for 192 attempts. Freeze alternative wording before generation;
 keep generator/runtime unchanged. Compare phrasing within matched musical
 conditions and seeds descriptively, without thresholds or independent accuracy
 claims. Release locally only; retain failures and all unresolved histories.
+
+## Close generation roadmap and remove TASK-039 — 2026-11-10
+
+Complete RM-003 at M1–M6 and integrate its verified implementation into main. Cancel TASK-039/M7 at the user’s explicit request; preserve its permanent ID. Plan automatic-only evaluation in a new roadmap, preserving original release evidence and distinguishing reference accuracy from model agreement.

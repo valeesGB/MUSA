@@ -1,5 +1,12 @@
 # Current project status
 
+## RM-003 integration authorized — 2026-11-10
+
+M1–M6 are complete; all task PRs through #84 are merged into the roadmap branch.
+Final main integration is underway. TASK-039/#85 is cancelled at the user’s request.
+A separate automatic-only evaluation roadmap is next; no human listening.
+Earlier review-state snapshots below are historical.
+
 ## TASK-034 expanded local release complete — 2026-11-09
 
 [Recorded evidence](experiments/2026-11-09-expanded-release.md): 192/192 usable

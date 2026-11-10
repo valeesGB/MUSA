@@ -44,6 +44,8 @@ IDs are permanent. Dependencies refer to task IDs; use `none` when absent.
 | TASK-037 | Automatically assess generated samples | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) | done | TASK-032, TASK-036 | 2026-11-09 | [Task](TASK-037-generated-classifier-validation.md) · [Issue #70](https://github.com/valeesGB/MUSA/issues/70)  · [PR #81](https://github.com/valeesGB/MUSA/pull/81) (merged) |
 | TASK-038 | Export prompt-derived labels and assess audio coherence | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) | done | TASK-032, TASK-037 | 2026-11-09 | [Task](TASK-038-prompt-coherence.md)  · [Issue #82](https://github.com/valeesGB/MUSA/issues/82) (closed) · [PR #83](https://github.com/valeesGB/MUSA/pull/83) (merged) |
 
+| TASK-039 | Independent assessment-method validation (removed by user) | [RM-003](../roadmaps/RM-003-synthetic-audio-benchmark.md) | cancelled | none | 2026-11-10 | [Task](TASK-039-assessment-method-validation.md) · [Issue #85](https://github.com/valeesGB/MUSA/issues/85) (not planned) |
+
 TASK-023–026 were allocated on existing unmerged implementation branches; their
 linked branch records own current evidence. They are reserved here to prevent ID reuse.
 This documentation PR does not import those implementations or revise RM-002.
