@@ -1,0 +1,57 @@
+{
+  "audit_id": "automatic-reference-audit-v1",
+  "command": "UV_CACHE_DIR=.uv-cache uv run --no-sync python -m scripts.release_generated verify data/releases/generated-192-v1",
+  "created": "2026-11-10",
+  "cwd": "/home/giacolees/Projects/musa",
+  "environment": {
+    "librosa": "0.11.0",
+    "numba": "0.61.2",
+    "numpy": "1.26.4",
+    "python": "3.12.14",
+    "scipy": "1.15.2",
+    "soundfile": "0.13.1",
+    "soxr": "1.1.0"
+  },
+  "exit_code": 0,
+  "limitations": [
+    "Verification establishes package integrity and saved-evidence replay, not musical accuracy or independent reference validity.",
+    "The verifier reads local files only; it does not establish upstream licensing or provenance beyond the recorded package evidence."
+  ],
+  "measured_runtime_seconds": 37.439,
+  "observations": [
+    "The existing release verifier replayed the package from saved evidence without inference.",
+    "All 4,258 checksummed files matched; all 192 attempts are usable.",
+    "The checksums.json bytes were identical before and after verification.",
+    "No audio, manifest, evidence or report file was rewritten."
+  ],
+  "release": {
+    "attempts": 192,
+    "checksum_entries": 4258,
+    "checksummed_bytes": 692252059,
+    "checksums_path": "data/releases/generated-192-v1/checksums.json",
+    "checksums_sha256_after": "6b3ae1b2d334f39aca89f25e5fe9c878f3de88efcc555f8810ed86ffdef587ec",
+    "checksums_sha256_before": "6b3ae1b2d334f39aca89f25e5fe9c878f3de88efcc555f8810ed86ffdef587ec",
+    "package_path": "data/releases/generated-192-v1",
+    "prompt_labels_sha256": "cd1800a9b087e1e001533558dee833ec421c8f14790cbd8cbe8910a4992d579e",
+    "report_sha256": "9f766b4e14649c631f3e51e56d5881b73ae10e966e7e4768894e99c4d5a0799f",
+    "states": {
+      "usable": 192
+    },
+    "tree_bytes_including_checksums": 692968825,
+    "tree_files_including_checksums": 4259,
+    "wav_bytes": 677392896,
+    "wav_files": 192
+  },
+  "schema_version": "musa-reference-release-verification-1",
+  "task": "TASK-040",
+  "verifier_output": {
+    "attempts": 192,
+    "bytes": 692252059,
+    "files": 4258,
+    "inference_free_replay": true,
+    "states": {
+      "usable": 192
+    },
+    "verified": true
+  }
+}

@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-040 |
 | Parent roadmap | [RM-004](../roadmaps/RM-004-automatic-assessment-validation.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-10 |
 | Updated | 2026-11-10 |
 | Dependencies | none |
@@ -17,10 +17,10 @@ Audit automatically usable controls and reference sources before choosing datase
 
 ## Prerequisites and constraints
 
-Read the owning roadmap and its linked RM-003 evidence. This is planned work;
-no acquisition, rendering, new model inference or experiment is performed by
-registration. No human listening, annotation collection or listening-based review.
-Preserve original release bytes, prompt labels, abstentions and null receipts.
+Read the owning roadmap and its linked RM-003 evidence. This audit is complete;
+no acquisition, rendering, new model inference or experiment was performed.
+No human listening, annotation collection or listening-based review. Original
+release bytes, prompt labels, abstentions and null receipts are preserved.
 Reference suitability, numerical tolerances and runtime remain TODO until TASK-041.
 
 ## Implementation steps
@@ -37,26 +37,47 @@ Reference suitability, numerical tolerances and runtime remain TODO until TASK-0
 
 ## Acceptance criteria
 
-- [ ] A registered reference inventory identifies independently verifiable fields and concrete limitations.
-- [ ] Every proposed source has an access/license/provenance disposition; no unavailable source is treated as acquired.
-- [ ] Resources and decisions needed for protocol freeze are enumerated.
+- [x] A registered reference inventory identifies independently verifiable fields and concrete limitations.
+- [x] Every proposed source has an access/license/provenance disposition; no unavailable source is treated as acquired.
+- [x] Resources and decisions needed for protocol freeze are enumerated.
 
 ## Verification evidence
 
-Not started. Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open/unmerged against `dev/rm-004-automatic-evaluation`.
-No new measurements, reference availability or accuracy claimed.
+Completed 2026-11-10. Planning [PR #94](https://github.com/valeesGB/MUSA/pull/94) is merged into `dev/rm-004-automatic-evaluation`.
+The existing local release was verified with its verifier: 192 usable attempts,
+4,258 checksummed files, 692,252,059 bytes, inference-free replay, unchanged
+`checksums.json` before/after, measured replay 37.439 s. The
+[reference inventory](../evaluation/automatic-reference-inventory-v1.md) and
+[machine-readable artifacts](../experiments/artifacts/reference-audit-v1/inventory.json)
+record 17 source dispositions, 7 proposed controls, 21 verifiable fields,
+10 protocol-freeze decisions and resource estimates (240 new control clips;
+414.6 MB new storage without FluidSynth; 1,800 s CPU budget; no GPU).
+[Experiment evidence](../experiments/2026-11-10-reference-audit.md) and the
+[verification receipt](../experiments/artifacts/reference-audit-v1/verification.json)
+record the full-release rehash. The default verifier is read-only; the canonical
+full receipt is written only with explicit `--receipt`/`--checksums` paths, and
+its `command` field records the actual `--full-release` mode. No new
+acquisition, rendering, inference, listening or annotation collection occurred. Role, timbre, key, isolation,
+no-vocals, perceptual loop quality and generated-domain accuracy remain
+unsupported. Review PR pending; issue #88 stays open.
 
 ## Blockers and next action
 
-- Prerequisites: none; reference/resource choices remain unconfirmed until audit/freeze.
-- Next action: follow the implementation steps after dependencies are accepted.
+- Prerequisites: none. Reference/resource choices remain unconfirmed until TASK-041 freeze.
+- Next action: TASK-041 decides eligible fields, controls/renderer, external acquisition, sample sizes, grouping, metrics, budget and pins.
 
 ## Related files and memory
 
 [Roadmap](../roadmaps/RM-004-automatic-assessment-validation.md), [task registry](index.md),
+[reference inventory](../evaluation/automatic-reference-inventory-v1.md),
+[audit experiment](../experiments/2026-11-10-reference-audit.md),
+[inventory JSON](../experiments/artifacts/reference-audit-v1/inventory.json),
+[resource estimates](../experiments/artifacts/reference-audit-v1/resource-estimates.json),
 [coherence semantics](../design/prompt-coherence-v1.md),
 [release evidence](../experiments/2026-11-09-expanded-release.md).
 
 ## Change history
 
 - 2026-11-10: Registered automatic-only evaluation work at the user's request.
+- 2026-11-10: Completed automatic reference/resource audit; verified the existing
+  release, registered the inventory and estimates, and opened the task PR for review.

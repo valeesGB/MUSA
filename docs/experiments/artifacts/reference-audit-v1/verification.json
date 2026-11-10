@@ -1,0 +1,58 @@
+{
+  "audit_id": "automatic-reference-audit-v1",
+  "checks": {
+    "acceptance": [
+      "AC1",
+      "AC2",
+      "AC3"
+    ],
+    "artifact_tree": {
+      "files": 5
+    },
+    "inventory": {
+      "control_count": 7,
+      "decision_count": 10,
+      "evidence_count": 12,
+      "field_count": 21,
+      "source_count": 17
+    },
+    "no_new_work": [
+      "no acquisition",
+      "no rendering",
+      "no inference",
+      "no listening",
+      "no annotation collection"
+    ],
+    "release": {
+      "attempts": 192,
+      "bytes": 692252059,
+      "files": 4258,
+      "full": true,
+      "receipt": "3503acc86f25766d79f21bd45346de8d23a9f50810bd0aa6a00300394b82ab68"
+    },
+    "resource_estimates": {
+      "new_control_clips": 240,
+      "new_storage_bytes": 414623488,
+      "new_storage_bytes_with_fluidsynth": 444623488,
+      "runtime_budget_seconds": 1800,
+      "set_count": 7,
+      "storage_budget_bytes": 600000000,
+      "total_evaluated_clips": 432
+    }
+  },
+  "command": "python -m scripts.verify_reference_inventory --inventory docs/experiments/artifacts/reference-audit-v1/inventory.json --resource-estimates docs/experiments/artifacts/reference-audit-v1/resource-estimates.json --release-package data/releases/generated-192-v1 --full-release --receipt docs/experiments/artifacts/reference-audit-v1/verification.json --checksums docs/experiments/artifacts/reference-audit-v1/checksums.json",
+  "created": "2026-11-10T22:19:46.778975+00:00",
+  "full_release_verified": true,
+  "inventory_sha256": "bb149575aeeda59c4dd2524227d0bb9fb6fb7643236170c96d41051eff3042ca",
+  "limitations": [
+    "Verification establishes inventory structure, local evidence hashes and release integrity.",
+    "It does not establish musical accuracy, independent reference validity or upstream licensing beyond the recorded dispositions.",
+    "Role and timbre accuracy remain unsupported without listening or independent perceptual annotations."
+  ],
+  "mode": "full",
+  "read_only": false,
+  "release_verification_sha256": "3503acc86f25766d79f21bd45346de8d23a9f50810bd0aa6a00300394b82ab68",
+  "resource_estimates_sha256": "a217a41cdf0c0688bf6b15a3dcf0238fd5e4504e702e8ebbf5ad95b019bab5aa",
+  "schema_version": "musa-reference-inventory-verification-1",
+  "task": "TASK-040"
+}

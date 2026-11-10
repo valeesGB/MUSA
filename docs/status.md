@@ -1,19 +1,24 @@
 # Current project status
 
-## RM-003 merged; automatic-only RM-004 registered — 2026-11-10
+## TASK-040 reference audit complete — 2026-11-10
 
-[Integration PR #86](https://github.com/valeesGB/MUSA/pull/86) is merged into main;
-RM-003 M1–M6 are complete and tracker #56 is closed. TASK-039/#85 is cancelled
-and closed as not planned at the user's explicit request.
-[RM-004](roadmaps/RM-004-automatic-assessment-validation.md) registers TASK-040–045 for stronger automatic evaluation
-without human listening. [Planning PR #94](https://github.com/valeesGB/MUSA/pull/94)
-is open/unmerged against `dev/rm-004-automatic-evaluation`; tracker #87 and task issues #88–93 are open.
-RM-004 task PRs target `dev/rm-004-automatic-evaluation`; final main integration
-uses a separate PR. Next: reference/resource audit (TASK-040), then protocol
-freeze. Planning only; no new acquisition, inference or accuracy result.
-Verification before integration: all 316 tests passed and local release verification
-passed (192 attempts, 4,258 files, saved-evidence replay). Earlier integration and
-review-state statements below are historical.
+[Planning PR #94](https://github.com/valeesGB/MUSA/pull/94) is merged into
+`dev/rm-004-automatic-evaluation`. [TASK-040](tasks/TASK-040-automatic-reference-audit.md)/#88
+is complete: the existing local release was verified with its verifier (192 usable
+attempts, 4,258 checksummed files, 692,252,059 bytes, inference-free replay,
+unchanged `checksums.json` before/after, 37.439 s measured). The
+[reference inventory](evaluation/automatic-reference-inventory-v1.md) registers
+17 source dispositions, 7 proposed controls, 21 verifiable fields, 10
+protocol-freeze decisions and resource estimates (240 new control clips;
+414.6 MB new storage without FluidSynth; 1,800 s CPU budget; no GPU). Every
+limitation distinguishes physical/construction or documented metadata truth from
+perceptual claims. Role, perceived timbre, key, isolation, no-vocals, perceptual
+loop quality, perceptual mixture audibility and generated-domain accuracy remain
+unsupported. No acquisition, rendering, inference, listening or annotation
+collection occurred. Task PR pending; issue #88 stays open. Next: TASK-041
+protocol freeze. RM-003 remains merged via [PR #86](https://github.com/valeesGB/MUSA/pull/86);
+tracker #56 is closed. Earlier integration and review-state statements below are
+historical.
 
 ## RM-003 integration authorized — 2026-11-10
 

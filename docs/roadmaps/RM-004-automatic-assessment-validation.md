@@ -8,7 +8,7 @@
 | Updated | 2026-11-10 |
 | Supersedes | none; follows completed RM-003 |
 | Replaced by | none |
-| Planning PR | [PR #94](https://github.com/valeesGB/MUSA/pull/94) (open, unmerged against `dev/rm-004-automatic-evaluation`) |
+| Planning PR | [PR #94](https://github.com/valeesGB/MUSA/pull/94) (merged 2026-11-10 into `dev/rm-004-automatic-evaluation`) |
 | GitHub tracker | [#87](https://github.com/valeesGB/MUSA/issues/87) |
 
 ## Goal and completion criteria
@@ -105,11 +105,15 @@ available comparisons with correct labels.
 
 ## Progress and next action
 
-Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open and unmerged against `dev/rm-004-automatic-evaluation`;
-implementation and experiments have not started.
-Reference/resource suitability remains unconfirmed. Start with
-[TASK-040](../tasks/TASK-040-automatic-reference-audit.md), then freeze TASK-041.
-TASK-039 remains cancelled; no listening preparation is a dependency.
+Planning [PR #94](https://github.com/valeesGB/MUSA/pull/94) is merged into
+`dev/rm-004-automatic-evaluation`. [TASK-040](../tasks/TASK-040-automatic-reference-audit.md)
+is complete: the existing release was verified and the
+[reference inventory](../evaluation/automatic-reference-inventory-v1.md) plus
+resource estimates are registered. Role/timbre/key/isolation/no-vocals/perceptual
+quality and generated-domain accuracy remain unsupported. TASK-041 is next and
+must freeze eligible fields, controls/renderers, acquisition, sample sizes,
+grouping, metrics, budget and pins. TASK-039 remains cancelled; no listening
+preparation is a dependency. Task PR pending; issue #88 stays open.
 
 ## Change history
 
@@ -117,3 +121,6 @@ TASK-039 remains cancelled; no listening preparation is a dependency.
   strengthen evaluation without human listening; explicitly removes TASK-039.
 
 - 2026-11-10: User selects `dev/rm-004-automatic-evaluation` as the integration target for planning PR #94 and later task PRs. Final main integration requires a separate PR.
+- 2026-11-10: Planning PR #94 merged. TASK-040 reference/resource audit completed
+  with existing-release verification, machine inventory/estimates and unsupported
+  perceptual fields explicit; TASK-041 protocol freeze is next.

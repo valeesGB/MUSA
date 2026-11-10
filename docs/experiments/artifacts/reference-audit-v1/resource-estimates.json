@@ -1,0 +1,655 @@
+{
+  "audit_id": "automatic-reference-audit-v1",
+  "budget": {
+    "gpu_required": false,
+    "new_acquisition_recommended": false,
+    "notes": [
+      "No external source is acquired by TASK-040.",
+      "Any acquisition requires explicit user approval and license review in TASK-041."
+    ],
+    "optional_external_acquisition": [
+      {
+        "bytes": 3300000000,
+        "id": "song-describer",
+        "license": "CC-BY-SA-4.0",
+        "status": "not_acquired"
+      },
+      {
+        "bytes": 4760000000,
+        "id": "groove-midi",
+        "license": "CC-BY-4.0",
+        "status": "not_acquired"
+      },
+      {
+        "bytes": 3110000,
+        "id": "groove-midi-midionly",
+        "license": "CC-BY-4.0",
+        "status": "not_acquired"
+      },
+      {
+        "bytes": 0,
+        "id": "nsynth",
+        "license": "CC-BY-4.0",
+        "status": "not_acquired"
+      },
+      {
+        "bytes": 0,
+        "id": "medleydb-audio",
+        "license": "CC-BY-NC-SA-4.0",
+        "status": "not_acquired"
+      }
+    ],
+    "runtime_seconds": 1800,
+    "storage_bytes": 600000000
+  },
+  "created": "2026-11-10",
+  "decisions_reference": "inventory.json#decisions_needed",
+  "hardware_assumptions": {
+    "clap_checkpoint": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd",
+    "cpu": "existing workstation CPU; no GPU required",
+    "gpu": "not used; no new inference in TASK-040",
+    "librosa": "0.11.0",
+    "numba": "0.61.2",
+    "numpy": "1.26.4",
+    "python": "3.12.14",
+    "scipy": "1.15.2",
+    "soundfile": "0.13.1",
+    "soxr": "1.1.0"
+  },
+  "held_out_grouping": {
+    "contamination_controls": [
+      "Disclose CLAP pretraining on AudioSet/LAION and the shared representation with retrieval.",
+      "Do not use MusicCaps/AudioSet as a clean CLAP reference; it is contaminated by pretraining.",
+      "Treat prompt labels as intent, not truth.",
+      "Record that the 192 generated outcomes were already inspected; reserve independent held-out material before tuning.",
+      "Separate reference-domain findings from generated-domain claims."
+    ],
+    "groups": {
+      "fsld": "sample_id; keep the 7 within-full duplicate-byte groups and the 400 proxy/full overlaps together",
+      "generated_release": "96 matched A/B template pairs and 48 four-seed groups; keep each group together",
+      "irmas": "recording name before the excerpt suffix; keep excerpts from the same recording together",
+      "medleydb": "track; audio not acquired",
+      "openmic": "album_id where available, otherwise track_id; do not split the same album across groups",
+      "synthetic_controls": "tempo/pattern family and seed; keep construction variants together"
+    },
+    "principle": "Group by source recording/track and construction family; never split clips from the same source or family across development/confirmation groups.",
+    "split_policy": "No model fitting is planned for the fixed assessors. If tuning is introduced, freeze a development split by source group and keep the confirmation groups untouched. Report all 192 generated clips descriptively; never select by outcome."
+  },
+  "instrument_coverage": {
+    "additive_harmonic_templates": 8,
+    "fsld_roles": 4,
+    "irmas_instrument_classes": 11,
+    "midi_programs_per_role": 2,
+    "midi_programs_total": 8,
+    "note": "MIDI program and source instrument labels establish identity, not acoustic timbre or perceived role. Role/timbre accuracy remains unsupported.",
+    "nsynth_instruments": 1006,
+    "openmic_instrument_classes": 20,
+    "requested_roles": [
+      "bass",
+      "drums",
+      "keys",
+      "lead"
+    ],
+    "requested_timbres": [
+      "acoustic drum kit",
+      "electric bass",
+      "electric guitar",
+      "electronic drum kit",
+      "monophonic synthesizer",
+      "piano",
+      "synthesized bass",
+      "synthesizer pad"
+    ]
+  },
+  "issue": 88,
+  "renderers": [
+    {
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "renderer identity",
+          "license",
+          "runtime/storage estimate"
+        ],
+        "statement": "Renderer facts only; this does not establish perceptual role, timbre or quality."
+      },
+      "external_asset": false,
+      "id": "additive-synth",
+      "implementation": "project Python/numpy additive synthesizer",
+      "license": "project code + numpy (BSD-3-Clause)",
+      "limitations": [
+        "Synthetic harmonic templates are not acoustic instruments.",
+        "Renderer physical/technical facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "runtime_estimate_seconds": 10,
+      "status": "recommended_no_acquisition",
+      "storage_bytes": 139384576
+    },
+    {
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "renderer identity",
+          "license",
+          "runtime/storage estimate"
+        ],
+        "statement": "Renderer facts only; this does not establish perceptual role, timbre or quality."
+      },
+      "external_asset": true,
+      "id": "fluidsynth",
+      "implementation": "FluidSynth + a licensed SoundFont",
+      "license": "FluidSynth LGPL-2.1-or-later; SoundFont license not selected",
+      "limitations": [
+        "Not installed; SoundFont not acquired; requires approval.",
+        "Renderer physical/technical facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "runtime_estimate_seconds": 120,
+      "status": "optional_not_approved",
+      "storage_bytes": 169384576
+    },
+    {
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "renderer identity",
+          "license",
+          "runtime/storage estimate"
+        ],
+        "statement": "Renderer facts only; this does not establish perceptual role, timbre or quality."
+      },
+      "external_asset": false,
+      "id": "existing-clap",
+      "implementation": "pinned LAION-CLAP CPU encoder",
+      "license": "CC0-1.0 model card; package license CC0-1.0",
+      "limitations": [
+        "Relative similarity, not ground truth; pretrained on AudioSet/LAION.",
+        "Renderer physical/technical facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "runtime_estimate_seconds": 300,
+      "status": "available_local",
+      "storage_bytes": 0
+    }
+  ],
+  "roadmap": "RM-004",
+  "schema_version": "musa-reference-resource-estimates-1",
+  "sets": [
+    {
+      "acquisition_required": false,
+      "audio_seconds": 1128,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "channels": 2,
+        "durations_seconds": [
+          2,
+          5,
+          10,
+          20
+        ],
+        "edge_cases": 24,
+        "patterns": [
+          "quarter-note clicks",
+          "accented eighth-note subdivisions"
+        ],
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "tempos_bpm": [
+          60,
+          80,
+          100,
+          120,
+          140,
+          180
+        ]
+      },
+      "id": "timing-controls",
+      "license_dependency": "none; project-generated",
+      "notes": [
+        "No listener collection.",
+        "Report half/double tempo ambiguity explicitly.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "Duration and tempo accuracy on constructed click/rhythmic controls",
+      "runtime": {
+        "clap_cpu_seconds": {
+          "basis": "warm text encoding median 133.8 ms; audio encoding not separately timed; budget includes model load",
+          "estimate": 180,
+          "status": "estimate"
+        },
+        "descriptor_cpu_seconds": {
+          "basis": "23.459 s measured for 400 proxy loops; scaled by audio seconds and clip count",
+          "estimate": 30,
+          "status": "estimate"
+        },
+        "render_cpu_seconds": {
+          "basis": "deterministic numpy construction",
+          "estimate": 0,
+          "status": "not_applicable"
+        }
+      },
+      "sample_size": 120,
+      "status": "proposed_not_rendered",
+      "storage": {
+        "manifests_bytes": 1048576,
+        "total_bytes": 217624576,
+        "wav_pcm16_48k_stereo_bytes": 216576000
+      }
+    },
+    {
+      "acquisition_required": false,
+      "audio_seconds": 720,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "articulations": [
+          "staccato",
+          "legato"
+        ],
+        "channels": 2,
+        "durations_seconds": [
+          5,
+          10
+        ],
+        "harmonic_templates": 8,
+        "programs_per_role": 2,
+        "roles": [
+          "bass",
+          "drums",
+          "keys",
+          "lead"
+        ],
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "tempos_bpm": [
+          80,
+          110,
+          140
+        ]
+      },
+      "id": "midi-additive-controls",
+      "license_dependency": "none; project code and numpy",
+      "notes": [
+        "MIDI program establishes identity metadata only.",
+        "Synthetic harmonic templates are not acoustic instruments.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "MIDI note-event and additive-render controls without external assets",
+      "runtime": {
+        "clap_cpu_seconds": {
+          "basis": "same CLAP basis as timing controls",
+          "estimate": 120,
+          "status": "estimate"
+        },
+        "descriptor_cpu_seconds": {
+          "basis": "same descriptor basis as timing controls",
+          "estimate": 20,
+          "status": "estimate"
+        },
+        "render_cpu_seconds": {
+          "basis": "numpy additive synthesis; no measured run",
+          "estimate": 10,
+          "status": "estimate"
+        }
+      },
+      "sample_size": 96,
+      "status": "proposed_not_rendered",
+      "storage": {
+        "manifests_bytes": 1048576,
+        "midi_bytes": 96000,
+        "total_bytes": 139384576,
+        "wav_pcm16_48k_stereo_bytes": 138240000
+      }
+    },
+    {
+      "acquisition_required": true,
+      "audio_seconds": 720,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "articulations": [
+          "staccato",
+          "legato"
+        ],
+        "channels": 2,
+        "durations_seconds": [
+          5,
+          10
+        ],
+        "programs_per_role": 2,
+        "roles": [
+          "bass",
+          "drums",
+          "keys",
+          "lead"
+        ],
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "tempos_bpm": [
+          80,
+          110,
+          140
+        ]
+      },
+      "id": "midi-fluidsynth-controls",
+      "license_dependency": "FluidSynth LGPL-2.1-or-later + SoundFont license review",
+      "notes": [
+        "Not approved; requires TASK-041 decision and user approval.",
+        "A SoundFont program does not prove perceived role or timbre.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "Optional MIDI rendering with FluidSynth and a licensed SoundFont",
+      "runtime": {
+        "clap_cpu_seconds": {
+          "basis": "same CLAP basis as timing controls",
+          "estimate": 120,
+          "status": "estimate"
+        },
+        "descriptor_cpu_seconds": {
+          "basis": "same descriptor basis as timing controls",
+          "estimate": 20,
+          "status": "estimate"
+        },
+        "render_cpu_seconds": {
+          "basis": "FluidSynth offline rendering; not installed or measured",
+          "estimate": 120,
+          "status": "estimate"
+        }
+      },
+      "sample_size": 96,
+      "status": "proposed_requires_decision",
+      "storage": {
+        "manifests_bytes": 1048576,
+        "midi_bytes": 96000,
+        "soundfont_bytes": 30000000,
+        "total_bytes": 169384576,
+        "wav_pcm16_48k_stereo_bytes": 138240000
+      }
+    },
+    {
+      "acquisition_required": false,
+      "audio_seconds": 240,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "durations_seconds": [
+          10
+        ],
+        "gains_db": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -6
+          ],
+          [
+            -6,
+            0
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "pairs": [
+          [
+            "bass",
+            "drums"
+          ],
+          [
+            "keys",
+            "lead"
+          ]
+        ],
+        "tempos_bpm": [
+          80,
+          110,
+          140
+        ]
+      },
+      "id": "mixture-controls",
+      "license_dependency": "none; project-generated stems",
+      "notes": [
+        "Construction gains do not establish perceptual audibility.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "Known-gain two-stem mixture diagnostics",
+      "runtime": {
+        "clap_cpu_seconds": {
+          "basis": "same CLAP basis",
+          "estimate": 60,
+          "status": "estimate"
+        },
+        "descriptor_cpu_seconds": {
+          "basis": "same descriptor basis",
+          "estimate": 5,
+          "status": "estimate"
+        },
+        "render_cpu_seconds": {
+          "basis": "stem mixing from constructed controls",
+          "estimate": 0,
+          "status": "not_applicable"
+        }
+      },
+      "sample_size": 24,
+      "status": "proposed_not_rendered",
+      "storage": {
+        "manifests_bytes": 1048576,
+        "total_bytes": 47128576,
+        "wav_pcm16_48k_stereo_bytes": 46080000
+      }
+    },
+    {
+      "acquisition_required": false,
+      "audio_seconds": 1920,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "four_seed_groups": 48,
+        "matched_template_pairs": 96,
+        "prompt_templates": [
+          "A",
+          "B"
+        ],
+        "roles": [
+          "bass",
+          "drums",
+          "keys",
+          "lead"
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45
+        ],
+        "tempos_bpm": [
+          80.0,
+          110.0,
+          140.0
+        ],
+        "timbres": 8
+      },
+      "id": "existing-generated-release",
+      "license_dependency": "local research only; no public redistribution",
+      "notes": [
+        "No new generation, inference or listening.",
+        "Role/timbre truth remains unsupported.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "Reuse the verified 192-clip release as evaluated material",
+      "runtime": {
+        "clap_cpu_seconds": {
+          "basis": "192 clips; warm text encoding median 133.8 ms; audio encoding not separately timed",
+          "estimate": 300,
+          "status": "estimate"
+        },
+        "descriptor_cpu_seconds": {
+          "basis": "existing analysis evidence is replayed; no new extraction",
+          "estimate": 0,
+          "status": "not_applicable"
+        },
+        "release_verification_seconds": {
+          "basis": "measured on this workstation, 2026-11-10",
+          "status": "measured",
+          "value": 37.439
+        }
+      },
+      "sample_size": 192,
+      "status": "available_existing",
+      "storage": {
+        "existing_package_bytes": 692252059,
+        "new_copy_bytes": 0,
+        "total_bytes": 0
+      }
+    },
+    {
+      "acquisition_required": false,
+      "audio_seconds": 0,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "fsld_eligible_bpm": 1816,
+        "fsld_eligible_role": 1105,
+        "fsld_full": 9486,
+        "fsld_proxy": 400,
+        "irmas_archive": 807,
+        "irmas_extracted": 86,
+        "medleydb_metadata": 330,
+        "openmic_extracted": 982,
+        "openmic_metadata": 20000
+      },
+      "id": "reference-domain-annotations",
+      "license_dependency": "mixed source licenses; reference-domain only",
+      "notes": [
+        "No new audio processing is required for metadata joins.",
+        "FSLD/OpenMIC/IRMAS are not generated-domain truth.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "Join existing FSLD/OpenMIC/IRMAS metadata for reference-domain context",
+      "runtime": {
+        "metadata_join_cpu_seconds": {
+          "basis": "local CSV/YAML joins; no audio processing",
+          "estimate": 60,
+          "status": "estimate"
+        }
+      },
+      "sample_size": 0,
+      "status": "available_existing",
+      "storage": {
+        "new_bytes": 0,
+        "total_bytes": 0
+      }
+    },
+    {
+      "acquisition_required": false,
+      "audio_seconds": 0,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample counts",
+          "storage bytes",
+          "runtime estimates",
+          "acquisition/license status"
+        ],
+        "statement": "Resource estimates are physical/construction facts only; they do not establish perceptual role, timbre or quality."
+      },
+      "conditions": {
+        "format": "JSON and Markdown"
+      },
+      "id": "reports",
+      "license_dependency": "project documentation",
+      "notes": [
+        "Large audio stays outside Git.",
+        "Physical/construction resource estimates only; no perceptual role, timbre or quality claim is established."
+      ],
+      "purpose": "Versioned inventory, estimates, receipts and experiment notes",
+      "runtime": {
+        "report_cpu_seconds": {
+          "basis": "writing/validating JSON and Markdown; no inference",
+          "estimate": 300,
+          "status": "estimate"
+        }
+      },
+      "sample_size": 1,
+      "status": "proposed",
+      "storage": {
+        "reports_bytes": 10485760,
+        "total_bytes": 10485760
+      }
+    }
+  ],
+  "state": "proposed",
+  "task": "TASK-040",
+  "totals": {
+    "existing_evaluated_clips": 192,
+    "gpu_required": false,
+    "new_acquisition_recommended": false,
+    "new_control_clips": 240,
+    "new_control_storage_bytes": 404137728,
+    "new_control_storage_bytes_with_fluidsynth": 434137728,
+    "report_storage_bytes": 10485760,
+    "runtime_budget_seconds": 1800,
+    "runtime_seconds_estimate_with_fluidsynth": 942.4390000000001,
+    "runtime_seconds_estimate_without_fluidsynth": 822.4390000000001,
+    "storage_budget_bytes": 600000000,
+    "total_evaluated_clips": 432,
+    "total_new_storage_bytes": 414623488,
+    "total_new_storage_bytes_with_fluidsynth": 444623488
+  }
+}

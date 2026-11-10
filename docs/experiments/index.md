@@ -57,3 +57,4 @@ under RM-001; proposed metrics and comparisons live in evaluation.
   48-attempt prompt labels, deviations, role/timbre scores, replay and limitations.
 
 - [Expanded release](2026-11-09-expanded-release.md): TASK-034 expansion execution, local package and verification.
+- [Reference audit](2026-11-10-reference-audit.md): TASK-040 release verification, machine inventory, source dispositions and resource estimates; no new acquisition, rendering, inference or listening.

@@ -58,3 +58,21 @@ settings, failure handling and cache behavior.
 Use `scripts/extract_embeddings.py` in the pinned CLAP environment to extract or
 resume a bundle, or pass `--verify-cpu` to check transferred query compatibility.
 See [dense retrieval v1](../docs/design/dense-retrieval-v1.md) for commands and API.
+
+## Reference inventory verification
+
+`python -m scripts.verify_reference_inventory` checks the TASK-040 reference
+inventory and resource estimates against local evidence and the existing release.
+It is read-only by default and writes no receipt. To write the canonical full
+receipt, pass explicit output paths:
+
+```bash
+python -m scripts.verify_reference_inventory \
+  --full-release \
+  --receipt docs/experiments/artifacts/reference-audit-v1/verification.json \
+  --checksums docs/experiments/artifacts/reference-audit-v1/checksums.json
+```
+
+The receipt records the actual mode and command. See the
+[reference inventory](../docs/evaluation/automatic-reference-inventory-v1.md)
+and [audit experiment](../docs/experiments/2026-11-10-reference-audit.md).
