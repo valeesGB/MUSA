@@ -237,5 +237,6 @@ Large audio remains outside Git.
 
 ## Review state
 
-PR pending; issue #88 remains open for review. The task and project status are
-updated with the audit evidence and the eventual PR link.
+[PR #95](https://github.com/valeesGB/MUSA/pull/95) is open for review against
+`dev/rm-004-automatic-evaluation`; issue #88 remains open. The task, registry,
+roadmap and project status record the audit evidence and review state.

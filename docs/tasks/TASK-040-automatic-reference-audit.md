@@ -59,7 +59,8 @@ full receipt is written only with explicit `--receipt`/`--checksums` paths, and
 its `command` field records the actual `--full-release` mode. No new
 acquisition, rendering, inference, listening or annotation collection occurred. Role, timbre, key, isolation,
 no-vocals, perceptual loop quality and generated-domain accuracy remain
-unsupported. Review PR pending; issue #88 stays open.
+unsupported. [PR #95](https://github.com/valeesGB/MUSA/pull/95) is open for review
+against `dev/rm-004-automatic-evaluation`; issue #88 stays open.
 
 ## Blockers and next action
 
@@ -80,4 +81,5 @@ unsupported. Review PR pending; issue #88 stays open.
 
 - 2026-11-10: Registered automatic-only evaluation work at the user's request.
 - 2026-11-10: Completed automatic reference/resource audit; verified the existing
-  release, registered the inventory and estimates, and opened the task PR for review.
+  release, registered the inventory and estimates, and opened
+  [PR #95](https://github.com/valeesGB/MUSA/pull/95) for review.

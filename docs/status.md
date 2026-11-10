@@ -15,7 +15,8 @@ limitation distinguishes physical/construction or documented metadata truth from
 perceptual claims. Role, perceived timbre, key, isolation, no-vocals, perceptual
 loop quality, perceptual mixture audibility and generated-domain accuracy remain
 unsupported. No acquisition, rendering, inference, listening or annotation
-collection occurred. Task PR pending; issue #88 stays open. Next: TASK-041
+collection occurred. [PR #95](https://github.com/valeesGB/MUSA/pull/95) is open for
+review; issue #88 stays open. Next: TASK-041
 protocol freeze. RM-003 remains merged via [PR #86](https://github.com/valeesGB/MUSA/pull/86);
 tracker #56 is closed. Earlier integration and review-state statements below are
 historical.

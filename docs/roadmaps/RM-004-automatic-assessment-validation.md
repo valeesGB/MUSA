@@ -113,7 +113,8 @@ resource estimates are registered. Role/timbre/key/isolation/no-vocals/perceptua
 quality and generated-domain accuracy remain unsupported. TASK-041 is next and
 must freeze eligible fields, controls/renderers, acquisition, sample sizes,
 grouping, metrics, budget and pins. TASK-039 remains cancelled; no listening
-preparation is a dependency. Task PR pending; issue #88 stays open.
+preparation is a dependency. [PR #95](https://github.com/valeesGB/MUSA/pull/95)
+is open for review; issue #88 stays open.
 
 ## Change history
 
@@ -123,4 +124,5 @@ preparation is a dependency. Task PR pending; issue #88 stays open.
 - 2026-11-10: User selects `dev/rm-004-automatic-evaluation` as the integration target for planning PR #94 and later task PRs. Final main integration requires a separate PR.
 - 2026-11-10: Planning PR #94 merged. TASK-040 reference/resource audit completed
   with existing-release verification, machine inventory/estimates and unsupported
-  perceptual fields explicit; TASK-041 protocol freeze is next.
+  perceptual fields explicit; [PR #95](https://github.com/valeesGB/MUSA/pull/95)
+  is open for review. TASK-041 protocol freeze is next.
