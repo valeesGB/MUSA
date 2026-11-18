@@ -56,17 +56,20 @@ def run(root, snapshot):
     digest, settings, plan, _ = load_protocol(REPO)
     limits = settings["limits"]
     with writer(root):
-        generator = prepare(root, snapshot)
         ledger_path = root / "ledger.json"
         provenance_path = root / "generator.json"
         if ledger_path.exists():
             ledger = load_ledger(root, REPO)
-            verify(root, ledger)
+            audit = verify(root, ledger)
+            if all(row.state not in ("scheduled", "running") for row in ledger.attempts):
+                return audit
+            generator = prepare(root, snapshot)
             if provenance_path.read_text() != generator.model_dump_json():
                 raise ValueError("generator configuration or environment changed")
             if ledger.configuration_sha256 != generator.configuration_sha256:
                 raise ValueError("ledger generator configuration changed")
         else:
+            generator = prepare(root, snapshot)
             ledger = Ledger(protocol_sha256=digest, configuration_sha256=generator.configuration_sha256,
                             attempts=[Attempt(request=request) for request in plan])
             durable(provenance_path, generator.model_dump_json().encode())
