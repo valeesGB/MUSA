@@ -7,7 +7,8 @@
 RM-004. The reference audit merged via [PR #95](https://github.com/valeesGB/MUSA/pull/95).
 The protocol uses procedural controls and the existing release within an offline
 CPU budget. Checksums and the offline reference inventory passed verification.
-No rendering or inference was performed. TASK-042–044 follow integration.
+No rendering or inference was performed. [PR #96](https://github.com/valeesGB/MUSA/pull/96) is open for review.
+TASK-042–044 follow integration.
 Earlier RM-003 and RM-004 review-state snapshots below are historical.
 
 ## RM-003 integration authorized — 2026-11-10

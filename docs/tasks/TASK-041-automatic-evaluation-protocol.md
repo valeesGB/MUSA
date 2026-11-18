@@ -48,6 +48,8 @@ The [frozen protocol](../evaluation/automatic-evaluation-protocol-v1.md) and
 define the references, settings and reporting contract. All manifest entries and
 the offline reference inventory check passed. The targeted inventory suite passed
 14 tests. No new audio, inference or accuracy result was produced.
+[PR #96](https://github.com/valeesGB/MUSA/pull/96) is open for review against `dev/rm-004-automatic-evaluation`.
+Issue #89 remains open.
 
 ## Blockers and next action
 
