@@ -1,0 +1,48 @@
+# TASK-047: Define instrument-focused sample and retrieval contracts
+
+| Field | Value |
+| --- | --- |
+| ID | TASK-047 |
+| Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
+| Status | todo |
+| Created | 2026-11-18 |
+| Updated | 2026-11-18 |
+| Dependencies | TASK-046 |
+
+## Objective
+
+Represent generation intent, evidence and ranked outputs with stable joins.
+
+## Prerequisites and constraints
+
+Follow the owning roadmap. Preserve original release evidence and use the
+single-target, automatic-only scope. Execution starts after protocol approval.
+
+## Implementation steps
+
+1. Reuse compatible generation and artifact records. Add an instrument target without requiring role or BPM.
+2. Validate stage and reference states, duplicate/split checks, hash joins, and separation of labels from retriever inputs.
+
+## Deliverables
+
+- Versioned schemas and round-trip validation.
+
+## Acceptance criteria
+
+- [ ] All lifecycle states round-trip and invalid joins, duplicate identities and retrieval input leakage are rejected.
+
+## Verification evidence
+
+Pending execution.
+
+## Blockers and next action
+
+Begin after TASK-046 acceptance.
+
+## Related files and memory
+
+[RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) and the [task registry](index.md).
+
+## Change history
+
+- 2026-11-18: Registered as part of the draft pilot.

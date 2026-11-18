@@ -412,3 +412,10 @@ claims. Release locally only; retain failures and all unresolved histories.
 ## Close generation roadmap and remove TASK-039 — 2026-11-10
 
 Complete RM-003 at M1–M6 and integrate its verified implementation into main. Cancel TASK-039/M7 at the user’s explicit request; preserve its permanent ID. Plan automatic-only evaluation in a new roadmap, preserving original release evidence and distinguishing reference accuracy from model agreement.
+
+## One instrument target per generated sample — 2026-11-18
+
+Use `An audio sample featuring a single instrument: {instrument}.` in
+[RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md). A single
+target aligns generation and retrieval on instrument identity. Record prompt
+intent and automatic assessment separately to preserve relevance provenance.

@@ -1,5 +1,12 @@
 # Current project status
 
+## RM-005 selected and RM-004 retired — 2026-11-18
+
+[RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md) is the active roadmap.
+TASK-046 will freeze the pilot protocol before generation and retrieval implementation.
+[RM-004 retirement](archive/2026-11-18-rm-004-retirement.md) preserves its evidence on an archive
+branch and ends its integration workflow.
+
 ## RM-003 integration authorized — 2026-11-10
 
 M1–M6 are complete; all task PRs through #84 are merged into the roadmap branch.
