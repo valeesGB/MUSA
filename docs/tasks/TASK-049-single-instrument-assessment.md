@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-049 |
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | TASK-046, TASK-048 |
@@ -29,15 +29,15 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Acceptance criteria
 
-- [ ] Per-class gate decisions and coverage are reported with unresolved fields and no prompt-label promotion.
+- [x] Per-class gate decisions and coverage are reported with unresolved fields and no prompt-label promotion.
 
 ## Verification evidence
 
-Pending execution.
+The frozen reference eligibility gate was unsupported for all four targets. The local assessment sidecar joins all 96 usable clips by candidate ID and WAV hash; judged coverage was 0/96. No calibration or assessor scores are available.
 
 ## Blockers and next action
 
-Begin after TASK-046, TASK-048 acceptance.
+Continue with TASK-050 using prompt-target metrics and unsupported assessor bounds.
 
 ## Related files and memory
 
@@ -46,3 +46,5 @@ Begin after TASK-046, TASK-048 acceptance.
 ## Change history
 
 - 2026-11-18: Registered as part of the draft pilot.
+
+- 2026-11-18: Exported a verified, hash-joined disposition for all 96 clips. Each class failed the approved reference eligibility gate because no eligible control manifest exists. Assessor scores and thresholds are unavailable, with zero judged clips.
