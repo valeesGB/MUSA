@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-047 |
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | TASK-046 |
@@ -29,7 +29,7 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Acceptance criteria
 
-- [ ] All lifecycle states round-trip and invalid joins, duplicate identities and retrieval input leakage are rejected.
+- [x] All lifecycle states round-trip and invalid joins, duplicate identities and retrieval input leakage are rejected.
 
 ## Verification evidence
 
@@ -46,3 +46,5 @@ Begin after TASK-046 acceptance.
 ## Change history
 
 - 2026-11-18: Registered as part of the draft pilot.
+
+- 2026-11-18: Verified round trips for all attempt states, balanced frozen inputs, duplicate and cross-split detection, hash-bound candidate identities and rejection of labels in audio input records with the focused pytest check.

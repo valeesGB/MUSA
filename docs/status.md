@@ -1,5 +1,7 @@
 # Current project status
 
+- [TASK-047](tasks/TASK-047-single-instrument-contracts.md) — Verified round trips for all attempt states, balanced frozen inputs, duplicate and cross-split detection, hash-bound candidate identities and rejection of labels in audio input records with the focused pytest check.
+
 - [TASK-046](tasks/TASK-046-single-instrument-protocol.md) — The user approved the frozen pilot and unsupported assessor disposition. Verified checksums, balanced inputs and offline generator preflight in PR #108.
 
 ## RM-005 selected and RM-004 retired — 2026-11-18
