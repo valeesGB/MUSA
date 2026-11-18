@@ -1,6 +1,6 @@
 # Current project status
 
-- [TASK-050](tasks/TASK-050-single-instrument-retrieval.md) — Evaluated 12 queries on 64 held-out clips with CLAP, exact prompt metadata and seeded random baselines. CLAP macro precision@5 was 0.95 and recall@5 was 0.296875 against prompt intent. Local and checksummed published evidence replay produced identical metrics. Independent judged coverage was zero.
+- [TASK-050](tasks/TASK-050-single-instrument-retrieval.md) — Evaluated 12 queries on 64 held-out clips with CLAP, exact prompt metadata and seeded random baselines. CLAP macro precision@5 was 0.95 and recall@5 was 0.296875 against prompt intent. Local and checksummed published evidence replay produced identical metrics. Independent judged coverage was zero. [PR #112](https://github.com/valeesGB/MUSA/pull/112) (open).
 
 - [TASK-049](tasks/TASK-049-single-instrument-assessment.md) — Exported a verified, hash-joined disposition for all 96 clips. Each class failed the approved reference eligibility gate because no eligible control manifest exists. Assessor scores and thresholds are unavailable, with zero judged clips. [PR #111](https://github.com/valeesGB/MUSA/pull/111) (open).
 

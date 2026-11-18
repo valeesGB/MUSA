@@ -9,6 +9,8 @@
 | Updated | 2026-11-18 |
 | Dependencies | TASK-048, TASK-049 |
 
+Pull request [PR #112](https://github.com/valeesGB/MUSA/pull/112) (open).
+
 ## Objective
 
 Measure audio-only retrieval with prompt-derived and assessor-supported relevance.
