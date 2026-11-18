@@ -1,6 +1,6 @@
 # Current project status
 
-- [TASK-049](tasks/TASK-049-single-instrument-assessment.md) — Exported a verified, hash-joined disposition for all 96 clips. Each class failed the approved reference eligibility gate because no eligible control manifest exists. Assessor scores and thresholds are unavailable, with zero judged clips.
+- [TASK-049](tasks/TASK-049-single-instrument-assessment.md) — Exported a verified, hash-joined disposition for all 96 clips. Each class failed the approved reference eligibility gate because no eligible control manifest exists. Assessor scores and thresholds are unavailable, with zero judged clips. [PR #111](https://github.com/valeesGB/MUSA/pull/111) (open).
 
 - [TASK-048](tasks/TASK-048-single-instrument-generation.md) — Generated and locally verified all 96 planned clips with the pinned Stable Audio runtime. Each instrument has 8 development and 16 held-out clips. The independent integrity audit found no cross-split PCM collisions. Musical identity remains unresolved. [PR #110](https://github.com/valeesGB/MUSA/pull/110) (open).
 

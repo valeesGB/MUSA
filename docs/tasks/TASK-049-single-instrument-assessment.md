@@ -9,6 +9,8 @@
 | Updated | 2026-11-18 |
 | Dependencies | TASK-046, TASK-048 |
 
+Pull request [PR #111](https://github.com/valeesGB/MUSA/pull/111) (open).
+
 ## Objective
 
 Determine what an automatic assessor can support on the pilot.
