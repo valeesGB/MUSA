@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-005 |
-| Status | active |
+| Status | completed |
 | Transition PR | [#107](https://github.com/valeesGB/MUSA/pull/107) (open against main) |
 | GitHub tracker | [#101](https://github.com/valeesGB/MUSA/issues/101) |
 | Created | 2026-11-18 |
@@ -96,14 +96,26 @@ with explicit label provenance and coverage.
 [Archived RM-004 execution evidence](https://github.com/valeesGB/MUSA/blob/archive/rm-004-2026-11-18/docs/experiments/2026-11-18-automatic-evaluation.md),
 and [retrieval reproduction guide](../design/retrieval-reproduction-v1.md).
 
-## Progress and next action
+## Outcomes and integration
 
-[TASK-046](../tasks/TASK-046-single-instrument-protocol.md) has a checksummed
-[frozen protocol](../evaluation/single-instrument-protocol-v1.md) approved by the user.
-TASK-047 is next.
+- TASK-046 froze the approved [protocol](../evaluation/single-instrument-protocol-v1.md).
+- TASK-047 verified the instrument-focused evidence contracts.
+- TASK-048 generated 96 usable clips, including 64 held-out, with no cross-split
+  PCM collisions. See the [generation audit](../experiments/2026-11-18-single-instrument-generation.md).
+- TASK-049 found all four assessor gates unsupported under the approved
+  reference eligibility rules. Every generated clip retains an unresolved
+  instrument judgment.
+- TASK-050 verified 36 full rankings and replayed the
+  [published retrieval evidence](../experiments/2026-11-18-single-instrument-retrieval.md).
+  CLAP macro precision@5 was 0.95 and recall@5 was 0.296875 against prompt intent.
+
+Implementation and evidence await integration review. Review the transition and
+task PRs in order so each linked issue closes through its own PR.
 
 ## Change history
 
 - 2026-11-18: Registered the single-instrument experiment draft.
 
 - 2026-11-18: Activated at the user’s direction after RM-004 retirement.
+
+- 2026-11-18: Completed the approved pilot and submitted the task PRs.

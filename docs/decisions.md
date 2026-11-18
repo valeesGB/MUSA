@@ -419,3 +419,12 @@ Use `An audio sample featuring a single instrument: {instrument}.` in
 [RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md). A single
 target aligns generation and retrieval on instrument identity. Record prompt
 intent and automatic assessment separately to preserve relevance provenance.
+
+## RM-005 pilot and assessor eligibility — 2026-11-18
+
+The user approved the [frozen protocol](evaluation/single-instrument-protocol-v1.md)
+in PR #108. The approved inputs balance targets by seed and keep development
+seeds disjoint from held-out seeds. The reference eligibility gate leaves all
+four assessor classes unsupported because the available evidence does not
+cover the exact instrument identities with qualified disjoint controls. Use
+prompt-target relevance and retain unjudged assessor results in retrieval reports.

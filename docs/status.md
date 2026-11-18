@@ -1,22 +1,21 @@
 # Current project status
 
-- [TASK-050](tasks/TASK-050-single-instrument-retrieval.md) — Evaluated 12 queries on 64 held-out clips with CLAP, exact prompt metadata and seeded random baselines. CLAP macro precision@5 was 0.95 and recall@5 was 0.296875 against prompt intent. Local and checksummed published evidence replay produced identical metrics. Independent judged coverage was zero. [PR #112](https://github.com/valeesGB/MUSA/pull/112) (open).
+## RM-005 pilot complete, integration in review — 2026-11-18
 
-- [TASK-049](tasks/TASK-049-single-instrument-assessment.md) — Exported a verified, hash-joined disposition for all 96 clips. Each class failed the approved reference eligibility gate because no eligible control manifest exists. Assessor scores and thresholds are unavailable, with zero judged clips. [PR #111](https://github.com/valeesGB/MUSA/pull/111) (open).
+The [roadmap](roadmaps/RM-005-single-instrument-generated-retrieval.md) records
+96 usable clips, 64 held-out candidates and checksummed retrieval evidence.
+CLAP achieved 0.95 macro precision@5 and 0.296875 macro recall@5 for prompt
+targets. The approved assessor gate was unsupported for all four classes.
+Full-suite verification passed with 318 tests and two existing warnings.
 
-- [TASK-048](tasks/TASK-048-single-instrument-generation.md) — Generated and locally verified all 96 planned clips with the pinned Stable Audio runtime. Each instrument has 8 development and 16 held-out clips. The independent integrity audit found no cross-split PCM collisions. Musical identity remains unresolved. [PR #110](https://github.com/valeesGB/MUSA/pull/110) (open).
-
-- [TASK-047](tasks/TASK-047-single-instrument-contracts.md) — Verified round trips for all attempt states, balanced frozen inputs, duplicate and cross-split detection, hash-bound candidate identities and rejection of labels in audio input records with the focused pytest check. [PR #109](https://github.com/valeesGB/MUSA/pull/109) (open).
-
-- [TASK-046](tasks/TASK-046-single-instrument-protocol.md) — The user approved the frozen pilot and unsupported assessor disposition. Verified checksums, balanced inputs and offline generator preflight in PR #108.
-
-## RM-005 selected and RM-004 retired — 2026-11-18
-
-[RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md) is the active roadmap.
-[TASK-046](tasks/TASK-046-single-instrument-protocol.md) has an approved, checksummed protocol in [PR #108](https://github.com/valeesGB/MUSA/pull/108), open against main. TASK-047 is next.
-[RM-004 retirement](archive/2026-11-18-rm-004-retirement.md) preserves its evidence on an archive
-branch and ends its integration workflow. [Transition PR #107](https://github.com/valeesGB/MUSA/pull/107)
-is open against main.
+[Transition #107](https://github.com/valeesGB/MUSA/pull/107),
+[protocol #108](https://github.com/valeesGB/MUSA/pull/108),
+[contracts #109](https://github.com/valeesGB/MUSA/pull/109),
+[generation #110](https://github.com/valeesGB/MUSA/pull/110),
+[assessment #111](https://github.com/valeesGB/MUSA/pull/111), and
+[retrieval #112](https://github.com/valeesGB/MUSA/pull/112) are open against main.
+The [RM-004 retirement archive](archive/2026-11-18-rm-004-retirement.md) preserves
+earlier evidence.
 
 ## RM-003 integration authorized — 2026-11-10
 
