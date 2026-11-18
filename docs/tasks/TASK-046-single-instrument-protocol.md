@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-046 |
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
-| Status | in_progress |
+| Status | done |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | none |
@@ -30,7 +30,7 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Acceptance criteria
 
-- [ ] All experiment choices have frozen values or explicit unsupported dispositions before execution.
+- [x] All experiment choices have frozen values or explicit unsupported dispositions before execution.
 
 ## Verification evidence
 
@@ -38,7 +38,7 @@ The [candidate protocol](../evaluation/single-instrument-protocol-v1.md) defines
 
 ## Blockers and next action
 
-Approve the candidate protocol before execution. Reference eligibility is unsupported for all four targets under v1.
+Protocol approved by the user. Continue with TASK-047. Reference eligibility is unsupported for all four targets under v1.
 
 ## Related files and memory
 
@@ -47,3 +47,5 @@ Approve the candidate protocol before execution. Reference eligibility is unsupp
 ## Change history
 
 - 2026-11-18: Registered as part of the draft pilot.
+
+- 2026-11-18: The user approved the frozen pilot and unsupported assessor disposition. Verified checksums, balanced inputs and offline generator preflight in PR #108.

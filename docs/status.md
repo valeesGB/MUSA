@@ -1,9 +1,11 @@
 # Current project status
 
+- [TASK-046](tasks/TASK-046-single-instrument-protocol.md) — The user approved the frozen pilot and unsupported assessor disposition. Verified checksums, balanced inputs and offline generator preflight in PR #108.
+
 ## RM-005 selected and RM-004 retired — 2026-11-18
 
 [RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md) is the active roadmap.
-[TASK-046](tasks/TASK-046-single-instrument-protocol.md) has a checksummed candidate protocol pending approval in [PR #108](https://github.com/valeesGB/MUSA/pull/108), open against main. Generation and dependent tasks await acceptance.
+[TASK-046](tasks/TASK-046-single-instrument-protocol.md) has an approved, checksummed protocol in [PR #108](https://github.com/valeesGB/MUSA/pull/108), open against main. TASK-047 is next.
 [RM-004 retirement](archive/2026-11-18-rm-004-retirement.md) preserves its evidence on an archive
 branch and ends its integration workflow. [Transition PR #107](https://github.com/valeesGB/MUSA/pull/107)
 is open against main.

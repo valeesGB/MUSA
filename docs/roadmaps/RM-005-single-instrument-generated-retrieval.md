@@ -99,8 +99,8 @@ and [retrieval reproduction guide](../design/retrieval-reproduction-v1.md).
 ## Progress and next action
 
 [TASK-046](../tasks/TASK-046-single-instrument-protocol.md) has a checksummed
-[candidate protocol](../evaluation/single-instrument-protocol-v1.md) awaiting approval.
-Generation and inference await protocol freeze.
+[frozen protocol](../evaluation/single-instrument-protocol-v1.md) approved by the user.
+TASK-047 is next.
 
 ## Change history
 

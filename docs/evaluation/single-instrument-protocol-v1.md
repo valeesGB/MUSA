@@ -2,7 +2,7 @@
 
 ## State
 
-Candidate freeze for approval. No pilot audio or scores have been produced.
+Frozen with user approval on 2026-11-18.
 
 ## Updated
 
