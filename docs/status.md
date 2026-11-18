@@ -5,6 +5,7 @@
 [TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and
 reran all six methods on 128 held-out clips. The [recorded experiment](experiments/2026-11-18-rm005-expanded-retrieval.md)
 includes recall@16 and recall@32, checksummed rankings and portable replay.
+[PR #115](https://github.com/valeesGB/MUSA/pull/115) is the integration record for the expanded run and its prerequisites.
 
 ## RM-005 retrieval alternatives verified — 2026-11-18
 

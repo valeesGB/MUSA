@@ -9,6 +9,8 @@
 | Updated | 2026-11-18 |
 | Dependencies | TASK-048, TASK-051 |
 
+[PR #115](https://github.com/valeesGB/MUSA/pull/115) integrates this task and its prerequisite commits into main.
+
 ## Objective
 
 Double the held-out corpus from 64 to 128 clips and rerun CLAP,
