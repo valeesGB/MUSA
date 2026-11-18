@@ -8,6 +8,7 @@
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | none |
+| Pull request | [#108](https://github.com/valeesGB/MUSA/pull/108) (open against main) |
 
 ## Objective
 
