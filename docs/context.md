@@ -152,3 +152,11 @@ without audio upload/public redistribution. [Release design](design/generated-re
 ## RM-003 completion and automatic-only follow-up — 2026-11-10
 
 The user authorizes merging completed RM-003 into main and creating a separate roadmap to strengthen automatic evaluation without human listening. TASK-039 is explicitly removed and retained only as cancelled. No listening or participant collection is in the new scope; controlled-reference evidence and automatic agreement must remain distinct.
+
+## RM-005 single-instrument retrieval — 2026-11-18
+
+The user retired RM-004 and selected [RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md)
+for the next experiment. The new pilot uses artificially generated audio
+samples and one instrument target per prompt and query. Start from main.
+[Retirement record](archive/2026-11-18-rm-004-retirement.md).
+The roadmap owns proposed resources, reference choices and protocol gates.

@@ -412,3 +412,37 @@ claims. Release locally only; retain failures and all unresolved histories.
 ## Close generation roadmap and remove TASK-039 — 2026-11-10
 
 Complete RM-003 at M1–M6 and integrate its verified implementation into main. Cancel TASK-039/M7 at the user’s explicit request; preserve its permanent ID. Plan automatic-only evaluation in a new roadmap, preserving original release evidence and distinguishing reference accuracy from model agreement.
+
+## One instrument target per generated sample — 2026-11-18
+
+Use `An audio sample featuring a single instrument: {instrument}.` in
+[RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md). A single
+target aligns generation and retrieval on instrument identity. Record prompt
+intent and automatic assessment separately to preserve relevance provenance.
+
+## RM-005 pilot and assessor eligibility — 2026-11-18
+
+The user approved the [frozen protocol](evaluation/single-instrument-protocol-v1.md)
+in PR #108. The approved inputs balance targets by seed and keep development
+seeds disjoint from held-out seeds. The reference eligibility gate leaves all
+four assessor classes unsupported because the available evidence does not
+cover the exact instrument identities with qualified disjoint controls. Use
+prompt-target relevance and retain unjudged assessor results in retrieval reports.
+
+## RM-005 retrieval comparison — 2026-11-18
+
+Keep the pilot and its reference orders frozen. The follow-up uses full
+average precision to measure ordering beyond the top five, where CLAP had
+already reached the precision ceiling for three classes. Pair comparisons by
+query ID and keep PANNs' fixed AudioSet mapping distinct from free-text
+retrieval. Prompt intent remains the only relevance reference. The
+[experiment record](experiments/2026-11-18-rm005-retrieval-alternatives.md)
+owns methods, model pins and measured evidence.
+
+## Expand RM-005 with matched seed counts — 2026-11-18
+
+Double the held-out set with 16 new seeds per target while inheriting the
+original audio and development split. Preserve top-five reporting and add
+recall@16 and recall@32 because there are now 32 prompt targets per query.
+The [expanded experiment](experiments/2026-11-18-rm005-expanded-retrieval.md)
+owns the protocol and measured evidence.

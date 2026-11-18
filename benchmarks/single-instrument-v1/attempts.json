@@ -1,0 +1,674 @@
+[
+  {
+    "attempt_id": "piano-100",
+    "instrument_id": "piano",
+    "seed": 100,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-100",
+    "instrument_id": "acoustic-drums",
+    "seed": 100,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-100",
+    "instrument_id": "electric-bass",
+    "seed": 100,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-100",
+    "instrument_id": "acoustic-guitar",
+    "seed": 100,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-101",
+    "instrument_id": "piano",
+    "seed": 101,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-101",
+    "instrument_id": "acoustic-drums",
+    "seed": 101,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-101",
+    "instrument_id": "electric-bass",
+    "seed": 101,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-101",
+    "instrument_id": "acoustic-guitar",
+    "seed": 101,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-102",
+    "instrument_id": "piano",
+    "seed": 102,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-102",
+    "instrument_id": "acoustic-drums",
+    "seed": 102,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-102",
+    "instrument_id": "electric-bass",
+    "seed": 102,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-102",
+    "instrument_id": "acoustic-guitar",
+    "seed": 102,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-103",
+    "instrument_id": "piano",
+    "seed": 103,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-103",
+    "instrument_id": "acoustic-drums",
+    "seed": 103,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-103",
+    "instrument_id": "electric-bass",
+    "seed": 103,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-103",
+    "instrument_id": "acoustic-guitar",
+    "seed": 103,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-104",
+    "instrument_id": "piano",
+    "seed": 104,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-104",
+    "instrument_id": "acoustic-drums",
+    "seed": 104,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-104",
+    "instrument_id": "electric-bass",
+    "seed": 104,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-104",
+    "instrument_id": "acoustic-guitar",
+    "seed": 104,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-105",
+    "instrument_id": "piano",
+    "seed": 105,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-105",
+    "instrument_id": "acoustic-drums",
+    "seed": 105,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-105",
+    "instrument_id": "electric-bass",
+    "seed": 105,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-105",
+    "instrument_id": "acoustic-guitar",
+    "seed": 105,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-106",
+    "instrument_id": "piano",
+    "seed": 106,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-106",
+    "instrument_id": "acoustic-drums",
+    "seed": 106,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-106",
+    "instrument_id": "electric-bass",
+    "seed": 106,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-106",
+    "instrument_id": "acoustic-guitar",
+    "seed": 106,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-107",
+    "instrument_id": "piano",
+    "seed": 107,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-107",
+    "instrument_id": "acoustic-drums",
+    "seed": 107,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-107",
+    "instrument_id": "electric-bass",
+    "seed": 107,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-107",
+    "instrument_id": "acoustic-guitar",
+    "seed": 107,
+    "split": "development",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-108",
+    "instrument_id": "piano",
+    "seed": 108,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-108",
+    "instrument_id": "acoustic-drums",
+    "seed": 108,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-108",
+    "instrument_id": "electric-bass",
+    "seed": 108,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-108",
+    "instrument_id": "acoustic-guitar",
+    "seed": 108,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-109",
+    "instrument_id": "piano",
+    "seed": 109,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-109",
+    "instrument_id": "acoustic-drums",
+    "seed": 109,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-109",
+    "instrument_id": "electric-bass",
+    "seed": 109,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-109",
+    "instrument_id": "acoustic-guitar",
+    "seed": 109,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-110",
+    "instrument_id": "piano",
+    "seed": 110,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-110",
+    "instrument_id": "acoustic-drums",
+    "seed": 110,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-110",
+    "instrument_id": "electric-bass",
+    "seed": 110,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-110",
+    "instrument_id": "acoustic-guitar",
+    "seed": 110,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-111",
+    "instrument_id": "piano",
+    "seed": 111,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-111",
+    "instrument_id": "acoustic-drums",
+    "seed": 111,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-111",
+    "instrument_id": "electric-bass",
+    "seed": 111,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-111",
+    "instrument_id": "acoustic-guitar",
+    "seed": 111,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-112",
+    "instrument_id": "piano",
+    "seed": 112,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-112",
+    "instrument_id": "acoustic-drums",
+    "seed": 112,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-112",
+    "instrument_id": "electric-bass",
+    "seed": 112,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-112",
+    "instrument_id": "acoustic-guitar",
+    "seed": 112,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-113",
+    "instrument_id": "piano",
+    "seed": 113,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-113",
+    "instrument_id": "acoustic-drums",
+    "seed": 113,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-113",
+    "instrument_id": "electric-bass",
+    "seed": 113,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-113",
+    "instrument_id": "acoustic-guitar",
+    "seed": 113,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-114",
+    "instrument_id": "piano",
+    "seed": 114,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-114",
+    "instrument_id": "acoustic-drums",
+    "seed": 114,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-114",
+    "instrument_id": "electric-bass",
+    "seed": 114,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-114",
+    "instrument_id": "acoustic-guitar",
+    "seed": 114,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-115",
+    "instrument_id": "piano",
+    "seed": 115,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-115",
+    "instrument_id": "acoustic-drums",
+    "seed": 115,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-115",
+    "instrument_id": "electric-bass",
+    "seed": 115,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-115",
+    "instrument_id": "acoustic-guitar",
+    "seed": 115,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-116",
+    "instrument_id": "piano",
+    "seed": 116,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-116",
+    "instrument_id": "acoustic-drums",
+    "seed": 116,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-116",
+    "instrument_id": "electric-bass",
+    "seed": 116,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-116",
+    "instrument_id": "acoustic-guitar",
+    "seed": 116,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-117",
+    "instrument_id": "piano",
+    "seed": 117,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-117",
+    "instrument_id": "acoustic-drums",
+    "seed": 117,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-117",
+    "instrument_id": "electric-bass",
+    "seed": 117,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-117",
+    "instrument_id": "acoustic-guitar",
+    "seed": 117,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-118",
+    "instrument_id": "piano",
+    "seed": 118,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-118",
+    "instrument_id": "acoustic-drums",
+    "seed": 118,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-118",
+    "instrument_id": "electric-bass",
+    "seed": 118,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-118",
+    "instrument_id": "acoustic-guitar",
+    "seed": 118,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-119",
+    "instrument_id": "piano",
+    "seed": 119,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-119",
+    "instrument_id": "acoustic-drums",
+    "seed": 119,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-119",
+    "instrument_id": "electric-bass",
+    "seed": 119,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-119",
+    "instrument_id": "acoustic-guitar",
+    "seed": 119,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-120",
+    "instrument_id": "piano",
+    "seed": 120,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-120",
+    "instrument_id": "acoustic-drums",
+    "seed": 120,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-120",
+    "instrument_id": "electric-bass",
+    "seed": 120,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-120",
+    "instrument_id": "acoustic-guitar",
+    "seed": 120,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-121",
+    "instrument_id": "piano",
+    "seed": 121,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-121",
+    "instrument_id": "acoustic-drums",
+    "seed": 121,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-121",
+    "instrument_id": "electric-bass",
+    "seed": 121,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-121",
+    "instrument_id": "acoustic-guitar",
+    "seed": 121,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-122",
+    "instrument_id": "piano",
+    "seed": 122,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-122",
+    "instrument_id": "acoustic-drums",
+    "seed": 122,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-122",
+    "instrument_id": "electric-bass",
+    "seed": 122,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-122",
+    "instrument_id": "acoustic-guitar",
+    "seed": 122,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  },
+  {
+    "attempt_id": "piano-123",
+    "instrument_id": "piano",
+    "seed": 123,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: piano."
+  },
+  {
+    "attempt_id": "acoustic-drums-123",
+    "instrument_id": "acoustic-drums",
+    "seed": 123,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+  },
+  {
+    "attempt_id": "electric-bass-123",
+    "instrument_id": "electric-bass",
+    "seed": 123,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: electric bass."
+  },
+  {
+    "attempt_id": "acoustic-guitar-123",
+    "instrument_id": "acoustic-guitar",
+    "seed": 123,
+    "split": "held-out",
+    "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+  }
+]

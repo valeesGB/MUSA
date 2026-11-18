@@ -1,0 +1,765 @@
+{
+  "aggregates": {
+    "clap": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "precision": 0.8,
+          "precision_defined": 3,
+          "recall": 0.25,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        },
+        "piano": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        }
+      },
+      "macro": {
+        "precision": 0.95,
+        "precision_defined": 4,
+        "recall": 0.296875,
+        "recall_defined": 4
+      }
+    },
+    "metadata": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        },
+        "piano": {
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.3125,
+          "recall_defined": 3
+        }
+      },
+      "macro": {
+        "precision": 1.0,
+        "precision_defined": 4,
+        "recall": 0.3125,
+        "recall_defined": 4
+      }
+    },
+    "random": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "precision": 0.5333333333333333,
+          "precision_defined": 3,
+          "recall": 0.16666666666666666,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "precision": 0.3333333333333333,
+          "precision_defined": 3,
+          "recall": 0.10416666666666667,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "precision": 0.26666666666666666,
+          "precision_defined": 3,
+          "recall": 0.08333333333333333,
+          "recall_defined": 3
+        },
+        "piano": {
+          "precision": 0.13333333333333333,
+          "precision_defined": 3,
+          "recall": 0.041666666666666664,
+          "recall_defined": 3
+        }
+      },
+      "macro": {
+        "precision": 0.31666666666666665,
+        "precision_defined": 4,
+        "recall": 0.09895833333333333,
+        "recall_defined": 4
+      }
+    }
+  },
+  "held_out_clips": 64,
+  "k": 5,
+  "queries": [
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 2,
+      "method": "random",
+      "precision": 0.4,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-1",
+      "recall": 0.125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 0,
+      "method": "random",
+      "precision": 0.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-2",
+      "recall": 0.0,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "piano",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 0,
+      "method": "random",
+      "precision": 0.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "piano-3",
+      "recall": 0.0,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 2,
+      "method": "clap",
+      "precision": 0.4,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-1",
+      "recall": 0.125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 3,
+      "method": "random",
+      "precision": 0.6,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-1",
+      "recall": 0.1875,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 3,
+      "method": "random",
+      "precision": 0.6,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-2",
+      "recall": 0.1875,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-drums",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 2,
+      "method": "random",
+      "precision": 0.4,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-drums-3",
+      "recall": 0.125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 2,
+      "method": "random",
+      "precision": 0.4,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-1",
+      "recall": 0.125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 1,
+      "method": "random",
+      "precision": 0.2,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-2",
+      "recall": 0.0625,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "electric-bass",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 1,
+      "method": "random",
+      "precision": 0.2,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "electric-bass-3",
+      "recall": 0.0625,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-1",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 3,
+      "method": "random",
+      "precision": 0.6,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-1",
+      "recall": 0.1875,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-2",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 1,
+      "method": "random",
+      "precision": 0.2,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-2",
+      "recall": 0.0625,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "clap",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 5,
+      "method": "metadata",
+      "precision": 1.0,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-3",
+      "recall": 0.3125,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    },
+    {
+      "instrument_id": "acoustic-guitar",
+      "judged_coverage": 0,
+      "known_matches": 0,
+      "known_nonmatches": 0,
+      "matches": 1,
+      "method": "random",
+      "precision": 0.2,
+      "precision_bounds": [
+        0,
+        1.0
+      ],
+      "query_id": "acoustic-guitar-3",
+      "recall": 0.0625,
+      "relevant": 16,
+      "returned": 5,
+      "unknown": 5
+    }
+  ],
+  "rankings_sha256": "a847a6bcd4456f204d44f099c430a1c6779b358d05b4d54e80f5f10e452c2863",
+  "receipt": {
+    "assessment_sha256": "614709923c1809f95975f6ee1de47812b6c8202a52330124cf5c7578b7d640b0",
+    "ledger_sha256": "95ee3f1cce87d520d864c4542e0921267cb623139fde15519e714ca037a40894",
+    "protocol_sha256": "7d79ff0175de926b8c2701c29d7b527083c5a9e1dcc6cf3bfa0a0837e2d9c5c7",
+    "version": 1
+  }
+}

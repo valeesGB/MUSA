@@ -1,5 +1,39 @@
 # Current project status
 
+## RM-005 expanded rerun verified — 2026-11-18
+
+[TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and
+reran all six methods on 128 held-out clips. The [recorded experiment](experiments/2026-11-18-rm005-expanded-retrieval.md)
+includes recall@16 and recall@32, checksummed rankings and portable replay.
+[PR #115](https://github.com/valeesGB/MUSA/pull/115) is the integration record for the expanded run and its prerequisites.
+
+## RM-005 retrieval alternatives verified — 2026-11-18
+
+[TASK-051](tasks/TASK-051-rm005-retrieval-alternatives.md) completed all three
+model runs. CLaMP 3 led free-text precision@5 and CLAP led free-text macro
+AP. PANNs used fixed AudioSet tags. The [experiment record](experiments/2026-11-18-rm005-retrieval-alternatives.md)
+covers the acoustic drum kit results, checksummed replay and prompt-intent
+limits. [PR #114](https://github.com/valeesGB/MUSA/pull/114) is open against main. Its review
+depends on [integration PR #113](https://github.com/valeesGB/MUSA/pull/113).
+
+## RM-005 pilot complete, integration in review — 2026-11-18
+
+The [roadmap](roadmaps/RM-005-single-instrument-generated-retrieval.md) records
+96 usable clips, 64 held-out candidates and checksummed retrieval evidence.
+CLAP achieved 0.95 macro precision@5 and 0.296875 macro recall@5 for prompt
+targets. The approved assessor gate was unsupported for all four classes.
+Full-suite verification passed with 318 tests and two existing warnings.
+
+[Transition #107](https://github.com/valeesGB/MUSA/pull/107),
+[protocol #108](https://github.com/valeesGB/MUSA/pull/108),
+[contracts #109](https://github.com/valeesGB/MUSA/pull/109),
+[generation #110](https://github.com/valeesGB/MUSA/pull/110),
+[assessment #111](https://github.com/valeesGB/MUSA/pull/111), and
+[retrieval #112](https://github.com/valeesGB/MUSA/pull/112) are open against main.
+[Integration PR #113](https://github.com/valeesGB/MUSA/pull/113) tracks final review.
+The [RM-004 retirement archive](archive/2026-11-18-rm-004-retirement.md) preserves
+earlier evidence.
+
 ## RM-003 integration authorized — 2026-11-10
 
 M1–M6 are complete; all task PRs through #84 are merged into the roadmap branch.
