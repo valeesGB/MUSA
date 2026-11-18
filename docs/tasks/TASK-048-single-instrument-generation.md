@@ -9,6 +9,8 @@
 | Updated | 2026-11-18 |
 | Dependencies | TASK-047 |
 
+Pull request [PR #110](https://github.com/valeesGB/MUSA/pull/110) (open).
+
 ## Objective
 
 Create the balanced synthetic candidate library from frozen requests.
