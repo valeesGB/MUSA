@@ -11,7 +11,7 @@ import time
 import numpy as np
 import soundfile as sf
 
-from musa.generated.instrument import AudioInput, Ranking, load_ledger, load_protocol
+from musa.generated.instrument import PILOT, PROTOCOLS, AudioInput, Ranking, load_ledger, load_protocol
 from musa.generated.runner import durable
 from musa.retrieval.clap import ClapEncoder, prepare_waveform
 from musa.retrieval.contracts.artifacts import file_hash
@@ -21,11 +21,12 @@ from scripts.generate_instrument_pilot import REPO, verify_audio
 METHODS = ("clap", "metadata", "random")
 
 
-def inputs(root, *, verify_files=True):
-    protocol, settings, _, queries = load_protocol(REPO)
-    ledger = load_ledger(root, REPO)
+def inputs(root, *, verify_files=True, protocol=PILOT):
+    digest, settings, _, queries = load_protocol(REPO, protocol)
+    ledger = load_ledger(root, REPO, protocol)
     assessment = root / "assessment.json"
-    if json.loads(assessment.read_bytes()) != assessment_report(root, verify_files=verify_files):
+    expected_assessment = assessment_report(root, verify_files=verify_files, protocol=protocol)
+    if json.loads(assessment.read_bytes()) != expected_assessment:
         raise ValueError("assessment sidecar disagrees with the verified ledger")
     if ledger.check_splits():
         raise ValueError("cross-split duplicate PCM; evaluation quarantined")
@@ -33,7 +34,7 @@ def inputs(root, *, verify_files=True):
                   key=lambda row: row.clip.candidate_id)
     clips = {row.clip.candidate_id: row.clip for row in rows}
     truth = {row.clip.candidate_id: row.request.instrument_id for row in rows}
-    receipt = {"version": 1, "protocol_sha256": protocol,
+    receipt = {"version": 1, "protocol_sha256": digest,
                "ledger_sha256": file_hash(root / "ledger.json"),
                "assessment_sha256": file_hash(assessment)}
     return receipt, settings["retrieval"], queries, clips, truth
@@ -138,11 +139,13 @@ def main():
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--metadata-only", action="store_true",
                         help="Replay published evidence without local WAV files.")
+    parser.add_argument("--protocol", choices=PROTOCOLS, default=PILOT)
     args = parser.parse_args()
     if args.checkpoint and args.metadata_only:
         parser.error("--metadata-only is available only for replay")
-    deadline = time.monotonic() + load_protocol(REPO)[1]["limits"]["retrieval_wall_seconds"]
-    receipt, options, queries, clips, truth = inputs(args.root, verify_files=not args.metadata_only)
+    deadline = time.monotonic() + load_protocol(REPO, args.protocol)[1]["limits"]["retrieval_wall_seconds"]
+    receipt, options, queries, clips, truth = inputs(
+        args.root, verify_files=not args.metadata_only, protocol=args.protocol)
     path = args.root / "rankings.json"
     report_path = args.root / "retrieval.json"
     if args.checkpoint:

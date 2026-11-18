@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "prompt_template": "An audio sample featuring a single instrument: {instrument}.",
+  "generator": {
+    "repository": "stabilityai/stable-audio-3-medium",
+    "checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+    "implementation_revision": "790793b89ddceea612be9ce42ff6830d18f6fa57",
+    "duration_seconds": 10,
+    "steps": 8,
+    "batch_size": 1
+  },
+  "limits": {
+    "attempts": 160,
+    "gpu_count": 1,
+    "storage_gib": 5,
+    "generation_wall_seconds": 10800,
+    "retrieval_wall_seconds": 7200
+  },
+  "retrieval": {
+    "checkpoint_sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd",
+    "k": 5,
+    "random_seed": 42,
+    "additional_recall_cutoffs": [
+      16,
+      32
+    ]
+  },
+  "assessment": {
+    "state": "unsupported",
+    "eligible_reference_manifest": null,
+    "assessor": null,
+    "thresholds": null
+  },
+  "targets": [
+    {
+      "id": "piano",
+      "name": "piano"
+    },
+    {
+      "id": "acoustic-drums",
+      "name": "acoustic drum kit"
+    },
+    {
+      "id": "electric-bass",
+      "name": "electric bass"
+    },
+    {
+      "id": "acoustic-guitar",
+      "name": "acoustic guitar"
+    }
+  ],
+  "splits": {
+    "development": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "held-out": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ]
+  }
+}

@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [Expanded RM-005 retrieval](2026-11-18-rm005-expanded-retrieval.md) records the 128-clip rerun and deeper recall cutoffs.
 - [RM-005 retrieval alternatives](2026-11-18-rm005-retrieval-alternatives.md): three model runs, full-ranking AP, paired differences and replay.
 - [Single-instrument retrieval](2026-11-18-single-instrument-retrieval.md): held-out prompt-target results, full rankings and replay.
 - [Single-instrument generation](2026-11-18-single-instrument-generation.md): 96 generated clips and technical audit.

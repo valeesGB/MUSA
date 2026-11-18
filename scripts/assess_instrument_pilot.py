@@ -4,16 +4,16 @@ import argparse
 import json
 from pathlib import Path
 
-from musa.generated.instrument import Assessment, load_ledger, load_protocol
+from musa.generated.instrument import PILOT, PROTOCOLS, Assessment, load_ledger, load_protocol
 from musa.generated.runner import durable, writer
 from musa.retrieval.contracts.artifacts import file_hash
 from scripts.generate_instrument_pilot import REPO, verify
 
 
 
-def report(root, *, verify_files=True):
-    digest, settings, _, _ = load_protocol(REPO)
-    ledger = load_ledger(root, REPO)
+def report(root, *, verify_files=True, protocol=PILOT):
+    digest, settings, _, _ = load_protocol(REPO, protocol)
+    ledger = load_ledger(root, REPO, protocol)
     if any(row.state in ("scheduled", "running") for row in ledger.attempts):
         raise ValueError("generation inventory is incomplete")
     if verify_files:
@@ -39,9 +39,10 @@ def report(root, *, verify_files=True):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
+    parser.add_argument("--protocol", choices=PROTOCOLS, default=PILOT)
     args = parser.parse_args()
     with writer(args.root):
-        evidence = report(args.root)
+        evidence = report(args.root, protocol=args.protocol)
         data = json.dumps(evidence, indent=2, sort_keys=True) + "\n"
         durable(args.root / "assessment.json", data.encode())
     print(f"Wrote unsupported dispositions for {evidence['usable_clips']} clips")

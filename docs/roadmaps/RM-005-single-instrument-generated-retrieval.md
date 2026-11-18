@@ -116,7 +116,8 @@ task PRs in order so each linked issue closes through its own PR.
 ## Follow-up
 
 [TASK-051](../tasks/TASK-051-rm005-retrieval-alternatives.md) compares three
-additional systems on the frozen pilot.
+additional systems on the frozen pilot. [TASK-052](../tasks/TASK-052-rm005-expanded-retrieval.md)
+doubles the held-out corpus and reruns the comparison.
 
 ## Change history
 

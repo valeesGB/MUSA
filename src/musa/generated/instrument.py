@@ -10,6 +10,9 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from musa.retrieval.contracts.artifacts import FileReference, file_hash
 
 Digest = Annotated[str, Field(pattern=r"^[a-f0-9]{64}$")]
+PILOT = "single-instrument-v1"
+EXPANDED = "single-instrument-expanded-v1"
+PROTOCOLS = (PILOT, EXPANDED)
 Split = Literal["development", "held-out"]
 State = Literal["scheduled", "running", "usable", "generation_failed",
                 "decode_failed", "interrupted_uncertain", "resource_exhausted"]
@@ -115,8 +118,10 @@ def candidate_id(request, sha256):
     return hashlib.sha256(f"{request.attempt_id}:{sha256}".encode()).hexdigest()
 
 
-def load_protocol(repo):
-    root = repo / "benchmarks/single-instrument-v1"
+def load_protocol(repo, protocol=PILOT):
+    if protocol not in PROTOCOLS:
+        raise ValueError(f"unknown instrument protocol: {protocol}")
+    root = repo / "benchmarks" / protocol
     receipt = root / "SHA256SUMS"
     for line in receipt.read_text().splitlines():
         digest, relative = line.split("  ", 1)
@@ -130,8 +135,8 @@ def load_protocol(repo):
             [Query(**row) for row in queries])
 
 
-def load_ledger(root: Path, repo: Path):
-    digest, _, plan, _ = load_protocol(repo)
+def load_ledger(root: Path, repo: Path, protocol=PILOT):
+    digest, _, plan, _ = load_protocol(repo, protocol)
     ledger = Ledger.model_validate_json((root / "ledger.json").read_bytes())
     ledger.check_plan(digest, plan)
     return ledger

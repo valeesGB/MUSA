@@ -9,7 +9,7 @@ from typing import Literal
 
 import numpy as np
 
-from musa.generated.instrument import AudioInput, Ranking, load_ledger
+from musa.generated.instrument import PILOT, PROTOCOLS, AudioInput, Ranking, load_ledger, load_protocol
 from musa.generated.runner import durable
 from musa.retrieval.contracts.artifacts import file_hash
 from scripts.evaluate_instrument_pilot import inputs, metrics, score_order, summary
@@ -64,14 +64,15 @@ def validate_rankings(rows, method, queries, clips):
             raise ValueError("queries mapped to the same tag have different rankings")
 
 
-def aggregate(rows):
+def aggregate(rows, recall_cutoffs):
     return {
         **summary(rows),
         "average_precision": mean(row["average_precision"] for row in rows),
+        **{f"recall_at_{n}": mean(row[f"recall_at_{n}"] for row in rows) for n in recall_cutoffs},
     }
 
 
-def measure(rows, queries, truth, k):
+def measure(rows, queries, truth, k, recall_cutoffs=()):
     targets = {query.query_id: query.instrument_id for query in queries}
     per_query = {}
     for row in rows:
@@ -79,35 +80,38 @@ def measure(rows, queries, truth, k):
         positives = sum(label == target for label in truth.values())
         hits = 0
         precisions = []
-        top_hits = 0
+        relevant_ranks = []
         for rank, item in enumerate(row.candidates, start=1):
             if truth[item.candidate_id] == target:
                 hits += 1
                 precisions.append(hits / rank)
-                top_hits += rank <= k
+                relevant_ranks.append(rank)
+        top_hits = sum(rank <= k for rank in relevant_ranks)
         per_query[row.query_id] = {
             "precision": top_hits / k, "recall": top_hits / positives,
             "average_precision": sum(precisions) / positives,
+            **{f"recall_at_{n}": sum(rank <= n for rank in relevant_ranks) / positives
+               for n in recall_cutoffs},
         }
     classes = {
-        target: aggregate([per_query[qid] for qid in targets if targets[qid] == target])
+        target: aggregate([per_query[qid] for qid in targets if targets[qid] == target], recall_cutoffs)
         for target in sorted(set(targets.values()))
     }
-    return {"by_query": per_query, "by_instrument": classes, "macro": aggregate(classes.values())}
+    return {"by_query": per_query, "by_instrument": classes, "macro": aggregate(classes.values(), recall_cutoffs)}
 
 
-def report(directory, receipt, options, queries, clips, truth):
-    baseline_path = BASELINE / "rankings.json"
+def report(directory, receipt, options, queries, clips, truth, baseline=BASELINE):
+    baseline_path = baseline / "rankings.json"
     original = json.loads(baseline_path.read_bytes())
     if original["receipt"] != receipt:
         raise ValueError("baseline binds a different pilot")
-    baseline = [Ranking(**row) for row in original["rankings"]]
+    baseline_rows = [Ranking(**row) for row in original["rankings"]]
     replay = {"receipt": receipt, "rankings_sha256": file_hash(baseline_path),
-              **metrics(baseline, options, queries, clips, truth)}
-    if replay != json.loads((BASELINE / "retrieval.json").read_bytes()):
+              **metrics(baseline_rows, options, queries, clips, truth)}
+    if replay != json.loads((baseline / "retrieval.json").read_bytes()):
         raise ValueError("frozen baseline metrics disagree with replay")
 
-    rankings = {method: [row for row in baseline if row.method == method]
+    rankings = {method: [row for row in baseline_rows if row.method == method]
                 for method in ("clap", "metadata", "random")}
     hashes = {"baseline": file_hash(baseline_path)}
     model_pins = file_hash(PINS)
@@ -124,15 +128,17 @@ def report(directory, receipt, options, queries, clips, truth):
         rankings[method] = rows
         hashes[method] = file_hash(path)
 
-    results = {method: measure(rows, queries, truth, options["k"])
+    cutoffs = options.get("additional_recall_cutoffs", ())
+    results = {method: measure(rows, queries, truth, options["k"], cutoffs)
                for method, rows in rankings.items()}
     paired = {}
+    names = (*METRICS, *(f"recall_at_{n}" for n in cutoffs))
     for method in sorted(results.keys() - {"clap"}):
         current = results[method]
         control = results["clap"]
 
         def difference(row, reference):
-            return {metric: row[metric] - reference[metric] for metric in METRICS}
+            return {metric: row[metric] - reference[metric] for metric in names}
 
         paired[method] = {
             level: {key: difference(row, control[level][key]) for key, row in current[level].items()}
@@ -149,20 +155,21 @@ def save(path, data, *, compact=False):
                               allow_nan=False) + "\n").encode())
 
 
-def run(method, root, assets, receipt, queries, clips, directory):
+def run(method, root, assets, receipt, queries, clips, directory, protocol=PILOT):
     from scripts.instrument_alternative_models import open_model
 
     started = time.monotonic()
     root = root.resolve()
 
     development = {}
-    for row in load_ledger(root, REPO).attempts:
+    for row in load_ledger(root, REPO, protocol).attempts:
         if row.clip and row.request.split == "development":
             development.setdefault(row.request.instrument_id, row.clip)
     if development.keys() != {query.instrument_id for query in queries}:
         raise ValueError("development smoke test needs a clip per class")
-    if len(clips) != 64 or len(queries) != 12:
-        raise ValueError("expected 64 held-out clips and 12 frozen queries")
+    _, _, plan, expected_queries = load_protocol(REPO, protocol)
+    if len(clips) != sum(row.split == "held-out" for row in plan) or queries != expected_queries:
+        raise ValueError("expected all held-out clips and frozen queries")
 
     with open_model(method, assets) as model:
         def score(candidates):
@@ -193,14 +200,17 @@ def main():
     parser.add_argument("--run", choices=MODELS)
     parser.add_argument("--assets", type=Path, default=REPO / "data/models/rm005")
     parser.add_argument("--write-report", action="store_true")
+    parser.add_argument("--protocol", choices=PROTOCOLS, default=PILOT)
     args = parser.parse_args()
-    receipt, options, queries, clips, truth = inputs(args.root, verify_files=False)
+    receipt, options, queries, clips, truth = inputs(
+        args.root, verify_files=False, protocol=args.protocol)
     if args.run or args.write_report:
         args.output.mkdir(parents=True, exist_ok=True)
     if args.run:
-        run(args.run, args.root, args.assets.resolve(), receipt, queries, clips, args.output)
+        run(args.run, args.root, args.assets.resolve(), receipt, queries, clips, args.output, args.protocol)
         return
-    results = report(args.output, receipt, options, queries, clips, truth)
+    baseline = BASELINE if args.protocol == PILOT else args.root
+    results = report(args.output, receipt, options, queries, clips, truth, baseline)
     destination = args.output / "metrics.json"
     if args.write_report:
         save(destination, results)

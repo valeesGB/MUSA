@@ -11,7 +11,9 @@ import time
 import numpy as np
 import soundfile as sf
 
-from musa.generated.instrument import Attempt, Clip, Ledger, candidate_id, load_ledger, load_protocol
+from musa.generated.instrument import (
+    EXPANDED, PILOT, PROTOCOLS, Attempt, Clip, Ledger, candidate_id, load_ledger, load_protocol,
+)
 from musa.generated.models import Generator
 from musa.generated.runner import durable, object_file, writer
 from musa.generated.stable_audio import StableAudio, prepare
@@ -52,14 +54,29 @@ def verify(root, ledger):
     return {"coverage": coverage, "split_conflicts": ledger.check_splits()}
 
 
-def run(root, snapshot):
-    digest, settings, plan, _ = load_protocol(REPO)
+def inherit_attempts(source, root, plan, configuration_sha256):
+    source_ledger = load_ledger(source, REPO)
+    if source_ledger.configuration_sha256 != configuration_sha256:
+        raise ValueError("the expanded generator must match the pilot")
+    if [row.request for row in source_ledger.attempts] != plan[:len(source_ledger.attempts)]:
+        raise ValueError("expanded attempts must start with the frozen pilot plan")
+    for row in source_ledger.attempts:
+        if row.clip is None:
+            raise ValueError("expected a usable pilot clip for every inherited attempt")
+        ref = object_file(root, verify_audio(source, row.clip), ".wav")
+        if ref != row.clip.file:
+            raise ValueError("inherited audio reference changed")
+    return source_ledger.attempts
+
+
+def run(root, snapshot, protocol=PILOT, inherit=None):
+    digest, settings, plan, _ = load_protocol(REPO, protocol)
     limits = settings["limits"]
     with writer(root):
         ledger_path = root / "ledger.json"
         provenance_path = root / "generator.json"
         if ledger_path.exists():
-            ledger = load_ledger(root, REPO)
+            ledger = load_ledger(root, REPO, protocol)
             audit = verify(root, ledger)
             if all(row.state not in ("scheduled", "running") for row in ledger.attempts):
                 return audit
@@ -70,8 +87,12 @@ def run(root, snapshot):
                 raise ValueError("ledger generator configuration changed")
         else:
             generator = prepare(root, snapshot)
+            inherited = []
+            if inherit:
+                inherited = inherit_attempts(inherit, root, plan, generator.configuration_sha256)
+            new_attempts = [Attempt(request=request) for request in plan[len(inherited):]]
             ledger = Ledger(protocol_sha256=digest, configuration_sha256=generator.configuration_sha256,
-                            attempts=[Attempt(request=request) for request in plan])
+                            attempts=inherited + new_attempts)
             durable(provenance_path, generator.model_dump_json().encode())
 
         start = time.monotonic()
@@ -132,15 +153,23 @@ def run(root, snapshot):
                             channels=pcm.shape[1], sample_rate=rate)
                 rows[index] = Attempt(request=request, state="usable", clip=clip)
             publish()
-        return verify(root, load_ledger(root, REPO))
+        return verify(root, load_ledger(root, REPO, protocol))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--snapshot", type=Path, help="Generate with this pinned snapshot. Omit to verify.")
+    parser.add_argument("--protocol", choices=PROTOCOLS, default=PILOT)
+    parser.add_argument("--inherit", type=Path, help="Reuse the original pilot WAVs in the expanded bundle.")
     args = parser.parse_args()
-    result = run(args.root, args.snapshot) if args.snapshot else verify(args.root, load_ledger(args.root, REPO))
+    if args.inherit and (not args.snapshot or args.protocol != EXPANDED
+                         or args.root.resolve() == args.inherit.resolve()):
+        parser.error("--inherit requires generation into a separate expanded bundle")
+    if args.snapshot:
+        result = run(args.root, args.snapshot, args.protocol, args.inherit)
+    else:
+        result = verify(args.root, load_ledger(args.root, REPO, args.protocol))
     print(json.dumps(result, indent=2))
 
 

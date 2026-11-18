@@ -438,3 +438,11 @@ query ID and keep PANNs' fixed AudioSet mapping distinct from free-text
 retrieval. Prompt intent remains the only relevance reference. The
 [experiment record](experiments/2026-11-18-rm005-retrieval-alternatives.md)
 owns methods, model pins and measured evidence.
+
+## Expand RM-005 with matched seed counts — 2026-11-18
+
+Double the held-out set with 16 new seeds per target while inheriting the
+original audio and development split. Preserve top-five reporting and add
+recall@16 and recall@32 because there are now 32 prompt targets per query.
+The [expanded experiment](experiments/2026-11-18-rm005-expanded-retrieval.md)
+owns the protocol and measured evidence.

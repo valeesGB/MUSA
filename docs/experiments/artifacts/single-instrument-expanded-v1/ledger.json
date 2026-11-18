@@ -1,0 +1,3527 @@
+{
+  "protocol_sha256": "069c34f7d3e78b62eb45629fea8a0b577550dcbd90461e20434985a91edba3bf",
+  "configuration_sha256": "9ceb1655dc4b0fd81f6b9d4cfb83a7952d6f386f4413359ce8be9a86e5923494",
+  "attempts": [
+    {
+      "request": {
+        "attempt_id": "piano-100",
+        "instrument_id": "piano",
+        "seed": 100,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "e7996aa729d80cd25c1f12946672791f3d3c547e82059ca45a22a94d84925839",
+        "file": {
+          "path": "objects/034d7e8575b7e1f1477ef8025a7998536bb33c0261755c38f77653675b3544fb.wav",
+          "sha256": "034d7e8575b7e1f1477ef8025a7998536bb33c0261755c38f77653675b3544fb"
+        },
+        "pcm_sha256": "c78457538102ddc54c7c40fe90513f90f159a3965e173c51e635de7c0f161f5a",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-100",
+        "instrument_id": "acoustic-drums",
+        "seed": 100,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "ce3ab971fe34b9ee8158fabaa11b7221a7f7985351f4d744b9e35287fa4573f1",
+        "file": {
+          "path": "objects/43e6a2ee7af4ac5b43af7c48c6b2820365b1331d2be40de5de9c8af98400a22a.wav",
+          "sha256": "43e6a2ee7af4ac5b43af7c48c6b2820365b1331d2be40de5de9c8af98400a22a"
+        },
+        "pcm_sha256": "a76eb74a8a8272045be7483a1427ae209e86d44a3a973f17c585ea53ed94e616",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-100",
+        "instrument_id": "electric-bass",
+        "seed": 100,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "046615e8b74e2db02d71ec9b93787c6b8cd593a3b967820688b9705f78e4b66b",
+        "file": {
+          "path": "objects/5c51c0f57c8646fa791970bd0b684bdccd58068698f8abef92f6f0c32db9dcd8.wav",
+          "sha256": "5c51c0f57c8646fa791970bd0b684bdccd58068698f8abef92f6f0c32db9dcd8"
+        },
+        "pcm_sha256": "68ed90a4cbd7438ba8fc44adb944360d503f0568ff9f4b7a4cae83fa53ad19d5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-100",
+        "instrument_id": "acoustic-guitar",
+        "seed": 100,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "4959809e1695b69c8b67d53dccbd3142afa7bd6886f04a91f1b05af7a0979fb1",
+        "file": {
+          "path": "objects/ecd307c54daa05777c8c54a10854012bc7d738d4737b6dab392f958c205ecbd7.wav",
+          "sha256": "ecd307c54daa05777c8c54a10854012bc7d738d4737b6dab392f958c205ecbd7"
+        },
+        "pcm_sha256": "ae947e24dc31eb0efb231ee645f816c6f250fb873bf1ebf93f83711ae48b5e78",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-101",
+        "instrument_id": "piano",
+        "seed": 101,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6d09ea93c440fbe1fb48ddd4489970b42253bd0ee32151f2ffaea0d50aa5f144",
+        "file": {
+          "path": "objects/d22261f03b30db072bb95615082beabce47175deb76e7b1060d074d28c09bae2.wav",
+          "sha256": "d22261f03b30db072bb95615082beabce47175deb76e7b1060d074d28c09bae2"
+        },
+        "pcm_sha256": "d1c80d232beaaf110d5a444437a1ab4f3c474c224aefe3e151cba4704c900152",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-101",
+        "instrument_id": "acoustic-drums",
+        "seed": 101,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "34052f18cbd82fd23513a6339f9ae03f78ec3992bd2ceb4e3ef34ecfc71a0126",
+        "file": {
+          "path": "objects/8e35442c03d64f7eee08adc94b5dae411d746d9e8d317faddaa975dfabba681d.wav",
+          "sha256": "8e35442c03d64f7eee08adc94b5dae411d746d9e8d317faddaa975dfabba681d"
+        },
+        "pcm_sha256": "e2ecbc2775702ad91632b720a7c9f17ca5b0c55c498d0588cb949d487cb9e8cb",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-101",
+        "instrument_id": "electric-bass",
+        "seed": 101,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "948afce0cde7ef3e480939f979fbd434a1ffe787047037c3154bc6bd73f94d1e",
+        "file": {
+          "path": "objects/a91d9d059f6f9c095aa895d54c3305d1444a3d2760e8111d0f452abefcec2dc6.wav",
+          "sha256": "a91d9d059f6f9c095aa895d54c3305d1444a3d2760e8111d0f452abefcec2dc6"
+        },
+        "pcm_sha256": "7e50235d1da11de20ee07aa5b9e5721baa6df1696f18e08df9de6fefc4a158ca",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-101",
+        "instrument_id": "acoustic-guitar",
+        "seed": 101,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "63a0c69ac6c36482580422ee0cb13fbdc9ad6f429c4f98a0661d5a99a861d711",
+        "file": {
+          "path": "objects/3117480adda91c1c8b8acb5053a03407877a394b2cb80891926965aba4c2b578.wav",
+          "sha256": "3117480adda91c1c8b8acb5053a03407877a394b2cb80891926965aba4c2b578"
+        },
+        "pcm_sha256": "cf2986759e5e626804ced60bc6c3c73bb5ea75dfb1ae75434942714572b2d655",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-102",
+        "instrument_id": "piano",
+        "seed": 102,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7d3d50a155144d6084d57d0e4fbb81c58bfa79581249434e18162183c11d8aea",
+        "file": {
+          "path": "objects/1cbc54ebc32f9cade2e616ebda4a8b14f1969d2e473c96a4527a3fb5c179e363.wav",
+          "sha256": "1cbc54ebc32f9cade2e616ebda4a8b14f1969d2e473c96a4527a3fb5c179e363"
+        },
+        "pcm_sha256": "277393c2f72de39f6f6d1a79062c1cb0e7c4952b201813300909842dacbc5bcb",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-102",
+        "instrument_id": "acoustic-drums",
+        "seed": 102,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "8fba3af056b80fff36f29ecfb3a8b674620789cf71d7702d370e0f7276a8beae",
+        "file": {
+          "path": "objects/7165b7de310e2aa3bfc9ae8bf6a4b1f2d73c2fe8e1368130c19fcdc4a4db0a74.wav",
+          "sha256": "7165b7de310e2aa3bfc9ae8bf6a4b1f2d73c2fe8e1368130c19fcdc4a4db0a74"
+        },
+        "pcm_sha256": "78274a63893fee95decdecdbcd60c735d7a3064d0d777116d25da618541d72ec",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-102",
+        "instrument_id": "electric-bass",
+        "seed": 102,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3beaa25cc5d3de8e2494bd1c99f0d91f8a214b06052c96d57ce31e345c39b1d2",
+        "file": {
+          "path": "objects/3bc22b26a87bbb551578bbb7e7aac1612ea88f74424972e9c2ccab4d47755292.wav",
+          "sha256": "3bc22b26a87bbb551578bbb7e7aac1612ea88f74424972e9c2ccab4d47755292"
+        },
+        "pcm_sha256": "c5de2311e8d110a3f741c747665cfa7f5444870344d7d33757d102b858549a5e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-102",
+        "instrument_id": "acoustic-guitar",
+        "seed": 102,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "00f13ab272c1829bc53d9c56ac9846d5f2db43426e5d06d38d7940070bba9bb0",
+        "file": {
+          "path": "objects/352e2a8244f4eafeaed64e60e29e8be4098418328cbca9eef24cbf314cbf388f.wav",
+          "sha256": "352e2a8244f4eafeaed64e60e29e8be4098418328cbca9eef24cbf314cbf388f"
+        },
+        "pcm_sha256": "c0939655719d137b49907785179f47bab0727a9dc7873d2b7c5a7892404de6b1",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-103",
+        "instrument_id": "piano",
+        "seed": 103,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "8640d75fb8a8cbedba9e50f397a76ab997f731f1cc0772e29391ce8741ba851a",
+        "file": {
+          "path": "objects/34d2c857aa8959afde9ebfddf93bcb878a2fac97569341e9aab28d1e86812fc7.wav",
+          "sha256": "34d2c857aa8959afde9ebfddf93bcb878a2fac97569341e9aab28d1e86812fc7"
+        },
+        "pcm_sha256": "0047aec0e3932039bef36c35e2016a1c815e9fb0137cfba5b30f0f25432dbac6",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-103",
+        "instrument_id": "acoustic-drums",
+        "seed": 103,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "46c2c221cc89ba6d710a3838938bdc677403b0258052d06891069bdc122f7d95",
+        "file": {
+          "path": "objects/6a364cc98525c9b7d27132c43d3b1700baeaaa944b3b33fb6799e66cd2b8cde7.wav",
+          "sha256": "6a364cc98525c9b7d27132c43d3b1700baeaaa944b3b33fb6799e66cd2b8cde7"
+        },
+        "pcm_sha256": "74981045be67d47114eec508241d858710cb9c2ea70d538c521770961f1d0a4f",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-103",
+        "instrument_id": "electric-bass",
+        "seed": 103,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3167dfcef3112fd8a15d9a80d08878a20ec8a0bdd7d1919996a88f4a755e2fe0",
+        "file": {
+          "path": "objects/bc7207b51f8e8ced2e0f4f397f801ab90d947d651f188f009b34313a4feecbfd.wav",
+          "sha256": "bc7207b51f8e8ced2e0f4f397f801ab90d947d651f188f009b34313a4feecbfd"
+        },
+        "pcm_sha256": "05622fde69aef5685217a9b4e20927b1d18bf918a7e56c53f19d81f304d3777d",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-103",
+        "instrument_id": "acoustic-guitar",
+        "seed": 103,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "1eb74ff646cdbc8bb46f96639e840384e9cc7b8583a1da91ad4bd69775e3880b",
+        "file": {
+          "path": "objects/5c6dfa57bea8b61ff7d24f37e195419d207462b793ffdef8aabf1a4674f74cf2.wav",
+          "sha256": "5c6dfa57bea8b61ff7d24f37e195419d207462b793ffdef8aabf1a4674f74cf2"
+        },
+        "pcm_sha256": "28660545b2a614aa0af294f7651372514a1a8581ee79da6fce2813b35ff1f479",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-104",
+        "instrument_id": "piano",
+        "seed": 104,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5266b4e8e9ad1657cf5fbe8d9585fce37cb34de0bb530b6cf9f1c2751e3b99fe",
+        "file": {
+          "path": "objects/5f0284e7ce530fee88e299430e788b8232a2eaf88afe88ad4740805ac812c2b0.wav",
+          "sha256": "5f0284e7ce530fee88e299430e788b8232a2eaf88afe88ad4740805ac812c2b0"
+        },
+        "pcm_sha256": "bb5fda9e1752c0f24f3c27673a2ea93ff4e0368bbc7f9e37ede3de62eac98143",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-104",
+        "instrument_id": "acoustic-drums",
+        "seed": 104,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7e81c59efbdd1f69682110a3af0367495f0baa77b3ddac13a6a2ce3e1298ce0f",
+        "file": {
+          "path": "objects/d47540a8b97fdb6efbd1ea3788742f6eefdaa9624cbe0a63b4e0c449ab77eaf0.wav",
+          "sha256": "d47540a8b97fdb6efbd1ea3788742f6eefdaa9624cbe0a63b4e0c449ab77eaf0"
+        },
+        "pcm_sha256": "235bc2a29a9563e2c54aa530adffcb3a3f372c3f3b9a98e9abcb20d8dc765e8b",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-104",
+        "instrument_id": "electric-bass",
+        "seed": 104,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "275dbd6724947c7982096a3417a9ffdba3b10adc8c99ea319afb1034ef391d2e",
+        "file": {
+          "path": "objects/a4638cb5575fbe8c8e81dcd44ddff82a6cd88f46d04c2df4910e806995d6d0ed.wav",
+          "sha256": "a4638cb5575fbe8c8e81dcd44ddff82a6cd88f46d04c2df4910e806995d6d0ed"
+        },
+        "pcm_sha256": "00811dcc5c03afb2bb69d9c868acd7248e2f7d7b8c76b878d0599f1e1c7d52c2",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-104",
+        "instrument_id": "acoustic-guitar",
+        "seed": 104,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6bae533e852fa6b91191c1245a01cee47cf97fbd50ee3b71e4e2651435bbcd3c",
+        "file": {
+          "path": "objects/971137befc09874696f15934a526bf514dcd712051648ae265421cf1014105d4.wav",
+          "sha256": "971137befc09874696f15934a526bf514dcd712051648ae265421cf1014105d4"
+        },
+        "pcm_sha256": "8abf048b8d2ca1f5f99b8584f30a2ca1ed7c23a5c3cddc6eab5ff6578a4fb3df",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-105",
+        "instrument_id": "piano",
+        "seed": 105,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "30530289ba9786761d7742aa2d0cd17b265bc396748dafa11f048de4fd6a3caa",
+        "file": {
+          "path": "objects/70adab3e7b2ff059afb241bfc0f0ebb2b6731340e1905b850412362d99b4b6d2.wav",
+          "sha256": "70adab3e7b2ff059afb241bfc0f0ebb2b6731340e1905b850412362d99b4b6d2"
+        },
+        "pcm_sha256": "1a7715309226743b221a63c0b90d80f3f69e184682233444aab293b566f8a547",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-105",
+        "instrument_id": "acoustic-drums",
+        "seed": 105,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6bab8355976dd7d39e41ea9d11648aec1c3dfc4000c9908651b0a455ee2109f6",
+        "file": {
+          "path": "objects/aad0a8f50e79a19e12ba0136fa3ea5a5aedc46428cff93186b5d36a2ec6ff403.wav",
+          "sha256": "aad0a8f50e79a19e12ba0136fa3ea5a5aedc46428cff93186b5d36a2ec6ff403"
+        },
+        "pcm_sha256": "2958f99be1b3a4476da0c9f02fe491b1e5b9b3bca7ccabe614db87d79568b0dd",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-105",
+        "instrument_id": "electric-bass",
+        "seed": 105,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f8eace8c4fd50c7075c1dec11e2707c87629e54f8aeab7c2090cfa86c2956ef6",
+        "file": {
+          "path": "objects/0391b13a5f58d181910a51568d3fabe18d751a64492f9764eda083297f27f2ad.wav",
+          "sha256": "0391b13a5f58d181910a51568d3fabe18d751a64492f9764eda083297f27f2ad"
+        },
+        "pcm_sha256": "d93194f9c381795a6ea8243d962b8e2a6295bd82e92487d64d9fe1920c14fa5f",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-105",
+        "instrument_id": "acoustic-guitar",
+        "seed": 105,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6afcf587cc17d819408d909fdc6e5cff830a20311bffa2b6b97c7a3485039843",
+        "file": {
+          "path": "objects/3b2e754be96b451427e8270a217d79a16058fc829ed96ef6a449075ab8b9bb86.wav",
+          "sha256": "3b2e754be96b451427e8270a217d79a16058fc829ed96ef6a449075ab8b9bb86"
+        },
+        "pcm_sha256": "70f91fc238925cc8799b656374d7679633dce8d4d2fc827f5d39c83cf43bad75",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-106",
+        "instrument_id": "piano",
+        "seed": 106,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "64e6f5ace3a700062bb724b0d645c59032ab67f501fce1e442f2c38a64a00f95",
+        "file": {
+          "path": "objects/577b09d3a1f6e639ac60b68ce42c24a18d031aa1325b438a3dda867d8bcc4ac6.wav",
+          "sha256": "577b09d3a1f6e639ac60b68ce42c24a18d031aa1325b438a3dda867d8bcc4ac6"
+        },
+        "pcm_sha256": "a7f5904fa46c93054cc75569468b89d5efa1714c057d4478a267dde10e3a8256",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-106",
+        "instrument_id": "acoustic-drums",
+        "seed": 106,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "66e084fb92d93304d56a4cbc7e1c0342d0bfde648cb0971818133e4a51205714",
+        "file": {
+          "path": "objects/d26d71ba30c3620f319432d008bf8b1e0280367079526eb1103c864653145d65.wav",
+          "sha256": "d26d71ba30c3620f319432d008bf8b1e0280367079526eb1103c864653145d65"
+        },
+        "pcm_sha256": "38cc6b82886219add36cd5b45ee7e2aab6490152d8cf3fc2c33320eb77939580",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-106",
+        "instrument_id": "electric-bass",
+        "seed": 106,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "0997bdf0e3a07785b6ff3ca2177b613d35f141e4e83473e13d6ba3f5d2171fdc",
+        "file": {
+          "path": "objects/9c9e906198599e1fe27aa134f305654400f2acc6b989ed52ad41dc38ed461701.wav",
+          "sha256": "9c9e906198599e1fe27aa134f305654400f2acc6b989ed52ad41dc38ed461701"
+        },
+        "pcm_sha256": "a51a17e7b3ae6ca3c25c25fc62527315c46a4d299f7c9881654a07523543f9a5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-106",
+        "instrument_id": "acoustic-guitar",
+        "seed": 106,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "ea8b276ce94ce21f1f6ae1b189fde3356fd12353290cbed4a9ad4419c090a140",
+        "file": {
+          "path": "objects/59537b43f1ea35b621f7f1d6efa2d6275b0c281c7ed2c0288beb7ce822423220.wav",
+          "sha256": "59537b43f1ea35b621f7f1d6efa2d6275b0c281c7ed2c0288beb7ce822423220"
+        },
+        "pcm_sha256": "066639617bbbff4099cf4a5ebd4bc581affe8a4813943b87ef4671c8182c34b2",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-107",
+        "instrument_id": "piano",
+        "seed": 107,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3a26f8518a06ff729af1f4ce52e884f32a192f3bb1c83ab2c18e6653a040b824",
+        "file": {
+          "path": "objects/d1301a38adb76eb2209032a8ab73f996ab6c28c7eeecb10ab04e3571e7ea6467.wav",
+          "sha256": "d1301a38adb76eb2209032a8ab73f996ab6c28c7eeecb10ab04e3571e7ea6467"
+        },
+        "pcm_sha256": "97808c36a67f7f38387363091e50df0458d17a93501ea5947855662ebcd7726d",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-107",
+        "instrument_id": "acoustic-drums",
+        "seed": 107,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "aa8226a911e2eba066b796f15bcd45159647605824e223b73d072a4eec41aa91",
+        "file": {
+          "path": "objects/0826e544f078afceade2b353890849903a351b7d8e655c4a0f5854f7873bbe57.wav",
+          "sha256": "0826e544f078afceade2b353890849903a351b7d8e655c4a0f5854f7873bbe57"
+        },
+        "pcm_sha256": "f13eb49c5a06b57fd82fb61e4d671a086026451e281f3a47347605af58f2d42f",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-107",
+        "instrument_id": "electric-bass",
+        "seed": 107,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "20b921e1dbf0d65a0cb79f9859453c7e21244dfa240f20e2919990598d7190c3",
+        "file": {
+          "path": "objects/2aa7ce6ca233d1a6e3385faaefd624d061a55c06d1fd54cac1052071d4477d76.wav",
+          "sha256": "2aa7ce6ca233d1a6e3385faaefd624d061a55c06d1fd54cac1052071d4477d76"
+        },
+        "pcm_sha256": "d86bb6e4db8748fbfec3130784bcbc31d579306c99704b849b281a400eb190eb",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-107",
+        "instrument_id": "acoustic-guitar",
+        "seed": 107,
+        "split": "development",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "2b347a33eeccfca80bae272887bc97f381b1a3c8ab1bb5ddeb9f985c0958ae9e",
+        "file": {
+          "path": "objects/8e2f3f859c03efdeb5490b3154a91d895c42b940411888341384d9290e34d1df.wav",
+          "sha256": "8e2f3f859c03efdeb5490b3154a91d895c42b940411888341384d9290e34d1df"
+        },
+        "pcm_sha256": "33ece4a933381f3569da63b57dd16d73e666d4225a810d52f24c036a5cb4bc82",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-108",
+        "instrument_id": "piano",
+        "seed": 108,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7025eef7a9b2c8f214f576f1cb3ca3f2c1f55665d6d78bbdb27a5938f407248d",
+        "file": {
+          "path": "objects/efd4480cbcd5bea47acec4630e09e9a2ef09d37f05525c75a46770769aedcf6b.wav",
+          "sha256": "efd4480cbcd5bea47acec4630e09e9a2ef09d37f05525c75a46770769aedcf6b"
+        },
+        "pcm_sha256": "f6a375a1991d46ba8b6334edde6b9bc1655ba05a9c928dffbeea694c66d69f52",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-108",
+        "instrument_id": "acoustic-drums",
+        "seed": 108,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "8a6ac29a99d7b043d965693bde3cb0208c1c6d92afbf96caf400ccb00f2224b1",
+        "file": {
+          "path": "objects/ee5326f5addf5263414be6c4897f8a7b37798370a4d2680e5282677aadb71073.wav",
+          "sha256": "ee5326f5addf5263414be6c4897f8a7b37798370a4d2680e5282677aadb71073"
+        },
+        "pcm_sha256": "a2f06c0cf4a28af5f186da83afc13568bb4c4724ebbb737cd451384f59e292a7",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-108",
+        "instrument_id": "electric-bass",
+        "seed": 108,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "0637deed425203701b953fd9755c42bfa568dac73b438756d0630d9111ad65a6",
+        "file": {
+          "path": "objects/0bdd6690de72a48c774a88d2ebfdfc86ca7b025d318f5e997fcc228075d93a00.wav",
+          "sha256": "0bdd6690de72a48c774a88d2ebfdfc86ca7b025d318f5e997fcc228075d93a00"
+        },
+        "pcm_sha256": "7e1658e13a96ab88c8e7c8c73b7c66ec59e0bac7b8ec3cf46d337c55804a58b1",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-108",
+        "instrument_id": "acoustic-guitar",
+        "seed": 108,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f74f774800f7a39a935c70932d3f83acba79a1c75f314f0c0442cf38a0be9b71",
+        "file": {
+          "path": "objects/fecb5ab9b4f539241742ab1c164cb0ffbeb2aee2b02a776645d057d7fee4841a.wav",
+          "sha256": "fecb5ab9b4f539241742ab1c164cb0ffbeb2aee2b02a776645d057d7fee4841a"
+        },
+        "pcm_sha256": "5082bb8ecc08c13b14fbab41812ef533219e95bbb873b7c23750066bc3482db0",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-109",
+        "instrument_id": "piano",
+        "seed": 109,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "e47c81dd13d081b8887f18731a51b7043e552bde1d0fe25b16fe9f3924141e91",
+        "file": {
+          "path": "objects/57cd2d6a498ff5586f6440d221f5ff49f0968bad76181d63e7d9332b9d048a4a.wav",
+          "sha256": "57cd2d6a498ff5586f6440d221f5ff49f0968bad76181d63e7d9332b9d048a4a"
+        },
+        "pcm_sha256": "b553b83c66a3a2a6f7fee1d6c9f0f671a0689444ab99fe080f196b1e93746331",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-109",
+        "instrument_id": "acoustic-drums",
+        "seed": 109,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "447f6a1969a1f817dd7487433518af1a755fdb44c20c5d70e166a2bc0f66f5ed",
+        "file": {
+          "path": "objects/00236174f6fdd3c86f574a639daeaaf342919ed7aae475e273dea00ec51b4569.wav",
+          "sha256": "00236174f6fdd3c86f574a639daeaaf342919ed7aae475e273dea00ec51b4569"
+        },
+        "pcm_sha256": "2f1aa58cbb4ca07ac001a711360eb4ff3aa83b730ae3771d50f28e48797abe6a",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-109",
+        "instrument_id": "electric-bass",
+        "seed": 109,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "b4ae7edb9428545a57fc685ec5cba4f4fdeb3829f314fbd69749e6515c626b0c",
+        "file": {
+          "path": "objects/90b8e07b0af682b2670dde5653237ffd5a8cacf7490815aac800f85e5df2da7b.wav",
+          "sha256": "90b8e07b0af682b2670dde5653237ffd5a8cacf7490815aac800f85e5df2da7b"
+        },
+        "pcm_sha256": "8073a4571e3bd57346689fb45e57c9f769b9fa0ced9c15c2964dcfec231ec08a",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-109",
+        "instrument_id": "acoustic-guitar",
+        "seed": 109,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "2beb39b7391fb5ca521ddc084e2f7277e9ce24acd9a308601ee4c3bbf4bc5c10",
+        "file": {
+          "path": "objects/aeb766e05a9a06a6313632d6e92475cf2b7cf1c657419e8c6b5a505bbbad67ed.wav",
+          "sha256": "aeb766e05a9a06a6313632d6e92475cf2b7cf1c657419e8c6b5a505bbbad67ed"
+        },
+        "pcm_sha256": "2aa75918b5751e9309e9d5014f95bd150de107d437d0f31c5efb2440efeff335",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-110",
+        "instrument_id": "piano",
+        "seed": 110,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7b792059dd03d0c61c74e67229d25f8ca889034a213fecaa29c757ae62f7a6cd",
+        "file": {
+          "path": "objects/dd3920cbc2d354aae7e44edf38469ba4cbd703497c8d2cb282b6d138057ed7f4.wav",
+          "sha256": "dd3920cbc2d354aae7e44edf38469ba4cbd703497c8d2cb282b6d138057ed7f4"
+        },
+        "pcm_sha256": "cc7bf3cc136c4180177f4085f271304af6329577333015a9f3e652561065c84e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-110",
+        "instrument_id": "acoustic-drums",
+        "seed": 110,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "1aad895aefcf79d58e6ba2aafce32f388ec4138a95a299b5eba6d28150c46875",
+        "file": {
+          "path": "objects/e77695764b21234a64560cba15e456ba308fc5347fc0b8ae475cc4b67412287e.wav",
+          "sha256": "e77695764b21234a64560cba15e456ba308fc5347fc0b8ae475cc4b67412287e"
+        },
+        "pcm_sha256": "0b73967c75d83a3c47a3a93a73a74dbcce1a0c9b3b35f6c2db0443de48a4a6d8",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-110",
+        "instrument_id": "electric-bass",
+        "seed": 110,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "2f75f76d20c390269e621e339c9b098fd8104c76d5948a43209552bda8e9b83e",
+        "file": {
+          "path": "objects/22c71b29444db9a68dc2dcff2764ab0e8d7836fc0fa905b40b518367d4d7e3aa.wav",
+          "sha256": "22c71b29444db9a68dc2dcff2764ab0e8d7836fc0fa905b40b518367d4d7e3aa"
+        },
+        "pcm_sha256": "fc1b1335495970578378daf0a9dc8a83bd5216b7beed49e13557ba75c6d3f102",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-110",
+        "instrument_id": "acoustic-guitar",
+        "seed": 110,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5a85f37d27e929de52f4c6a5dd5795699398eef6f25243500d94249d657a8177",
+        "file": {
+          "path": "objects/bc13728de1d4cb033dedb4e6d63f2effea860625177f7109d35371fc692a2669.wav",
+          "sha256": "bc13728de1d4cb033dedb4e6d63f2effea860625177f7109d35371fc692a2669"
+        },
+        "pcm_sha256": "2134259e54503428a33b11b94f9550a260d2e14349b7744ec62b1a6b05ec7802",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-111",
+        "instrument_id": "piano",
+        "seed": 111,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "9351db08b247efd76ec6018928cb53f6dbb7e15327242fbe43e46790b44e2d97",
+        "file": {
+          "path": "objects/aba990e8d5b9fdee50d3844575cb24eca44b64461ed5248e3d1e08fefac79820.wav",
+          "sha256": "aba990e8d5b9fdee50d3844575cb24eca44b64461ed5248e3d1e08fefac79820"
+        },
+        "pcm_sha256": "aa5f4ecb22498d4805cda9902f8205e48c369fe770b1aa365c886896dfbc989f",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-111",
+        "instrument_id": "acoustic-drums",
+        "seed": 111,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f29a6f165e028c8605bab4d1bdebb3a7f431da4ad6f10c1169168936366c0152",
+        "file": {
+          "path": "objects/fb1e1110cfa68864f55275e857c199627b80bebf2e67e91dafe9334dd0db72c8.wav",
+          "sha256": "fb1e1110cfa68864f55275e857c199627b80bebf2e67e91dafe9334dd0db72c8"
+        },
+        "pcm_sha256": "bf60225e04fe0d8f51ea1fa18baae0a56b6e94088fd580ef62344e0b41df4fea",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-111",
+        "instrument_id": "electric-bass",
+        "seed": 111,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "4ba405507d8719131cb529045d7a17577c17a4c1357cf566ae7e46e25b5d10ae",
+        "file": {
+          "path": "objects/34ffdb097e39afbffb1f999f42e42781cd283194d218416df94a5c6ae9f5ecac.wav",
+          "sha256": "34ffdb097e39afbffb1f999f42e42781cd283194d218416df94a5c6ae9f5ecac"
+        },
+        "pcm_sha256": "4c1240d5d6201bd075854d70193de70582e48192688ccc44a9cad50b318789e1",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-111",
+        "instrument_id": "acoustic-guitar",
+        "seed": 111,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "85b776ac6af3cab6168d46bcc0e14bf951c0ec6e356a4f4e2dc0d1a54c35df0c",
+        "file": {
+          "path": "objects/43dbef2e05f71578e5a096d298a756187f69028e961696025c0af526526fdf6d.wav",
+          "sha256": "43dbef2e05f71578e5a096d298a756187f69028e961696025c0af526526fdf6d"
+        },
+        "pcm_sha256": "402a95845d4c4f203a4bb9ef00da48f8b84c6de5e210fe03321fd94bcedcb43d",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-112",
+        "instrument_id": "piano",
+        "seed": 112,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "731527b97afdb076917da3974d0500b0165903675737f63b031b4a387bb0835d",
+        "file": {
+          "path": "objects/8db90fa5710201a63a3a2a90606847f4aabc80d3f81490941b5457f9c89fe245.wav",
+          "sha256": "8db90fa5710201a63a3a2a90606847f4aabc80d3f81490941b5457f9c89fe245"
+        },
+        "pcm_sha256": "8be07c1f055ac5cfd0dbe95c16e830ee4cd643f3d508125382c5d96db4ba1a02",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-112",
+        "instrument_id": "acoustic-drums",
+        "seed": 112,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7f47c336a1b1d3b1bb2f13e9ac4abb097a4b8c11ec0f92b31794bc76aa1c164d",
+        "file": {
+          "path": "objects/779a2aa1c4ed41db9417d897d43fe5214f54dd0bbaa13b582347c7754482da1a.wav",
+          "sha256": "779a2aa1c4ed41db9417d897d43fe5214f54dd0bbaa13b582347c7754482da1a"
+        },
+        "pcm_sha256": "1847f3b90e27655e99aca2b521fc96729f977370efc557b55f58c96db9e14666",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-112",
+        "instrument_id": "electric-bass",
+        "seed": 112,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "872575db4ead0cd1afd49a4d82db7d577f1ae1962c2e83914202af8428c1fbf7",
+        "file": {
+          "path": "objects/75bde98e5d488be0661f92b2f8eaeec667d478ece9c63d3a0fd2a2c4a47e493e.wav",
+          "sha256": "75bde98e5d488be0661f92b2f8eaeec667d478ece9c63d3a0fd2a2c4a47e493e"
+        },
+        "pcm_sha256": "cc2572e72c49b9fe61e741d6e6f37ee19af4847bfd1b0e9a30d0dd4bf6d0f759",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-112",
+        "instrument_id": "acoustic-guitar",
+        "seed": 112,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7c846ac994b8189fb1cfe54653e1734b86a52197b8dc67754a2036889f817074",
+        "file": {
+          "path": "objects/f3c71290e9ef0dcd126c958a2cbd30ea732568905eb81e4b3a25aa3e1a06d5e3.wav",
+          "sha256": "f3c71290e9ef0dcd126c958a2cbd30ea732568905eb81e4b3a25aa3e1a06d5e3"
+        },
+        "pcm_sha256": "011b8ee36216f6e87e451134afd6c8cdca8d42623c69f8953f255ef4f5087d25",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-113",
+        "instrument_id": "piano",
+        "seed": 113,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "8a188385f66d9f908399aaa711b1b4925f1bffd1b45300daa8478cbd92e5b15f",
+        "file": {
+          "path": "objects/41ec0c6cd940916b8291e77f83c2958cbf17d113ef79f244021d16652fe3d05d.wav",
+          "sha256": "41ec0c6cd940916b8291e77f83c2958cbf17d113ef79f244021d16652fe3d05d"
+        },
+        "pcm_sha256": "8038dbae1d6ce48cba9c801e68351c5c86ef00b62f2b6ab7b1b90a03f7581250",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-113",
+        "instrument_id": "acoustic-drums",
+        "seed": 113,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "09459f37b92ba815ccff47b15a8d662d7d2c57357f7c2cd8ec945bd83607a7e8",
+        "file": {
+          "path": "objects/7757e5aab10ecbd8fa5daa96aa9b87387444ad6b5126f238f14d5913a1476fa1.wav",
+          "sha256": "7757e5aab10ecbd8fa5daa96aa9b87387444ad6b5126f238f14d5913a1476fa1"
+        },
+        "pcm_sha256": "d3029520f92810fda9c40047a9e6f2b79dd1862a80c61eda7eae5991bab0532d",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-113",
+        "instrument_id": "electric-bass",
+        "seed": 113,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "4375baaf3d9da01519110210dafba1d316dd4f9031d61958db732a31f4fd2dca",
+        "file": {
+          "path": "objects/0f2ebe84df3669e3cc36ecb85efc78cb75ea4c501eeed40737648d1b0355a6e0.wav",
+          "sha256": "0f2ebe84df3669e3cc36ecb85efc78cb75ea4c501eeed40737648d1b0355a6e0"
+        },
+        "pcm_sha256": "dfb92cc5a525ed6fc8464b9043da180c55d56877bff0e8b10c8826c9836ad091",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-113",
+        "instrument_id": "acoustic-guitar",
+        "seed": 113,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "4d1dbc0740dd865cec5f3c0deaea57f61752c60c9da90b6d7046d589b1819828",
+        "file": {
+          "path": "objects/a718e14ddf6fa51481cbd27ddf957c41b3e72d1fc3a3feffeb66f09cc64c91ff.wav",
+          "sha256": "a718e14ddf6fa51481cbd27ddf957c41b3e72d1fc3a3feffeb66f09cc64c91ff"
+        },
+        "pcm_sha256": "509bd403ae0ad6b620c362bed3ba58957cb93b43d235289bbe018fb21fadce0e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-114",
+        "instrument_id": "piano",
+        "seed": 114,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "76ef3a5d54ffecc6c0a5c80adc73154749efd83187c098dc7550e4ae07ad6089",
+        "file": {
+          "path": "objects/5588a9cda981278d52ce6ae80c369220abf583e2939920dbc5b86da32610bf42.wav",
+          "sha256": "5588a9cda981278d52ce6ae80c369220abf583e2939920dbc5b86da32610bf42"
+        },
+        "pcm_sha256": "694753292b0fa100ec4fbba4992bf8c73c40a0db8e27c49ef102fc9db2c0392e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-114",
+        "instrument_id": "acoustic-drums",
+        "seed": 114,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "56e85906e12b626d89a3ef6399c56a80d0518264944e539816b37e0c1875aec5",
+        "file": {
+          "path": "objects/0c7b81f15380497e14e5be7605a7d0695f5dff5d80f3e14e581de9f88733ba74.wav",
+          "sha256": "0c7b81f15380497e14e5be7605a7d0695f5dff5d80f3e14e581de9f88733ba74"
+        },
+        "pcm_sha256": "ea68204a6d8ddfb76d60abf770e939f03dba8b127d4512f7d90b5a62d4caab24",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-114",
+        "instrument_id": "electric-bass",
+        "seed": 114,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5f98ea15f34d818a99a2ef9d0cba58fd204325c5abfbc2656779131149eff6e3",
+        "file": {
+          "path": "objects/83810578f348c85c9823edc9c1b40269c21c2335dddfee47288aaf8d06c23304.wav",
+          "sha256": "83810578f348c85c9823edc9c1b40269c21c2335dddfee47288aaf8d06c23304"
+        },
+        "pcm_sha256": "5311c32c0f65f573c5567c27b6e2b4ab629052866f2eb1fc95ede6f7e212a3e5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-114",
+        "instrument_id": "acoustic-guitar",
+        "seed": 114,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "815585bddd9b20e346e25b3ae3ba74ab85055455a888d7f27334aac6a7851f09",
+        "file": {
+          "path": "objects/78e4a619990a4c295f677a48e1fbfc8c60a10185c15220526d99d73b91729e87.wav",
+          "sha256": "78e4a619990a4c295f677a48e1fbfc8c60a10185c15220526d99d73b91729e87"
+        },
+        "pcm_sha256": "344ebe71d82b6716030e6e293b2c97b5ae6a435b9f44677a31704757990e00c6",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-115",
+        "instrument_id": "piano",
+        "seed": 115,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "c7eb93c1d1a48d1bf803e95a3d3b0415767d4f150e3cd82b3cb199c8b7a0c92e",
+        "file": {
+          "path": "objects/5784205ffd28305d02c1be3393b9fc56c1c27d5f46688d77cc8ff937bf7101b2.wav",
+          "sha256": "5784205ffd28305d02c1be3393b9fc56c1c27d5f46688d77cc8ff937bf7101b2"
+        },
+        "pcm_sha256": "0e7c0c50381a26abd6c1cd2701f2f9ab5fac63e5f7a8b3cbe2119ccc74672681",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-115",
+        "instrument_id": "acoustic-drums",
+        "seed": 115,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "761575ea845cdab552d45e2f3082a738e6752ce740e2c1636863b9db49f04c88",
+        "file": {
+          "path": "objects/6ed1821f202170efde50b76dbdacc32737de70e615f48e2c3cb0c24363816b22.wav",
+          "sha256": "6ed1821f202170efde50b76dbdacc32737de70e615f48e2c3cb0c24363816b22"
+        },
+        "pcm_sha256": "d1b871cbb40e515d33d243234db3b6121a3d3117f7969d4b39bec64db3643edd",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-115",
+        "instrument_id": "electric-bass",
+        "seed": 115,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6601152f374e6c9b6b027fff08762de29e441e479f468ae998f137130c906e9c",
+        "file": {
+          "path": "objects/d198b3eac92675734f1da841c8140d6b7115f52431dd66545e4231fe6647b49f.wav",
+          "sha256": "d198b3eac92675734f1da841c8140d6b7115f52431dd66545e4231fe6647b49f"
+        },
+        "pcm_sha256": "ecab9285f06f0d2d4d9879475dfe9aa0db428b4c506b77d145093c1c6e3cd110",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-115",
+        "instrument_id": "acoustic-guitar",
+        "seed": 115,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "d437c0baf3fe62ffe01909400d9f28a9d7daa349389fdeac3017272f59a26683",
+        "file": {
+          "path": "objects/1de25b88faf5683fddbd633524792191e2ba1c90a9362b0193c3d4aeb0abf16b.wav",
+          "sha256": "1de25b88faf5683fddbd633524792191e2ba1c90a9362b0193c3d4aeb0abf16b"
+        },
+        "pcm_sha256": "2cc620dd0666d39ba3c9af826b1e7c366b345ca0db2ece17aac2f6d1bd93a6e8",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-116",
+        "instrument_id": "piano",
+        "seed": 116,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "825e552437c8a23840ad26d08a8833b69f9d8247eb63638d1e1754ed6995ce04",
+        "file": {
+          "path": "objects/eca6389cfc366a4c17c817543d78ca9b68840b65c7f86dcce44a3945b62d3332.wav",
+          "sha256": "eca6389cfc366a4c17c817543d78ca9b68840b65c7f86dcce44a3945b62d3332"
+        },
+        "pcm_sha256": "2ab4a0630c64424288db5755b8e4f5b103216f987af91038b7dd05726af73cf8",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-116",
+        "instrument_id": "acoustic-drums",
+        "seed": 116,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "557ebf901336e7436f14cce7efebe2e05eb9fd2b3929a4dfe81874997e92f788",
+        "file": {
+          "path": "objects/4e2a39143a3a827f0f3f9f5ce0b809e531e5057531baaea0d2f2f8755157a13b.wav",
+          "sha256": "4e2a39143a3a827f0f3f9f5ce0b809e531e5057531baaea0d2f2f8755157a13b"
+        },
+        "pcm_sha256": "af3dd1b79378f34bffe77663505a0d28f743105d115df5b8eea7bf59114637c1",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-116",
+        "instrument_id": "electric-bass",
+        "seed": 116,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "36ed4854af138d5843515dd344f1cf0a27ee05a2bc39aab5f4313d0b35d84419",
+        "file": {
+          "path": "objects/c08b28f4d58e504d6ae5ce4a4c9b73b7895ce6368d3bef02cea03c39303d7336.wav",
+          "sha256": "c08b28f4d58e504d6ae5ce4a4c9b73b7895ce6368d3bef02cea03c39303d7336"
+        },
+        "pcm_sha256": "288aa9e4874fdff0fb77447980172230fb43b38e79bd1002f5c86dec95efc363",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-116",
+        "instrument_id": "acoustic-guitar",
+        "seed": 116,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "18b34fee503974881af20430d8c5ffbf58ee52252061991254d143e4fa6305bc",
+        "file": {
+          "path": "objects/24f4eb2b33e8644aaedf1dc8a2a3bbfe10ad900ff5130d7883365b4b9630f82f.wav",
+          "sha256": "24f4eb2b33e8644aaedf1dc8a2a3bbfe10ad900ff5130d7883365b4b9630f82f"
+        },
+        "pcm_sha256": "1cbdd49ff08567bb38250be85c445f2c9a610866a5e415dbf7980fc401375e23",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-117",
+        "instrument_id": "piano",
+        "seed": 117,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "4e88b0b1565305071f55641408973e9e342299f318b4e70d587a1cdfcb4b7b9b",
+        "file": {
+          "path": "objects/7e96577455e8d20a48a942d8fe42e0eee0924563d8d94dca0fb5ae8f88dbe603.wav",
+          "sha256": "7e96577455e8d20a48a942d8fe42e0eee0924563d8d94dca0fb5ae8f88dbe603"
+        },
+        "pcm_sha256": "f2189cf8afbe9515784838d6ae714d91de2b88a7e36404202fdc6bd3fffe1ef0",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-117",
+        "instrument_id": "acoustic-drums",
+        "seed": 117,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "369c75e678ed60f0aee357eeea366bbb1f4c34974203e8527164be15225c0878",
+        "file": {
+          "path": "objects/f2371e897d6ef2cc5e4fad59b04c20d8ed044bffce5d1d419a591a5b7ab82c62.wav",
+          "sha256": "f2371e897d6ef2cc5e4fad59b04c20d8ed044bffce5d1d419a591a5b7ab82c62"
+        },
+        "pcm_sha256": "cd37bbdd02d5f8d6fbe41d1b2e83a1854d17289a096f60300a0c0f8e7d834115",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-117",
+        "instrument_id": "electric-bass",
+        "seed": 117,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "df1d043aa9ef29e9880e8d6da9e500e9207a4aed6e04a2bb932751ea5ebd06a1",
+        "file": {
+          "path": "objects/2a8b8fee34146e8b131e4a4c4255aa2082a78ba01f014772331a2445a4ceefed.wav",
+          "sha256": "2a8b8fee34146e8b131e4a4c4255aa2082a78ba01f014772331a2445a4ceefed"
+        },
+        "pcm_sha256": "3575b084b57d4b19957ae0cf310edeabd64a9d1a29397915b110ed3a7ceaf29b",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-117",
+        "instrument_id": "acoustic-guitar",
+        "seed": 117,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f4fbf9f1c64009c137ff017c01868acb8ebdcb749a4d566c0c7d9627d9fc1afd",
+        "file": {
+          "path": "objects/fbc8438453753b2b8f62f964038a6767639dfa6f4fe8952fad6e24777b109014.wav",
+          "sha256": "fbc8438453753b2b8f62f964038a6767639dfa6f4fe8952fad6e24777b109014"
+        },
+        "pcm_sha256": "a3555030673eae57a94994b0aca6bb118e80fee321ce54764193a7b5a8e04635",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-118",
+        "instrument_id": "piano",
+        "seed": 118,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "04078d32b2001aebf490d67db1d362bbaeedf88e2cb2ac13e622316d71ab0b97",
+        "file": {
+          "path": "objects/6e56dbe1bdc810dc623727ae51f0c2cfca0c934012761801cc38a60c8d125ab0.wav",
+          "sha256": "6e56dbe1bdc810dc623727ae51f0c2cfca0c934012761801cc38a60c8d125ab0"
+        },
+        "pcm_sha256": "59c6b11004bbe54e64dc54b1d897ee57c10cc5949032d3ca8579c0e0961d41e2",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-118",
+        "instrument_id": "acoustic-drums",
+        "seed": 118,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "1eca216c216aa399f4c6e1f27178ec7fc4ae8f6f905bdf68b5e7ce4bff7b5ed1",
+        "file": {
+          "path": "objects/df4c461186365d677e0adc5c2479d27d8635f456386f66c8410647df6c163416.wav",
+          "sha256": "df4c461186365d677e0adc5c2479d27d8635f456386f66c8410647df6c163416"
+        },
+        "pcm_sha256": "c888d83fd18977f6dfd104b93c58c543130bbb5de0b5504096f4e047ab6ba32c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-118",
+        "instrument_id": "electric-bass",
+        "seed": 118,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "1bbacd1e8e8d65e0452f1ec853a695d4d430a57656ee02ed161b29e1d428efd1",
+        "file": {
+          "path": "objects/84b5e97500f3820837bcc8d325f13cfab89d73d45f677cd867ee9b87b2a7a285.wav",
+          "sha256": "84b5e97500f3820837bcc8d325f13cfab89d73d45f677cd867ee9b87b2a7a285"
+        },
+        "pcm_sha256": "5e7c5700183209258ca5789c1822aa20288f33e1a419bc637bd85adb47c2273e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-118",
+        "instrument_id": "acoustic-guitar",
+        "seed": 118,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "16cc4a77b0d04b1b3d2f8262922e5c49e2ad9ccd4dee148b6e8be6872410f8c8",
+        "file": {
+          "path": "objects/85132d26d089a96208ac4d1fa9af0d3dda8b56b94412d189b940c2fe5113c30b.wav",
+          "sha256": "85132d26d089a96208ac4d1fa9af0d3dda8b56b94412d189b940c2fe5113c30b"
+        },
+        "pcm_sha256": "ba848a641889c8e50f253c313787c35fdc9f353250128f23c2104e4531315444",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-119",
+        "instrument_id": "piano",
+        "seed": 119,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5b8b92c5434d357cb6ddf888c1086eee59af2185165880ae9715b38400d62cd7",
+        "file": {
+          "path": "objects/364fc1718d90c0c5ff61a0fa047de4796c64dd2e6b0f6e6604b5f7acb675087a.wav",
+          "sha256": "364fc1718d90c0c5ff61a0fa047de4796c64dd2e6b0f6e6604b5f7acb675087a"
+        },
+        "pcm_sha256": "308f2c5fc6ef6d2ad5b0a8cd1270006abad4fcd680bec54040419379c18a0cef",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-119",
+        "instrument_id": "acoustic-drums",
+        "seed": 119,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "92360ba0f326b677e7962a7b05de3aca9c34ad37527c32299ce45e18251af2ad",
+        "file": {
+          "path": "objects/634b173b7a02519d8dddf18758c146910345602dfeb51e8bec716942331fc037.wav",
+          "sha256": "634b173b7a02519d8dddf18758c146910345602dfeb51e8bec716942331fc037"
+        },
+        "pcm_sha256": "12c1c0f8fa97462d0c037ffdd0d265d29d1673d9370944033b6641bd969a4980",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-119",
+        "instrument_id": "electric-bass",
+        "seed": 119,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "fbeab966d1d01953691581701835207600aa8dea78516c8bf778d996d74e9b8c",
+        "file": {
+          "path": "objects/e3991e38a4fafb9a53a8a91e463ec93c29384e1087c3b11b9d352080b38e2a9c.wav",
+          "sha256": "e3991e38a4fafb9a53a8a91e463ec93c29384e1087c3b11b9d352080b38e2a9c"
+        },
+        "pcm_sha256": "bfeb81ed534040b36daee7715155d8b752235087547b3098f1135f77eebf3e13",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-119",
+        "instrument_id": "acoustic-guitar",
+        "seed": 119,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "2df8ff21c13d33085466afb5a79cb7465a865ed4476e64c2873fb900f5f1c7d9",
+        "file": {
+          "path": "objects/5703e81a2c703ea4fce255dd6480df4fd0556d41083fe90ac51d8dc866e63586.wav",
+          "sha256": "5703e81a2c703ea4fce255dd6480df4fd0556d41083fe90ac51d8dc866e63586"
+        },
+        "pcm_sha256": "99e0395806dba30eb77f1485df1afbc64aa78f20fc5050430354a0ae88e6a146",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-120",
+        "instrument_id": "piano",
+        "seed": 120,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3153c525d6b0c711a5ea5c7f98b55bfff001c5c8f594a7d80e277f574d73ee04",
+        "file": {
+          "path": "objects/cc1f832098fa443f6c0bac44a200cf91563d82fd641a302cbd7adc110593029f.wav",
+          "sha256": "cc1f832098fa443f6c0bac44a200cf91563d82fd641a302cbd7adc110593029f"
+        },
+        "pcm_sha256": "753d8b3c4cee35c5edd036286acf43d86d0245cf66280e708702b773b730b148",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-120",
+        "instrument_id": "acoustic-drums",
+        "seed": 120,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5f129344cd894df6ef72f95fc80bac5f7a1d8b357fd133b4faf7551746c21337",
+        "file": {
+          "path": "objects/5cd4561589e2916dcc9a33d79f28daf133ea911b2acebfe21a77e70542801aba.wav",
+          "sha256": "5cd4561589e2916dcc9a33d79f28daf133ea911b2acebfe21a77e70542801aba"
+        },
+        "pcm_sha256": "4dbd9a394889dc991daf49c89585adb24803920f3a2e7466ec988db9ddd8472c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-120",
+        "instrument_id": "electric-bass",
+        "seed": 120,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "b3b5954c80c31030f69ee48522b3bdd17d9cb72589d5010ae69795436837fafe",
+        "file": {
+          "path": "objects/2e0d88fdeaeffbed939b2f435026a734e3fc2fce7d360d3f0955c38e5c7b0f54.wav",
+          "sha256": "2e0d88fdeaeffbed939b2f435026a734e3fc2fce7d360d3f0955c38e5c7b0f54"
+        },
+        "pcm_sha256": "75e12a8c06f7a5b9019ce9e8ded9a8c74d57f83b50288c00ad0e702c4645f30e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-120",
+        "instrument_id": "acoustic-guitar",
+        "seed": 120,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "0839d4dad284fa367f422937e64b2a475354053886d11a946e556af018b3d19b",
+        "file": {
+          "path": "objects/64c3d73eff05214205ffa007060da720b69bbe36a322bd7e66ad64a9c0528ac5.wav",
+          "sha256": "64c3d73eff05214205ffa007060da720b69bbe36a322bd7e66ad64a9c0528ac5"
+        },
+        "pcm_sha256": "3df6db148f07790c88089d315948ee6e3c14c48098756f91fee8557d6dd14c9b",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-121",
+        "instrument_id": "piano",
+        "seed": 121,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "b78e24dfddf53f548e0681e9c0d3f5483fab028de4ff5f0edf3fff3539e51a77",
+        "file": {
+          "path": "objects/efc9b69c221e6ed296624ddb1695ae5415fce19e9cfbc7bf15ae2e6da32033b3.wav",
+          "sha256": "efc9b69c221e6ed296624ddb1695ae5415fce19e9cfbc7bf15ae2e6da32033b3"
+        },
+        "pcm_sha256": "8385d1fe45d748f058c5e7cc25567acacf613c5e1bae966255713a25f9cf9350",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-121",
+        "instrument_id": "acoustic-drums",
+        "seed": 121,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "be16786827c4d8e4f074a80bb0c4ceb5b1fe3c23dcd509e521bd41acce5641a6",
+        "file": {
+          "path": "objects/d49c5b74aca783bc6c92860e73caac7e1035f79e47e62e65259745acae65a3b1.wav",
+          "sha256": "d49c5b74aca783bc6c92860e73caac7e1035f79e47e62e65259745acae65a3b1"
+        },
+        "pcm_sha256": "3fa8920a1923c4dae9eb004bf25f19741a969044dd73734486a5a7537c9b28fd",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-121",
+        "instrument_id": "electric-bass",
+        "seed": 121,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f40c47428a4ec283d1e0c5a1e554a4dde17a9398a0e3c5b4c2ae299aba5548ab",
+        "file": {
+          "path": "objects/849689e15d068697177705df800d6d99921384aef0ed8b971736f55195411ce0.wav",
+          "sha256": "849689e15d068697177705df800d6d99921384aef0ed8b971736f55195411ce0"
+        },
+        "pcm_sha256": "25a10f5cfa54f8946d1d80f4cc3d4fe29f02f562f8fc310abd76320108393a85",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-121",
+        "instrument_id": "acoustic-guitar",
+        "seed": 121,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "e43ea2687152c238c1621c8b18211582d43fcc75860eb571a2f7e2956c7d83cc",
+        "file": {
+          "path": "objects/4e42cfbd417e2fc69304cd379e4b2ae1053ff7c1c2c659dc48604c8d42c9813e.wav",
+          "sha256": "4e42cfbd417e2fc69304cd379e4b2ae1053ff7c1c2c659dc48604c8d42c9813e"
+        },
+        "pcm_sha256": "68b5db565463969d7fc4bcc2c33e2adef3dc254147aa6534d07cd43679953496",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-122",
+        "instrument_id": "piano",
+        "seed": 122,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "8b499ea5383a8549c0b9eeb0c88d8c50d5d5503651e18985f890638965620b80",
+        "file": {
+          "path": "objects/6b1d7dcdaea97baf7f78cc3eaabe0aef21b5504ad9ad96fd86c4a7740dad004e.wav",
+          "sha256": "6b1d7dcdaea97baf7f78cc3eaabe0aef21b5504ad9ad96fd86c4a7740dad004e"
+        },
+        "pcm_sha256": "d4460f99f225750f249cc88dad33c4602e53b1d10ccd5a566579eb7b150c0887",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-122",
+        "instrument_id": "acoustic-drums",
+        "seed": 122,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7ff9094d8d7478d336af2e59822d5ed0f6ca2f98b2f629b1d8d0551b54ee67f6",
+        "file": {
+          "path": "objects/bdc3daf339b69f5ddbae04d55b79ec28f5f2e5467cebcffc1a156f6ea711c523.wav",
+          "sha256": "bdc3daf339b69f5ddbae04d55b79ec28f5f2e5467cebcffc1a156f6ea711c523"
+        },
+        "pcm_sha256": "5bd50ee54178732ca1503244e40db6664c2503acb6bcb52e6019c01cb3649232",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-122",
+        "instrument_id": "electric-bass",
+        "seed": 122,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "de3ae50cf41d7fd164bb2bc9c7f9365c46100a64d50eaaba0b514ceafd30f22f",
+        "file": {
+          "path": "objects/47e881c4d29074d1a203aaaf4332d64be83e849b07e784de529826340545fa0c.wav",
+          "sha256": "47e881c4d29074d1a203aaaf4332d64be83e849b07e784de529826340545fa0c"
+        },
+        "pcm_sha256": "43001734796582b4038a14eeaaffbe6b78077e1e1123badbf158a311ac9e5436",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-122",
+        "instrument_id": "acoustic-guitar",
+        "seed": 122,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "bc06514e02ab18e587f7cb89a3779cef1964c7e367f85daabbe3ce0577189cd6",
+        "file": {
+          "path": "objects/e2da7eb06e73d5335e6d77470e432308344cdf2a4b7ee504674fd2e703d5dc82.wav",
+          "sha256": "e2da7eb06e73d5335e6d77470e432308344cdf2a4b7ee504674fd2e703d5dc82"
+        },
+        "pcm_sha256": "9cdbb2e0fd7701046386638ba8a68b9eaa189b2a82b409f2e1f2801c375360be",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-123",
+        "instrument_id": "piano",
+        "seed": 123,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "201a77038f5ac96238c4bfb31870b2cc9ea7a56ab04bf90b01b55e5cf9badf3f",
+        "file": {
+          "path": "objects/ca432f04233b021331fdcce624435780df80d09e5f516be0834a130c4945b00c.wav",
+          "sha256": "ca432f04233b021331fdcce624435780df80d09e5f516be0834a130c4945b00c"
+        },
+        "pcm_sha256": "da8089539a44181d6638ab2215a9be29837e0a871079cd04cd47c18569d864bf",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-123",
+        "instrument_id": "acoustic-drums",
+        "seed": 123,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "11aacc30a5176d3cb1ad8c1b6e3b85fb8ba192601eb131a6e7e0a539a228c381",
+        "file": {
+          "path": "objects/c8e99a1c0e49773106169bdd1f0c2b4880dc5a298fe58d559d3c4b767bccafa6.wav",
+          "sha256": "c8e99a1c0e49773106169bdd1f0c2b4880dc5a298fe58d559d3c4b767bccafa6"
+        },
+        "pcm_sha256": "f09502f0b2efbdb928fc765be26ff28ee7003fe38b167bd83944ad12dfa05d15",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-123",
+        "instrument_id": "electric-bass",
+        "seed": 123,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "400e5e3949577cac68faf9c3fe51aef4f327d27c3ac003fbc76d1ca7a7ed2da6",
+        "file": {
+          "path": "objects/e94cda91108803fcfb154cdc402f2855c4b222e4f4983e38b1dc073342377026.wav",
+          "sha256": "e94cda91108803fcfb154cdc402f2855c4b222e4f4983e38b1dc073342377026"
+        },
+        "pcm_sha256": "bd9e174fa7df3fd1e77d5fd0cf81f46620b89d0ff273a0f7854899f6a4b16b8c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-123",
+        "instrument_id": "acoustic-guitar",
+        "seed": 123,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "1964952269f3aa5075db699a45ec205d7eb79d235b98bb28df6b3b012ce9e8ef",
+        "file": {
+          "path": "objects/78b163664d614ad968b5ca8fdae0b1cae0c31d9b3a7a9df92c8b0183cbb0e674.wav",
+          "sha256": "78b163664d614ad968b5ca8fdae0b1cae0c31d9b3a7a9df92c8b0183cbb0e674"
+        },
+        "pcm_sha256": "d402d9a9798257b3332d84379c38764b64e68aea7087d2de5a28a5fe126e60d0",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-124",
+        "instrument_id": "piano",
+        "seed": 124,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "00929b672ebe5e42da9e0cbd66e0b116cf8fde96c0068600bea88735e1aba35c",
+        "file": {
+          "path": "objects/60c22b318890c2fa81f3f3d1d80d7734fc12f5ff1255fc03bc973f69f7e8435b.wav",
+          "sha256": "60c22b318890c2fa81f3f3d1d80d7734fc12f5ff1255fc03bc973f69f7e8435b"
+        },
+        "pcm_sha256": "48f2acd4a4be7124ace6457e8853ea7f492c8162967d6cf6d668fea26f75cf25",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-124",
+        "instrument_id": "acoustic-drums",
+        "seed": 124,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "bb68a16105234b060b9b08e0f3340bc1afae1ff8449e8cb4c55fcbec6fdcfac0",
+        "file": {
+          "path": "objects/a78923bd9ba11289c7660b2e3332597367fbfab134b9099d1767b616a038e0ce.wav",
+          "sha256": "a78923bd9ba11289c7660b2e3332597367fbfab134b9099d1767b616a038e0ce"
+        },
+        "pcm_sha256": "14aa7a20688bdab41e7cfd3aada9f2f60e62dc1d9a6d3a167bc80827f8bc1822",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-124",
+        "instrument_id": "electric-bass",
+        "seed": 124,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "311bab3b333aaa627fc02c281b8655b50a4bba7185a9c4f2a5cbd0f7845ffb43",
+        "file": {
+          "path": "objects/ff61ec7a13af4e45b5b2b69dbff95b709d668aa77e030af37620af84a2e2b6cd.wav",
+          "sha256": "ff61ec7a13af4e45b5b2b69dbff95b709d668aa77e030af37620af84a2e2b6cd"
+        },
+        "pcm_sha256": "131960d12f1f92b32a901c9b5d1a427b743f6c8402ff51a2e060cdf7a8fa0303",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-124",
+        "instrument_id": "acoustic-guitar",
+        "seed": 124,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "acddb0cd41bba8576abb6bdb165c3e0b73be30bdb5b31a52401285b770d880fd",
+        "file": {
+          "path": "objects/b6ae274a99ef82215e40dd4cbeb4f03f23a7ee4e14c20f894b1559562e504203.wav",
+          "sha256": "b6ae274a99ef82215e40dd4cbeb4f03f23a7ee4e14c20f894b1559562e504203"
+        },
+        "pcm_sha256": "471d9950374c055869cf2d509623ebe471ada029342633122ddf17f5cac9b266",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-125",
+        "instrument_id": "piano",
+        "seed": 125,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "ec2c8c8cdf2be10a237bfba7ffbb02235a2c1eca5c4385e5e57c7b87d0df086c",
+        "file": {
+          "path": "objects/42eb648ded614771590590ec8bcdb11d82148264c4ffedead00d4973fdf2a973.wav",
+          "sha256": "42eb648ded614771590590ec8bcdb11d82148264c4ffedead00d4973fdf2a973"
+        },
+        "pcm_sha256": "9177cf89bdb7992c80b461b88f819c6fded90e2d6cc71ba7fa894e09eb924d26",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-125",
+        "instrument_id": "acoustic-drums",
+        "seed": 125,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "fa75def764666cdb81ba65ff895e7c6e0c9a771a87a832441a8384cef134cc3a",
+        "file": {
+          "path": "objects/a9d591657b907984e35eb335d1b0a44b3837e030b514f249f3d0e0c09686c602.wav",
+          "sha256": "a9d591657b907984e35eb335d1b0a44b3837e030b514f249f3d0e0c09686c602"
+        },
+        "pcm_sha256": "4d03cd8e44818b4f877962e1a6735cfd50a31d6d40aa23fe4a1db6f2692f443a",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-125",
+        "instrument_id": "electric-bass",
+        "seed": 125,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "2c3a84180d43ed39474c8f5adf28a0b8e503ca38511fccfcb158b87729a05e98",
+        "file": {
+          "path": "objects/6b67327f80353cba42f51d0d3eb708629d816ddcde8fd7b4440becf764c4d5ea.wav",
+          "sha256": "6b67327f80353cba42f51d0d3eb708629d816ddcde8fd7b4440becf764c4d5ea"
+        },
+        "pcm_sha256": "daa7f178aa38bf667906c49bae59945110779a10e56756b88cf8a4c3f92c4f10",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-125",
+        "instrument_id": "acoustic-guitar",
+        "seed": 125,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "1f0725d311b5a3b7ec93f442ff6efb63d9d318cdcb4e89e4bfe8543546adc94a",
+        "file": {
+          "path": "objects/3971d307bd2e1c2f8cce6a22cfe2021f7700b20c5ab104817e676cea2c921f12.wav",
+          "sha256": "3971d307bd2e1c2f8cce6a22cfe2021f7700b20c5ab104817e676cea2c921f12"
+        },
+        "pcm_sha256": "4d87b345851bbe23c84cf581dbac9581fc35039bb9d2201682011e7232471683",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-126",
+        "instrument_id": "piano",
+        "seed": 126,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5b2d1d85c4b2a4c4668529109262ffa447a6feb3f82549e37ce80a69438b7965",
+        "file": {
+          "path": "objects/a9017ae30340f36869618f2cb913bbf1467f6f9b2bdd48b2affb02e4e764a528.wav",
+          "sha256": "a9017ae30340f36869618f2cb913bbf1467f6f9b2bdd48b2affb02e4e764a528"
+        },
+        "pcm_sha256": "72e44fd7be364b3445a046dc5977f33cc93b601379c9cefa49d693958c2a2b1d",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-126",
+        "instrument_id": "acoustic-drums",
+        "seed": 126,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "a10f9ee3e2b906dbf0c1ed51f41b0c2b22b89741b49731e3c589f9d5fbfead42",
+        "file": {
+          "path": "objects/e340be9cf68e721ed9d6749f7d08baa169de4d11e6e20249851ad39ee425bb9e.wav",
+          "sha256": "e340be9cf68e721ed9d6749f7d08baa169de4d11e6e20249851ad39ee425bb9e"
+        },
+        "pcm_sha256": "7f2db6fc72e7ff0595e76fd3e2ae9ea21ca58191aa45402b79e7d43ee43073d5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-126",
+        "instrument_id": "electric-bass",
+        "seed": 126,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "d5d8dc43a1b5b1c05bb8192c1f6d0837c4862f786b49026bddf7080d88fdc113",
+        "file": {
+          "path": "objects/6b919d4c8e25fb4d3da9c02a6d70d235afe6ee57fb48dd797bf5ef575dc927be.wav",
+          "sha256": "6b919d4c8e25fb4d3da9c02a6d70d235afe6ee57fb48dd797bf5ef575dc927be"
+        },
+        "pcm_sha256": "9180225f88ec0e4460b9f862d883e95a20a84023e135e766ff1dd71aad903ba2",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-126",
+        "instrument_id": "acoustic-guitar",
+        "seed": 126,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6fd9686c82cae03ff483a5d755ff51b27658258aaf772629a255b436445a7dba",
+        "file": {
+          "path": "objects/c66df929d8d00b3a31f9641b60eacb8d7af48e03bab70926b00e61f2e7dc848e.wav",
+          "sha256": "c66df929d8d00b3a31f9641b60eacb8d7af48e03bab70926b00e61f2e7dc848e"
+        },
+        "pcm_sha256": "d63169c27ee0375f562d84c9e5fb0c92725b6f7b38b4f77fb25e8c61acc9e008",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-127",
+        "instrument_id": "piano",
+        "seed": 127,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6b0bf5b0465d87f8c344c99ef49b4d561056546f36c3978aac22416d32aae0c7",
+        "file": {
+          "path": "objects/98ead7503bdb45a47f6dd389d62afe15101c61d6420251fdaf09ab0679d9645f.wav",
+          "sha256": "98ead7503bdb45a47f6dd389d62afe15101c61d6420251fdaf09ab0679d9645f"
+        },
+        "pcm_sha256": "3dcbdcbfc5f0f248da536965319b8a25336464613aa0847a758bfc5d74a9ee04",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-127",
+        "instrument_id": "acoustic-drums",
+        "seed": 127,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "4a492f08327911917f9d3484df7cd38b9e782b952e35bc5145f53cbfc5a4a231",
+        "file": {
+          "path": "objects/d0553e580d1b46cc7221f63223531bf8ea2f25f360248d62b377437b330b5fc9.wav",
+          "sha256": "d0553e580d1b46cc7221f63223531bf8ea2f25f360248d62b377437b330b5fc9"
+        },
+        "pcm_sha256": "dd5b98fbb3fe1146c8320e1199b0248e5f5e5f7bf78a1002043a27801a08221b",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-127",
+        "instrument_id": "electric-bass",
+        "seed": 127,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "ffad09d7ecbf68df800d0207e6908d2229554bfd4392fa479324ccb73e871ba5",
+        "file": {
+          "path": "objects/876096920cf8b2b73a8802ed26e51d7fa3d0a2e2fb44a022b9e156176a08de2d.wav",
+          "sha256": "876096920cf8b2b73a8802ed26e51d7fa3d0a2e2fb44a022b9e156176a08de2d"
+        },
+        "pcm_sha256": "f28801ed4c527628ca2a82f88061758e039c1d1f96f5f1caa90b243410732674",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-127",
+        "instrument_id": "acoustic-guitar",
+        "seed": 127,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "70f8bb3095bea428ca85cbd375e03960a772b91fa021cf73a233fa0bd85b1de1",
+        "file": {
+          "path": "objects/787b1c2b1a937e1fa5fe0de60c7c958bf2032e514ec3ca88e11464b085b8e459.wav",
+          "sha256": "787b1c2b1a937e1fa5fe0de60c7c958bf2032e514ec3ca88e11464b085b8e459"
+        },
+        "pcm_sha256": "f4e845bc4d108b72f8c6cac09cf91538e78159ab0f9e3583db5a62e8109742cc",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-128",
+        "instrument_id": "piano",
+        "seed": 128,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "8437cab15d80930c4e24c36e58c752033eb496e1a5e3fb5753fa6303d45e7ffc",
+        "file": {
+          "path": "objects/7e0a3eb1b3561cc0608b87c7358f6e7374e0be1b847b2560d7d85d162266d358.wav",
+          "sha256": "7e0a3eb1b3561cc0608b87c7358f6e7374e0be1b847b2560d7d85d162266d358"
+        },
+        "pcm_sha256": "912dfe869bc7540d9b6fd1b748483980bc8b34c7e7b3152f47033f6694959a1b",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-128",
+        "instrument_id": "acoustic-drums",
+        "seed": 128,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3a8954d0ae3bb01e5db023842f8b590b01d9901e88cedc95a33076785e828d3f",
+        "file": {
+          "path": "objects/63acef7c02da61f61bd1b8415d8e5c58256ff338b5a2b1a160a0eebe8af02136.wav",
+          "sha256": "63acef7c02da61f61bd1b8415d8e5c58256ff338b5a2b1a160a0eebe8af02136"
+        },
+        "pcm_sha256": "c70e829b0c64b659ec39dab276326867b888b07490eded3e2e3becf7d266f827",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-128",
+        "instrument_id": "electric-bass",
+        "seed": 128,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "99c778c0c3ffa4f504c9d3a8d6fd653a12856bb41689f7d6304f7a7c0854eaf6",
+        "file": {
+          "path": "objects/fe8cd2851041bad5959560600a29ea751aad8bd613b75f466af127f3f799d1eb.wav",
+          "sha256": "fe8cd2851041bad5959560600a29ea751aad8bd613b75f466af127f3f799d1eb"
+        },
+        "pcm_sha256": "af4114edc09ca8ca0df4d7bd7d8d60d11f04b13597266371c2627cd39043d463",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-128",
+        "instrument_id": "acoustic-guitar",
+        "seed": 128,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "d3202ab992fd37a8ec12164cd3faf320b1f127c837e3b7c60fbcee9864d4a727",
+        "file": {
+          "path": "objects/e31c411c22d501bb9f801a6ec8e30902e055b99ddb1570ae79a9f904e8ef49d7.wav",
+          "sha256": "e31c411c22d501bb9f801a6ec8e30902e055b99ddb1570ae79a9f904e8ef49d7"
+        },
+        "pcm_sha256": "1f29a031f1b1db7e94c617c05f8ac93c084a4cfcdb22bfc8625c57646ee5c20c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-129",
+        "instrument_id": "piano",
+        "seed": 129,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7380be0392d04243610052b74942ce7bdd8a5858c6837e161a3c2438d7ddec61",
+        "file": {
+          "path": "objects/f1380b894cd837a08c4363c6745395efc51cb845a360431ae59b3f56d11124c0.wav",
+          "sha256": "f1380b894cd837a08c4363c6745395efc51cb845a360431ae59b3f56d11124c0"
+        },
+        "pcm_sha256": "25b840da29eec124401345892feb179c7029c65e8a4993b6507fcea5d90884b0",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-129",
+        "instrument_id": "acoustic-drums",
+        "seed": 129,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "2294b07781237c3bbffeafa1ce577f0f002a7c4065ba051806dd14e0c7370d9b",
+        "file": {
+          "path": "objects/14cf411d34bb4819cac8504498d234c52e1a66c6829a146fd3517caa88a5a4c5.wav",
+          "sha256": "14cf411d34bb4819cac8504498d234c52e1a66c6829a146fd3517caa88a5a4c5"
+        },
+        "pcm_sha256": "adf2166d7628cfd33934e23f442f38f119adb6eb838d7e0ea3564d26365b7831",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-129",
+        "instrument_id": "electric-bass",
+        "seed": 129,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "b4d5ef9753b37a369e32a8866b52d5fbaba356eb31bc96cbc9f931b480cbc211",
+        "file": {
+          "path": "objects/e6422d434cf8a77d39b5f85e952f2ad0409b2c443c1eed15209047cf986ede13.wav",
+          "sha256": "e6422d434cf8a77d39b5f85e952f2ad0409b2c443c1eed15209047cf986ede13"
+        },
+        "pcm_sha256": "bec2de8b4e054d425904a7ffb64220f62323fc732e54ab850d7f0fdd6b8b5554",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-129",
+        "instrument_id": "acoustic-guitar",
+        "seed": 129,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "83fbb51dcc8506d1dd440c83a97f3318e5d1c768a3953f511b5f32b399774a69",
+        "file": {
+          "path": "objects/3e6f3ade9851ac8d6ecec7b377f6eeaf5dff5911e75efcde2c197117987a7a13.wav",
+          "sha256": "3e6f3ade9851ac8d6ecec7b377f6eeaf5dff5911e75efcde2c197117987a7a13"
+        },
+        "pcm_sha256": "49ec8ce8ee9e75f3aa151d4b5cf4b3687efef79e0026d4c90d815efedaed6f03",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-130",
+        "instrument_id": "piano",
+        "seed": 130,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "eca7c9de99a5b1a2c1213962bfc187bda1940ee56e36be1a9fd3e9fa718b9b65",
+        "file": {
+          "path": "objects/47cd40352c420b90ee189fdd8763f553130f7c63a11ff2ce50a52b863e41f9c7.wav",
+          "sha256": "47cd40352c420b90ee189fdd8763f553130f7c63a11ff2ce50a52b863e41f9c7"
+        },
+        "pcm_sha256": "f2df0b7fdaf1025d190645b6ed17febdd7dde25db7bff399e44a7c4d5e719017",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-130",
+        "instrument_id": "acoustic-drums",
+        "seed": 130,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3c978deb778ce4a56fa9b3ab7625ec92d051dd830bb8e6c73bde8c4180b735cc",
+        "file": {
+          "path": "objects/6dcfab1e53b0c281146ee628143354f8820b5094f37d5916394748228daaff90.wav",
+          "sha256": "6dcfab1e53b0c281146ee628143354f8820b5094f37d5916394748228daaff90"
+        },
+        "pcm_sha256": "fb9c8795127ba073982a095fc1c77d91ed7dcd8c6882f379124865ac6cac1cb0",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-130",
+        "instrument_id": "electric-bass",
+        "seed": 130,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "03bcea6f7ee0923072e85636e3a2d4195a4e13cbff1faa5107ef1b6e2d520a55",
+        "file": {
+          "path": "objects/7594ac5963bf7c1f0e48cdca067a5285123ba997f883ad72a50a01e440fc297a.wav",
+          "sha256": "7594ac5963bf7c1f0e48cdca067a5285123ba997f883ad72a50a01e440fc297a"
+        },
+        "pcm_sha256": "9c4a12edccce51cb8a4e9d0fd0bd5152efcbf2601b15f6b6dc51bc2b358deb92",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-130",
+        "instrument_id": "acoustic-guitar",
+        "seed": 130,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "e7ead1b8df4e473bc649d6487f77cbc19dfc0e8fff9bd04ace4353970a5886b2",
+        "file": {
+          "path": "objects/b082bd29d1dd6762e4dd6418c628bdd2550ae26461c45ffbdfc4a958f506d024.wav",
+          "sha256": "b082bd29d1dd6762e4dd6418c628bdd2550ae26461c45ffbdfc4a958f506d024"
+        },
+        "pcm_sha256": "4ebc4bd71507e582e3e091c994b413daeced5b10da316138525baeaef4f266dd",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-131",
+        "instrument_id": "piano",
+        "seed": 131,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f986900df0814c5fbb3b3e728ca5bd345feb20df820f5a164bc912f0332956d7",
+        "file": {
+          "path": "objects/896907492719d53dc5c7732906d91b94867fcd8aff515d80d48b43dc0fbb24bd.wav",
+          "sha256": "896907492719d53dc5c7732906d91b94867fcd8aff515d80d48b43dc0fbb24bd"
+        },
+        "pcm_sha256": "a7c242818a2029bf8c34440c6241ec177330862ee4f0199b82c5a581a0e65eb5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-131",
+        "instrument_id": "acoustic-drums",
+        "seed": 131,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "dc1b04a8c38aaa07556bce2f5a204a7e4620ee8889f34012fb6062040268c2c9",
+        "file": {
+          "path": "objects/dfd35a93bfaa15ba529af39b2afbbf52c2765391c00c0a581a452a8ef644a61d.wav",
+          "sha256": "dfd35a93bfaa15ba529af39b2afbbf52c2765391c00c0a581a452a8ef644a61d"
+        },
+        "pcm_sha256": "6865e216b1fbaaabda179a8361024847e3e7a4709febe9f12ec08788bb6c89ae",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-131",
+        "instrument_id": "electric-bass",
+        "seed": 131,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "418ca16a73de81264976b7f159f1cd02de364631530ccd8a4dff7d1c0b7b8480",
+        "file": {
+          "path": "objects/0d34545db6ccc92b99feb40ca6b153140176897348d60142338d801f30c379a1.wav",
+          "sha256": "0d34545db6ccc92b99feb40ca6b153140176897348d60142338d801f30c379a1"
+        },
+        "pcm_sha256": "926bdaf27dbcd80d7f4107f2818724917520608ff635047dcb05cef09d824a66",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-131",
+        "instrument_id": "acoustic-guitar",
+        "seed": 131,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "cfb8bf9a9fd356c3fe2e04b153d75abcc1b8cfdc26b430c0933eace054c30b03",
+        "file": {
+          "path": "objects/8152ab341813def7ea4972d13b7564417fc98f41572d176f24c37de08593a52a.wav",
+          "sha256": "8152ab341813def7ea4972d13b7564417fc98f41572d176f24c37de08593a52a"
+        },
+        "pcm_sha256": "3010f174c2e110d081c07b9851da75c8b5a52be5ca80b0a5bc1fc400d22d4852",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-132",
+        "instrument_id": "piano",
+        "seed": 132,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6af7a0d0f9e22a02faf8df4a667c90f7eb786307a8a013d756d47704d6baef3d",
+        "file": {
+          "path": "objects/fbbf47ae6cdf735cb50b559486ce52733a1f1c84778ac9833d2412c61960f648.wav",
+          "sha256": "fbbf47ae6cdf735cb50b559486ce52733a1f1c84778ac9833d2412c61960f648"
+        },
+        "pcm_sha256": "c452a583f65b30d8becaadee9a990a060fec50aabc75d9f890c731ff3d30ab7c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-132",
+        "instrument_id": "acoustic-drums",
+        "seed": 132,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "dece13d8f89af404aa5aa8f6c491c3ef68478529fe0aa209b8504b23668839bf",
+        "file": {
+          "path": "objects/79bded176082928de9b6228513885f7aa54ff328770d1815ec872b1060c4b29c.wav",
+          "sha256": "79bded176082928de9b6228513885f7aa54ff328770d1815ec872b1060c4b29c"
+        },
+        "pcm_sha256": "b51feb01be3fac3239cca80708b9260752ba60e00e8024d41db308065eb1ed04",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-132",
+        "instrument_id": "electric-bass",
+        "seed": 132,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "728c076d7851026e19c0c356af12641c72732e741174b31f3cbe402215813f64",
+        "file": {
+          "path": "objects/9263e22884d8b7cb8c99ca66b1dbf0027deb7a06e055db4973508e353b1d9bd2.wav",
+          "sha256": "9263e22884d8b7cb8c99ca66b1dbf0027deb7a06e055db4973508e353b1d9bd2"
+        },
+        "pcm_sha256": "e38ea8527198e50948f2305a0f4d80a6e78f56d190a427a52131cf169a763ed5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-132",
+        "instrument_id": "acoustic-guitar",
+        "seed": 132,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3a6bbff3af5edf181f8ed85ee9b53cd48b8c2586f68d145ecd9e8bdc199a09e5",
+        "file": {
+          "path": "objects/f9474da13cb5a23c6b9a4d55e0962a5a25824c9e0499e2ee54dae6c8e32e745a.wav",
+          "sha256": "f9474da13cb5a23c6b9a4d55e0962a5a25824c9e0499e2ee54dae6c8e32e745a"
+        },
+        "pcm_sha256": "2b32b21ca21d573d241dbd184dba541e489d37c7e14ebe6bde45661b5d96877c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-133",
+        "instrument_id": "piano",
+        "seed": 133,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "c58b658a0205e85f86d9c26ce241d9a6e1a3af10df7ee3d739807a9c7e1362fe",
+        "file": {
+          "path": "objects/c123d36536820bfc333c9a80cdcb28b7aacbbe4693a1dd4cc84600a202227b6a.wav",
+          "sha256": "c123d36536820bfc333c9a80cdcb28b7aacbbe4693a1dd4cc84600a202227b6a"
+        },
+        "pcm_sha256": "cf473b1e87ecc78bfa5d9b4cde9ca63f7bc0ef360ce87d6aef555c5e83ffc66f",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-133",
+        "instrument_id": "acoustic-drums",
+        "seed": 133,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "5238e39ff3d00f556782a714a6908a97d5f5a5a4bfa33c5e64b204686272318c",
+        "file": {
+          "path": "objects/4a9315341d8dd865d00bce3bfdf561499469d934cc0df72cb2dd142079b64453.wav",
+          "sha256": "4a9315341d8dd865d00bce3bfdf561499469d934cc0df72cb2dd142079b64453"
+        },
+        "pcm_sha256": "9b4874ffae3745200434ca05cd48eb6a022f12056556a6e62446e6b723375056",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-133",
+        "instrument_id": "electric-bass",
+        "seed": 133,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6a9ba3c4e36c52e4a9680987338f9382a7569c508c43c4089477830c7f47ef8e",
+        "file": {
+          "path": "objects/60fd1799b09707f50b99a8310af26739253407cd3f44e490377b3ce5a53fca88.wav",
+          "sha256": "60fd1799b09707f50b99a8310af26739253407cd3f44e490377b3ce5a53fca88"
+        },
+        "pcm_sha256": "a584bfa28e1ac8bb15082f4445f0222e3e071a7fc5fd5faa6102ee87804c4ddc",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-133",
+        "instrument_id": "acoustic-guitar",
+        "seed": 133,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "292d911483cd9662b7eb23e9b66b18922e05be335cb97bebe29a72200cac457b",
+        "file": {
+          "path": "objects/9112bb7e361751419e2856f3211e2584d7be691963479822b12d328f05d3dd96.wav",
+          "sha256": "9112bb7e361751419e2856f3211e2584d7be691963479822b12d328f05d3dd96"
+        },
+        "pcm_sha256": "e266d5b74e7cfe1175368582760f498f280e278b1abc08b801a0963de3f02bec",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-134",
+        "instrument_id": "piano",
+        "seed": 134,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "b24fe4ac9142b8ab6c6ef6f2faa50df0ece6bac9572f2007156db643fe8e584a",
+        "file": {
+          "path": "objects/04a7b2a020e81932f5a8491100fc0b4480da2a6420e5688ebf01db9d4a743a5c.wav",
+          "sha256": "04a7b2a020e81932f5a8491100fc0b4480da2a6420e5688ebf01db9d4a743a5c"
+        },
+        "pcm_sha256": "de5d0da43dd1a528007a75338582ad2058786267f1689b21dd80dc8e0fe5db69",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-134",
+        "instrument_id": "acoustic-drums",
+        "seed": 134,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "e8bd65190ea9e0bdffe4ff4be466efb8d372665ca537c6e93faa4523dabfe96d",
+        "file": {
+          "path": "objects/4c687642d84a562b7205788a0f48f14b04e251bc4f3da5d20e1f229f1aab295f.wav",
+          "sha256": "4c687642d84a562b7205788a0f48f14b04e251bc4f3da5d20e1f229f1aab295f"
+        },
+        "pcm_sha256": "255c998b2cb6be404d0abcb1bafeefa2a76b5865ecb2aa05fe2d7e1725209f96",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-134",
+        "instrument_id": "electric-bass",
+        "seed": 134,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7b974a63948a6752fec555cbba09e9853b003ae061759dbd1375b4653cd45bd0",
+        "file": {
+          "path": "objects/d267bfd63fd3b945fcb8de2b3d8f231b47f5461d0fd4cd10a2371062bd306a7c.wav",
+          "sha256": "d267bfd63fd3b945fcb8de2b3d8f231b47f5461d0fd4cd10a2371062bd306a7c"
+        },
+        "pcm_sha256": "6ecd6a7c42d1d467b6fad2f32116b657dda7fb0af26737eca3f73dcceb2900da",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-134",
+        "instrument_id": "acoustic-guitar",
+        "seed": 134,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "24653046c1084022e665ef9c10f1ee29677a128f70afb941322fe3c3bdaa85b8",
+        "file": {
+          "path": "objects/5321f3b3bea3d881be6b14f19476e95c0b4814aac63a3e4b8e7777f09b802fcd.wav",
+          "sha256": "5321f3b3bea3d881be6b14f19476e95c0b4814aac63a3e4b8e7777f09b802fcd"
+        },
+        "pcm_sha256": "a204078591036af8aa154646d4c7d1cf256100f491f2a0131b83d5fb4ea71dfc",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-135",
+        "instrument_id": "piano",
+        "seed": 135,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "803231836bca21950c1044f3c64c62b6acfe3d80a572a0c263a64fed8ca870ae",
+        "file": {
+          "path": "objects/12b4331779c072d0da341eb499e2325159df0e2a742eff169ea5b20837de1fc0.wav",
+          "sha256": "12b4331779c072d0da341eb499e2325159df0e2a742eff169ea5b20837de1fc0"
+        },
+        "pcm_sha256": "1d7870c19ea08e787103fc8b3e95c8d6722e2fdd88a6ab70e80f61e0c25978c8",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-135",
+        "instrument_id": "acoustic-drums",
+        "seed": 135,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "949628170f5b8dcbb95b8963a57f3356c0772b2172b6ec505c96f212c928ad0e",
+        "file": {
+          "path": "objects/3a326c967d6405eb3cbbb8ac681216a9f6988633a065a29a3b1c4b49a9cb6c7f.wav",
+          "sha256": "3a326c967d6405eb3cbbb8ac681216a9f6988633a065a29a3b1c4b49a9cb6c7f"
+        },
+        "pcm_sha256": "9a9f0e870895dc33b23c78e074273c81dab2293a300eba7c31331edc3d21a5ce",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-135",
+        "instrument_id": "electric-bass",
+        "seed": 135,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "64590328035894327afcab5f2becc0e940c3f1587dd93728463fcc122eb93629",
+        "file": {
+          "path": "objects/33c14600a33782ca7890a98875ec6c4cbc35316299197eaf7a29e0e22cdd131f.wav",
+          "sha256": "33c14600a33782ca7890a98875ec6c4cbc35316299197eaf7a29e0e22cdd131f"
+        },
+        "pcm_sha256": "f25865f11a33ac0d3e5f92d231cf58b02b464c465cfe74800515b4c757d807a5",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-135",
+        "instrument_id": "acoustic-guitar",
+        "seed": 135,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "6c7d69f1293d5e7f2da4d855c68d14de494594345f4b02ddfe1d0c7c268abf45",
+        "file": {
+          "path": "objects/d7ac2254fcb0b9472f91dda6d07560a978914d424c0b68795c2109a4dc79abf8.wav",
+          "sha256": "d7ac2254fcb0b9472f91dda6d07560a978914d424c0b68795c2109a4dc79abf8"
+        },
+        "pcm_sha256": "7658aa310dade458ad66132bd9170d4d0653b429e0c1fe03e1fb00c2f35b7632",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-136",
+        "instrument_id": "piano",
+        "seed": 136,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "71cf75aa7b507428ed1eb078bc0cd48d8ff8788730be0c5ecf707ee467e762ac",
+        "file": {
+          "path": "objects/69651ada53d619bcda03091e54f4f91eff07e26c8f45ffd96482050de7c770ce.wav",
+          "sha256": "69651ada53d619bcda03091e54f4f91eff07e26c8f45ffd96482050de7c770ce"
+        },
+        "pcm_sha256": "8ecb6cc2c77750d6aabc6d0b6145d7b34af090d2818b6b32560d47517c2ad02e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-136",
+        "instrument_id": "acoustic-drums",
+        "seed": 136,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "3bbe0a1bed2d77504b7c0fa2df57110cf1d9c73611cd976a857bce2778047e1b",
+        "file": {
+          "path": "objects/2f9a034670221e5c79520948dacc618b4b57e5c7fa9459e49f670bb7f88e86a4.wav",
+          "sha256": "2f9a034670221e5c79520948dacc618b4b57e5c7fa9459e49f670bb7f88e86a4"
+        },
+        "pcm_sha256": "b7bb2babbc90ab22cf10468440e7551230bac7c557c4a2576ad15b745c6a9018",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-136",
+        "instrument_id": "electric-bass",
+        "seed": 136,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "bbc3dc9faa152decb97503359d010da9f3fed5db5256f6fc89f62176164b800a",
+        "file": {
+          "path": "objects/31323989d7bd986d30b1e02f6a0d9c4eb22e8fb07249e84543bebacb05778e7b.wav",
+          "sha256": "31323989d7bd986d30b1e02f6a0d9c4eb22e8fb07249e84543bebacb05778e7b"
+        },
+        "pcm_sha256": "85be1e76afc378a77873294aa3a72499a00be12155851ae4b326f91235b9d22c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-136",
+        "instrument_id": "acoustic-guitar",
+        "seed": 136,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "cd7f54a236bb4ac2e95ac2e8cf7603d31ce979d5a4cc937d6e20db10a3960088",
+        "file": {
+          "path": "objects/61836e7503c61ae0dc67f1bbce5712a3b1256f3962ca137dc69c4c9f9ac13c7c.wav",
+          "sha256": "61836e7503c61ae0dc67f1bbce5712a3b1256f3962ca137dc69c4c9f9ac13c7c"
+        },
+        "pcm_sha256": "e6c89b8d515ed1e91e891e8c2a1bebe7c8b989fa045456d73b870480d8185c6a",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-137",
+        "instrument_id": "piano",
+        "seed": 137,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "f0f4987ec774e87206ecdc8deb952456afa692407de22aaf607ca231698629ef",
+        "file": {
+          "path": "objects/eb2a411ae4c587d25fa25a0db8775df6fe3dc539ac5fa4921011cb2aadbdb2a0.wav",
+          "sha256": "eb2a411ae4c587d25fa25a0db8775df6fe3dc539ac5fa4921011cb2aadbdb2a0"
+        },
+        "pcm_sha256": "0112f50e52b41759aaf2988aaee6548a04bec71e5912ea33262b96e22bc09a38",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-137",
+        "instrument_id": "acoustic-drums",
+        "seed": 137,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "46372663779997ddb9cc8cbc2d56d065a735adbe272aceeca3860ba722b1239a",
+        "file": {
+          "path": "objects/511b3b99fa6e780b239d9af12fc6a684b9020f664401ae817f24bfcf5769bbe4.wav",
+          "sha256": "511b3b99fa6e780b239d9af12fc6a684b9020f664401ae817f24bfcf5769bbe4"
+        },
+        "pcm_sha256": "152de2ecc9724ad1a6a07cb4d624f59260d81495ce9848502bdd4d75613b52bf",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-137",
+        "instrument_id": "electric-bass",
+        "seed": 137,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "7112a4f5a396ae2376daaaa2d693e1512388be31ae367428acd33a5c0775ae37",
+        "file": {
+          "path": "objects/44019c60a479be6c47b6c4896c1c4732ed92671a94b22c3a2254a2e353ba8a69.wav",
+          "sha256": "44019c60a479be6c47b6c4896c1c4732ed92671a94b22c3a2254a2e353ba8a69"
+        },
+        "pcm_sha256": "477e5e06fc9655044678457b44c27d51e6889589861261507ecdc65879dc0e7c",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-137",
+        "instrument_id": "acoustic-guitar",
+        "seed": 137,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "b9807fb1d52c00001b0f9e20426869f3f27b8aae43373bd3f7252b6438cde601",
+        "file": {
+          "path": "objects/606eb847992ae7132d99228c67831c1ca2cd28402038a7b1444fe9fbf63db9ef.wav",
+          "sha256": "606eb847992ae7132d99228c67831c1ca2cd28402038a7b1444fe9fbf63db9ef"
+        },
+        "pcm_sha256": "cdea776b4bd471225ed89c3a99c68126c5dca0317a6a3a372dd8490305f3c6ff",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-138",
+        "instrument_id": "piano",
+        "seed": 138,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "638e2f9c891fccdb5e6b73d2ed20f3edc7ac8204ab11ee9d657782242fb42849",
+        "file": {
+          "path": "objects/7c62cac31e756c64f7b925ec2fdc362980f83defeccfb6ce145130de2497e70a.wav",
+          "sha256": "7c62cac31e756c64f7b925ec2fdc362980f83defeccfb6ce145130de2497e70a"
+        },
+        "pcm_sha256": "c26b782a3b5bd9800221414ce78aba0784430996b6996be38a50aed3285235ae",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-138",
+        "instrument_id": "acoustic-drums",
+        "seed": 138,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "d1e511497b6f3ec39bc9ebf52e1293c22f3654d6d42c1ca6ce85d93658baa1c4",
+        "file": {
+          "path": "objects/370d52e5b689b2d988cdfbb91dda10964dc6879b8adcd2f94f3b273ded449e3f.wav",
+          "sha256": "370d52e5b689b2d988cdfbb91dda10964dc6879b8adcd2f94f3b273ded449e3f"
+        },
+        "pcm_sha256": "a69960791170e2b4dceb974cf8671bade8bb3c0daa2f646d26fbe98e74000160",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-138",
+        "instrument_id": "electric-bass",
+        "seed": 138,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "cc72c3cf926eeb1f31b4539eead581cdaa59a04b3f68dc2088c1652489e17e30",
+        "file": {
+          "path": "objects/bee5d0314526f1466e9749037b90860e97f064ac09138bc3d7fc0240a9286da4.wav",
+          "sha256": "bee5d0314526f1466e9749037b90860e97f064ac09138bc3d7fc0240a9286da4"
+        },
+        "pcm_sha256": "83f296002699bb4ab5b68fb7279bd6c708cd3b617df074c1ef5755846234f502",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-138",
+        "instrument_id": "acoustic-guitar",
+        "seed": 138,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "eaadaecc1766824cf0cc6921d74e3536fd275252bb22843bdebb167877046452",
+        "file": {
+          "path": "objects/273f7a70fcd48a82997601224a062cfecdcc9dee353b05d9e435e0da021d37db.wav",
+          "sha256": "273f7a70fcd48a82997601224a062cfecdcc9dee353b05d9e435e0da021d37db"
+        },
+        "pcm_sha256": "f82b10b19bc542c5f7bc7fd0a7b6721d23fd192319695859a8d6cdc771c8e5fb",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "piano-139",
+        "instrument_id": "piano",
+        "seed": 139,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: piano."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "de07989d5ab942337690d32041d476e2f583dc5447e9c8798643ebe77b2a08c7",
+        "file": {
+          "path": "objects/51dd26d74cf665cab3ac5911f07d832f00062d36f491c3f8eec7b953e925da32.wav",
+          "sha256": "51dd26d74cf665cab3ac5911f07d832f00062d36f491c3f8eec7b953e925da32"
+        },
+        "pcm_sha256": "59b2ba8bebcec95619a869dd5a19cbd5199e748de8f2bdbf4ee67f23b1fe2f56",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-drums-139",
+        "instrument_id": "acoustic-drums",
+        "seed": 139,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic drum kit."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "164fc292ea210022ae8c5dbdb8109ac02cebc26731da96792f59f130c8144ed5",
+        "file": {
+          "path": "objects/ef0eae4422cd9b058cadda3ee73709cfa52e6d7545d6fe768177386a0dc6dd21.wav",
+          "sha256": "ef0eae4422cd9b058cadda3ee73709cfa52e6d7545d6fe768177386a0dc6dd21"
+        },
+        "pcm_sha256": "571412a6b3652375c5d8ecf336b7083e5f91c205a9b12dbf0ca9afa6af4067c4",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "electric-bass-139",
+        "instrument_id": "electric-bass",
+        "seed": 139,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: electric bass."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "0b3bab7c30a13c8b92063e11aff0c67dc546c4b87504ebd0a7112b9307f66447",
+        "file": {
+          "path": "objects/00d5807560a93d3468de89d207f848113d431a03177429ddfe44dda13534cd10.wav",
+          "sha256": "00d5807560a93d3468de89d207f848113d431a03177429ddfe44dda13534cd10"
+        },
+        "pcm_sha256": "4c2589bfb1f90ea9e952dd29a3cf2f503f3639284e5f6e4b917fcb5f5c56ab9e",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    },
+    {
+      "request": {
+        "attempt_id": "acoustic-guitar-139",
+        "instrument_id": "acoustic-guitar",
+        "seed": 139,
+        "split": "held-out",
+        "prompt": "An audio sample featuring a single instrument: acoustic guitar."
+      },
+      "state": "usable",
+      "clip": {
+        "candidate_id": "292dc1951190f94769e1e2e01cee8bd7b89b995e23eaa781f6537e8a00cd5161",
+        "file": {
+          "path": "objects/b681e9eeb131ba667717c2431cecb7b5763af320b59b7426d726514bc33c5b6d.wav",
+          "sha256": "b681e9eeb131ba667717c2431cecb7b5763af320b59b7426d726514bc33c5b6d"
+        },
+        "pcm_sha256": "939cdb43b6aa377d31a149eaa9aad5b57141823c5986fece3dd2589d7b8a1135",
+        "frames": 441000,
+        "channels": 2,
+        "sample_rate": 44100
+      },
+      "reason": null
+    }
+  ],
+  "elapsed_seconds": 62.41374729387462
+}

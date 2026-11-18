@@ -75,3 +75,29 @@ def test_duplicate_candidates_are_rejected(evidence):
     data["candidates"][1] = data["candidates"][0]
     with pytest.raises(ValidationError, match="duplicate candidates"):
         AlternativeRanking(**data)
+
+
+def test_expanded_plan_preserves_pilot_and_adds_balanced_held_out_clips():
+    from collections import Counter
+
+    from musa.generated.instrument import EXPANDED, load_protocol
+    from scripts.generate_instrument_pilot import REPO
+
+    _, _, pilot, pilot_queries = load_protocol(REPO)
+    _, settings, expanded, expanded_queries = load_protocol(REPO, EXPANDED)
+    assert expanded[:len(pilot)] == pilot
+    assert expanded_queries == pilot_queries
+    new = expanded[len(pilot):]
+    assert Counter(row.instrument_id for row in new) == {
+        query.instrument_id: 16 for query in pilot_queries
+    }
+    assert {row.split for row in new} == {"held-out"}
+    assert not {row.seed for row in new} & {row.seed for row in pilot}
+    assert settings["limits"]["attempts"] == len(expanded) == 160
+
+
+def test_recall_at_additional_cutoffs_uses_all_relevant_candidates(evidence):
+    _, queries, rows = evidence
+    result = measure(rows, queries, {FIRST: "bass", SECOND: "piano"}, 1, (2, 4))
+    assert result["macro"]["recall"] == 0
+    assert result["macro"]["recall_at_2"] == result["macro"]["recall_at_4"] == 1

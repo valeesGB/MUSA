@@ -1,0 +1,1456 @@
+{
+  "candidates": 128,
+  "k": 5,
+  "model_pins_sha256": "73661123de8480be6a025ae579009669d3a57a35cc2ce400d69017f83258a2a1",
+  "paired_vs_clap": {
+    "clamp3": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": -0.07967735707551993,
+          "precision": 0.2666666666666666,
+          "recall": 0.04166666666666667,
+          "recall_at_16": 0.041666666666666685,
+          "recall_at_32": -0.13541666666666669
+        },
+        "acoustic-guitar": {
+          "average_precision": -0.1668604922771897,
+          "precision": -0.06666666666666665,
+          "recall": -0.010416666666666657,
+          "recall_at_16": -0.052083333333333315,
+          "recall_at_32": -0.1875
+        },
+        "electric-bass": {
+          "average_precision": -0.0027806936094127988,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.02083333333333337
+        },
+        "piano": {
+          "average_precision": -0.03951510380450074,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.09375
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.1527911475199244,
+          "precision": 0.8,
+          "recall": 0.125,
+          "recall_at_16": 0.21875,
+          "recall_at_32": 0.0
+        },
+        "acoustic-drums-2": {
+          "average_precision": -0.1044993963871843,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": -0.03125,
+          "recall_at_32": -0.09375
+        },
+        "acoustic-drums-3": {
+          "average_precision": -0.2873238223593001,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": -0.0625,
+          "recall_at_32": -0.3125
+        },
+        "acoustic-guitar-1": {
+          "average_precision": -0.11629963908785934,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": -0.03125,
+          "recall_at_32": -0.125
+        },
+        "acoustic-guitar-2": {
+          "average_precision": -0.24898947757290935,
+          "precision": -0.19999999999999996,
+          "recall": -0.03125,
+          "recall_at_16": -0.125,
+          "recall_at_32": -0.25
+        },
+        "acoustic-guitar-3": {
+          "average_precision": -0.13529236017080037,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.1875
+        },
+        "electric-bass-1": {
+          "average_precision": 0.04312266559079647,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.09375
+        },
+        "electric-bass-2": {
+          "average_precision": -0.020052992065470288,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.0625
+        },
+        "electric-bass-3": {
+          "average_precision": -0.03141175435356469,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.09375
+        },
+        "piano-1": {
+          "average_precision": -0.026892398795126837,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.0625
+        },
+        "piano-2": {
+          "average_precision": -0.0654316081390992,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.09375
+        },
+        "piano-3": {
+          "average_precision": -0.026221304479276064,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.125
+        }
+      },
+      "macro": {
+        "average_precision": -0.07220841169165582,
+        "precision": 0.050000000000000044,
+        "recall": 0.0078125,
+        "recall_at_16": -0.0026041666666666297,
+        "recall_at_32": -0.10937500000000011
+      }
+    },
+    "metadata": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.281370490704419,
+          "precision": 0.2666666666666666,
+          "recall": 0.04166666666666667,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.375
+        },
+        "acoustic-guitar": {
+          "average_precision": 0.023397937998513085,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.010416666666666685,
+          "recall_at_32": 0.09375
+        },
+        "electric-bass": {
+          "average_precision": 0.018580461651180546,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.04166666666666663
+        },
+        "piano": {
+          "average_precision": 0.011717632028520275,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.04166666666666663
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.4922832407944928,
+          "precision": 0.8,
+          "recall": 0.125,
+          "recall_at_16": 0.25,
+          "recall_at_32": 0.5
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.27143209311714245,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.03125,
+          "recall_at_32": 0.40625
+        },
+        "acoustic-drums-3": {
+          "average_precision": 0.08039613820162161,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.21875
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 0.019369786266779432,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.09375
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.009822941586921874,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0625
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.04100108614183795,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.03125,
+          "recall_at_32": 0.125
+        },
+        "electric-bass-1": {
+          "average_precision": 0.05574138495354153,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.125
+        },
+        "electric-bass-2": {
+          "average_precision": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "electric-bass-3": {
+          "average_precision": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "piano-1": {
+          "average_precision": 0.023193521594684352,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0625
+        },
+        "piano-2": {
+          "average_precision": 0.0009469696969697239,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.03125
+        },
+        "piano-3": {
+          "average_precision": 0.01101240479390686,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.03125
+        }
+      },
+      "macro": {
+        "average_precision": 0.08376663059565825,
+        "precision": 0.06666666666666665,
+        "recall": 0.010416666666666657,
+        "recall_at_16": 0.026041666666666685,
+        "recall_at_32": 0.13802083333333326
+      }
+    },
+    "mulan": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.12499874304365566,
+          "precision": 0.2666666666666666,
+          "recall": 0.04166666666666667,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.08333333333333337
+        },
+        "acoustic-guitar": {
+          "average_precision": -0.19575192905587613,
+          "precision": -0.33333333333333337,
+          "recall": -0.05208333333333333,
+          "recall_at_16": -0.125,
+          "recall_at_32": -0.16666666666666663
+        },
+        "electric-bass": {
+          "average_precision": 0.017256040524592065,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.03125
+        },
+        "piano": {
+          "average_precision": 0.011104886930481062,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.03125
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.2694509707057656,
+          "precision": 0.8,
+          "recall": 0.125,
+          "recall_at_16": 0.25,
+          "recall_at_32": 0.0625
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.17635512219596106,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.03125,
+          "recall_at_32": 0.21875
+        },
+        "acoustic-drums-3": {
+          "average_precision": -0.07080986377075982,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.03125
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 0.019369786266779432,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.09375
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.005250430764411007,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "acoustic-guitar-3": {
+          "average_precision": -0.6118760041988189,
+          "precision": -1.0,
+          "recall": -0.15625,
+          "recall_at_16": -0.375,
+          "recall_at_32": -0.59375
+        },
+        "electric-bass-1": {
+          "average_precision": 0.05574138495354153,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.125
+        },
+        "electric-bass-2": {
+          "average_precision": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "electric-bass-3": {
+          "average_precision": -0.003973263379765446,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.03125
+        },
+        "piano-1": {
+          "average_precision": 0.023193521594684352,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0625
+        },
+        "piano-2": {
+          "average_precision": 0.0009469696969697239,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.03125
+        },
+        "piano-3": {
+          "average_precision": 0.00917416949978922,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        }
+      },
+      "macro": {
+        "average_precision": -0.010598064639286808,
+        "precision": -0.01666666666666672,
+        "recall": -0.002604166666666685,
+        "recall_at_16": -0.0078125,
+        "recall_at_32": -0.00520833333333337
+      }
+    },
+    "panns": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.281370490704419,
+          "precision": 0.2666666666666666,
+          "recall": 0.04166666666666667,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.375
+        },
+        "acoustic-guitar": {
+          "average_precision": -0.014112437701200853,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.010416666666666685,
+          "recall_at_32": -0.03125
+        },
+        "electric-bass": {
+          "average_precision": 0.018580461651180546,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.04166666666666663
+        },
+        "piano": {
+          "average_precision": 0.008062498099948856,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.01041666666666663
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.4922832407944928,
+          "precision": 0.8,
+          "recall": 0.125,
+          "recall_at_16": 0.25,
+          "recall_at_32": 0.5
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.27143209311714245,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.03125,
+          "recall_at_32": 0.40625
+        },
+        "acoustic-drums-3": {
+          "average_precision": 0.08039613820162161,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.21875
+        },
+        "acoustic-guitar-1": {
+          "average_precision": -0.018140589432934506,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.03125
+        },
+        "acoustic-guitar-2": {
+          "average_precision": -0.027687434112792064,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": -0.0625
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.003490710442124012,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.03125,
+          "recall_at_32": 0.0
+        },
+        "electric-bass-1": {
+          "average_precision": 0.05574138495354153,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.125
+        },
+        "electric-bass-2": {
+          "average_precision": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "electric-bass-3": {
+          "average_precision": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "piano-1": {
+          "average_precision": 0.019538387666112933,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.03125
+        },
+        "piano-2": {
+          "average_precision": -0.002708164231601695,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        },
+        "piano-3": {
+          "average_precision": 0.007357270865335441,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.0,
+          "recall_at_32": 0.0
+        }
+      },
+      "macro": {
+        "average_precision": 0.07347525318858694,
+        "precision": 0.06666666666666665,
+        "recall": 0.010416666666666657,
+        "recall_at_16": 0.026041666666666685,
+        "recall_at_32": 0.09895833333333326
+      }
+    },
+    "random": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": -0.4606320901632283,
+          "precision": -0.6000000000000001,
+          "recall": -0.09375,
+          "recall_at_16": -0.27083333333333337,
+          "recall_at_32": -0.3645833333333333
+        },
+        "acoustic-guitar": {
+          "average_precision": -0.6862165455273179,
+          "precision": -0.6666666666666666,
+          "recall": -0.10416666666666666,
+          "recall_at_16": -0.375,
+          "recall_at_32": -0.6041666666666667
+        },
+        "electric-bass": {
+          "average_precision": -0.6883594969615665,
+          "precision": -0.8666666666666667,
+          "recall": -0.13541666666666666,
+          "recall_at_16": -0.375,
+          "recall_at_32": -0.6875
+        },
+        "piano": {
+          "average_precision": -0.7127350886222201,
+          "precision": -0.8,
+          "recall": -0.125,
+          "recall_at_16": -0.3958333333333333,
+          "recall_at_32": -0.6770833333333334
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": -0.23004431046757567,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": -0.125,
+          "recall_at_32": -0.21875
+        },
+        "acoustic-drums-2": {
+          "average_precision": -0.5164298592387153,
+          "precision": -1.0,
+          "recall": -0.15625,
+          "recall_at_16": -0.34375,
+          "recall_at_32": -0.4375
+        },
+        "acoustic-drums-3": {
+          "average_precision": -0.6354221007833941,
+          "precision": -0.8,
+          "recall": -0.125,
+          "recall_at_16": -0.34375,
+          "recall_at_32": -0.4375
+        },
+        "acoustic-guitar-1": {
+          "average_precision": -0.64735899948517,
+          "precision": -0.6,
+          "recall": -0.09375,
+          "recall_at_16": -0.375,
+          "recall_at_32": -0.5625
+        },
+        "acoustic-guitar-2": {
+          "average_precision": -0.7055575285918859,
+          "precision": -0.6,
+          "recall": -0.09375,
+          "recall_at_16": -0.34375,
+          "recall_at_32": -0.625
+        },
+        "acoustic-guitar-3": {
+          "average_precision": -0.7057331085048981,
+          "precision": -0.8,
+          "recall": -0.125,
+          "recall_at_16": -0.40625,
+          "recall_at_32": -0.625
+        },
+        "electric-bass-1": {
+          "average_precision": -0.6532031885303975,
+          "precision": -0.8,
+          "recall": -0.125,
+          "recall_at_16": -0.34375,
+          "recall_at_32": -0.59375
+        },
+        "electric-bass-2": {
+          "average_precision": -0.7563966128394206,
+          "precision": -1.0,
+          "recall": -0.15625,
+          "recall_at_16": -0.40625,
+          "recall_at_32": -0.84375
+        },
+        "electric-bass-3": {
+          "average_precision": -0.6554786895148813,
+          "precision": -0.8,
+          "recall": -0.125,
+          "recall_at_16": -0.375,
+          "recall_at_32": -0.625
+        },
+        "piano-1": {
+          "average_precision": -0.6686203851709517,
+          "precision": -0.6,
+          "recall": -0.09375,
+          "recall_at_16": -0.375,
+          "recall_at_32": -0.6875
+        },
+        "piano-2": {
+          "average_precision": -0.7247700945381198,
+          "precision": -0.8,
+          "recall": -0.125,
+          "recall_at_16": -0.40625,
+          "recall_at_32": -0.65625
+        },
+        "piano-3": {
+          "average_precision": -0.7448147861575886,
+          "precision": -1.0,
+          "recall": -0.15625,
+          "recall_at_16": -0.40625,
+          "recall_at_32": -0.6875
+        }
+      },
+      "macro": {
+        "average_precision": -0.6369858053185832,
+        "precision": -0.7333333333333334,
+        "recall": -0.11458333333333334,
+        "recall_at_16": -0.35416666666666663,
+        "recall_at_32": -0.5833333333333335
+      }
+    }
+  },
+  "rankings_sha256": {
+    "baseline": "c258d7d52008ad06e8ece4cf58f8f5a98f0dc68afd89af97bf6f71124adf5b82",
+    "clamp3": "b1a04a80f4f8a389a6a10839c5d524228c1d9069201ea5009d69a460738affd6",
+    "mulan": "be684ee1388f0c9b4bf80dd218c88faa0abab464df6568f84363f402b6b543ca",
+    "panns": "dc21e9719120d020d96f35f2e879d76765b2cb7cae49f3996624a88a359e028f"
+  },
+  "receipt": {
+    "assessment_sha256": "19aae947eff6ea774ed3dcbbac061dc712182b558a78ec6e90d00b0873695ff1",
+    "ledger_sha256": "b265e058c1d7a4570f054dfb6a6953f85c1559897d1d6132c714df85f0e3c764",
+    "protocol_sha256": "069c34f7d3e78b62eb45629fea8a0b577550dcbd90461e20434985a91edba3bf",
+    "version": 1
+  },
+  "results": {
+    "clamp3": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.6389521522200611,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.4479166666666667,
+          "recall_at_32": 0.4895833333333333,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "average_precision": 0.8097415697242972,
+          "precision": 0.9333333333333333,
+          "precision_defined": 3,
+          "recall": 0.14583333333333334,
+          "recall_at_16": 0.4375,
+          "recall_at_32": 0.71875,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "average_precision": 0.9786388447394067,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9375,
+          "recall_defined": 3
+        },
+        "piano": {
+          "average_precision": 0.948767264166979,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.8645833333333334,
+          "recall_defined": 3
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.6605079067254316,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.46875,
+          "recall_at_32": 0.5
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.6240685104956732,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.4375,
+          "recall_at_32": 0.5
+        },
+        "acoustic-drums-3": {
+          "average_precision": 0.6322800394390783,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.4375,
+          "recall_at_32": 0.46875
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 0.8643305746453612,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.46875,
+          "recall_at_32": 0.78125
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.7411875808401688,
+          "precision": 0.8,
+          "recall": 0.125,
+          "recall_at_16": 0.375,
+          "recall_at_32": 0.6875
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.8237065536873617,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.46875,
+          "recall_at_32": 0.6875
+        },
+        "electric-bass-1": {
+          "average_precision": 0.9873812806372549,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        },
+        "electric-bass-2": {
+          "average_precision": 0.9799470079345297,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9375
+        },
+        "electric-bass-3": {
+          "average_precision": 0.9685882456464353,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.90625
+        },
+        "piano-1": {
+          "average_precision": 0.9499140796101888,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875
+        },
+        "piano-2": {
+          "average_precision": 0.9336214221639311,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875
+        },
+        "piano-3": {
+          "average_precision": 0.9627662907268171,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.84375
+        }
+      },
+      "macro": {
+        "average_precision": 0.8440249577126859,
+        "precision": 0.9833333333333334,
+        "precision_defined": 4,
+        "recall": 0.15364583333333334,
+        "recall_at_16": 0.4713541666666667,
+        "recall_at_32": 0.7526041666666666,
+        "recall_defined": 4
+      }
+    },
+    "clap": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.718629509295581,
+          "precision": 0.7333333333333334,
+          "precision_defined": 3,
+          "recall": 0.11458333333333333,
+          "recall_at_16": 0.40625,
+          "recall_at_32": 0.625,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "average_precision": 0.9766020620014869,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.4895833333333333,
+          "recall_at_32": 0.90625,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "average_precision": 0.9814195383488195,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9583333333333334,
+          "recall_defined": 3
+        },
+        "piano": {
+          "average_precision": 0.9882823679714797,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9583333333333334,
+          "recall_defined": 3
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.5077167592055072,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.25,
+          "recall_at_32": 0.5
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.7285679068828576,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.46875,
+          "recall_at_32": 0.59375
+        },
+        "acoustic-drums-3": {
+          "average_precision": 0.9196038617983784,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.78125
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 0.9806302137332206,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.90625
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.9901770584130781,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9375
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.958998913858162,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.46875,
+          "recall_at_32": 0.875
+        },
+        "electric-bass-1": {
+          "average_precision": 0.9442586150464585,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875
+        },
+        "electric-bass-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-1": {
+          "average_precision": 0.9768064784053156,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9375
+        },
+        "piano-2": {
+          "average_precision": 0.9990530303030303,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        },
+        "piano-3": {
+          "average_precision": 0.9889875952060931,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        }
+      },
+      "macro": {
+        "average_precision": 0.9162333694043417,
+        "precision": 0.9333333333333333,
+        "precision_defined": 4,
+        "recall": 0.14583333333333334,
+        "recall_at_16": 0.4739583333333333,
+        "recall_at_32": 0.8619791666666667,
+        "recall_defined": 4
+      }
+    },
+    "metadata": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0,
+          "recall_defined": 3
+        },
+        "piano": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0,
+          "recall_defined": 3
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-drums-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-drums-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        }
+      },
+      "macro": {
+        "average_precision": 1.0,
+        "precision": 1.0,
+        "precision_defined": 4,
+        "recall": 0.15625,
+        "recall_at_16": 0.5,
+        "recall_at_32": 1.0,
+        "recall_defined": 4
+      }
+    },
+    "mulan": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.8436282523392367,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.7083333333333334,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "average_precision": 0.7808501329456108,
+          "precision": 0.6666666666666666,
+          "precision_defined": 3,
+          "recall": 0.10416666666666667,
+          "recall_at_16": 0.3645833333333333,
+          "recall_at_32": 0.7395833333333334,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "average_precision": 0.9986755788734115,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9895833333333334,
+          "recall_defined": 3
+        },
+        "piano": {
+          "average_precision": 0.9993872549019608,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9895833333333334,
+          "recall_defined": 3
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.7771677299112728,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.5625
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.9049230290788186,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.8125
+        },
+        "acoustic-drums-3": {
+          "average_precision": 0.8487939980276186,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.75
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.9954274891774891,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.9375
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.3471229096593431,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.28125
+        },
+        "electric-bass-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-3": {
+          "average_precision": 0.9960267366202346,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        },
+        "piano-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-3": {
+          "average_precision": 0.9981617647058824,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        }
+      },
+      "macro": {
+        "average_precision": 0.9056353047650549,
+        "precision": 0.9166666666666666,
+        "precision_defined": 4,
+        "recall": 0.14322916666666666,
+        "recall_at_16": 0.4661458333333333,
+        "recall_at_32": 0.8567708333333334,
+        "recall_defined": 4
+      }
+    },
+    "panns": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "average_precision": 0.9624896243002861,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0,
+          "recall_defined": 3
+        },
+        "piano": {
+          "average_precision": 0.9963448660714286,
+          "precision": 1.0,
+          "precision_defined": 3,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875,
+          "recall_defined": 3
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-drums-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-drums-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 0.9624896243002861,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.9624896243002861,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.9624896243002861,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.875
+        },
+        "electric-bass-1": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-2": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "electric-bass-3": {
+          "average_precision": 1.0,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 1.0
+        },
+        "piano-1": {
+          "average_precision": 0.9963448660714286,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        },
+        "piano-2": {
+          "average_precision": 0.9963448660714286,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        },
+        "piano-3": {
+          "average_precision": 0.9963448660714286,
+          "precision": 1.0,
+          "recall": 0.15625,
+          "recall_at_16": 0.5,
+          "recall_at_32": 0.96875
+        }
+      },
+      "macro": {
+        "average_precision": 0.9897086225929287,
+        "precision": 1.0,
+        "precision_defined": 4,
+        "recall": 0.15625,
+        "recall_at_16": 0.5,
+        "recall_at_32": 0.9609375,
+        "recall_defined": 4
+      }
+    },
+    "random": {
+      "by_instrument": {
+        "acoustic-drums": {
+          "average_precision": 0.2579974191323527,
+          "precision": 0.13333333333333333,
+          "precision_defined": 3,
+          "recall": 0.020833333333333332,
+          "recall_at_16": 0.13541666666666666,
+          "recall_at_32": 0.2604166666666667,
+          "recall_defined": 3
+        },
+        "acoustic-guitar": {
+          "average_precision": 0.29038551647416894,
+          "precision": 0.33333333333333337,
+          "precision_defined": 3,
+          "recall": 0.052083333333333336,
+          "recall_at_16": 0.11458333333333333,
+          "recall_at_32": 0.3020833333333333,
+          "recall_defined": 3
+        },
+        "electric-bass": {
+          "average_precision": 0.293060041387253,
+          "precision": 0.13333333333333333,
+          "precision_defined": 3,
+          "recall": 0.020833333333333332,
+          "recall_at_16": 0.125,
+          "recall_at_32": 0.2708333333333333,
+          "recall_defined": 3
+        },
+        "piano": {
+          "average_precision": 0.27554727934925966,
+          "precision": 0.2,
+          "precision_defined": 3,
+          "recall": 0.03125,
+          "recall_at_16": 0.10416666666666667,
+          "recall_at_32": 0.28125,
+          "recall_defined": 3
+        }
+      },
+      "by_query": {
+        "acoustic-drums-1": {
+          "average_precision": 0.2776724487379315,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.125,
+          "recall_at_32": 0.28125
+        },
+        "acoustic-drums-2": {
+          "average_precision": 0.2121380476441423,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.125,
+          "recall_at_32": 0.15625
+        },
+        "acoustic-drums-3": {
+          "average_precision": 0.28418176101498427,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.15625,
+          "recall_at_32": 0.34375
+        },
+        "acoustic-guitar-1": {
+          "average_precision": 0.3332712142480506,
+          "precision": 0.4,
+          "recall": 0.0625,
+          "recall_at_16": 0.125,
+          "recall_at_32": 0.34375
+        },
+        "acoustic-guitar-2": {
+          "average_precision": 0.2846195298211922,
+          "precision": 0.4,
+          "recall": 0.0625,
+          "recall_at_16": 0.15625,
+          "recall_at_32": 0.3125
+        },
+        "acoustic-guitar-3": {
+          "average_precision": 0.253265805353264,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.0625,
+          "recall_at_32": 0.25
+        },
+        "electric-bass-1": {
+          "average_precision": 0.291055426516061,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.15625,
+          "recall_at_32": 0.28125
+        },
+        "electric-bass-2": {
+          "average_precision": 0.24360338716057936,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.15625
+        },
+        "electric-bass-3": {
+          "average_precision": 0.3445213104851187,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.125,
+          "recall_at_32": 0.375
+        },
+        "piano-1": {
+          "average_precision": 0.30818609323436397,
+          "precision": 0.4,
+          "recall": 0.0625,
+          "recall_at_16": 0.125,
+          "recall_at_32": 0.25
+        },
+        "piano-2": {
+          "average_precision": 0.2742829357649105,
+          "precision": 0.2,
+          "recall": 0.03125,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.3125
+        },
+        "piano-3": {
+          "average_precision": 0.24417280904850458,
+          "precision": 0.0,
+          "recall": 0.0,
+          "recall_at_16": 0.09375,
+          "recall_at_32": 0.28125
+        }
+      },
+      "macro": {
+        "average_precision": 0.27924756408575857,
+        "precision": 0.2,
+        "precision_defined": 4,
+        "recall": 0.03125,
+        "recall_at_16": 0.11979166666666666,
+        "recall_at_32": 0.2786458333333333,
+        "recall_defined": 4
+      }
+    }
+  }
+}

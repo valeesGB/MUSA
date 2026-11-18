@@ -1,5 +1,11 @@
 # Current project status
 
+## RM-005 expanded rerun verified — 2026-11-18
+
+[TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and
+reran all six methods on 128 held-out clips. The [recorded experiment](experiments/2026-11-18-rm005-expanded-retrieval.md)
+includes recall@16 and recall@32, checksummed rankings and portable replay.
+
 ## RM-005 retrieval alternatives verified — 2026-11-18
 
 [TASK-051](tasks/TASK-051-rm005-retrieval-alternatives.md) completed all three
