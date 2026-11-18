@@ -14,6 +14,7 @@ Full-suite verification passed with 318 tests and two existing warnings.
 [generation #110](https://github.com/valeesGB/MUSA/pull/110),
 [assessment #111](https://github.com/valeesGB/MUSA/pull/111), and
 [retrieval #112](https://github.com/valeesGB/MUSA/pull/112) are open against main.
+[Integration PR #113](https://github.com/valeesGB/MUSA/pull/113) tracks final review.
 The [RM-004 retirement archive](archive/2026-11-18-rm-004-retirement.md) preserves
 earlier evidence.
 
