@@ -5,7 +5,7 @@
 | ID | RM-004 |
 | Status | active |
 | Created | 2026-11-10 |
-| Updated | 2026-11-10 |
+| Updated | 2026-11-18 |
 | Supersedes | none; follows completed RM-003 |
 | Replaced by | none |
 | Planning PR | [PR #94](https://github.com/valeesGB/MUSA/pull/94) (merged 2026-11-10 into `dev/rm-004-automatic-evaluation`) |
@@ -18,7 +18,7 @@ without human listening. Establish what duration/tempo and CLAP comparisons can
 support using machine-verifiable controls, audited reference provenance and frozen
 robustness tests. Separate assessor behavior from descriptive prompt adherence.
 
-- [ ] M1: Reference/resource audit accepted and evaluation protocol frozen.
+- [x] M1: Reference/resource audit accepted and evaluation protocol frozen.
 - [ ] M2: Duration/tempo and CLAP reference/robustness evidence recorded.
 - [ ] M3: Additional prompt requirements assessed automatically or explicitly unsupported.
 - [ ] M4: Replayable evidence release with uncertainty and field-specific domain limits.
@@ -48,20 +48,14 @@ evidence; they never count as successful musical validation.
   promotion, threshold adoption from existing outcomes or public audio redistribution.
 - TASK-039 is cancelled and excluded. This roadmap uses new permanent task IDs.
 
-## Assumptions, proposed defaults, and open questions
+## Frozen settings and open questions
 
-- Reuse pinned Librosa and CLAP baselines and all existing 192-clip evidence.
-- Proposed controls: timed click/rhythmic signals, sustained/ambiguous examples,
-  MIDI renderings and known mixtures; reference source/renderer choice is TODO.
-- Proposed CLAP diagnostics: all eight timbres, frozen distractors/paraphrases,
-  transformations and mixtures, in addition to current restricted comparisons.
-- TODO: eligible sources, licenses, sizes, compute budget, split grouping, metrics,
-  tolerances and uncertainty method. TASK-040 audits; TASK-041 freezes them before
-  new evaluation. No model or dataset is adopted by this planning document.
-- Existing generated outcomes have already been inspected. Treat their reanalysis
-  as descriptive; reserve independent held-out reference material before tuning.
-- Without independently known generated characteristics, musical assessor accuracy
-  on these 192 clips may remain unresolved. Do not replace missing truth with votes.
+- The [v1 protocol](../evaluation/automatic-evaluation-protocol-v1.md) owns
+  eligible sources, procedural controls, held-out groups, metrics, uncertainty,
+  runtime limits and settings. It reuses pinned Librosa and CLAP baselines
+  and the existing release, which has already been inspected.
+- Independently known generated-domain musical characteristics remain
+  unavailable. That limits claims about the 192 clips to descriptive evidence.
 
 ## Milestones
 
@@ -105,16 +99,12 @@ available comparisons with correct labels.
 
 ## Progress and next action
 
-Planning [PR #94](https://github.com/valeesGB/MUSA/pull/94) is merged into
-`dev/rm-004-automatic-evaluation`. [TASK-040](../tasks/TASK-040-automatic-reference-audit.md)
-is complete: the existing release was verified and the
-[reference inventory](../evaluation/automatic-reference-inventory-v1.md) plus
-resource estimates are registered. Role/timbre/key/isolation/no-vocals/perceptual
-quality and generated-domain accuracy remain unsupported. TASK-041 is next and
-must freeze eligible fields, controls/renderers, acquisition, sample sizes,
-grouping, metrics, budget and pins. TASK-039 remains cancelled; no listening
-preparation is a dependency. [PR #95](https://github.com/valeesGB/MUSA/pull/95)
-is open for review; issue #88 stays open.
+[PR #95](https://github.com/valeesGB/MUSA/pull/95) merged the
+[TASK-040 reference audit](../evaluation/automatic-reference-inventory-v1.md);
+issue #88 is closed. [TASK-041](../tasks/TASK-041-automatic-evaluation-protocol.md)
+froze the [checksummed evaluation protocol](../evaluation/automatic-evaluation-protocol-v1.md).
+After its integration, TASK-042, TASK-043 and TASK-044 can execute the planned
+timing, CLAP and additional-requirement checks.
 
 ## Change history
 

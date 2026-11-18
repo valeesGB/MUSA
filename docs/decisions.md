@@ -1,5 +1,14 @@
 # Decisions by topic
 
+## RM-004 control sources — 2026-11-18
+
+Adopt the [frozen protocol](evaluation/automatic-evaluation-protocol-v1.md).
+Procedural PCM gives independently known event schedules, format and mixture
+construction within the audited offline budget. The existing release supports
+fixed-cohort descriptions. External annotations and renderers stay outside
+v1 because they add domain, provenance or acquisition dependencies without
+establishing independent generated-domain musical truth.
+
 ## RM-002 retirement — 2026-11-07
 
 The user discontinued RM-002. Its 10 implementation PRs (#42–47, #49, #51,

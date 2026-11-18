@@ -4,9 +4,9 @@
 | --- | --- |
 | ID | TASK-041 |
 | Parent roadmap | [RM-004](../roadmaps/RM-004-automatic-assessment-validation.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-10 |
-| Updated | 2026-11-10 |
+| Updated | 2026-11-18 |
 | Dependencies | TASK-040 |
 | GitHub issue | [#89](https://github.com/valeesGB/MUSA/issues/89) |
 | Milestone | M1 |
@@ -17,11 +17,10 @@ Freeze reference eligibility, controls, splits, metrics and inference settings b
 
 ## Prerequisites and constraints
 
-Read the owning roadmap and its linked RM-003 evidence. This is planned work;
-no acquisition, rendering, new model inference or experiment is performed by
-registration. No human listening, annotation collection or listening-based review.
+Use the owning roadmap, the completed reference audit and linked RM-003
+evidence. The freeze precedes acquisition, rendering and new inference.
 Preserve original release bytes, prompt labels, abstentions and null receipts.
-Reference suitability, numerical tolerances and runtime remain TODO until TASK-041.
+The protocol excludes human listening, annotation collection and listening-based review.
 
 ## Implementation steps
 
@@ -38,19 +37,23 @@ Reference suitability, numerical tolerances and runtime remain TODO until TASK-0
 
 ## Acceptance criteria
 
-- [ ] A versioned checksummed protocol is frozen before new evaluation execution.
-- [ ] All scoped fields have reference/metric definitions or explicit unsupported dispositions.
-- [ ] No prompt value or assessor agreement is used as independent reference truth.
+- [x] A versioned checksummed protocol is frozen before new evaluation execution.
+- [x] All scoped fields have reference/metric definitions or explicit unsupported dispositions.
+- [x] No prompt value or assessor agreement is used as independent reference truth.
 
 ## Verification evidence
 
-Not started. Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open/unmerged against `dev/rm-004-automatic-evaluation`.
-No new measurements, reference availability or accuracy claimed.
+The [frozen protocol](../evaluation/automatic-evaluation-protocol-v1.md) and
+[SHA-256 manifest](../../benchmarks/generated-v1/automatic-evaluation-v1.sha256)
+define the references, settings and reporting contract. All manifest entries and
+the offline reference inventory check passed. The targeted inventory suite passed
+14 tests. No new audio, inference or accuracy result was produced.
 
 ## Blockers and next action
 
-- Prerequisites: TASK-040; reference/resource choices remain unconfirmed until audit/freeze.
-- Next action: follow the implementation steps after dependencies are accepted.
+TASK-040 is merged via [PR #95](https://github.com/valeesGB/MUSA/pull/95).
+After integration of this freeze, TASK-042, TASK-043 and TASK-044 can implement
+and execute their respective stages under the frozen limits.
 
 ## Related files and memory
 
@@ -61,3 +64,4 @@ No new measurements, reference availability or accuracy claimed.
 ## Change history
 
 - 2026-11-10: Registered automatic-only evaluation work at the user's request.
+- 2026-11-18: Froze the protocol and verified its inputs offline.

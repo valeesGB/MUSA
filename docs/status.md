@@ -1,25 +1,14 @@
 # Current project status
 
-## TASK-040 reference audit complete — 2026-11-10
+## TASK-041 automatic evaluation protocol frozen — 2026-11-18
 
-[Planning PR #94](https://github.com/valeesGB/MUSA/pull/94) is merged into
-`dev/rm-004-automatic-evaluation`. [TASK-040](tasks/TASK-040-automatic-reference-audit.md)/#88
-is complete: the existing local release was verified with its verifier (192 usable
-attempts, 4,258 checksummed files, 692,252,059 bytes, inference-free replay,
-unchanged `checksums.json` before/after, 37.439 s measured). The
-[reference inventory](evaluation/automatic-reference-inventory-v1.md) registers
-17 source dispositions, 7 proposed controls, 21 verifiable fields, 10
-protocol-freeze decisions and resource estimates (240 new control clips;
-414.6 MB new storage without FluidSynth; 1,800 s CPU budget; no GPU). Every
-limitation distinguishes physical/construction or documented metadata truth from
-perceptual claims. Role, perceived timbre, key, isolation, no-vocals, perceptual
-loop quality, perceptual mixture audibility and generated-domain accuracy remain
-unsupported. No acquisition, rendering, inference, listening or annotation
-collection occurred. [PR #95](https://github.com/valeesGB/MUSA/pull/95) is open for
-review; issue #88 stays open. Next: TASK-041
-protocol freeze. RM-003 remains merged via [PR #86](https://github.com/valeesGB/MUSA/pull/86);
-tracker #56 is closed. Earlier integration and review-state statements below are
-historical.
+[Issue #89](https://github.com/valeesGB/MUSA/issues/89) freezes the
+[checksummed protocol](evaluation/automatic-evaluation-protocol-v1.md) for
+RM-004. The reference audit merged via [PR #95](https://github.com/valeesGB/MUSA/pull/95).
+The protocol uses procedural controls and the existing release within an offline
+CPU budget. Checksums and the offline reference inventory passed verification.
+No rendering or inference was performed. TASK-042–044 follow integration.
+Earlier RM-003 and RM-004 review-state snapshots below are historical.
 
 ## RM-003 integration authorized — 2026-11-10
 
