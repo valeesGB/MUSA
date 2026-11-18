@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-046 |
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
-| Status | todo |
+| Status | in_progress |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | none |
@@ -33,11 +33,11 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Verification evidence
 
-Pending execution.
+The [candidate protocol](../evaluation/single-instrument-protocol-v1.md) defines the 96 requests, 12 queries, resource caps and reference disposition. The checked-in SHA-256 receipt binds the exact inputs and model/runtime pins.
 
 ## Blockers and next action
 
-Confirm resources and reference eligibility to freeze the proposed protocol.
+Approve the candidate protocol before execution. Reference eligibility is unsupported for all four targets under v1.
 
 ## Related files and memory
 

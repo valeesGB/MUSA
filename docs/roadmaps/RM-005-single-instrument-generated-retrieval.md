@@ -98,8 +98,9 @@ and [retrieval reproduction guide](../design/retrieval-reproduction-v1.md).
 
 ## Progress and next action
 
-Protocol work is pending on this roadmap from main. Begin TASK-046 to confirm the classes, attempt budget, reference
-availability and assessor gate. Generation and inference await protocol freeze.
+[TASK-046](../tasks/TASK-046-single-instrument-protocol.md) has a checksummed
+[candidate protocol](../evaluation/single-instrument-protocol-v1.md) awaiting approval.
+Generation and inference await protocol freeze.
 
 ## Change history
 

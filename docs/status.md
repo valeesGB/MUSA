@@ -3,7 +3,7 @@
 ## RM-005 selected and RM-004 retired — 2026-11-18
 
 [RM-005](roadmaps/RM-005-single-instrument-generated-retrieval.md) is the active roadmap.
-TASK-046 will freeze the pilot protocol before generation and retrieval implementation.
+[TASK-046](tasks/TASK-046-single-instrument-protocol.md) has a checksummed candidate protocol pending approval. Generation and dependent tasks await acceptance.
 [RM-004 retirement](archive/2026-11-18-rm-004-retirement.md) preserves its evidence on an archive
 branch and ends its integration workflow. [Transition PR #107](https://github.com/valeesGB/MUSA/pull/107)
 is open against main.

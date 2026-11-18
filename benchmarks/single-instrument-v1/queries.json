@@ -1,0 +1,62 @@
+[
+  {
+    "query_id": "piano-1",
+    "instrument_id": "piano",
+    "text": "piano"
+  },
+  {
+    "query_id": "piano-2",
+    "instrument_id": "piano",
+    "text": "The sound of a piano playing."
+  },
+  {
+    "query_id": "piano-3",
+    "instrument_id": "piano",
+    "text": "Music played on a piano."
+  },
+  {
+    "query_id": "acoustic-drums-1",
+    "instrument_id": "acoustic-drums",
+    "text": "acoustic drum kit"
+  },
+  {
+    "query_id": "acoustic-drums-2",
+    "instrument_id": "acoustic-drums",
+    "text": "The sound of someone playing acoustic drums."
+  },
+  {
+    "query_id": "acoustic-drums-3",
+    "instrument_id": "acoustic-drums",
+    "text": "A performance on an acoustic set of drums."
+  },
+  {
+    "query_id": "electric-bass-1",
+    "instrument_id": "electric-bass",
+    "text": "electric bass"
+  },
+  {
+    "query_id": "electric-bass-2",
+    "instrument_id": "electric-bass",
+    "text": "The sound of a bass guitar playing."
+  },
+  {
+    "query_id": "electric-bass-3",
+    "instrument_id": "electric-bass",
+    "text": "Music played on an amplified bass guitar."
+  },
+  {
+    "query_id": "acoustic-guitar-1",
+    "instrument_id": "acoustic-guitar",
+    "text": "acoustic guitar"
+  },
+  {
+    "query_id": "acoustic-guitar-2",
+    "instrument_id": "acoustic-guitar",
+    "text": "The sound of an acoustic guitar playing."
+  },
+  {
+    "query_id": "acoustic-guitar-3",
+    "instrument_id": "acoustic-guitar",
+    "text": "A performance on a non-electric guitar."
+  }
+]
