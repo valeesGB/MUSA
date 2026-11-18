@@ -240,6 +240,10 @@ def summarize(rows, pairs):
             base = (category, row['field'], row['split'], row.get('kind', 'generated'),
                     row['variant'], row['text_set'] or '')
             strata[(*base, 'all', 'all')].append(row)
+            if row['split'] == 'generated':
+                c = row['condition']
+                strata[(*base, 'musical_condition', json_text(row['group']).strip())].append(row)
+                strata[(*base, 'four_seed_group', json_text([*row['group'], c['template']]).strip())].append(row)
             for name, value in row['condition'].items():
                 if value is not None and name in (
                         'role', 'timbre', 'bpm', 'case', 'collection', 'template', 'seed', 'seconds', 'nominal_bpm'):
@@ -331,7 +335,9 @@ def build(args):
         sources={'controls': 'project-authored procedural PCM; no external render assets',
                  'release': 'local RM-003 package; license/access in its README and source evidence'},
         seeds=dict(noise_A=4101, noise_B=4102, bootstrap=4110, clap=42),
-        resources=dict(stage_cpu_limits={'timing':500, 'clap':900, 'technical':300, 'report':100},
+        resources=dict(control_audio_bytes=sum((args.controls/r['path']).stat().st_size for r in controls),
+                       evidence_bytes=sum(p.stat().st_size for p in output.iterdir()),
+                       stage_cpu_limits={'timing':500, 'clap':900, 'technical':300, 'report':100},
                        storage_limit_bytes=600_000_000, downloads=0, gpu_seconds=0,
                        cpu_seconds=time.process_time()-start, elapsed_seconds=time.monotonic()-elapsed,
                        stages={p.name: json.loads(p.read_text().splitlines()[-1])
