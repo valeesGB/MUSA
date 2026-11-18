@@ -4,6 +4,7 @@
 | --- | --- |
 | ID | RM-005 |
 | Status | active |
+| Transition PR | [#107](https://github.com/valeesGB/MUSA/pull/107) (open against main) |
 | GitHub tracker | [#101](https://github.com/valeesGB/MUSA/issues/101) |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
