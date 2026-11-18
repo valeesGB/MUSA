@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [Single-instrument generation](2026-11-18-single-instrument-generation.md): 96 generated clips and technical audit.
 
 - [Generated collection](2026-11-09-generated-collection.md): TASK-032 full collection audit, replay verification and immutable snapshot; independent semantic validation pending.
 - [Listening preparation](2026-11-09-listening-preparation.md): TASK-035 real 48-clip blinded package and synthetic conversion/import verification; no labels acquired.

@@ -1,5 +1,7 @@
 # Current project status
 
+- [TASK-048](tasks/TASK-048-single-instrument-generation.md) — Generated and locally verified all 96 planned clips with the pinned Stable Audio runtime. Each instrument has 8 development and 16 held-out clips. The independent integrity audit found no cross-split PCM collisions. Musical identity remains unresolved.
+
 - [TASK-047](tasks/TASK-047-single-instrument-contracts.md) — Verified round trips for all attempt states, balanced frozen inputs, duplicate and cross-split detection, hash-bound candidate identities and rejection of labels in audio input records with the focused pytest check. [PR #109](https://github.com/valeesGB/MUSA/pull/109) (open).
 
 - [TASK-046](tasks/TASK-046-single-instrument-protocol.md) — The user approved the frozen pilot and unsupported assessor disposition. Verified checksums, balanced inputs and offline generator preflight in PR #108.

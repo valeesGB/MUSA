@@ -35,11 +35,11 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Verification evidence
 
-Pending execution.
+The focused contract test exercises round trips and invalid input rejection.
 
 ## Blockers and next action
 
-Begin after TASK-046 acceptance.
+Continue with TASK-048.
 
 ## Related files and memory
 

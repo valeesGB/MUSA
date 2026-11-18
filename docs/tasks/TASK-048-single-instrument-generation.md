@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-048 |
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | TASK-047 |
@@ -29,15 +29,15 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Acceptance criteria
 
-- [ ] Every frozen attempt has one terminal state and usable audio verifies against its recorded hash.
+- [x] Every frozen attempt has one terminal state and usable audio verifies against its recorded hash.
 
 ## Verification evidence
 
-Pending execution.
+[Generation evidence](../experiments/2026-11-18-single-instrument-generation.md) records 96 usable attempts, format and hash audit, and no cross-split PCM collisions.
 
 ## Blockers and next action
 
-Begin after TASK-047 acceptance.
+Continue with TASK-049 using the frozen assessor disposition.
 
 ## Related files and memory
 
@@ -46,3 +46,5 @@ Begin after TASK-047 acceptance.
 ## Change history
 
 - 2026-11-18: Registered as part of the draft pilot.
+
+- 2026-11-18: Generated and locally verified all 96 planned clips with the pinned Stable Audio runtime. Each instrument has 8 development and 16 held-out clips. The independent integrity audit found no cross-split PCM collisions. Musical identity remains unresolved.
