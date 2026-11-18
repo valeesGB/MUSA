@@ -1,0 +1,2365 @@
+{
+  "acceptance_coverage": [
+    {
+      "criterion": "A registered reference inventory identifies independently verifiable fields and concrete limitations.",
+      "evidence": [
+        "field_verifiability",
+        "sources[].fields",
+        "sources[].limitations",
+        "unsupported_fields",
+        "instrument_identity_vs_function",
+        "docs/evaluation/automatic-reference-inventory-v1.md"
+      ],
+      "id": "AC1",
+      "status": "met"
+    },
+    {
+      "criterion": "Every proposed source has an access/license/provenance disposition; no unavailable source is treated as acquired.",
+      "evidence": [
+        "sources[].access",
+        "sources[].license",
+        "sources[].provenance",
+        "sources[].disposition",
+        "controls[].acquisition_required",
+        "controls[].license_dependency",
+        "resource_estimates.renderers"
+      ],
+      "id": "AC2",
+      "status": "met"
+    },
+    {
+      "criterion": "Resources and decisions needed for protocol freeze are enumerated.",
+      "evidence": [
+        "resource_estimates.sets",
+        "resource_estimates.totals",
+        "resource_estimates.held_out_grouping",
+        "resource_estimates.instrument_coverage",
+        "resource_estimates.renderers",
+        "resource_estimates.budget",
+        "decisions_needed"
+      ],
+      "id": "AC3",
+      "status": "met"
+    }
+  ],
+  "audit_id": "automatic-reference-audit-v1",
+  "controls": [
+    {
+      "acquisition_required": false,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "exact click sample positions",
+          "duration",
+          "construction tempo"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "channels": 2,
+        "click": "single-sample impulse at round(60/BPM * sr * beat_index); amplitude 0.5; no dither",
+        "duration": "round(duration_seconds * sr) frames",
+        "durations_seconds": [
+          2,
+          5,
+          10,
+          20
+        ],
+        "expected_onset_times": "beat_index * 60/BPM",
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "storage_format": "PCM16 WAV",
+        "tempos_bpm": [
+          60,
+          80,
+          100,
+          120,
+          140,
+          180
+        ]
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "key": "not_requested",
+        "musical_role": "not_applicable",
+        "onset_times": "supported",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_constructed": "supported"
+      },
+      "id": "click-exact-tempo",
+      "kind": "deterministic_control",
+      "license_dependency": "none; project-generated",
+      "limitations": [
+        "Quarter-note clicks can be estimated at half/double tempo; report both.",
+        "No acoustic instrument identity.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "timing-controls",
+      "status": "proposed_not_rendered",
+      "title": "Exact-tempo quarter-note click trains"
+    },
+    {
+      "acquisition_required": false,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "exact click sample positions",
+          "duration",
+          "construction tempo"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "channels": 2,
+        "durations_seconds": [
+          2,
+          5,
+          10,
+          20
+        ],
+        "expected_onset_times": "subdivision_index * 30/BPM",
+        "pattern": "downbeat accent 0.9; offbeat 0.35; eighth-note grid",
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "storage_format": "PCM16 WAV",
+        "tempos_bpm": [
+          60,
+          80,
+          100,
+          120,
+          140,
+          180
+        ]
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "key": "not_requested",
+        "musical_role": "not_applicable",
+        "onset_times": "supported",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_constructed": "supported"
+      },
+      "id": "click-accent-subdivision",
+      "kind": "deterministic_control",
+      "license_dependency": "none; project-generated",
+      "limitations": [
+        "Accent pattern is a construction choice, not a perceptual ground truth.",
+        "Half/double ambiguity must remain visible.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "timing-controls",
+      "status": "proposed_not_rendered",
+      "title": "Accented eighth-note subdivision click trains"
+    },
+    {
+      "acquisition_required": false,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "constructed waveforms",
+          "duration",
+          "expected undefined/ambiguous states"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "cases": [
+          "silence at 2/10/20 s",
+          "sine 220/440/880 Hz at 10 s",
+          "white noise at 10 s with fixed seeds",
+          "DC offset at 10 s",
+          "clipped square at 10 s",
+          "linear tempo ramp at 10 s",
+          "swing ratios at 10 s",
+          "half/double accent ambiguity at 10 s"
+        ],
+        "channels": 2,
+        "count": 24,
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "storage_format": "PCM16 WAV"
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "key": "not_requested",
+        "musical_role": "not_applicable",
+        "onset_times": "supported_for_constructed_cases",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_constructed": "not_supported_for_ambiguous_cases"
+      },
+      "id": "timing-edge-cases",
+      "kind": "deterministic_control",
+      "license_dependency": "none; project-generated",
+      "limitations": [
+        "Ramp/swing/silence/noise have no single ground-truth BPM; report expected undefined/ambiguous states.",
+        "These cases test failure handling, not accuracy.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "timing-controls",
+      "status": "proposed_not_rendered",
+      "title": "Silence, sustained tone, noise, DC, clipping, ramp, swing and ambiguity controls"
+    },
+    {
+      "acquisition_required": false,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "MIDI program/notes/ticks/tempo map"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "articulations": [
+          "staccato",
+          "legato"
+        ],
+        "count": 96,
+        "durations_seconds": [
+          5,
+          10
+        ],
+        "expected_fields": "program, channel, note number, velocity, onset tick, duration tick, tempo map",
+        "midi_format": "SMF format 0/1 with tempo meta events; exact tick positions",
+        "programs_per_role": 2,
+        "roles": [
+          "bass",
+          "drums",
+          "keys",
+          "lead"
+        ],
+        "tempos_bpm": [
+          80,
+          110,
+          140
+        ]
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_requested",
+        "musical_role": "not_supported",
+        "onset_times": "supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_constructed": "supported"
+      },
+      "id": "midi-note-events",
+      "kind": "deterministic_control",
+      "license_dependency": "none; project-generated MIDI",
+      "limitations": [
+        "MIDI program is identity metadata, not acoustic timbre or perceived role.",
+        "No MIDI files or renderer are installed yet.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "midi-additive-controls",
+      "status": "proposed_not_rendered",
+      "title": "Programmatic MIDI note-event controls"
+    },
+    {
+      "acquisition_required": false,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "synthesis template parameters",
+          "duration",
+          "tempo map"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "channels": 2,
+        "registers": 4,
+        "renderer": "project Python/numpy additive synthesizer",
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "storage_format": "PCM16 WAV",
+        "template_examples": [
+          "sine",
+          "saw-like",
+          "square-like",
+          "triangle-like",
+          "odd harmonics",
+          "even harmonics",
+          "formant-like",
+          "noise-envelope"
+        ],
+        "templates": 8
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_requested",
+        "musical_role": "not_supported",
+        "onset_times": "supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_constructed": "supported"
+      },
+      "id": "midi-additive-render",
+      "kind": "deterministic_control",
+      "license_dependency": "none; project code and numpy",
+      "limitations": [
+        "Synthetic harmonic templates are not acoustic instruments.",
+        "Perceived timbre remains unsupported; only spectral construction is known.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "midi-additive-controls",
+      "status": "proposed_not_rendered",
+      "title": "Additive synthesis rendering of MIDI controls (no external asset)"
+    },
+    {
+      "acquisition_required": true,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "renderer identity",
+          "MIDI events",
+          "duration",
+          "tempo map"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "channels": 2,
+        "count": 96,
+        "renderer": "FluidSynth (not installed)",
+        "sample_rates_hz": [
+          44100,
+          48000
+        ],
+        "soundfont": "not selected",
+        "storage_format": "PCM16 WAV"
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_requested",
+        "musical_role": "not_supported",
+        "onset_times": "supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_constructed": "supported"
+      },
+      "id": "midi-fluidsynth-render",
+      "kind": "deterministic_control",
+      "license_dependency": "FluidSynth LGPL-2.1-or-later + SoundFont license review",
+      "limitations": [
+        "Requires installing FluidSynth and acquiring a licensed SoundFont.",
+        "A SoundFont program still does not prove perceived role or timbre.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "midi-fluidsynth-controls",
+      "status": "proposed_requires_decision",
+      "title": "FluidSynth + SoundFont rendering of MIDI controls (optional)"
+    },
+    {
+      "acquisition_required": false,
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "stem identities",
+          "gains",
+          "duration",
+          "alignment"
+        ],
+        "statement": "Construction establishes physical/timing facts only; it does not establish perceptual role, timbre or quality."
+      },
+      "construction": {
+        "count": 24,
+        "durations_seconds": [
+          10
+        ],
+        "gains_db": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -6
+          ],
+          [
+            -6,
+            0
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "pairs": [
+          [
+            "bass",
+            "drums"
+          ],
+          [
+            "keys",
+            "lead"
+          ]
+        ],
+        "storage_format": "PCM16 WAV",
+        "tempos_bpm": [
+          80,
+          110,
+          140
+        ]
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "key": "not_requested",
+        "mixture_composition": "supported",
+        "musical_role": "not_supported",
+        "onset_times": "supported",
+        "perceived_timbre": "not_supported",
+        "perceptual_mixture_audibility": "not_supported"
+      },
+      "id": "mixture-controls",
+      "kind": "deterministic_control",
+      "license_dependency": "none; project-generated stems",
+      "limitations": [
+        "Known gains do not establish perceptual audibility or separation.",
+        "Mixture controls are application diagnostics, not musical accuracy.",
+        "Construction establishes physical/timing facts only; no perceptual role, timbre or quality claim is established."
+      ],
+      "resource_set": "mixture-controls",
+      "status": "proposed_not_rendered",
+      "title": "Known-gain two-stem mixture controls"
+    }
+  ],
+  "created": "2026-11-10",
+  "decisions_needed": [
+    {
+      "blocking": true,
+      "default_if_unresolved": "Report only duration and constructed-control tempo as supported; keep role/timbre/key unresolved.",
+      "id": "D1",
+      "options": [
+        "duration + constructed tempo + instrument identity; role/timbre unsupported",
+        "add annotated FSLD tempo as reference-domain only",
+        "exclude all reference-domain annotations"
+      ],
+      "owner_task": "TASK-041",
+      "question": "Which fields are eligible for claims: duration, constructed tempo, annotated reference-domain tempo, instrument identity, or none for role/timbre?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "Click + additive MIDI; do not install or acquire a SoundFont.",
+      "id": "D2",
+      "options": [
+        "click + additive MIDI (no acquisition)",
+        "click + FluidSynth + licensed SoundFont (requires acquisition/installation)",
+        "click only"
+      ],
+      "owner_task": "TASK-041",
+      "question": "Which control construction and renderer are approved: click controls, additive MIDI rendering, or FluidSynth + licensed SoundFont?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "None; no external acquisition without explicit user approval.",
+      "id": "D3",
+      "options": [
+        "none; use existing local sources and constructed controls",
+        "Song Describer only (CLAP reference-domain captions)",
+        "Groove MIDI only (drum tempo/onset)",
+        "NSynth only (instrument identity)"
+      ],
+      "owner_task": "TASK-041",
+      "question": "Should any external source be acquired (Song Describer, Groove MIDI, NSynth, MedleyDB audio, MusicCaps)?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "Use 120/96/24/192 and group by source recording/family; no outcome-selected subsets.",
+      "id": "D4",
+      "options": [
+        "120 timing + 96 MIDI + 24 mixture + 192 existing; group by source/family",
+        "reduce to 60 timing + 48 MIDI + 12 mixture",
+        "expand with external source if approved"
+      ],
+      "owner_task": "TASK-041",
+      "question": "What sample sizes and held-out grouping freeze?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "Exact duration/constructed BPM; \u00b14% only for FSLD annotations; descriptive CLAP ranks/margins; group-aware uncertainty.",
+      "id": "D5",
+      "options": [
+        "exact duration; exact constructed BPM; FSLD BPM tolerance \u00b14% reference-domain only; CLAP rank/margin descriptive; grouped uncertainty",
+        "stricter exact-only for all BPM",
+        "add confidence intervals by source group"
+      ],
+      "owner_task": "TASK-041",
+      "question": "What metrics, tolerances and uncertainty method are frozen?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "< 30 min CPU and < 600 MB new storage; no GPU; no external acquisition.",
+      "id": "D6",
+      "options": [
+        "< 30 min CPU and < 600 MB new storage; no GPU",
+        "< 60 min CPU and < 1 GB",
+        "include external source acquisition"
+      ],
+      "owner_task": "TASK-041",
+      "question": "What runtime and storage budget is approved?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "Disclose CLAP pretraining/shared representation, prompt-label intent, prior outcome inspection and domain separation.",
+      "id": "D7",
+      "options": [
+        "CLAP pretraining and shared representation disclosed; prompt labels not truth; existing outcomes inspected; reference-domain vs generated-domain separated",
+        "exclude CLAP-based role/timbre analysis entirely"
+      ],
+      "owner_task": "TASK-041",
+      "question": "What contamination/independence statement is frozen?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "Explicit unresolved status with reason; never force labels or drop failures.",
+      "id": "D8",
+      "options": [
+        "explicit unresolved status with reason; no forced labels",
+        "omit unsupported fields from reports"
+      ],
+      "owner_task": "TASK-041",
+      "question": "How are unsupported fields reported?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "No approvals; local-only audit and controls.",
+      "id": "D9",
+      "options": [
+        "no approvals; local-only",
+        "approve specific sources/assets after license review"
+      ],
+      "owner_task": "TASK-041/user",
+      "question": "Are any access/license approvals granted for external sources, FluidSynth or a SoundFont?"
+    },
+    {
+      "blocking": true,
+      "default_if_unresolved": "Use the recorded local pins; any change invalidates comparability.",
+      "id": "D10",
+      "options": [
+        "Python 3.12.14; librosa 0.11.0; numpy 1.26.4; soundfile 0.13.1; CLAP checkpoint fae3e9c...; CPU",
+        "different approved pins"
+      ],
+      "owner_task": "TASK-041",
+      "question": "Which environment and implementation pins are frozen?"
+    }
+  ],
+  "field_verifiability": [
+    {
+      "claim_status": "supported",
+      "field": "file_integrity",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Integrity does not establish musical correctness or annotation validity.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "SHA-256 / decode / PCM",
+      "verification_method": "Hash the exact byte snapshot, decode it, and validate finite PCM and container metadata."
+    },
+    {
+      "claim_status": "supported",
+      "field": "duration_seconds",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Duration is a physical property, not musical quality.",
+        "Container duration metadata can differ from decoded duration.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "s",
+      "verification_method": "Decoded frame count divided by sample rate; compare with constructed duration."
+    },
+    {
+      "claim_status": "supported",
+      "field": "sample_rate_channels",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Format compliance does not establish perceptual quality.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "Hz / count",
+      "verification_method": "Container/decode metadata and frame count."
+    },
+    {
+      "claim_status": "supported_for_constructed_controls_only",
+      "field": "onset_times",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Generated audio has no independent onset ground truth.",
+        "Perceived onset timing can differ from sample-index construction.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "s",
+      "verification_method": "Construction writes exact sample indices; MIDI note events carry exact tick/time positions."
+    },
+    {
+      "claim_status": "supported_for_constructed_controls_only",
+      "field": "tempo_bpm_constructed",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Click trains can be perceived or estimated at half/double tempo; accent patterns must be reported.",
+        "Sustained/noise/ramp controls have no single ground-truth BPM.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "BPM",
+      "verification_method": "Exact click interval or MIDI tempo map written by construction."
+    },
+    {
+      "claim_status": "supported_with_limits",
+      "field": "tempo_bpm_annotated",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Annotations are not independent perceptual truth and may disagree across annotators.",
+        "FSLD eligibility is 1,816/9,486 full rows; proxy is 366/400.",
+        "Annotation tolerance and half/double conventions must be frozen before scoring.",
+        "Documented metadata only; it is not perceptual truth and no perceptual claim is established."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "documented_metadata",
+      "unit": "BPM",
+      "verification_method": "Read documented source annotations and apply the existing conservative eligibility policy."
+    },
+    {
+      "claim_status": "supported_as_intent_only",
+      "field": "tempo_bpm_requested",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Requested BPM is intent, never accuracy truth.",
+        "Documented metadata only; it is not perceptual truth and no perceptual claim is established."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "documented_metadata",
+      "unit": "BPM",
+      "verification_method": "Read the immutable generation request."
+    },
+    {
+      "claim_status": "supported_with_limits",
+      "field": "instrument_identity",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "A MIDI program does not prove an acoustic timbre or perceived role.",
+        "Source instrument labels are annotator metadata, not acoustic measurements.",
+        "Instrument identity is not musical function.",
+        "Documented metadata only; it is not perceptual truth and no perceptual claim is established."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "documented_metadata",
+      "unit": "label",
+      "verification_method": "MIDI program/channel metadata or documented source instrument labels."
+    },
+    {
+      "claim_status": "unsupported_without_listening_or_independent_annotation",
+      "field": "musical_role",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "CLAP scores are relative cosine similarities, not role truth.",
+        "Prompt labels and model agreement are not independent evidence.",
+        "Role accuracy on the 192 generated clips remains unsupported.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "bass/drums/keys/lead",
+      "verification_method": "No construction metadata or source identity proves perceived musical function."
+    },
+    {
+      "claim_status": "unsupported_without_listening",
+      "field": "perceived_timbre",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Instrument identity and MIDI program are not perceived timbre.",
+        "CLAP timbre scores are relative similarities, not calibrated labels.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "label",
+      "verification_method": "No listening or independent perceptual annotation is in scope."
+    },
+    {
+      "claim_status": "not_requested",
+      "field": "key",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Do not add an invented key requirement.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "tonic/mode",
+      "verification_method": "No key evaluation is requested by RM-004; key is not a target."
+    },
+    {
+      "claim_status": "supported_if_computed_as_application_diagnostic",
+      "field": "loop_continuity_technical",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "A technical boundary metric does not establish perceptual loop quality.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "boundary metric",
+      "verification_method": "Deterministic boundary discontinuity or click metric on decoded PCM."
+    },
+    {
+      "claim_status": "unsupported_without_listening",
+      "field": "loop_continuity_perceptual",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Report only as an explicit application diagnostic if a technical proxy is used.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "judgment",
+      "verification_method": "No listening in scope."
+    },
+    {
+      "claim_status": "unsupported_without_listening_or_validated_detector",
+      "field": "no_vocals",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Do not infer no-vocals from prompts or CLAP scores.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "boolean",
+      "verification_method": "Source metadata may indicate vocals, but it is not independent and no validated detector is adopted."
+    },
+    {
+      "claim_status": "unsupported_without_listening_or_source_separation_validation",
+      "field": "isolated_part",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Prompt labels and source metadata do not prove isolation.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "boolean",
+      "verification_method": "No validated isolation detector or independent annotation is in scope."
+    },
+    {
+      "claim_status": "supported",
+      "field": "technical_usability",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Technical usability is not musical quality.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "checks",
+      "verification_method": "Decode, finite samples, nonzero duration, channel/rate checks, clipping/DC/silence ratios."
+    },
+    {
+      "claim_status": "supported_for_constructed_mixtures_only",
+      "field": "mixture_composition",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Construction metadata does not establish perceptual audibility or separation.",
+        "Physical/construction truth only; no perceptual claim is established by this audit."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "physical_or_construction",
+      "unit": "stem/gain metadata",
+      "verification_method": "Construction records stem identities, gains and sample alignment."
+    },
+    {
+      "claim_status": "unsupported_without_listening",
+      "field": "perceptual_mixture_audibility",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Do not claim that a stem is audible or dominant from gains alone.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "judgment",
+      "verification_method": "No listening in scope."
+    },
+    {
+      "claim_status": "unsupported_without_independent_generated_domain_labels",
+      "field": "generated_domain_musical_accuracy",
+      "independent_of_assessed_model": false,
+      "independent_truth": false,
+      "limitations": [
+        "Model agreement and reference-domain accuracy do not establish generated-domain musical accuracy.",
+        "Perceptual truth is not established; physical/construction or metadata facts do not substitute for listening or independent perceptual annotation."
+      ],
+      "machine_verifiable": false,
+      "perceptual_claim_supported": false,
+      "truth_scope": "perceptual",
+      "unit": "accuracy",
+      "verification_method": "No independent generated-domain labels exist."
+    },
+    {
+      "claim_status": "supported",
+      "field": "pitch",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Pitch metadata does not establish perceived timbre or musical role.",
+        "Documented metadata only; it is not perceptual truth and no perceptual claim is established."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "documented_metadata",
+      "unit": "MIDI note",
+      "verification_method": "MIDI note number or documented source note metadata."
+    },
+    {
+      "claim_status": "supported",
+      "field": "velocity",
+      "independent_of_assessed_model": true,
+      "independent_truth": true,
+      "limitations": [
+        "Velocity metadata does not establish perceived loudness or timbre.",
+        "Documented metadata only; it is not perceptual truth and no perceptual claim is established."
+      ],
+      "machine_verifiable": true,
+      "perceptual_claim_supported": false,
+      "truth_scope": "documented_metadata",
+      "unit": "MIDI velocity",
+      "verification_method": "MIDI velocity or documented source metadata."
+    }
+  ],
+  "instrument_identity_vs_function": {
+    "consequence": "Role and timbre accuracy on the 192 generated clips remains unsupported. CLAP scores can be reported as relative similarity and robustness, not correctness. Instrument identity controls can test metadata sensitivity, not acoustic timbre.",
+    "fields_establishable_without_listening": [
+      "file_integrity",
+      "duration_seconds",
+      "sample_rate_channels",
+      "onset_times for constructed controls",
+      "tempo_bpm_constructed",
+      "instrument_identity from metadata",
+      "technical_usability",
+      "mixture_composition"
+    ],
+    "fields_not_establishable_without_listening": [
+      "musical_role",
+      "perceived_timbre",
+      "loop_continuity_perceptual",
+      "no_vocals",
+      "isolated_part",
+      "perceptual_mixture_audibility",
+      "key",
+      "generated_domain_musical_accuracy"
+    ],
+    "midi_program_does_not_establish": [
+      "acoustic timbre",
+      "perceived musical role",
+      "mixture audibility",
+      "isolation",
+      "no-vocals",
+      "loop quality",
+      "musical correctness"
+    ],
+    "midi_program_establishes": [
+      "program number",
+      "channel",
+      "note events",
+      "pitch range",
+      "velocity",
+      "tempo map",
+      "duration",
+      "onset tick positions"
+    ],
+    "statement": "A MIDI program or source instrument label establishes a documented identity, not an acoustic timbre or a perceived musical role. Construction metadata can establish physical/structural facts; it cannot establish listener-perceived function without listening or independent perceptual annotation."
+  },
+  "issue": 88,
+  "local_evidence": [
+    {
+      "bytes": 716766,
+      "id": "release-checksums",
+      "path": "data/releases/generated-192-v1/checksums.json",
+      "role": "release checksum inventory",
+      "sha256": "6b3ae1b2d334f39aca89f25e5fe9c878f3de88efcc555f8810ed86ffdef587ec"
+    },
+    {
+      "bytes": 1422199,
+      "id": "release-report",
+      "path": "data/releases/generated-192-v1/report.json",
+      "role": "combined release report",
+      "sha256": "9f766b4e14649c631f3e51e56d5881b73ae10e966e7e4768894e99c4d5a0799f"
+    },
+    {
+      "bytes": 158227,
+      "id": "release-prompt-labels",
+      "path": "data/releases/generated-192-v1/prompt-labels.json",
+      "role": "prompt-derived labels",
+      "sha256": "cd1800a9b087e1e001533558dee833ec421c8f14790cbd8cbe8910a4992d579e"
+    },
+    {
+      "bytes": 1890635,
+      "id": "fsld-full-catalog",
+      "path": "data/processed/fsld_full_catalog.csv",
+      "role": "FSLD full catalog",
+      "sha256": "427b0d0539ab8704400af3c53d42191f8492e20fb0befa8db18e2a6145e3c4fb"
+    },
+    {
+      "bytes": 102871,
+      "id": "fsld-proxy-catalog",
+      "path": "data/processed/fsld_proxy_catalog.csv",
+      "role": "FSLD proxy catalog",
+      "sha256": "525c610445f3a9798c2638ddd36902edc3e7ce960a8962548051a99f2cbb8505"
+    },
+    {
+      "bytes": 674293,
+      "id": "fsld-audit-summary",
+      "path": "data/processed/fsld_audit/summary.json",
+      "role": "FSLD audit counts and eligibility",
+      "sha256": "93241b8b4fe9bbfefe6f3e6f62c2203437e926b189d91a6dc79af7aece9f0777"
+    },
+    {
+      "bytes": 23486116,
+      "id": "openmic-metadata",
+      "path": "data/raw/openmic-2018/openmic-2018-metadata.csv",
+      "role": "OpenMIC metadata and per-track licenses",
+      "sha256": "efb8e3120c1a379e74264ceaa51c04afa94f85c64704a622b36743180ef4f1fd"
+    },
+    {
+      "bytes": 1239694,
+      "id": "openmic-aggregated-labels",
+      "path": "data/raw/openmic-2018/openmic-2018-aggregated-labels.csv",
+      "role": "OpenMIC aggregated instrument labels",
+      "sha256": "2bf15208c41324b9f73f5981be8cfdb00a190dfdff823b0bdee3e95d898dbfe1"
+    },
+    {
+      "bytes": 2282264831,
+      "id": "irmas-archive",
+      "path": "data/raw/classifier-feasibility/IRMAS-TestingData-Part1.zip",
+      "role": "IRMAS TestingData Part 1 archive",
+      "sha256": "6347b34d15f392d2d4cf989a6d2533554f8cf90ceb390f4ada208f91f21ff64d"
+    },
+    {
+      "bytes": 1081,
+      "id": "medleydb-license",
+      "path": "data/raw/medleydb-metadata-v3/LICENSE",
+      "role": "MedleyDB metadata repository license",
+      "sha256": "228c42935971f50724a7ff35887bdfbf0b5f91c281158941e081af805386f848"
+    },
+    {
+      "bytes": 2352471003,
+      "id": "clap-checkpoint",
+      "path": "data/models/clap/music_audioset_epoch_15_esc_90.14.pt",
+      "role": "pinned CLAP checkpoint",
+      "sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd"
+    },
+    {
+      "bytes": 0,
+      "id": "release-verification",
+      "path": "docs/experiments/artifacts/reference-audit-v1/release-verification.json",
+      "role": "release verification receipt; hash recorded by the inventory verifier",
+      "sha256": null
+    }
+  ],
+  "release_binding": {
+    "attempts": 192,
+    "bytes": 692252059,
+    "checksums_path": "data/releases/generated-192-v1/checksums.json",
+    "checksums_sha256": "6b3ae1b2d334f39aca89f25e5fe9c878f3de88efcc555f8810ed86ffdef587ec",
+    "files": 4258,
+    "inference_free_replay": true,
+    "measured_runtime_seconds": 37.439,
+    "original_bytes_preserved": true,
+    "package_path": "data/releases/generated-192-v1",
+    "prompt_labels_sha256": "cd1800a9b087e1e001533558dee833ec421c8f14790cbd8cbe8910a4992d579e",
+    "report_sha256": "9f766b4e14649c631f3e51e56d5881b73ae10e966e7e4768894e99c4d5a0799f",
+    "states": {
+      "usable": 192
+    },
+    "tree_bytes_including_checksums": 692968825,
+    "tree_files_including_checksums": 4259,
+    "verification_receipt": "docs/experiments/artifacts/reference-audit-v1/release-verification.json",
+    "verified": true,
+    "verifier": "python -m scripts.release_generated verify data/releases/generated-192-v1",
+    "wav_bytes": 677392896,
+    "wav_files": 192
+  },
+  "roadmap": "RM-004",
+  "schema_version": "musa-reference-inventory-1",
+  "scope": {
+    "automatic_only": true,
+    "human_listening": false,
+    "new_acquisition": false,
+    "new_inference": false,
+    "new_listener_collection": false,
+    "new_rendering": false,
+    "not_performed": [
+      "dataset download or acquisition",
+      "audio rendering",
+      "model inference",
+      "human listening",
+      "annotation collection",
+      "threshold fitting or model selection"
+    ],
+    "performed": [
+      "local file inventory",
+      "metadata and license inspection",
+      "existing release verification replay",
+      "documentation and machine-readable inventory"
+    ]
+  },
+  "sources": [
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 692252059,
+        "evidence": [
+          "docs/experiments/artifacts/reference-audit-v1/release-verification.json",
+          "data/releases/generated-192-v1/checksums.json",
+          "data/releases/generated-192-v1/report.json"
+        ],
+        "items": "192 attempts; 4,258 checksummed files; 4,259 files including checksums.json",
+        "path": "data/releases/generated-192-v1",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "file hashes",
+          "decoded duration",
+          "attempt counts",
+          "prompt labels as recorded intent"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "High for reanalysis: outcomes were already inspected; prompt labels are not independent; CLAP pretraining overlap is possible; no generated-domain reference truth exists.",
+      "disposition": "eligible_as_evaluated_material_only",
+      "domain_coverage": {
+        "attempts": 192,
+        "audio_seconds": 1920,
+        "four_seed_groups": 48,
+        "matched_template_pairs": 96,
+        "prompt_templates": [
+          "A",
+          "B"
+        ],
+        "roles": [
+          "bass",
+          "drums",
+          "keys",
+          "lead"
+        ],
+        "seeds": [
+          42,
+          43,
+          44,
+          45
+        ],
+        "tempos_bpm": [
+          80.0,
+          110.0,
+          140.0
+        ],
+        "timbres": [
+          "acoustic drum kit",
+          "electric bass",
+          "electric guitar",
+          "electronic drum kit",
+          "monophonic synthesizer",
+          "piano",
+          "synthesized bass",
+          "synthesizer pad"
+        ],
+        "usable": 192
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "not_supported",
+        "isolated_part": "not_assessed",
+        "key": "not_requested",
+        "loop_continuity_perceptual": "not_supported",
+        "loop_continuity_technical": "not_assessed",
+        "mixture_composition": "not_supported",
+        "musical_role": "not_supported",
+        "no_vocals": "not_assessed",
+        "perceived_timbre": "not_supported",
+        "technical_usability": "supported",
+        "tempo_bpm_requested": "supported_as_intent_only"
+      },
+      "id": "release-generated-192-v1",
+      "kind": "evaluation_material",
+      "license": {
+        "evidence": [
+          "docs/design/generated-release-v1.md",
+          "https://huggingface.co/stabilityai/stable-audio-3-medium",
+          "https://huggingface.co/stabilityai/stable-audio-3-medium/blob/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81/LICENSE.md",
+          "https://huggingface.co/stabilityai/stable-audio-3-medium/blob/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81/LICENSE_GEMMA.md"
+        ],
+        "license_family": "Stable Audio Community License + Gemma Terms",
+        "spdx": null,
+        "status": "local_research_only_no_public_redistribution",
+        "terms": "Generated locally with Stable Audio 3 Medium. The package is local and was not uploaded. Audio redistribution is not authorized; upstream terms remain authoritative."
+      },
+      "limitations": [
+        "Cannot establish musical role, perceived timbre, key, no-vocals, isolation or loop quality.",
+        "Duration is decoded PCM duration; BPM is an estimate compared with requested intent.",
+        "CLAP role/timbre scores are relative cosine similarities, not calibrated probabilities or accuracy.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "collection_ids": [
+          "sa3-medium-v1",
+          "sa3-expansion-v1"
+        ],
+        "generator_checkpoint_revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "origin": "MUSA RM-003 TASK-034 expanded local release",
+        "prompt_labels_sha256": "cd1800a9b087e1e001533558dee833ec421c8f14790cbd8cbe8910a4992d579e",
+        "release_checksums_sha256": "6b3ae1b2d334f39aca89f25e5fe9c878f3de88efcc555f8810ed86ffdef587ec",
+        "report_sha256": "9f766b4e14649c631f3e51e56d5881b73ae10e966e7e4768894e99c4d5a0799f",
+        "source_bundles": [
+          "data/generated/primary-v1",
+          "data/generated/expansion-v1"
+        ],
+        "verification_receipt": "docs/experiments/artifacts/reference-audit-v1/release-verification.json"
+      },
+      "title": "Expanded generated-audio local release v1 (192 attempts)",
+      "uncertainty": [
+        "Prompt-derived labels are intent, not measured or independently verified truth.",
+        "All 192 outcomes were already inspected during RM-003; reanalysis is descriptive.",
+        "No independent generated-domain labels or validation receipts exist."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 0,
+        "evidence": [
+          "docs/experiments/2026-11-09-expanded-release.md",
+          "docs/experiments/2026-11-09-generated-collection.md"
+        ],
+        "items": "48 original + 144 expansion attempts; manifests and immutable request/audio records",
+        "path": "data/generated",
+        "paths": [
+          "data/generated/primary-v1",
+          "data/generated/expansion-v1"
+        ],
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "manifest hashes",
+          "attempt counts",
+          "immutable request records"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "High for reanalysis: same prompt-derived labels and previously inspected outcomes.",
+      "disposition": "provenance_only_not_reference_truth",
+      "domain_coverage": {
+        "audio_seconds": 1920,
+        "expansion_attempts": 144,
+        "original_attempts": 48,
+        "total_attempts": 192
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "not_supported",
+        "key": "not_requested",
+        "musical_role": "not_supported",
+        "perceived_timbre": "not_supported",
+        "technical_usability": "supported",
+        "tempo_bpm_requested": "supported_as_intent_only"
+      },
+      "id": "generated-source-bundles",
+      "kind": "evaluation_material_provenance",
+      "license": {
+        "evidence": [
+          "docs/design/generated-release-v1.md"
+        ],
+        "license_family": "Stable Audio Community License + Gemma Terms",
+        "spdx": null,
+        "status": "local_research_only_no_public_redistribution",
+        "terms": "Source bundles are local and ignored by Git; no audio redistribution."
+      },
+      "limitations": [
+        "Not a reference inventory by itself; it supplies provenance for the release.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "collection_ids": [
+          "sa3-medium-v1",
+          "sa3-expansion-v1"
+        ],
+        "manifest_sha256": [
+          "3a32e4e0d212a901f2bcabff8b8175cf93781f9238cd801942be924e8f977cff",
+          "f2b55031eb1d374c6db1cc802f0f1c80a48eb29532e6c47f9b906e4f506f8f85"
+        ],
+        "note": "The release package copies manifest-bound dependencies; the source bundles remain the authoritative local provenance.",
+        "origin": "MUSA RM-003 generation and expansion collections"
+      },
+      "title": "Original and expansion generated source bundles",
+      "uncertainty": [
+        "Source-bundle integrity is established by manifests and saved evidence, not by independent labels."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 11022096148,
+        "evidence": [
+          "data/processed/fsld_audit/summary.json",
+          "data/processed/fsld_audit/input_manifest.json",
+          "docs/experiments/2026-11-05-fsld-catalog-audit.md"
+        ],
+        "items": "9,486 WAV files; 4,420 annotation records covering 2,936 sounds",
+        "path": "data/raw/fsld/full/audio",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "audio file hashes",
+          "catalog row counts",
+          "annotation eligibility counts",
+          "documented BPM/key/role metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "High for generated-domain claims: FSLD was used for retrieval development/evaluation and is not a held-out generated-domain reference; CLAP pretraining overlap is unknown.",
+      "disposition": "eligible_reference_domain_annotations_with_limits",
+      "domain_coverage": {
+        "annotation_covered": 2936,
+        "bpm_nonempty": 2932,
+        "eligible_bpm": 1816,
+        "eligible_key": 736,
+        "eligible_role": 1105,
+        "key_nonempty": 1727,
+        "proxy_full_overlap_sounds": 400,
+        "role_origins": {
+          "annotation_mapping": 2858,
+          "fallback": 1352,
+          "metadata_keyword_inference": 5276
+        },
+        "rows": 9486,
+        "within_catalog_duplicate_groups": 7
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "isolated_part": "not_assessed",
+        "key": "not_requested",
+        "loop_continuity_perceptual": "not_supported",
+        "loop_continuity_technical": "not_assessed",
+        "mixture_composition": "not_supported",
+        "musical_role": "not_independent",
+        "no_vocals": "not_assessed",
+        "onset_times": "not_supported",
+        "perceived_timbre": "not_supported",
+        "technical_usability": "supported",
+        "tempo_bpm_annotated": "supported_with_limits"
+      },
+      "id": "fsld-full",
+      "kind": "local_reference_domain_dataset",
+      "license": {
+        "evidence": [
+          "docs/datasets/fsld.md",
+          "https://zenodo.org/records/3967852"
+        ],
+        "license_family": "CC0 / CC-BY (per file)",
+        "spdx": null,
+        "status": "mixed_cc0_cc_by_per_file",
+        "terms": "FSLD documentation states CC0/CC-BY; per-file license verification is required before reuse or redistribution. This audit does not redistribute audio."
+      },
+      "limitations": [
+        "Reference-domain only; cannot establish accuracy on the 192 generated clips.",
+        "BPM annotations carry source uncertainty and are not perceptual ground truth.",
+        "Role labels mix annotation mapping, fallback and metadata keyword inference.",
+        "Key is annotated but not requested by RM-004; it is not an evaluation target.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "annotated_sounds": 2936,
+        "archive_annotation_records": 4420,
+        "archive_audio_members": 9486,
+        "audit_summary_sha256": "93241b8b4fe9bbfefe6f3e6f62c2203437e926b189d91a6dc79af7aece9f0777",
+        "catalog_sha256": "427b0d0539ab8704400af3c53d42191f8492e20fb0befa8db18e2a6145e3c4fb",
+        "origin": "Freesound Loop Dataset, Zenodo record 3967852",
+        "unannotated_sounds": 6550
+      },
+      "title": "Freesound Loop Dataset full library (FSLD/FSL10K)",
+      "uncertainty": [
+        "Annotations are source metadata, not independently validated musical correctness.",
+        "Only 1,816/9,486 rows have eligible BPM and 1,105/9,486 have eligible role under fsld-conservative-1.",
+        "Single-annotator counts, tied votes, any-tempo flags and keyword/fallback roles remain.",
+        "Byte duplicates do not establish perceptual equivalence."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 449745014,
+        "evidence": [
+          "data/processed/fsld_proxy_catalog.csv",
+          "data/processed/fsld_audit/summary.json"
+        ],
+        "items": "400 WAV files; all 400 annotation-covered",
+        "path": "data/raw/fsld/proxy/audio",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "audio file hashes",
+          "catalog row counts",
+          "annotation eligibility counts",
+          "documented BPM/key/role metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "High for generated-domain claims: proxy was used throughout RM-001; not a held-out reference.",
+      "disposition": "eligible_reference_domain_annotations_with_limits",
+      "domain_coverage": {
+        "annotation_covered": 400,
+        "bpm_nonempty": 400,
+        "eligible_bpm": 366,
+        "eligible_key": 227,
+        "eligible_role": 343,
+        "key_nonempty": 302,
+        "role_origins": {
+          "annotation_mapping": 400
+        },
+        "rows": 400
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_requested",
+        "musical_role": "not_independent",
+        "perceived_timbre": "not_supported",
+        "technical_usability": "supported",
+        "tempo_bpm_annotated": "supported_with_limits"
+      },
+      "id": "fsld-proxy",
+      "kind": "local_reference_domain_dataset",
+      "license": {
+        "evidence": [
+          "docs/datasets/fsld.md",
+          "https://zenodo.org/records/3967852"
+        ],
+        "license_family": "CC0 / CC-BY (per file)",
+        "spdx": null,
+        "status": "mixed_cc0_cc_by_per_file",
+        "terms": "Same FSLD per-file license requirement as the full library; no redistribution."
+      },
+      "limitations": [
+        "Reference-domain only; not independent of MUSA retrieval development.",
+        "Not a generated-domain accuracy reference.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "catalog_sha256": "525c610445f3a9798c2638ddd36902edc3e7ce960a8962548051a99f2cbb8505",
+        "origin": "FSLD proxy subset of the full library"
+      },
+      "title": "Freesound Loop Dataset 400-loop proxy",
+      "uncertainty": [
+        "Proxy labels are annotation-based; they were used in RM-001 development and evaluation.",
+        "Eligibility excludes some annotated rows; 366/400 BPM and 343/400 role are eligible."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 2623376754,
+        "evidence": [
+          "data/raw/openmic-2018/openmic-2018-metadata.csv",
+          "data/raw/openmic-2018/openmic-2018-aggregated-labels.csv",
+          "data/raw/openmic-2018/openmic-2018-v1.0.0.tgz"
+        ],
+        "items": "2.44 GiB archive; 982 extracted OGG clips; 20,000 metadata rows; 20 instrument classes",
+        "path": "data/raw/openmic-2018",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "archive hash",
+          "metadata rows",
+          "instrument label metadata",
+          "per-track license metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Unknown: OpenMIC was used in classifier feasibility; CLAP pretraining overlap is not established. Instrument identity does not establish role or timbre.",
+      "disposition": "instrument_identity_only_not_role_tempo",
+      "domain_coverage": {
+        "extracted_audio": 982,
+        "instrument_classes": 20,
+        "instruments": [
+          "accordion",
+          "banjo",
+          "bass",
+          "cello",
+          "clarinet",
+          "cymbals",
+          "drums",
+          "flute",
+          "guitar",
+          "mallet_percussion",
+          "mandolin",
+          "organ",
+          "piano",
+          "saxophone",
+          "synthesizer",
+          "trombone",
+          "trumpet",
+          "ukulele",
+          "violin",
+          "voice"
+        ],
+        "metadata_rows": 20000,
+        "unique_album_ids": 8672,
+        "unique_track_ids": 20000
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "onset_times": "not_supported",
+        "perceived_timbre": "not_supported",
+        "technical_usability": "supported",
+        "tempo_bpm_annotated": "not_supported"
+      },
+      "id": "openmic-2018",
+      "kind": "local_instrument_identity_dataset",
+      "license": {
+        "evidence": [
+          "data/raw/openmic-2018/openmic-2018-metadata.csv"
+        ],
+        "license_family": "mixed Creative Commons per track",
+        "spdx": null,
+        "status": "per_track_mixed_cc",
+        "terms": "20,000 metadata rows contain 82 distinct license titles; 318 rows are CC0 or public domain. Many tracks are NC/ND/NC-SA and cannot be redistributed. Local research use only."
+      },
+      "limitations": [
+        "Cannot establish bass/drums/keys/lead musical function.",
+        "Cannot establish tempo or generated-domain accuracy.",
+        "Per-track licenses prevent blanket redistribution.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "aggregated_labels_sha256": "2bf15208c41324b9f73f5981be8cfdb00a190dfdff823b0bdee3e95d898dbfe1",
+        "archive_sha256": "cb6831f7fb2bfc6653f187a5dc9255f147eda6e48f570d6f43382587888a0cc6",
+        "cc0_or_public_domain_rows": 318,
+        "metadata_sha256": "efb8e3120c1a379e74264ceaa51c04afa94f85c64704a622b36743180ef4f1fd",
+        "origin": "OpenMIC-2018 v1.0.0 (FMA-derived)",
+        "unique_license_titles": 82
+      },
+      "title": "OpenMIC-2018 instrument recognition dataset",
+      "uncertainty": [
+        "Instrument labels are annotator-derived identities, not acoustic timbre or musical function.",
+        "Per-track licenses vary; redistribution is not available for most tracks.",
+        "The local extracted subset is 982 clips, not the full 20,000."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 2282264831,
+        "evidence": [
+          "data/raw/classifier-feasibility/IRMAS-TestingData-Part1.zip",
+          "data/raw/classifier-feasibility/prepare.log"
+        ],
+        "items": "2.13 GiB archive; 807 WAV members; 86 extracted WAV clips",
+        "path": "data/raw/classifier-feasibility/IRMAS-TestingData-Part1.zip",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "archive hash",
+          "WAV member count",
+          "instrument label metadata",
+          "license terms"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Unknown: IRMAS was used in classifier feasibility; CLAP pretraining overlap is not established. Instrument identity does not establish role or timbre.",
+      "disposition": "instrument_identity_only_not_role_tempo",
+      "domain_coverage": {
+        "excerpt_seconds": "5-20",
+        "extracted_audio": 86,
+        "instrument_classes": 11,
+        "instruments": [
+          "cello",
+          "clarinet",
+          "flute",
+          "acoustic guitar",
+          "electric guitar",
+          "organ",
+          "piano",
+          "saxophone",
+          "trumpet",
+          "violin",
+          "human singing voice"
+        ],
+        "wav_members": 807
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "onset_times": "not_supported",
+        "perceived_timbre": "not_supported",
+        "technical_usability": "supported",
+        "tempo_bpm_annotated": "not_supported"
+      },
+      "id": "irmas-part1",
+      "kind": "local_instrument_identity_dataset",
+      "license": {
+        "evidence": [
+          "IRMAS-TestingData-Part1/README.txt inside the archive"
+        ],
+        "license_family": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0",
+        "spdx": [
+          "CC-BY-NC-SA-3.0"
+        ],
+        "status": "cc_by_nc_sa_3_0",
+        "terms": "Free for non-commercial use only; no redistribution and no modification. Local research use only."
+      },
+      "limitations": [
+        "Cannot establish bass/drums/keys/lead musical function.",
+        "Cannot establish tempo or generated-domain accuracy.",
+        "Non-commercial, no-redistribution, no-modification terms.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "archive_sha256": "6347b34d15f392d2d4cf989a6d2533554f8cf90ceb390f4ada208f91f21ff64d",
+        "origin": "IRMAS testing data, Part 1 (Bosch et al., ISMIR 2012)",
+        "readme_sha256": "db7122bb9406b03b69bd46f0066f8a0c1163d933858bf699db35f571308ec14b"
+      },
+      "title": "IRMAS TestingData Part 1",
+      "uncertainty": [
+        "Predominant instrument labels; multiple instruments may be present.",
+        "No bass or percussion classes; not a role reference.",
+        "Only 86 of 807 archive excerpts are extracted locally."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 885028,
+        "evidence": [
+          "data/raw/medleydb-metadata-v3/medleydb/data/Metadata",
+          "data/raw/medleydb-metadata-v3/LICENSE"
+        ],
+        "items": "330 YAML metadata files",
+        "path": "data/raw/medleydb-metadata-v3/medleydb/data/Metadata",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "metadata file hashes",
+          "stem/instrument metadata",
+          "license metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Not applicable locally: no audio and no tempo annotations; no generated-domain use.",
+      "disposition": "metadata_only_not_sufficient",
+      "domain_coverage": {
+        "audio_access": "restricted Zenodo request",
+        "audio_acquired": false,
+        "metadata_files": 330,
+        "tempo_field_present": false
+      },
+      "fields": {
+        "duration_seconds": "not_supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "onset_times": "not_supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_annotated": "not_supported"
+      },
+      "id": "medleydb-metadata-v3",
+      "kind": "local_metadata_only",
+      "license": {
+        "evidence": [
+          "data/raw/medleydb-metadata-v3/LICENSE",
+          "https://zenodo.org/records/1649325"
+        ],
+        "license_family": "MIT metadata repository; CC BY-NC-SA 4.0 dataset audio",
+        "spdx": [
+          "MIT",
+          "CC-BY-NC-SA-4.0"
+        ],
+        "status": "metadata_mit_audio_cc_by_nc_sa_4_0",
+        "terms": "The metadata repository is MIT-licensed. MedleyDB audio is restricted to non-commercial research use under CC BY-NC-SA 4.0 and requires a Zenodo access request. Audio is not acquired locally."
+      },
+      "limitations": [
+        "Cannot support duration, tempo, role or timbre evaluation without acquiring audio and verifying annotations.",
+        "Audio access is restricted and non-commercial.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "metadata_files": 330,
+        "metadata_manifest_sha256": "c4da634ff7cb5698de8f35c7d2475bc0d4ca0142da3a6135dcbc37c23b9d16af",
+        "origin": "marl/medleydb metadata v3; MedleyDB audio Zenodo 1649325"
+      },
+      "title": "MedleyDB metadata v3",
+      "uncertainty": [
+        "The local metadata has no tempo field.",
+        "Audio is not acquired; no audio-based validation is possible from this source alone.",
+        "Instrument/stem metadata is identity metadata, not perceived timbre."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 415502011,
+        "evidence": [
+          "data/raw/medleydb-strings-v3/MedleyDB_Sample.tar.gz",
+          "data/raw/medleydb-strings-v3/audit.log"
+        ],
+        "items": "42 WAV files from two tracks plus annotations",
+        "path": "data/raw/medleydb-strings-v3/MedleyDB_Sample.tar.gz",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "sample archive hash",
+          "WAV count",
+          "track count"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Low local use; not a proposed evaluation source.",
+      "disposition": "screened_out_partial_sample",
+      "domain_coverage": {
+        "tempo_annotations_present": false,
+        "tracks": 2,
+        "wav_files": 42
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_annotated": "not_supported"
+      },
+      "id": "medleydb-sample",
+      "kind": "local_partial_audio",
+      "license": {
+        "evidence": [
+          "https://zenodo.org/records/1649325"
+        ],
+        "license_family": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+        "spdx": [
+          "CC-BY-NC-SA-4.0"
+        ],
+        "status": "cc_by_nc_sa_4_0",
+        "terms": "MedleyDB audio is restricted to non-commercial research use; no redistribution. Sample archive only."
+      },
+      "limitations": [
+        "Too small and incomplete for reference evaluation; excluded from proposed sources.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "archive_sha256": "603fa6cc6fc8d6dd0f5ffcc5bd97b8b2c74820e2498b1e44a285308e772d7910",
+        "origin": "MedleyDB sample archive",
+        "tracks": 2,
+        "wav_files": 42
+      },
+      "title": "MedleyDB sample archive (two tracks)",
+      "uncertainty": [
+        "Two tracks are not representative of MedleyDB or generated audio.",
+        "No tempo annotations in the local sample."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 2352471003,
+        "evidence": [
+          "src/musa/retrieval/clap.py",
+          "docs/design/clap-candidate-v1.md"
+        ],
+        "items": "one checkpoint file",
+        "path": "data/models/clap/music_audioset_epoch_15_esc_90.14.pt",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "checkpoint hash",
+          "configuration metadata",
+          "runtime metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "High: pretrained on AudioSet/LAION; shared representation with retrieval; no independent generated-domain labels.",
+      "disposition": "implementation_reference_not_ground_truth",
+      "domain_coverage": {
+        "checkpoint_bytes": 2352471003,
+        "device": "cpu for recorded assessment",
+        "embedding_dimensions": 512
+      },
+      "fields": {
+        "duration_seconds": "not_applicable",
+        "instrument_identity": "not_applicable",
+        "key": "not_ground_truth",
+        "musical_role": "not_ground_truth",
+        "perceived_timbre": "not_ground_truth",
+        "tempo_bpm_annotated": "not_applicable"
+      },
+      "id": "clap-checkpoint",
+      "kind": "implementation_assessor",
+      "license": {
+        "evidence": [
+          "https://huggingface.co/api/models/lukewys/laion_clap",
+          ".venv/lib/python3.12/site-packages/laion_clap-1.1.6.dist-info/licenses/LICENSE"
+        ],
+        "license_family": "CC0 1.0",
+        "spdx": [
+          "CC0-1.0"
+        ],
+        "status": "cc0_1_0",
+        "terms": "Hugging Face model card declares CC0-1.0; the local laion-clap package license file is CC0-1.0. No checkpoint is included in the release."
+      },
+      "limitations": [
+        "Cannot establish role or timbre correctness by itself.",
+        "Model agreement is not independent evidence.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "checkpoint_revision": "b3708341862f581175dba5c356a4ebf74a9b6651",
+        "checkpoint_sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd",
+        "origin": "lukewys/laion_clap checkpoint; LAION-AI/CLAP source",
+        "source_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+        "tokenizer_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b"
+      },
+      "title": "Pinned LAION-CLAP music checkpoint",
+      "uncertainty": [
+        "CLAP scores are relative cosine similarities, not calibrated probabilities or ground truth.",
+        "The encoder was pretrained on AudioSet/LAION; reference-source overlap is not established.",
+        "The same representation is used for retrieval and role/timbre scoring; it is not independent."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 31591870956,
+        "evidence": [
+          "docs/design/audio-generation-v1.md",
+          "docs/experiments/2026-11-09-expanded-release.md"
+        ],
+        "items": "gated model snapshot and components (local tree)",
+        "path": "data/models/stable-audio-3",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "checkpoint path/size",
+          "license metadata",
+          "generation provenance"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Generator training data is not a reference; no generated-domain truth.",
+      "disposition": "generator_provenance_not_reference",
+      "domain_coverage": {
+        "gated": true,
+        "local_bytes": 31591870956,
+        "parameters": "2.3B F32"
+      },
+      "fields": {
+        "duration_seconds": "not_applicable",
+        "instrument_identity": "not_applicable",
+        "key": "not_applicable",
+        "musical_role": "not_applicable",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_annotated": "not_applicable"
+      },
+      "id": "stable-audio-checkpoint",
+      "kind": "generator_provenance",
+      "license": {
+        "evidence": [
+          "https://huggingface.co/stabilityai/stable-audio-3-medium",
+          "https://huggingface.co/stabilityai/stable-audio-3-medium/blob/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81/LICENSE.md",
+          "https://huggingface.co/stabilityai/stable-audio-3-medium/blob/d4d3579395a8ac0df4ab13b5b1d7138ce7290f81/LICENSE_GEMMA.md"
+        ],
+        "license_family": "Stable Audio Community License + Gemma Terms",
+        "spdx": null,
+        "status": "stable_audio_community_license_plus_gemma_terms",
+        "terms": "Gated model terms include the Stability AI Community License, acceptable-use policy and Gemma Terms. Research use is provided for in the Community License; no model weights are included in the release."
+      },
+      "limitations": [
+        "Not a reference source; listed to bind release provenance and terms.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "origin": "stabilityai/stable-audio-3-medium",
+        "revision": "d4d3579395a8ac0df4ab13b5b1d7138ce7290f81",
+        "role": "generator only; not a reference source"
+      },
+      "title": "Pinned Stable Audio 3 Medium checkpoint",
+      "uncertainty": [
+        "Generator training data and model behavior do not provide reference truth.",
+        "Generated outputs were already inspected; no independent labels."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": false,
+        "bytes": 0,
+        "evidence": [
+          "docs/design/acoustic-descriptors-v1.md",
+          "src/musa/retrieval/acoustics.py"
+        ],
+        "items": "installed Python package",
+        "path": ".venv/lib/python3.12/site-packages/librosa",
+        "status": "available_local"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "version",
+          "implementation hash"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Not applicable: implementation only.",
+      "disposition": "implementation_reference",
+      "domain_coverage": {
+        "version": "0.11.0"
+      },
+      "fields": {
+        "duration_seconds": "not_applicable",
+        "instrument_identity": "not_applicable",
+        "key": "not_applicable",
+        "musical_role": "not_applicable",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_annotated": "not_applicable"
+      },
+      "id": "librosa",
+      "kind": "implementation_reference",
+      "license": {
+        "evidence": [
+          "pyproject.toml"
+        ],
+        "license_family": "ISC",
+        "spdx": [
+          "ISC"
+        ],
+        "status": "isc",
+        "terms": "Installed dependency; see package metadata."
+      },
+      "limitations": [
+        "Not a reference source; listed to bind implementation provenance.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "origin": "librosa 0.11.0",
+        "version": "0.11.0"
+      },
+      "title": "Librosa 0.11.0 analysis implementation",
+      "uncertainty": [
+        "Implementation version is pinned; numerical behavior is not a reference label."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": true,
+        "bytes": 0,
+        "evidence": [
+          "https://github.com/FluidSynth/fluidsynth"
+        ],
+        "items": "not installed",
+        "path": null,
+        "status": "not_installed"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "license metadata",
+          "installation status"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Not applicable: renderer only; no reference truth.",
+      "disposition": "not_acquired_pending_decision",
+      "domain_coverage": {
+        "installed": false,
+        "soundfont_installed": false
+      },
+      "fields": {
+        "duration_seconds": "not_applicable",
+        "instrument_identity": "not_applicable",
+        "key": "not_applicable",
+        "musical_role": "not_applicable",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_annotated": "not_applicable"
+      },
+      "id": "fluidsynth",
+      "kind": "renderer_candidate",
+      "license": {
+        "evidence": [
+          "https://raw.githubusercontent.com/FluidSynth/fluidsynth/master/LICENSE"
+        ],
+        "license_family": "GNU Lesser General Public License 2.1",
+        "spdx": [
+          "LGPL-2.1-or-later"
+        ],
+        "status": "lgpl_2_1_or_later",
+        "terms": "FluidSynth is LGPL-2.1-or-later. A SoundFont asset is a separate licensed work and is not selected or acquired."
+      },
+      "limitations": [
+        "No local installation; no SoundFont; no MIDI rendering performed.",
+        "Requires TASK-041 decision and user approval before acquisition/installation.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "origin": "FluidSynth project",
+        "version": "not installed"
+      },
+      "title": "FluidSynth MIDI renderer (candidate)",
+      "uncertainty": [
+        "Renderer installation and SoundFont licensing are unresolved."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": true,
+        "bytes": 0,
+        "evidence": [],
+        "items": "not selected",
+        "path": null,
+        "status": "not_acquired"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "selection status"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Not applicable: renderer asset only.",
+      "disposition": "not_acquired_pending_license_review",
+      "domain_coverage": {
+        "acquired": false,
+        "selected": false
+      },
+      "fields": {
+        "duration_seconds": "not_applicable",
+        "instrument_identity": "not_applicable",
+        "key": "not_applicable",
+        "musical_role": "not_applicable",
+        "perceived_timbre": "not_applicable",
+        "tempo_bpm_annotated": "not_applicable"
+      },
+      "id": "soundfont-asset",
+      "kind": "renderer_asset_candidate",
+      "license": {
+        "evidence": [],
+        "license_family": "unknown until selected",
+        "spdx": null,
+        "status": "not_selected_unverified",
+        "terms": "No SoundFont is installed or acquired. Candidate assets have different licenses; TASK-041 must select and verify one before acquisition."
+      },
+      "limitations": [
+        "Not treated as acquired; no audio was rendered.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "origin": "not selected"
+      },
+      "title": "SoundFont asset for MIDI rendering (candidate)",
+      "uncertainty": [
+        "License and provenance are unknown until a specific asset is selected."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": true,
+        "bytes": 2939484,
+        "evidence": [
+          "https://www.kaggle.com/datasets/googleai/musiccaps"
+        ],
+        "items": "5,521 caption/aspect pairs; audio not included in the Kaggle text release",
+        "path": null,
+        "status": "not_acquired"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "dataset metadata",
+          "license metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Very high: MusicCaps is derived from AudioSet, which is part of CLAP pretraining; evaluation would be contaminated.",
+      "disposition": "rejected_contamination_and_access",
+      "domain_coverage": {
+        "audio_access": "YouTube/AudioSet",
+        "clips": 5521,
+        "text_only": true
+      },
+      "fields": {
+        "duration_seconds": "not_supported",
+        "instrument_identity": "not_supported",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_annotated": "not_supported"
+      },
+      "id": "musiccaps",
+      "kind": "external_candidate",
+      "license": {
+        "evidence": [
+          "https://www.kaggle.com/api/v1/datasets/view/googleai/musiccaps"
+        ],
+        "license_family": "CC BY-SA 4.0 (captions); audio subject to upstream rights",
+        "spdx": [
+          "CC-BY-SA-4.0"
+        ],
+        "status": "cc_by_sa_4_0_descriptions",
+        "terms": "Kaggle dataset license is CC BY-SA 4.0 for the text release. The 5,521 clips are from AudioSet/YouTube; audio is not redistributed and access is not equivalent to a local licensed corpus."
+      },
+      "limitations": [
+        "Rejected for this audit: contamination and non-local audio access.",
+        "Not acquired.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "audio_acquired": false,
+        "clips": 5521,
+        "origin": "Google MusicCaps; AudioSet-derived"
+      },
+      "title": "MusicCaps captions and AudioSet clips",
+      "uncertainty": [
+        "Audio is not included in the text release; YouTube access is not a stable local reference.",
+        "Captions describe music but are not role/tempo labels."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": true,
+        "bytes": 3300000000,
+        "evidence": [
+          "https://zenodo.org/records/10072001"
+        ],
+        "items": "706 recordings, ~1.1k captions, 3.3 GB audio",
+        "path": null,
+        "status": "not_acquired"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "dataset metadata",
+          "license metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Medium: the authors describe zero overlap with CLAP pretraining, but this is not independently verified locally; per-track licenses vary.",
+      "disposition": "not_acquired_eligible_pending_approval",
+      "domain_coverage": {
+        "audio_bytes": 3300000000,
+        "captions": "~1.1k",
+        "recordings": 706
+      },
+      "fields": {
+        "duration_seconds": "not_supported",
+        "instrument_identity": "not_supported",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_annotated": "not_supported"
+      },
+      "id": "song-describer",
+      "kind": "external_candidate",
+      "license": {
+        "evidence": [
+          "https://zenodo.org/records/10072001",
+          "https://raw.githubusercontent.com/ilaria-manco/song-describer/main/LICENSE"
+        ],
+        "license_family": "CC BY-SA 4.0 dataset; per-track licenses in audio_licenses.txt",
+        "spdx": [
+          "CC-BY-SA-4.0"
+        ],
+        "status": "cc_by_sa_4_0",
+        "terms": "Zenodo dataset is CC BY-SA 4.0; per-track audio licenses are listed separately. Not acquired."
+      },
+      "limitations": [
+        "Not acquired; requires user approval and license review.",
+        "Could support CLAP reference-domain caption/retrieval checks, not generated-domain role/timbre truth.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "audio_acquired": false,
+        "origin": "Song Describer Dataset, Zenodo 10072001",
+        "recordings": 706
+      },
+      "title": "Song Describer Dataset",
+      "uncertainty": [
+        "Captions are not role/tempo labels.",
+        "Per-track licenses must be checked before any acquisition."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": true,
+        "bytes": 4760000000,
+        "evidence": [
+          "https://magenta.tensorflow.org/datasets/groove"
+        ],
+        "items": "1,150 MIDI files, 13.6 hours, aligned synthesized audio; MIDI-only 3.11 MB",
+        "path": null,
+        "status": "not_acquired"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "dataset metadata",
+          "license metadata",
+          "documented MIDI/tempo metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Medium: drum-only and synthesized audio; CLAP overlap unknown; not generated-domain.",
+      "disposition": "not_acquired_eligible_pending_approval",
+      "domain_coverage": {
+        "drum_only": true,
+        "hours": 13.6,
+        "midi_files": 1150,
+        "tempo_metadata": "bpm field; human performance"
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "onset_times": "supported",
+        "perceived_timbre": "not_supported",
+        "tempo_bpm_annotated": "supported_with_limits"
+      },
+      "id": "groove-midi",
+      "kind": "external_candidate",
+      "license": {
+        "evidence": [
+          "https://magenta.tensorflow.org/datasets/groove"
+        ],
+        "license_family": "CC BY 4.0",
+        "spdx": [
+          "CC-BY-4.0"
+        ],
+        "status": "cc_by_4_0",
+        "terms": "Dataset is CC BY 4.0. Not acquired."
+      },
+      "limitations": [
+        "Not acquired; requires user approval.",
+        "Could support tempo/onset robustness for drums only.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "audio_acquired": false,
+        "midi_files": 1150,
+        "origin": "Google Magenta Groove MIDI Dataset"
+      },
+      "title": "Groove MIDI Dataset",
+      "uncertainty": [
+        "Drum-only; no bass/keys/lead roles.",
+        "Synthesized audio is not acoustic timbre ground truth.",
+        "Human performance tempo is a documented annotation, not generated-domain truth."
+      ]
+    },
+    {
+      "access": {
+        "acquisition_required": true,
+        "bytes": 0,
+        "evidence": [
+          "https://magenta.tensorflow.org/datasets/nsynth"
+        ],
+        "items": "305,979 notes, 1,006 instruments, 4 s at 16 kHz",
+        "path": null,
+        "status": "not_acquired"
+      },
+      "claim_scope": {
+        "perceptual": "not_established",
+        "physical_or_construction": [
+          "dataset metadata",
+          "license metadata",
+          "documented instrument/note metadata"
+        ],
+        "statement": "Establishes physical/construction facts and documented metadata only; it does not establish perceptual role, timbre or quality."
+      },
+      "contamination_risk": "Unknown: instrument labels may overlap CLAP pretraining; not generated-domain.",
+      "disposition": "not_acquired_eligible_instrument_identity_only",
+      "domain_coverage": {
+        "instruments": 1006,
+        "note_seconds": 4,
+        "notes": 305979,
+        "sample_rate": 16000
+      },
+      "fields": {
+        "duration_seconds": "supported",
+        "instrument_identity": "supported_with_limits",
+        "key": "not_supported",
+        "musical_role": "not_supported",
+        "perceived_timbre": "not_supported",
+        "pitch": "supported",
+        "tempo_bpm_annotated": "not_supported",
+        "velocity": "supported"
+      },
+      "id": "nsynth",
+      "kind": "external_candidate",
+      "license": {
+        "evidence": [
+          "https://magenta.tensorflow.org/datasets/nsynth"
+        ],
+        "license_family": "CC BY 4.0",
+        "spdx": [
+          "CC-BY-4.0"
+        ],
+        "status": "cc_by_4_0",
+        "terms": "Dataset is CC BY 4.0. Not acquired."
+      },
+      "limitations": [
+        "Not acquired; requires user approval.",
+        "Could support instrument-identity sensitivity, not musical function.",
+        "Physical/construction facts and documented metadata only; no perceptual role, timbre or quality claim is established."
+      ],
+      "provenance": {
+        "audio_acquired": false,
+        "instruments": 1006,
+        "notes": 305979,
+        "origin": "Google Magenta NSynth"
+      },
+      "title": "NSynth musical notes",
+      "uncertainty": [
+        "Instrument identity and note metadata; not role/tempo.",
+        "Perceived timbre is not established by family labels."
+      ]
+    }
+  ],
+  "state": "audited",
+  "task": "TASK-040",
+  "unsupported_fields": [
+    {
+      "consequence": "Do not report role accuracy on generated audio; report only relative scores/ranks with explicit unsupported status.",
+      "field": "musical_role",
+      "reason": "No construction metadata or source identity proves perceived musical function; CLAP scores are relative similarities.",
+      "status": "unsupported_without_listening_or_independent_annotation"
+    },
+    {
+      "consequence": "Do not claim timbre correctness; report relative CLAP similarity and metadata identity separately.",
+      "field": "perceived_timbre",
+      "reason": "Instrument identity and MIDI program are not perceived timbre; no independent perceptual labels are in scope.",
+      "status": "unsupported_without_listening"
+    },
+    {
+      "consequence": "Keep key not_requested.",
+      "field": "key",
+      "reason": "RM-004 does not request key evaluation; adding one would be an invented requirement.",
+      "status": "not_requested"
+    },
+    {
+      "consequence": "Use only as an explicit application diagnostic if computed.",
+      "field": "loop_continuity_perceptual",
+      "reason": "A technical boundary metric is not perceptual loop quality.",
+      "status": "unsupported_without_listening"
+    },
+    {
+      "consequence": "Do not infer from prompts or CLAP scores.",
+      "field": "no_vocals",
+      "reason": "No independent annotation or validated detector is adopted.",
+      "status": "unsupported_without_listening_or_validated_detector"
+    },
+    {
+      "consequence": "Keep unresolved.",
+      "field": "isolated_part",
+      "reason": "No validated isolation detector or independent annotation is in scope.",
+      "status": "unsupported_without_listening_or_source_separation_validation"
+    },
+    {
+      "consequence": "Report construction metadata only.",
+      "field": "perceptual_mixture_audibility",
+      "reason": "Known gains do not establish audibility or separation.",
+      "status": "unsupported_without_listening"
+    },
+    {
+      "consequence": "Keep generated-domain musical accuracy unresolved.",
+      "field": "generated_domain_musical_accuracy",
+      "reason": "No independent generated-domain labels exist; reference-domain accuracy and model agreement are not substitutes.",
+      "status": "unsupported_without_independent_generated_domain_labels"
+    }
+  ],
+  "verification": {
+    "checks": [
+      "schema",
+      "local_evidence_hashes",
+      "release_binding",
+      "acceptance_coverage",
+      "source_dispositions",
+      "claim_scope",
+      "resource_estimates"
+    ],
+    "command": "python -m scripts.verify_reference_inventory --inventory docs/experiments/artifacts/reference-audit-v1/inventory.json --resource-estimates docs/experiments/artifacts/reference-audit-v1/resource-estimates.json --release-package data/releases/generated-192-v1 --full-release --receipt docs/experiments/artifacts/reference-audit-v1/verification.json --checksums docs/experiments/artifacts/reference-audit-v1/checksums.json",
+    "full_release_verified": true,
+    "receipt": "docs/experiments/artifacts/reference-audit-v1/verification.json",
+    "verifier": "scripts/verify_reference_inventory.py"
+  }
+}

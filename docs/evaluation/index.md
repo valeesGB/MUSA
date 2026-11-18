@@ -10,13 +10,14 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 ## Updated
 
-2026-11-09.
+2026-11-10.
 
 ## Notes
 
 | Note | Purpose | State |
 | --- | --- | --- |
 | [Automatic assessment amendment v1](generated-automatic-assessment-v1.md) | Replaces M5/M6 independent acquisition gates; original freeze preserved | Adopted 2026-11-09 |
+| [Automatic reference inventory v1](automatic-reference-inventory-v1.md) | TASK-040 independently verifiable fields, source dispositions, controls and resource estimates | Audited 2026-11-10; proposed controls; role/timbre unsupported |
 | [Generated-audio protocol v1](generated-audio-protocol-v1.md) | 48-attempt plan, provenance, grouping, independent annotation and reporting gates | Frozen v1; annotation resources deferred and validation pending |
 | [Frozen benchmark v1](../../benchmarks/v1/protocol.md) | Queries, executable ablations, metrics, latency and hash freeze | Frozen; no retrieval results |
 | [Retrieval metrics](retrieval-metrics.md) | Constraint, annotation-based relevance and latency definitions; historical extensions | Proposal; semantic targets unvalidated, final aggregation TODO |
