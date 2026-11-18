@@ -428,3 +428,13 @@ seeds disjoint from held-out seeds. The reference eligibility gate leaves all
 four assessor classes unsupported because the available evidence does not
 cover the exact instrument identities with qualified disjoint controls. Use
 prompt-target relevance and retain unjudged assessor results in retrieval reports.
+
+## RM-005 retrieval comparison — 2026-11-18
+
+Keep the pilot and its reference orders frozen. The follow-up uses full
+average precision to measure ordering beyond the top five, where CLAP had
+already reached the precision ceiling for three classes. Pair comparisons by
+query ID and keep PANNs' fixed AudioSet mapping distinct from free-text
+retrieval. Prompt intent remains the only relevance reference. The
+[experiment record](experiments/2026-11-18-rm005-retrieval-alternatives.md)
+owns methods, model pins and measured evidence.

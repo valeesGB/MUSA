@@ -1,5 +1,13 @@
 # Current project status
 
+## RM-005 retrieval alternatives verified — 2026-11-18
+
+[TASK-051](tasks/TASK-051-rm005-retrieval-alternatives.md) completed all three
+model runs. CLaMP 3 led free-text precision@5 and CLAP led free-text macro
+AP. PANNs used fixed AudioSet tags. The [experiment record](experiments/2026-11-18-rm005-retrieval-alternatives.md)
+covers the acoustic drum kit results, checksummed replay and prompt-intent
+limits. Follow-up review depends on [integration PR #113](https://github.com/valeesGB/MUSA/pull/113).
+
 ## RM-005 pilot complete, integration in review — 2026-11-18
 
 The [roadmap](roadmaps/RM-005-single-instrument-generated-retrieval.md) records

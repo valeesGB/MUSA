@@ -44,6 +44,10 @@ def encode(encoder, data):
     return encoder.audio(prepare_waveform(pcm, rate))[0]
 
 
+def score_order(ids, scores):
+    return sorted(zip(ids, scores, strict=True), key=lambda pair: (-pair[1], pair[0]))
+
+
 def baseline(method, query, clips, truth, seed):
     if method == "metadata":
         return sorted(clips, key=lambda cid: (truth[cid] != query.instrument_id, cid))
@@ -67,8 +71,9 @@ def build(root, checkpoint, device, options, queries, clips, truth, deadline):
         semantic = dict(zip(clips, cosine[:, index].tolist(), strict=True))
         for method in METHODS:
             if method == "clap":
-                order = sorted(clips, key=lambda cid: (-semantic[cid], cid))
-                scores = [semantic[cid] for cid in order]
+                ordered = score_order(semantic, semantic.values())
+                order = [cid for cid, _ in ordered]
+                scores = [score for _, score in ordered]
             else:
                 order = baseline(method, query, clips, truth, options["random_seed"])
                 scores = [float(truth[cid] == query.instrument_id) for cid in order] if method == "metadata" else [0.0] * len(order)
@@ -102,7 +107,7 @@ def metrics(rankings, options, queries, clips, truth):
                                                for item in row.candidates):
                 raise ValueError("ranking candidate/hash join mismatch")
             if method == "clap":
-                order = sorted(zip(ids, row.scores), key=lambda pair: (-pair[1], pair[0]))
+                order = score_order(ids, row.scores)
                 if ids != [cid for cid, _ in order]:
                     raise ValueError("CLAP ranking disagrees with stored score order")
             elif ids != baseline(method, query, clips, truth, options["random_seed"]):

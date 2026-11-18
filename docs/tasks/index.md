@@ -55,6 +55,7 @@ IDs are permanent. Dependencies refer to task IDs; use `none` when absent.
 | TASK-048 | Generate and audit the single-instrument pilot | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) | done | TASK-047 | | 2026-11-18 | [Task](TASK-048-single-instrument-generation.md) · [Issue #104](https://github.com/valeesGB/MUSA/issues/104) · [PR #110](https://github.com/valeesGB/MUSA/pull/110) (open) |
 | TASK-049 | Validate an independent automatic instrument assessor | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) | done | TASK-046, TASK-048 | | 2026-11-18 | [Task](TASK-049-single-instrument-assessment.md) · [Issue #105](https://github.com/valeesGB/MUSA/issues/105) · [PR #111](https://github.com/valeesGB/MUSA/pull/111) (open) |
 | TASK-050 | Evaluate single-instrument retrieval and publish evidence | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) | done | TASK-048, TASK-049 | | 2026-11-18 | [Task](TASK-050-single-instrument-retrieval.md) · [Issue #106](https://github.com/valeesGB/MUSA/issues/106) · [PR #112](https://github.com/valeesGB/MUSA/pull/112) (open) |
+| TASK-051 | Benchmark retrieval alternatives on the RM-005 pilot | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) | done | TASK-050 | | 2026-11-18 | [Task](TASK-051-rm005-retrieval-alternatives.md) |
 
 TASK-023–026 were allocated on existing unmerged implementation branches; their
 linked branch records own current evidence. They are reserved here to prevent ID reuse.

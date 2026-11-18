@@ -113,6 +113,11 @@ and [retrieval reproduction guide](../design/retrieval-reproduction-v1.md).
 Implementation and evidence await integration review. Review the transition and
 task PRs in order so each linked issue closes through its own PR.
 
+## Follow-up
+
+[TASK-051](../tasks/TASK-051-rm005-retrieval-alternatives.md) compares three
+additional systems on the frozen pilot.
+
 ## Change history
 
 - 2026-11-18: Registered the single-instrument experiment draft.
