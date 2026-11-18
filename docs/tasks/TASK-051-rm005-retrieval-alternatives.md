@@ -9,6 +9,8 @@
 | Updated | 2026-11-18 |
 | Dependencies | TASK-050, [PR #113](https://github.com/valeesGB/MUSA/pull/113) |
 
+[PR #114](https://github.com/valeesGB/MUSA/pull/114) is open against main and depends on PR #113.
+
 ## Objective
 
 Compare MuQ-MuLan Large, CLaMP 3 SAAS and the fixed-vocabulary PANNs Cnn14

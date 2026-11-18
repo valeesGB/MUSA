@@ -6,7 +6,8 @@
 model runs. CLaMP 3 led free-text precision@5 and CLAP led free-text macro
 AP. PANNs used fixed AudioSet tags. The [experiment record](experiments/2026-11-18-rm005-retrieval-alternatives.md)
 covers the acoustic drum kit results, checksummed replay and prompt-intent
-limits. Follow-up review depends on [integration PR #113](https://github.com/valeesGB/MUSA/pull/113).
+limits. [PR #114](https://github.com/valeesGB/MUSA/pull/114) is open against main. Its review
+depends on [integration PR #113](https://github.com/valeesGB/MUSA/pull/113).
 
 ## RM-005 pilot complete, integration in review — 2026-11-18
 
