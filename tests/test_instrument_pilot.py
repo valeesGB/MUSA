@@ -38,3 +38,35 @@ def test_frozen_instrument_ledger_round_trip():
         Attempt(request=plan[0], state="usable", clip=rows[5].clip)
     with pytest.raises(ValidationError, match="extra"):
         AudioInput(candidate_id=SHA, audio_sha256=SHA, instrument_id="piano")
+
+
+def test_retrieval_replay_preserves_unjudged_slots_and_checks_hashes():
+    from musa.generated.instrument import Query, Ranking
+    from scripts.evaluate_instrument_pilot import METHODS, baseline, metrics
+
+    other = "b" * 64
+    request = load_protocol(REPO)[2][0]
+    clip = Clip(candidate_id=candidate_id(request, SHA),
+                file=FileReference(path="objects/audio.wav", sha256=SHA),
+                pcm_sha256=SHA, frames=10, channels=1, sample_rate=10)
+    truth = {clip.candidate_id: "piano"}
+    clips = {clip.candidate_id: clip}
+    query = Query(query_id="piano-1", instrument_id="piano", text="piano")
+    audio = AudioInput(candidate_id=clip.candidate_id, audio_sha256=SHA)
+    rows = [
+        Ranking(query_id=query.query_id, method=method, candidates=[audio], scores=[1.0])
+        for method in METHODS
+    ]
+    options = {"k": 5, "random_seed": 42}
+    assert baseline("random", query, clips, truth, 42) == [clip.candidate_id]
+    report = metrics(rows, options, [query], clips, truth)
+    assert report["queries"][0]["precision"] == 0.2
+    assert report["queries"][0]["recall"] == 1
+    assert report["queries"][0]["judged_coverage"] == 0
+    assert report["queries"][0]["precision_bounds"] == [0, 0.2]
+    with pytest.raises(ValueError, match="ranking coverage"):
+        metrics(rows[:-1], options, [query], clips, truth)
+    bad = AudioInput(candidate_id=clip.candidate_id, audio_sha256=other)
+    rows[0] = Ranking(query_id=query.query_id, method="clap", candidates=[bad], scores=[1.0])
+    with pytest.raises(ValueError, match="hash join"):
+        metrics(rows, options, [query], clips, truth)

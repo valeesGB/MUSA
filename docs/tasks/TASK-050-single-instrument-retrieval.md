@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-050 |
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-18 |
 | Updated | 2026-11-18 |
 | Dependencies | TASK-048, TASK-049 |
@@ -29,15 +29,15 @@ single-target, automatic-only scope. Execution starts after protocol approval.
 
 ## Acceptance criteria
 
-- [ ] All planned queries reconcile, unresolved judgments remain visible, and the metrics replay from saved evidence.
+- [x] All planned queries reconcile, unresolved judgments remain visible, and the metrics replay from saved evidence.
 
 ## Verification evidence
 
-Pending execution.
+[Retrieval evidence](../experiments/2026-11-18-single-instrument-retrieval.md) records all 36 full rankings, per-class and macro metrics, and identical local and published replay. All assessor judgments remain unknown.
 
 ## Blockers and next action
 
-Begin after TASK-048, TASK-049 acceptance.
+Submit the recorded results for integration review.
 
 ## Related files and memory
 
@@ -46,3 +46,5 @@ Begin after TASK-048, TASK-049 acceptance.
 ## Change history
 
 - 2026-11-18: Registered as part of the draft pilot.
+
+- 2026-11-18: Evaluated 12 queries on 64 held-out clips with CLAP, exact prompt metadata and seeded random baselines. CLAP macro precision@5 was 0.95 and recall@5 was 0.296875 against prompt intent. Local and checksummed published evidence replay produced identical metrics. Independent judged coverage was zero.

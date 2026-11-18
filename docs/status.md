@@ -1,5 +1,7 @@
 # Current project status
 
+- [TASK-050](tasks/TASK-050-single-instrument-retrieval.md) — Evaluated 12 queries on 64 held-out clips with CLAP, exact prompt metadata and seeded random baselines. CLAP macro precision@5 was 0.95 and recall@5 was 0.296875 against prompt intent. Local and checksummed published evidence replay produced identical metrics. Independent judged coverage was zero.
+
 - [TASK-049](tasks/TASK-049-single-instrument-assessment.md) — Exported a verified, hash-joined disposition for all 96 clips. Each class failed the approved reference eligibility gate because no eligible control manifest exists. Assessor scores and thresholds are unavailable, with zero judged clips. [PR #111](https://github.com/valeesGB/MUSA/pull/111) (open).
 
 - [TASK-048](tasks/TASK-048-single-instrument-generation.md) — Generated and locally verified all 96 planned clips with the pinned Stable Audio runtime. Each instrument has 8 development and 16 held-out clips. The independent integrity audit found no cross-split PCM collisions. Musical identity remains unresolved. [PR #110](https://github.com/valeesGB/MUSA/pull/110) (open).

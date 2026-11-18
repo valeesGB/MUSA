@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [Single-instrument retrieval](2026-11-18-single-instrument-retrieval.md): held-out prompt-target results, full rankings and replay.
 - [Single-instrument generation](2026-11-18-single-instrument-generation.md): 96 generated clips and technical audit.
 
 - [Generated collection](2026-11-09-generated-collection.md): TASK-032 full collection audit, replay verification and immutable snapshot; independent semantic validation pending.

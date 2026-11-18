@@ -11,12 +11,13 @@ from scripts.generate_instrument_pilot import REPO, verify
 
 
 
-def report(root):
+def report(root, *, verify_files=True):
     digest, settings, _, _ = load_protocol(REPO)
     ledger = load_ledger(root, REPO)
     if any(row.state in ("scheduled", "running") for row in ledger.attempts):
         raise ValueError("generation inventory is incomplete")
-    verify(root, ledger)
+    if verify_files:
+        verify(root, ledger)
     if settings["assessment"]["state"] != "unsupported":
         raise ValueError("unsupported-only exporter requires the v1 reference disposition")
     rows = [
