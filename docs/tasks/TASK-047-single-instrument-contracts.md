@@ -9,6 +9,8 @@
 | Updated | 2026-11-18 |
 | Dependencies | TASK-046 |
 
+Pull request [PR #109](https://github.com/valeesGB/MUSA/pull/109) (open).
+
 ## Objective
 
 Represent generation intent, evidence and ranked outputs with stable joins.
