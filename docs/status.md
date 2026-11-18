@@ -1,5 +1,14 @@
 # Current project status
 
+## RM-004 validation evidence verified — 2026-11-18
+
+TASK-042–045 are implemented and verified. The [execution record](experiments/2026-11-18-automatic-evaluation.md)
+covers 236 reproducible controls, all 192 released clips, split-specific timing and CLAP results,
+technical flags and inference-free replay. The immutable release passed the full verification.
+PRs [#97](https://github.com/valeesGB/MUSA/pull/97), [#98](https://github.com/valeesGB/MUSA/pull/98),
+[#99](https://github.com/valeesGB/MUSA/pull/99) and [#100](https://github.com/valeesGB/MUSA/pull/100)
+await review on the roadmap branch. Then prepare final integration to main.
+
 ## TASK-041 automatic evaluation protocol frozen — 2026-11-18
 
 [Issue #89](https://github.com/valeesGB/MUSA/issues/89) freezes the

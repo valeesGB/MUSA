@@ -4,9 +4,9 @@
 | --- | --- |
 | ID | TASK-045 |
 | Parent roadmap | [RM-004](../roadmaps/RM-004-automatic-assessment-validation.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-10 |
-| Updated | 2026-11-10 |
+| Updated | 2026-11-18 |
 | Dependencies | TASK-042, TASK-043, TASK-044 |
 | GitHub issue | [#93](https://github.com/valeesGB/MUSA/issues/93) |
 | Milestone | M4 |
@@ -17,11 +17,9 @@ Publish reproducible automatic evaluation evidence with calibrated claims and pr
 
 ## Prerequisites and constraints
 
-Read the owning roadmap and its linked RM-003 evidence. This is planned work;
-no acquisition, rendering, new model inference or experiment is performed by
-registration. No human listening, annotation collection or listening-based review.
+Follow the checksummed TASK-041 protocol and shared-control amendment.
 Preserve original release bytes, prompt labels, abstentions and null receipts.
-Reference suitability, numerical tolerances and runtime remain TODO until TASK-041.
+The run is automatic-only and offline.
 
 ## Implementation steps
 
@@ -38,19 +36,19 @@ Reference suitability, numerical tolerances and runtime remain TODO until TASK-0
 
 ## Acceptance criteria
 
-- [ ] Every scoped method has evidence or an explicit unsupported/inconclusive disposition with reason.
-- [ ] Report replays from saved evidence and all 192 released originals/labels/histories are unchanged.
-- [ ] Claims expose domain, reference provenance, uncertainty and limits; no human listening is required.
+- [x] Every scoped method has evidence or an explicit unsupported/inconclusive disposition with reason.
+- [x] Report replays from saved evidence and all 192 released originals/labels/histories are unchanged.
+- [x] Claims expose domain, reference provenance, uncertainty and limits; no human listening is required.
 
 ## Verification evidence
 
-Not started. Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open/unmerged against `dev/rm-004-automatic-evaluation`.
-No new measurements, reference availability or accuracy claimed.
+Checksummed portable archive with 5,382 observations, 3,944 paired comparisons and inference-free replay of grouped summaries.
+See the [run record](../experiments/2026-11-18-automatic-evaluation.md) and its checksummed archive.
+[PR #100](https://github.com/valeesGB/MUSA/pull/100) is open for review against `dev/rm-004-automatic-evaluation`.
 
 ## Blockers and next action
 
-- Prerequisites: TASK-042, TASK-043, TASK-044; reference/resource choices remain unconfirmed until audit/freeze.
-- Next action: follow the implementation steps after dependencies are accepted.
+Implementation and evidence are complete. The task PR awaits review and integration.
 
 ## Related files and memory
 
@@ -61,3 +59,5 @@ No new measurements, reference availability or accuracy claimed.
 ## Change history
 
 - 2026-11-10: Registered automatic-only evaluation work at the user's request.
+
+- 2026-11-18: Recorded verified evidence and opened the implementation PR.

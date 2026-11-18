@@ -19,9 +19,9 @@ support using machine-verifiable controls, audited reference provenance and froz
 robustness tests. Separate assessor behavior from descriptive prompt adherence.
 
 - [x] M1: Reference/resource audit accepted and evaluation protocol frozen.
-- [ ] M2: Duration/tempo and CLAP reference/robustness evidence recorded.
-- [ ] M3: Additional prompt requirements assessed automatically or explicitly unsupported.
-- [ ] M4: Replayable evidence release with uncertainty and field-specific domain limits.
+- [x] M2: Duration/tempo and CLAP reference/robustness evidence recorded.
+- [x] M3: Additional prompt requirements assessed automatically or explicitly unsupported.
+- [x] M4: Replayable evidence release with uncertainty and field-specific domain limits.
 
 Completion requires honest, reproducible dispositions, not favorable scores.
 Unsupported findings can satisfy a scoped feasibility check only with concrete
@@ -103,8 +103,9 @@ available comparisons with correct labels.
 [TASK-040 reference audit](../evaluation/automatic-reference-inventory-v1.md);
 issue #88 is closed. [TASK-041](../tasks/TASK-041-automatic-evaluation-protocol.md)
 froze the [checksummed evaluation protocol](../evaluation/automatic-evaluation-protocol-v1.md).
-After its integration, TASK-042, TASK-043 and TASK-044 can execute the planned
-timing, CLAP and additional-requirement checks.
+The [execution record](../experiments/2026-11-18-automatic-evaluation.md)
+records acceptance for TASK-042–045. The task PRs await review on the roadmap
+integration branch. Final integration to main follows task review.
 
 ## Change history
 
@@ -116,3 +117,5 @@ timing, CLAP and additional-requirement checks.
   with existing-release verification, machine inventory/estimates and unsupported
   perceptual fields explicit; [PR #95](https://github.com/valeesGB/MUSA/pull/95)
   is open for review. TASK-041 protocol freeze is next.
+
+- 2026-11-18: Verified timing, CLAP and technical evidence and replayed the portable report.

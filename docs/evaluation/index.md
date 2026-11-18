@@ -32,3 +32,5 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 - [Running benchmark v1](running-benchmark-v1.md): verified proxy/full invocation and output/resume semantics.
 - [Proxy results](../experiments/2026-11-05-proxy-evaluation.md): measured automatic comparisons; independent relevance remains unvalidated.
+
+- [RM-004 shared diagnostic controls](automatic-evaluation-shared-controls-v1.md) — approved split amendment for four byte-identical A/B fixtures.

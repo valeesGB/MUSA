@@ -58,3 +58,5 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 
 - [Expanded release](2026-11-09-expanded-release.md): TASK-034 expansion execution, local package and verification.
 - [Reference audit](2026-11-10-reference-audit.md): TASK-040 release verification, machine inventory, source dispositions and resource estimates; no new acquisition, rendering, inference or listening.
+
+- [RM-004 automatic evaluation](2026-11-18-automatic-evaluation.md) — verified control and generated-cohort evidence with a replayable archive.

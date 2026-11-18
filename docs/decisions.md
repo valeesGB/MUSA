@@ -425,3 +425,11 @@ Complete RM-003 at M1–M6 and integrate its verified implementation into main. 
 ## Separate automatic evaluation roadmap — 2026-11-10
 
 Integrate RM-003 through [PR #86](https://github.com/valeesGB/MUSA/pull/86), then register [RM-004](roadmaps/RM-004-automatic-assessment-validation.md) with six new tasks. Prioritize reference audit and protocol freeze before execution; retain original dataset evidence and prohibit human listening. Reason: strengthen automatic evidence without treating prompts or model consensus as truth. Reference/method/resource choices remain TODO until audit/freeze; TASK-039 is cancelled, not reused.
+
+
+## Shared RM-004 edge fixtures — 2026-11-18
+
+The user approved a [checksummed split amendment](evaluation/automatic-evaluation-shared-controls-v1.md)
+before scoring. Four frozen A/B fixture pairs generate identical WAVs, so each
+pair has one shared diagnostic identity with both planned IDs retained. Shared
+results are excluded from development and held-out comparisons.

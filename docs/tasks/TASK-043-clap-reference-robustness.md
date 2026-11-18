@@ -4,9 +4,9 @@
 | --- | --- |
 | ID | TASK-043 |
 | Parent roadmap | [RM-004](../roadmaps/RM-004-automatic-assessment-validation.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-10 |
-| Updated | 2026-11-10 |
+| Updated | 2026-11-18 |
 | Dependencies | TASK-041 |
 | GitHub issue | [#91](https://github.com/valeesGB/MUSA/issues/91) |
 | Milestone | M2 |
@@ -17,11 +17,9 @@ Assess current CLAP comparisons against eligible non-listening references and fr
 
 ## Prerequisites and constraints
 
-Read the owning roadmap and its linked RM-003 evidence. This is planned work;
-no acquisition, rendering, new model inference or experiment is performed by
-registration. No human listening, annotation collection or listening-based review.
+Follow the checksummed TASK-041 protocol and shared-control amendment.
 Preserve original release bytes, prompt labels, abstentions and null receipts.
-Reference suitability, numerical tolerances and runtime remain TODO until TASK-041.
+The run is automatic-only and offline.
 
 ## Implementation steps
 
@@ -38,19 +36,19 @@ Reference suitability, numerical tolerances and runtime remain TODO until TASK-0
 
 ## Acceptance criteria
 
-- [ ] Eligible references and their limits are explicit for every evaluated role/timbre field.
-- [ ] Held-out scoring and robustness reports retain all alternatives, failures, ambiguity and abstentions.
-- [ ] No description/threshold tuning uses held-out outcomes; no classifier promotion or release mutation occurs.
+- [x] Eligible references and their limits are explicit for every evaluated role/timbre field.
+- [x] Held-out scoring and robustness reports retain all alternatives, failures, ambiguity and abstentions.
+- [x] No description/threshold tuning uses held-out outcomes; no classifier promotion or release mutation occurs.
 
 ## Verification evidence
 
-Not started. Planning published in [PR #94](https://github.com/valeesGB/MUSA/pull/94), open/unmerged against `dev/rm-004-automatic-evaluation`.
-No new measurements, reference availability or accuracy claimed.
+2,568/2,568 available score rows, with held-out unique construction-tag top-1 counts of 20/48 for four roles and 7/48 for all eight timbres.
+See the [run record](../experiments/2026-11-18-automatic-evaluation.md) and its checksummed archive.
+[PR #98](https://github.com/valeesGB/MUSA/pull/98) is open for review against `dev/rm-004-automatic-evaluation`.
 
 ## Blockers and next action
 
-- Prerequisites: TASK-041; reference/resource choices remain unconfirmed until audit/freeze.
-- Next action: follow the implementation steps after dependencies are accepted.
+Implementation and evidence are complete. The task PR awaits review and integration.
 
 ## Related files and memory
 
@@ -61,3 +59,5 @@ No new measurements, reference availability or accuracy claimed.
 ## Change history
 
 - 2026-11-10: Registered automatic-only evaluation work at the user's request.
+
+- 2026-11-18: Recorded verified evidence and opened the implementation PR.

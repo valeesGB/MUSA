@@ -1,0 +1,15 @@
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 CUDA_VISIBLE_DEVICES=
+sha256sum -c benchmarks/generated-v1/automatic-evaluation-v1.sha256
+sha256sum -c benchmarks/generated-v1/automatic-evaluation-shared-controls-v1.sha256
+uv run --no-sync python -m scripts.verify_reference_inventory
+uv run --no-sync python -m scripts.release_generated verify data/releases/generated-192-v1
+uv run --no-sync python -m scripts.automatic_controls_v1 data/processed/rm004-controls-v1
+uv run --no-sync python -m scripts.automatic_timing_v1 data/processed/rm004-controls-v1 data/processed/rm004-stage-v1/timing-development.jsonl --split development > data/processed/rm004-stage-v1/timing-development.log
+uv run --no-sync python -m scripts.automatic_timing_v1 data/processed/rm004-controls-v1 data/processed/rm004-stage-v1/timing-held_out.jsonl --split held_out > data/processed/rm004-stage-v1/timing-held_out.log
+uv run --no-sync python -m scripts.automatic_timing_v1 data/processed/rm004-controls-v1 data/processed/rm004-stage-v1/timing-shared.jsonl --split shared > data/processed/rm004-stage-v1/timing-shared.log
+uv run --no-sync python -m scripts.automatic_clap_v1 data/processed/rm004-controls-v1 data/models/clap/music_audioset_epoch_15_esc_90.14.pt data/processed/rm004-stage-v1/clap-development.jsonl --split development --cpu-seconds 895 > data/processed/rm004-stage-v1/clap-development.log
+uv run --no-sync python -m scripts.automatic_clap_v1 data/processed/rm004-controls-v1 data/models/clap/music_audioset_epoch_15_esc_90.14.pt data/processed/rm004-stage-v1/clap-held_out.jsonl --split held_out --cpu-seconds 800 > data/processed/rm004-stage-v1/clap-held_out.log
+uv run --no-sync python -m scripts.automatic_clap_v1 data/processed/rm004-controls-v1 data/models/clap/music_audioset_epoch_15_esc_90.14.pt data/processed/rm004-stage-v1/clap-shared.jsonl --split shared --cpu-seconds 600 > data/processed/rm004-stage-v1/clap-shared.log
+uv run --no-sync python -m scripts.automatic_technical_v1 data/releases/generated-192-v1 data/processed/rm004-technical-final-v1 --controls data/processed/rm004-controls-v1 --timing-dir data/processed/rm004-stage-v1
+uv run --no-sync python -m scripts.report_automatic_v1 build data/releases/generated-192-v1 data/processed/rm004-controls-v1 data/processed/rm004-stage-v1 data/processed/rm004-technical-final-v1 data/processed/rm004-stage-v1/commands.txt data/processed/rm004-evidence-v1
+uv run --no-sync python -m scripts.report_automatic_v1 replay data/processed/rm004-evidence-v1
