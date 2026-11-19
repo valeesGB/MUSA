@@ -446,3 +446,12 @@ original audio and development split. Preserve top-five reporting and add
 recall@16 and recall@32 because there are now 32 prompt targets per query.
 The [expanded experiment](experiments/2026-11-18-rm005-expanded-retrieval.md)
 owns the protocol and measured evidence.
+
+## RM-006 prospective freeze — 2026-11-19
+
+Run the three task reviews against `dev/rm-006-instrument-effect-retrieval`.
+Freeze the crossed prompts, three phrasings per crossed label and one control
+per instrument before generation. Retain the pinned RM-005 models and set a
+one-GPU, eight-GiB corpus budget using the previous run's throughput and WAV
+sizes. The [protocol](evaluation/instrument-effect-protocol-v1.md) owns the
+limits, scoring and stop rules. Prompt intent supplies the only reference.

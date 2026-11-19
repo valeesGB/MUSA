@@ -14,6 +14,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 - [Expanded RM-005 retrieval](2026-11-18-rm005-expanded-retrieval.md) records the 128-clip rerun and deeper recall cutoffs.
 - [RM-005 retrieval alternatives](2026-11-18-rm005-retrieval-alternatives.md): three model runs, full-ranking AP, paired differences and replay.
 - [Single-instrument retrieval](2026-11-18-single-instrument-retrieval.md): held-out prompt-target results, full rankings and replay.
+- [RM-006 corpus audit](2026-11-19-rm006-instrument-effect-corpus.md): 800 attempts, WAV/PCM verification and scoring gates.
 - [Single-instrument generation](2026-11-18-single-instrument-generation.md): 96 generated clips and technical audit.
 
 - [Generated collection](2026-11-09-generated-collection.md): TASK-032 full collection audit, replay verification and immutable snapshot; independent semantic validation pending.
