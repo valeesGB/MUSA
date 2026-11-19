@@ -60,7 +60,13 @@ Replay recovered the saved metrics and denominators from the released JSON
 and compressed rankings without opening WAVs or loading models. The 10 RM-006
 fixtures and the full 340-test suite passed, with two existing suite warnings.
 
-## Overall results
+## Full-ranking AP and top-five results
+
+AP averages precision at each rank where a prompt match appears. Full-catalog
+AP uses all 640 candidates. Within-instrument AP filters the ranking to the
+160 clips labeled with the requested instrument and uses that entire ranking.
+Each crossed query has 32 relevant clips. The AP columns average the complete
+per-query AP values. Precision@5 uses the first five results.
 
 | Method | Within-instrument AP | Full-catalog AP | Precision@5 | Instrument-only AP | Instrument-only precision@5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -69,6 +75,35 @@ fixtures and the full 340-test suite passed, with two existing suite warnings.
 | CLaMP 3 SAAS | 29.18% | 18.61% | 19.33% | 64.10% | 95.00% |
 | Exact prompt labels | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
 | Seeded random | 21.59% | 5.74% | 5.00% | 25.81% | 30.00% |
+
+## How retrieval changes with k
+
+![Precision and recall at every depth for five methods on the full catalog and after filtering to the requested instrument](artifacts/instrument-effect-v1-retrieval/top-k.png)
+
+For each query, precision@k divides the number of prompt matches in the first
+*k* results by *k*. Recall@k divides that same match count by all 32 relevant
+clips. The plot averages the rates over the 60 instrument-and-effect queries.
+Recall rises as more matches are found. Precision rises or falls depending on
+how often the added results match. The vertical line marks *k* = 5.
+
+| CLAP on the full catalog | Correct slots across 60 queries | Precision | Recall |
+| --- | ---: | ---: | ---: |
+| Top 5 | 69 / 300 | 23.00% | 3.59% |
+| Top 32 | 423 / 1,920 | 22.03% | 22.03% |
+| Top 64 | 751 / 3,840 | 19.56% | 39.11% |
+
+At *k* = 64 CLAP found nearly eleven times as many matches as at *k* = 5,
+even though a smaller share of the displayed results matched. Filtering to
+the requested instrument first raises its recall@64 to **50.94%** on these
+rankings. That view uses the catalog's prompt instrument labels.
+
+Regenerate the plot from the same saved rankings using the portable corpus
+and ranking paths above.
+
+```sh
+uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_instrument_effect_top_k \
+  "$corpus" "$results" "$results/top-k.png"
+```
 
 ## Within-instrument AP by effect
 
@@ -93,7 +128,6 @@ fixtures and the full 340-test suite passed, with two existing suite warnings.
 The table shows the most frequent competing prompt effect in the within-instrument
 top five. Each target effect contributes 60 slots across four instruments and
 three phrasings.
-
 
 | Target effect | CLAP | MuQ-MuLan Large | CLaMP 3 SAAS |
 | --- | --- | --- | --- |

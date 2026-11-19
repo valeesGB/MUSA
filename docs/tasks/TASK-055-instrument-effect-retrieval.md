@@ -39,7 +39,9 @@ Checksummed rankings, replayable metrics and a dated experiment report examining
 The [retrieval experiment](../experiments/2026-11-19-rm006-instrument-effect-retrieval.md) records
 development smoke checks, 64 rankings of 640 clips for each of the five
 methods, and inferences from pinned model assets. Checksums and artifact-only
-replay verified the metrics and denominators. All 340 tests passed.
+replay verified the metrics and denominators. The report includes full-ranking
+AP and a reproducible precision/recall plot for every top-k depth. All 340
+tests passed.
 [Issue #120](https://github.com/valeesGB/MUSA/issues/120) · [PR #123](https://github.com/valeesGB/MUSA/pull/123) (open for review).
 
 ## Blockers and next action
