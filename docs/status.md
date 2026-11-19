@@ -8,6 +8,12 @@ TASK-053–055 are todo. The next action is [TASK-053](tasks/TASK-053-instrument
 to freeze queries, resource limits and checksummed inputs. Generation and
 retrieval evidence are pending.
 
+## RM-006 corpus audited — 2026-11-19
+
+[TASK-054](tasks/TASK-054-instrument-effect-corpus.md) verified all 800 WAV and
+PCM hashes. The [corpus audit](experiments/2026-11-19-rm006-instrument-effect-corpus.md)
+cleared all 640 held-out clips for retrieval. WAVs are stored locally.
+
 ## RM-005 expanded rerun verified — 2026-11-18
 
 [TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and
