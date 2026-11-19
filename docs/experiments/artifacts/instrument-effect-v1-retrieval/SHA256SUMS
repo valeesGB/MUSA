@@ -5,3 +5,4 @@ e5708aff06f0b3f31985d36c2ede5919b450b5cb64487f52e225c9ef68b8c16b  docs/experimen
 b5f75509ac2b0d74b39b52453a6cb7407a25302df9f62b33a1c8c93bf883ec27  docs/experiments/artifacts/instrument-effect-v1-retrieval/random.json.gz
 18e86777f121ad1ff6e62fe561c04d8941db943fcc6cadcd8e2763f96a788732  docs/experiments/artifacts/instrument-effect-v1-retrieval/metrics.json
 4f6e67f843e0fdbc3c352301cf5fb5e55ba83ae8f90023205dc185c970a3bb0f  docs/experiments/artifacts/instrument-effect-v1-retrieval/top-k.png
+8b6deb68bf82bce4be09ae4025d742aa66b6045758e75142839e94c3eba22ad9  docs/experiments/artifacts/instrument-effect-v1-retrieval/instrument-only-top-k.png

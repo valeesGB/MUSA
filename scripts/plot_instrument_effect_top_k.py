@@ -30,7 +30,7 @@ def top_k(relevance):
     hits = np.cumsum([row[:len(k)] for row in relevance], axis=1)
     total = np.asarray([sum(row) for row in relevance])[:, None]
     if np.any(total == 0):
-        raise ValueError("every crossed query must have a relevant clip")
+        raise ValueError("every query must have a relevant clip")
     return {
         "k": k,
         "hit_rate": (hits > 0).mean(axis=0),
@@ -39,14 +39,14 @@ def top_k(relevance):
     }
 
 
-def curves(corpus, evidence):
+def curves(corpus, evidence, *, instrument_only=False):
     receipt, _, queries, _, held_out, _ = inputs(corpus)
     report = json.loads((evidence / "metrics.json").read_bytes())
     if report["receipt"] != receipt:
         raise ValueError("metrics bind a different audited corpus")
-    crossed = [query for query in queries if query.effect_id is not None]
+    selected = [query for query in queries if (query.effect_id is None) == instrument_only]
     requests = [row.request for row in held_out.values()]
-    results = {scope: {} for scope in SCOPES}
+    results = {"full": {}} if instrument_only else {scope: {} for scope in SCOPES}
     for method in METHODS:
         path = evidence / f"{method}.json.gz"
         data = path.read_bytes()
@@ -54,17 +54,19 @@ def curves(corpus, evidence):
             raise ValueError(f"{method} ranking checksum mismatch")
         rows = json.loads(gzip.decompress(data))["rankings"]
         full, within = [], []
-        for query in crossed:
+        for query in selected:
             ordered = [requests[index] for index in rows[query.query_id]["order"]]
             full.append([matches(query, request) for request in ordered])
-            within.append([matches(query, request) for request in ordered
-                           if request.instrument_id == query.instrument_id])
+            if not instrument_only:
+                within.append([matches(query, request) for request in ordered
+                               if request.instrument_id == query.instrument_id])
         results["full"][method] = top_k(full)
-        results["within"][method] = top_k(within)
-    return results, len(crossed)
+        if not instrument_only:
+            results["within"][method] = top_k(within)
+    return results, len(selected)
 
 
-def plot(results, query_count, output):
+def plot(results, query_count, output, *, instrument_only=False):
     import matplotlib
 
     matplotlib.use("Agg")
@@ -72,15 +74,19 @@ def plot(results, query_count, output):
     from matplotlib.ticker import NullLocator, PercentFormatter
 
     metrics = (("hit_rate", "Hit@k"), ("precision", "Precision@k"), ("recall", "Recall@k"))
-    fig, axes = plt.subplots(len(metrics), len(SCOPES), figsize=(11, 9.7), sharex="col", sharey=True)
+    width = 8 if instrument_only else 11
+    fig, axes = plt.subplots(len(metrics), len(results), figsize=(width, 9.7),
+                             sharex="col", sharey=True, squeeze=False)
     fig.subplots_adjust(left=0.10, right=0.97, bottom=0.14, top=0.86, wspace=0.15, hspace=0.18)
-    fig.suptitle("How retrieval changes as you look at more results", fontsize=18, weight="bold", y=0.96)
-    fig.text(0.5, 0.90, f"Average across {query_count} instrument-and-effect queries · k shown on a log scale",
+    title = "Instrument-only retrieval by depth" if instrument_only else "How retrieval changes as you look at more results"
+    query_kind = "instrument-only" if instrument_only else "instrument-and-effect"
+    fig.suptitle(title, fontsize=18, weight="bold", y=0.96)
+    fig.text(0.5, 0.90, f"Average across {query_count} {query_kind} queries · k shown on a log scale",
              ha="center", fontsize=11, color="#444c59")
-    for column, (scope, title) in enumerate(SCOPES.items()):
+    for column, scope in enumerate(results):
         max_k = len(results[scope]["clap"]["k"])
         ticks = sorted({k for k in (1, 5, 10, 32, 64, 160, 320) if k < max_k} | {max_k})
-        axes[0, column].set_title(title, fontsize=11, weight="bold", pad=11)
+        axes[0, column].set_title(SCOPES[scope], fontsize=11, weight="bold", pad=11)
         for row, (metric, label) in enumerate(metrics):
             ax = axes[row, column]
             for method, (name, color, style) in STYLES.items():
@@ -102,7 +108,7 @@ def plot(results, query_count, output):
         axes[-1, column].set_xlabel("Number of results examined (k)", fontsize=11)
     handles, labels = axes[0, 0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 0.045),
-               ncol=len(STYLES), frameon=False, fontsize=10)
+               ncol=3 if instrument_only else len(STYLES), frameon=False, fontsize=10)
     fig.savefig(output, dpi=160, facecolor="white")
     plt.close(fig)
 
@@ -112,9 +118,11 @@ def main():
     parser.add_argument("corpus", type=Path, help="Directory with the audited ledger")
     parser.add_argument("evidence", type=Path, help="Directory with rankings and metrics")
     parser.add_argument("output", type=Path, help="Destination PNG")
+    parser.add_argument("--instrument-only", action="store_true",
+                        help="Plot the four instrument-only controls on the full catalog.")
     args = parser.parse_args()
-    results, query_count = curves(args.corpus, args.evidence)
-    plot(results, query_count, args.output)
+    results, query_count = curves(args.corpus, args.evidence, instrument_only=args.instrument_only)
+    plot(results, query_count, args.output, instrument_only=args.instrument_only)
 
 
 if __name__ == "__main__":

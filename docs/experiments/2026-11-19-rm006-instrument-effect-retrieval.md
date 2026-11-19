@@ -106,6 +106,22 @@ uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_instrument_e
   "$corpus" "$results" "$results/top-k.png"
 ```
 
+## Instrument-only retrieval by depth
+
+![Hit@k, precision@k, and recall@k for the four instrument-only queries on the 640-clip catalog](artifacts/instrument-effect-v1-retrieval/instrument-only-top-k.png)
+
+The four queries each have 160 relevant clips across the five effects. A
+match requires the requested instrument. Hit@5 was 2/4 for CLAP and 4/4 for
+every other method. MuQ-MuLan and seeded random both found at least one
+match for each query, with precision@5 of 100% and 30%, respectively.
+
+Regenerate this plot from the same portable corpus and ranking paths.
+
+```sh
+uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_instrument_effect_top_k \
+  "$corpus" "$results" "$results/instrument-only-top-k.png" --instrument-only
+```
+
 ## Within-instrument AP by effect
 
 | Effect | CLAP | MuQ-MuLan Large | CLaMP 3 SAAS | Exact prompt labels | Seeded random |
