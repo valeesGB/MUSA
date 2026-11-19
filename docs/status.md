@@ -2,7 +2,7 @@
 
 ## RM-006 protocol frozen — 2026-11-19
 
-[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) has verified frozen inputs for 800 attempts and 64 queries. [TASK-053](tasks/TASK-053-instrument-effect-protocol.md) records the receipt. Next is [TASK-054](tasks/TASK-054-instrument-effect-corpus.md).
+[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) has verified frozen inputs for 800 attempts and 64 queries. [TASK-053](tasks/TASK-053-instrument-effect-protocol.md) records the receipt. [PR #121](https://github.com/valeesGB/MUSA/pull/121) is open for review.
 
 ## RM-005 expanded rerun verified — 2026-11-18
 

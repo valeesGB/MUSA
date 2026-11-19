@@ -39,7 +39,7 @@ checks. The structural verifier confirmed 160 development and 640 held-out
 attempts, 60 crossed queries and four controls. Receipt SHA-256:
 `db6f02d2f054913576ad0478f352481cfcfbeacfd8073340ef30efae296ad2a6`.
 
-[Issue #118](https://github.com/valeesGB/MUSA/issues/118).
+[Issue #118](https://github.com/valeesGB/MUSA/issues/118) · [PR #121](https://github.com/valeesGB/MUSA/pull/121) (open for review).
 
 ## Blockers and next action
 
