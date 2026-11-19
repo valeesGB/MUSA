@@ -4,9 +4,9 @@
 | --- | --- |
 | ID | TASK-055 |
 | Parent roadmap | [RM-006](../roadmaps/RM-006-instrument-effect-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-18 |
-| Updated | 2026-11-18 |
+| Updated | 2026-11-19 |
 | Dependencies | [TASK-054](TASK-054-instrument-effect-corpus.md) |
 
 ## Objective
@@ -30,21 +30,27 @@ Checksummed rankings, replayable metrics and a dated experiment report examining
 
 ## Acceptance criteria
 
-- [ ] All five methods cover the same eligible held-out catalog and frozen query set.
-- [ ] Fixtures verify metric and gate behavior, and replay reproduces results and denominators without inference.
-- [ ] The report covers condition yield, per-effect confusions, controls and the limits of prompt-derived labels.
+- [x] All five methods cover the same eligible held-out catalog and frozen query set.
+- [x] Fixtures verify metric and gate behavior, and replay reproduces results and denominators without inference.
+- [x] The report covers condition yield, per-effect confusions, controls and the limits of prompt-derived labels.
 
 ## Verification evidence
 
-Pending execution.
+The [retrieval experiment](../experiments/2026-11-19-rm006-instrument-effect-retrieval.md) records
+development smoke checks, 64 rankings of 640 clips for each of the five
+methods, and inferences from pinned model assets. Checksums and artifact-only
+replay verified the metrics and denominators. The report includes full-ranking
+AP and reproducible Hit@k, precision@k, and recall@k plots for joint queries
+and instrument-only controls. All 340 tests passed.
+[Issue #120](https://github.com/valeesGB/MUSA/issues/120) · [PR #123](https://github.com/valeesGB/MUSA/pull/123) (open for review).
 
 ## Blockers and next action
 
-Begin after TASK-054 provides the audited ledger and gate results.
+The evidence is ready for review with the protocol and corpus PRs.
 
 ## Related files and memory
 
-[Draft protocol](../evaluation/instrument-effect-protocol-draft.md) and the [task registry](index.md).
+[Frozen protocol](../evaluation/instrument-effect-protocol-v1.md) and the [task registry](index.md).
 
 ## Change history
 

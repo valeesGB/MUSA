@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-006 |
-| Status | active |
+| Status | completed |
 | Created | 2026-11-18 |
 | Updated | 2026-11-19 |
 | Supersedes | none |
@@ -60,9 +60,15 @@ aggregate scoring.
 
 ## Progress and next action
 
-TASK-053 verified the freeze receipt. The corpus and retrieval milestones follow.
+All three milestone gates have supporting evidence. The task PRs target
+`dev/rm-006-instrument-effect-retrieval` and are open for review in dependency
+order: [protocol #121](https://github.com/valeesGB/MUSA/pull/121),
+[corpus #122](https://github.com/valeesGB/MUSA/pull/122) and
+[retrieval #123](https://github.com/valeesGB/MUSA/pull/123).
 [Tracker #117](https://github.com/valeesGB/MUSA/issues/117).
 
 ## Change history
 
 - 2026-11-18 — Registered the draft and three tasks.
+
+- 2026-11-19 — Verified all three milestone deliverables. [Retrieval evidence](../experiments/2026-11-19-rm006-instrument-effect-retrieval.md) records the results. Task PR review is pending.
