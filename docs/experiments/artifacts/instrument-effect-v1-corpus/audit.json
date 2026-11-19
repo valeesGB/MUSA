@@ -1,0 +1,419 @@
+{
+  "attempts": 800,
+  "collisions": [],
+  "configuration_sha256": "9ceb1655dc4b0fd81f6b9d4cfb83a7952d6f386f4413359ce8be9a86e5923494",
+  "coverage": [
+    {
+      "effect_id": "delay",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "electric-bass",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "electric-bass",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "electric-bass",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "electric-bass",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "electric-bass",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "piano",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "piano",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "piano",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "piano",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "piano",
+      "scheduled": 8,
+      "split": "development",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "acoustic-drums",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "acoustic-guitar",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "electric-bass",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "electric-bass",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "electric-bass",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "electric-bass",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "electric-bass",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "delay",
+      "instrument_id": "piano",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "dry",
+      "instrument_id": "piano",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "hall_reverb",
+      "instrument_id": "piano",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "low_pass",
+      "instrument_id": "piano",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    },
+    {
+      "effect_id": "overdrive",
+      "instrument_id": "piano",
+      "scheduled": 32,
+      "split": "held-out",
+      "states": {
+        "usable": 32
+      },
+      "usable": 32
+    }
+  ],
+  "eligible_for_scoring": true,
+  "gate_findings": {
+    "conflicting_labels": [],
+    "cross_split_duplicates": [],
+    "hash_failures": [],
+    "pending_attempts": [],
+    "zero_held_out_positives": []
+  },
+  "ledger_sha256": "c6e87f90f1a16f2eba1b28b0542642ee11381fd0b130eb64d32ba710d7a6ce1f",
+  "protocol_sha256": "db6f02d2f054913576ad0478f352481cfcfbeacfd8073340ef30efae296ad2a6",
+  "terminal_attempts": 800,
+  "verified_usable_clips": 800
+}

@@ -4,6 +4,13 @@
 
 [RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) has verified frozen inputs for 800 attempts and 64 queries. [TASK-053](tasks/TASK-053-instrument-effect-protocol.md) records the receipt. [PR #121](https://github.com/valeesGB/MUSA/pull/121) is open for review.
 
+## RM-006 corpus audited — 2026-11-19
+
+[TASK-054](tasks/TASK-054-instrument-effect-corpus.md) verified all 800 WAV and
+PCM hashes. The [corpus audit](experiments/2026-11-19-rm006-instrument-effect-corpus.md)
+cleared all 640 held-out clips for retrieval. WAVs are stored locally.
+[PR #122](https://github.com/valeesGB/MUSA/pull/122) is open for review.
+
 ## RM-005 expanded rerun verified — 2026-11-18
 
 [TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and
