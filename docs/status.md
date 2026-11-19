@@ -6,7 +6,7 @@
 clips for each of 64 queries with three models and two references. CLAP led
 within-instrument AP at 33.46%. The [experiment](experiments/2026-11-19-rm006-instrument-effect-retrieval.md)
 reports full-ranking AP and plots hit rate, precision, and recall by retrieval
-depth for joint queries and instrument-only controls. The checksummed results replay without inference. [PR #123](https://github.com/valeesGB/MUSA/pull/123) merged into the RM-006 development branch.
+depth for joint queries and instrument-only controls. The checksummed results replay without inference. [PR #123](https://github.com/valeesGB/MUSA/pull/123) merged into the RM-006 development branch. Main integration is tracked in [integration PR #125](https://github.com/valeesGB/MUSA/pull/125).
 
 ## RM-006 protocol frozen — 2026-11-19
 

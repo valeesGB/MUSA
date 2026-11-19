@@ -63,7 +63,7 @@ aggregate scoring.
 All three milestone gates have supporting evidence. The task PRs were merged
 into `dev/rm-006-instrument-effect-retrieval` in dependency order. [protocol #121](https://github.com/valeesGB/MUSA/pull/121),
 [corpus #122](https://github.com/valeesGB/MUSA/pull/122) and
-[retrieval #123](https://github.com/valeesGB/MUSA/pull/123).
+[retrieval #123](https://github.com/valeesGB/MUSA/pull/123). Integration into main is tracked in [integration PR #125](https://github.com/valeesGB/MUSA/pull/125).
 [Tracker #117](https://github.com/valeesGB/MUSA/issues/117).
 
 ## Change history
