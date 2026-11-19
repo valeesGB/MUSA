@@ -66,3 +66,5 @@ evidence are pending.
 ## Change history
 
 - 2026-11-18 — Registered the draft and three tasks.
+
+- 2026-11-19 — Verified all three milestone deliverables. [Retrieval evidence](../experiments/2026-11-19-rm006-instrument-effect-retrieval.md) records the results. Task PR review is pending.

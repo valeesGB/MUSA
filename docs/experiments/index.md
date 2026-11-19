@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [RM-006 instrument/effect retrieval](2026-11-19-rm006-instrument-effect-retrieval.md): model comparison, confusion analysis and portable replay.
 - [Expanded RM-005 retrieval](2026-11-18-rm005-expanded-retrieval.md) records the 128-clip rerun and deeper recall cutoffs.
 - [RM-005 retrieval alternatives](2026-11-18-rm005-retrieval-alternatives.md): three model runs, full-ranking AP, paired differences and replay.
 - [Single-instrument retrieval](2026-11-18-single-instrument-retrieval.md): held-out prompt-target results, full rankings and replay.

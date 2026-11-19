@@ -59,7 +59,7 @@ IDs are permanent. Dependencies refer to task IDs; use `none` when absent.
 | TASK-052 | Expand and rerun RM-005 retrieval | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) | done | TASK-048, TASK-051 | | 2026-11-18 | [Task](TASK-052-rm005-expanded-retrieval.md) · [PR #115](https://github.com/valeesGB/MUSA/pull/115) |
 | TASK-053 | Freeze the instrument and effect protocol | [RM-006](../roadmaps/RM-006-instrument-effect-retrieval.md) | todo | none | 2026-11-18 | [Task](TASK-053-instrument-effect-protocol.md) |
 | TASK-054 | Generate and audit the instrument and effect corpus | [RM-006](../roadmaps/RM-006-instrument-effect-retrieval.md) | todo | TASK-053 | 2026-11-18 | [Task](TASK-054-instrument-effect-corpus.md) |
-| TASK-055 | Run instrument and effect retrieval and publish evidence | [RM-006](../roadmaps/RM-006-instrument-effect-retrieval.md) | todo | TASK-054 | 2026-11-18 | [Task](TASK-055-instrument-effect-retrieval.md) |
+| TASK-055 | Run instrument and effect retrieval and publish evidence | [RM-006](../roadmaps/RM-006-instrument-effect-retrieval.md) | done | TASK-054 | 2026-11-19 | [Task](TASK-055-instrument-effect-retrieval.md) · [Issue #120](https://github.com/valeesGB/MUSA/issues/120) |
 
 TASK-023–026 were allocated on existing unmerged implementation branches; their
 linked branch records own current evidence. They are reserved here to prevent ID reuse.

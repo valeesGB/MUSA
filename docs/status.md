@@ -1,5 +1,13 @@
 # Current project status
 
+## RM-006 retrieval verified — 2026-11-19
+
+[TASK-055](tasks/TASK-055-instrument-effect-retrieval.md) scored 640 held-out
+clips for each of 64 queries with three models and two references. CLAP led
+within-instrument AP at 33.46%. The [experiment](experiments/2026-11-19-rm006-instrument-effect-retrieval.md)
+contains the results, checksums and artifact-only replay. The three task
+deliverables are under review.
+
 ## RM-006 draft registered — 2026-11-18
 
 [RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) proposes 800 generation attempts,
