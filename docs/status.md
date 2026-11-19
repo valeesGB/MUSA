@@ -1,5 +1,24 @@
 # Current project status
 
+## RM-006 retrieval verified — 2026-11-19
+
+[TASK-055](tasks/TASK-055-instrument-effect-retrieval.md) scored 640 held-out
+clips for each of 64 queries with three models and two references. CLAP led
+within-instrument AP at 33.46%. The [experiment](experiments/2026-11-19-rm006-instrument-effect-retrieval.md)
+reports full-ranking AP and plots hit rate, precision, and recall by retrieval
+depth for joint queries and instrument-only controls. The checksummed results replay without inference. [PR #123](https://github.com/valeesGB/MUSA/pull/123) merged into the RM-006 development branch. Main integration is tracked in [integration PR #125](https://github.com/valeesGB/MUSA/pull/125).
+
+## RM-006 protocol frozen — 2026-11-19
+
+[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) has verified frozen inputs for 800 attempts and 64 queries. [TASK-053](tasks/TASK-053-instrument-effect-protocol.md) records the receipt. [PR #121](https://github.com/valeesGB/MUSA/pull/121) merged into the RM-006 development branch.
+
+## RM-006 corpus audited — 2026-11-19
+
+[TASK-054](tasks/TASK-054-instrument-effect-corpus.md) verified all 800 WAV and
+PCM hashes. The [corpus audit](experiments/2026-11-19-rm006-instrument-effect-corpus.md)
+cleared all 640 held-out clips for retrieval. WAVs are stored locally.
+[PR #122](https://github.com/valeesGB/MUSA/pull/122) merged into the RM-006 development branch.
+
 ## RM-005 expanded rerun verified — 2026-11-18
 
 [TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and

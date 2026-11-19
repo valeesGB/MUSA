@@ -1,0 +1,386 @@
+[
+  {
+    "query_id": "piano:dry:1",
+    "instrument_id": "piano",
+    "effect_id": "dry",
+    "text": "Dry piano recording"
+  },
+  {
+    "query_id": "piano:dry:2",
+    "instrument_id": "piano",
+    "effect_id": "dry",
+    "text": "Close, untreated piano with no added effects"
+  },
+  {
+    "query_id": "piano:dry:3",
+    "instrument_id": "piano",
+    "effect_id": "dry",
+    "text": "Isolated piano I can process myself, with no reverb or echo"
+  },
+  {
+    "query_id": "piano:hall_reverb:1",
+    "instrument_id": "piano",
+    "effect_id": "hall_reverb",
+    "text": "Piano with long hall reverb"
+  },
+  {
+    "query_id": "piano:hall_reverb:2",
+    "instrument_id": "piano",
+    "effect_id": "hall_reverb",
+    "text": "Piano with a long, spacious tail"
+  },
+  {
+    "query_id": "piano:hall_reverb:3",
+    "instrument_id": "piano",
+    "effect_id": "hall_reverb",
+    "text": "Piano ringing out as if played in a large concert hall"
+  },
+  {
+    "query_id": "piano:delay:1",
+    "instrument_id": "piano",
+    "effect_id": "delay",
+    "text": "Piano with audible delay repeats"
+  },
+  {
+    "query_id": "piano:delay:2",
+    "instrument_id": "piano",
+    "effect_id": "delay",
+    "text": "Piano with distinct echoes following the original notes or hits"
+  },
+  {
+    "query_id": "piano:delay:3",
+    "instrument_id": "piano",
+    "effect_id": "delay",
+    "text": "Piano with repeats trailing each phrase"
+  },
+  {
+    "query_id": "piano:low_pass:1",
+    "instrument_id": "piano",
+    "effect_id": "low_pass",
+    "text": "Low-pass filtered piano"
+  },
+  {
+    "query_id": "piano:low_pass:2",
+    "instrument_id": "piano",
+    "effect_id": "low_pass",
+    "text": "Piano with the top end rolled off"
+  },
+  {
+    "query_id": "piano:low_pass:3",
+    "instrument_id": "piano",
+    "effect_id": "low_pass",
+    "text": "Muffled piano with the high frequencies cut"
+  },
+  {
+    "query_id": "piano:overdrive:1",
+    "instrument_id": "piano",
+    "effect_id": "overdrive",
+    "text": "Overdriven piano"
+  },
+  {
+    "query_id": "piano:overdrive:2",
+    "instrument_id": "piano",
+    "effect_id": "overdrive",
+    "text": "Piano with a gritty driven tone"
+  },
+  {
+    "query_id": "piano:overdrive:3",
+    "instrument_id": "piano",
+    "effect_id": "overdrive",
+    "text": "Piano with the rough crunch of audible saturation"
+  },
+  {
+    "query_id": "piano:instrument-only",
+    "instrument_id": "piano",
+    "effect_id": null,
+    "text": "A solo piano sample"
+  },
+  {
+    "query_id": "acoustic-drums:dry:1",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "dry",
+    "text": "Dry acoustic drum kit recording"
+  },
+  {
+    "query_id": "acoustic-drums:dry:2",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "dry",
+    "text": "Close, untreated acoustic drum kit with no added effects"
+  },
+  {
+    "query_id": "acoustic-drums:dry:3",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "dry",
+    "text": "Isolated acoustic drum kit I can process myself, with no reverb or echo"
+  },
+  {
+    "query_id": "acoustic-drums:hall_reverb:1",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "hall_reverb",
+    "text": "Acoustic drum kit with long hall reverb"
+  },
+  {
+    "query_id": "acoustic-drums:hall_reverb:2",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "hall_reverb",
+    "text": "Acoustic drum kit with a long, spacious tail"
+  },
+  {
+    "query_id": "acoustic-drums:hall_reverb:3",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "hall_reverb",
+    "text": "Acoustic drum kit ringing out as if played in a large concert hall"
+  },
+  {
+    "query_id": "acoustic-drums:delay:1",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "delay",
+    "text": "Acoustic drum kit with audible delay repeats"
+  },
+  {
+    "query_id": "acoustic-drums:delay:2",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "delay",
+    "text": "Acoustic drum kit with distinct echoes following the original notes or hits"
+  },
+  {
+    "query_id": "acoustic-drums:delay:3",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "delay",
+    "text": "Acoustic drum kit with repeats trailing each phrase"
+  },
+  {
+    "query_id": "acoustic-drums:low_pass:1",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "low_pass",
+    "text": "Low-pass filtered acoustic drum kit"
+  },
+  {
+    "query_id": "acoustic-drums:low_pass:2",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "low_pass",
+    "text": "Acoustic drum kit with the top end rolled off"
+  },
+  {
+    "query_id": "acoustic-drums:low_pass:3",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "low_pass",
+    "text": "Muffled acoustic drum kit with the high frequencies cut"
+  },
+  {
+    "query_id": "acoustic-drums:overdrive:1",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "overdrive",
+    "text": "Overdriven acoustic drum kit"
+  },
+  {
+    "query_id": "acoustic-drums:overdrive:2",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "overdrive",
+    "text": "Acoustic drum kit with a gritty driven tone"
+  },
+  {
+    "query_id": "acoustic-drums:overdrive:3",
+    "instrument_id": "acoustic-drums",
+    "effect_id": "overdrive",
+    "text": "Acoustic drum kit with the rough crunch of audible saturation"
+  },
+  {
+    "query_id": "acoustic-drums:instrument-only",
+    "instrument_id": "acoustic-drums",
+    "effect_id": null,
+    "text": "A solo acoustic drum kit sample"
+  },
+  {
+    "query_id": "electric-bass:dry:1",
+    "instrument_id": "electric-bass",
+    "effect_id": "dry",
+    "text": "Dry electric bass recording"
+  },
+  {
+    "query_id": "electric-bass:dry:2",
+    "instrument_id": "electric-bass",
+    "effect_id": "dry",
+    "text": "Close, untreated electric bass with no added effects"
+  },
+  {
+    "query_id": "electric-bass:dry:3",
+    "instrument_id": "electric-bass",
+    "effect_id": "dry",
+    "text": "Isolated electric bass I can process myself, with no reverb or echo"
+  },
+  {
+    "query_id": "electric-bass:hall_reverb:1",
+    "instrument_id": "electric-bass",
+    "effect_id": "hall_reverb",
+    "text": "Electric bass with long hall reverb"
+  },
+  {
+    "query_id": "electric-bass:hall_reverb:2",
+    "instrument_id": "electric-bass",
+    "effect_id": "hall_reverb",
+    "text": "Electric bass with a long, spacious tail"
+  },
+  {
+    "query_id": "electric-bass:hall_reverb:3",
+    "instrument_id": "electric-bass",
+    "effect_id": "hall_reverb",
+    "text": "Electric bass ringing out as if played in a large concert hall"
+  },
+  {
+    "query_id": "electric-bass:delay:1",
+    "instrument_id": "electric-bass",
+    "effect_id": "delay",
+    "text": "Electric bass with audible delay repeats"
+  },
+  {
+    "query_id": "electric-bass:delay:2",
+    "instrument_id": "electric-bass",
+    "effect_id": "delay",
+    "text": "Electric bass with distinct echoes following the original notes or hits"
+  },
+  {
+    "query_id": "electric-bass:delay:3",
+    "instrument_id": "electric-bass",
+    "effect_id": "delay",
+    "text": "Electric bass with repeats trailing each phrase"
+  },
+  {
+    "query_id": "electric-bass:low_pass:1",
+    "instrument_id": "electric-bass",
+    "effect_id": "low_pass",
+    "text": "Low-pass filtered electric bass"
+  },
+  {
+    "query_id": "electric-bass:low_pass:2",
+    "instrument_id": "electric-bass",
+    "effect_id": "low_pass",
+    "text": "Electric bass with the top end rolled off"
+  },
+  {
+    "query_id": "electric-bass:low_pass:3",
+    "instrument_id": "electric-bass",
+    "effect_id": "low_pass",
+    "text": "Muffled electric bass with the high frequencies cut"
+  },
+  {
+    "query_id": "electric-bass:overdrive:1",
+    "instrument_id": "electric-bass",
+    "effect_id": "overdrive",
+    "text": "Overdriven electric bass"
+  },
+  {
+    "query_id": "electric-bass:overdrive:2",
+    "instrument_id": "electric-bass",
+    "effect_id": "overdrive",
+    "text": "Electric bass with a gritty driven tone"
+  },
+  {
+    "query_id": "electric-bass:overdrive:3",
+    "instrument_id": "electric-bass",
+    "effect_id": "overdrive",
+    "text": "Electric bass with the rough crunch of audible saturation"
+  },
+  {
+    "query_id": "electric-bass:instrument-only",
+    "instrument_id": "electric-bass",
+    "effect_id": null,
+    "text": "A solo electric bass sample"
+  },
+  {
+    "query_id": "acoustic-guitar:dry:1",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "dry",
+    "text": "Dry acoustic guitar recording"
+  },
+  {
+    "query_id": "acoustic-guitar:dry:2",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "dry",
+    "text": "Close, untreated acoustic guitar with no added effects"
+  },
+  {
+    "query_id": "acoustic-guitar:dry:3",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "dry",
+    "text": "Isolated acoustic guitar I can process myself, with no reverb or echo"
+  },
+  {
+    "query_id": "acoustic-guitar:hall_reverb:1",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "hall_reverb",
+    "text": "Acoustic guitar with long hall reverb"
+  },
+  {
+    "query_id": "acoustic-guitar:hall_reverb:2",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "hall_reverb",
+    "text": "Acoustic guitar with a long, spacious tail"
+  },
+  {
+    "query_id": "acoustic-guitar:hall_reverb:3",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "hall_reverb",
+    "text": "Acoustic guitar ringing out as if played in a large concert hall"
+  },
+  {
+    "query_id": "acoustic-guitar:delay:1",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "delay",
+    "text": "Acoustic guitar with audible delay repeats"
+  },
+  {
+    "query_id": "acoustic-guitar:delay:2",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "delay",
+    "text": "Acoustic guitar with distinct echoes following the original notes or hits"
+  },
+  {
+    "query_id": "acoustic-guitar:delay:3",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "delay",
+    "text": "Acoustic guitar with repeats trailing each phrase"
+  },
+  {
+    "query_id": "acoustic-guitar:low_pass:1",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "low_pass",
+    "text": "Low-pass filtered acoustic guitar"
+  },
+  {
+    "query_id": "acoustic-guitar:low_pass:2",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "low_pass",
+    "text": "Acoustic guitar with the top end rolled off"
+  },
+  {
+    "query_id": "acoustic-guitar:low_pass:3",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "low_pass",
+    "text": "Muffled acoustic guitar with the high frequencies cut"
+  },
+  {
+    "query_id": "acoustic-guitar:overdrive:1",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "overdrive",
+    "text": "Overdriven acoustic guitar"
+  },
+  {
+    "query_id": "acoustic-guitar:overdrive:2",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "overdrive",
+    "text": "Acoustic guitar with a gritty driven tone"
+  },
+  {
+    "query_id": "acoustic-guitar:overdrive:3",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": "overdrive",
+    "text": "Acoustic guitar with the rough crunch of audible saturation"
+  },
+  {
+    "query_id": "acoustic-guitar:instrument-only",
+    "instrument_id": "acoustic-guitar",
+    "effect_id": null,
+    "text": "A solo acoustic guitar sample"
+  }
+]
