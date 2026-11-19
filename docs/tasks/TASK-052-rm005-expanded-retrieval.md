@@ -6,7 +6,7 @@
 | Parent roadmap | [RM-005](../roadmaps/RM-005-single-instrument-generated-retrieval.md) |
 | Status | done |
 | Created | 2026-11-18 |
-| Updated | 2026-11-18 |
+| Updated | 2026-11-19 |
 | Dependencies | TASK-048, TASK-051 |
 
 [PR #115](https://github.com/valeesGB/MUSA/pull/115) integrates this task and its prerequisite commits into main.
@@ -41,7 +41,8 @@ and use the original development split for smoke tests.
 
 ## Verification evidence
 
-[Experiment record](../experiments/2026-11-18-rm005-expanded-retrieval.md).
+[Experiment record](../experiments/2026-11-18-rm005-expanded-retrieval.md). The saved rankings also reproduce
+the Hit@k, precision@k, and recall@k plot for all six methods.
 
 ## Blockers and next action
 

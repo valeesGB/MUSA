@@ -100,7 +100,7 @@ def measure(rows, queries, truth, k, recall_cutoffs=()):
     return {"by_query": per_query, "by_instrument": classes, "macro": aggregate(classes.values(), recall_cutoffs)}
 
 
-def report(directory, receipt, options, queries, clips, truth, baseline=BASELINE):
+def read_rankings(directory, receipt, options, queries, clips, truth, baseline=BASELINE):
     baseline_path = baseline / "rankings.json"
     original = json.loads(baseline_path.read_bytes())
     if original["receipt"] != receipt:
@@ -128,6 +128,13 @@ def report(directory, receipt, options, queries, clips, truth, baseline=BASELINE
         rankings[method] = rows
         hashes[method] = file_hash(path)
 
+    return rankings, hashes, model_pins
+
+
+def report(directory, receipt, options, queries, clips, truth, baseline=BASELINE):
+    rankings, hashes, model_pins = read_rankings(
+        directory, receipt, options, queries, clips, truth, baseline,
+    )
     cutoffs = options.get("additional_recall_cutoffs", ())
     results = {method: measure(rows, queries, truth, options["k"], cutoffs)
                for method, rows in rankings.items()}

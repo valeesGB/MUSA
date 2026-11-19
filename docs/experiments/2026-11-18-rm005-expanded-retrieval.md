@@ -7,7 +7,7 @@
 
 ## Updated
 
-2026-11-18.
+2026-11-19.
 
 ## Inputs
 
@@ -84,6 +84,29 @@ The full test suite passed 330 tests with two existing warnings.
 | PANNs Cnn14 (fixed vocabulary) | 100.00% | 15.62% | 50.00% | 96.09% | 98.97% |
 | Exact prompt metadata | 100.00% | 15.62% | 50.00% | 100.00% | 100.00% |
 | Seeded random | 20.00% | 3.12% | 11.98% | 27.86% | 27.92% |
+
+### Retrieval by depth
+
+![Hit@k, precision@k and recall@k for the six RM-005 methods on 128 held-out clips](artifacts/single-instrument-expanded-v1/top-k.png)
+
+The curves average all 12 queries across the four instruments. Hit@k counts a
+query once if its first *k* results contain at least one prompt match.
+Precision@k divides matches by *k*. Recall@k divides matches by the 32 relevant
+clips for that query. The vertical line marks *k* = 5.
+
+CLAP, CLaMP 3, PANNs, and exact prompt labels found at least one match for all
+12 queries by rank 5. MuQ-MuLan did so for 11 and seeded random for 9. By rank
+10, all six methods reached 12 of 12, so precision and recall show how many
+matches they returned beyond the first hit. The AP table above uses the full
+128-clip rankings.
+
+Regenerate the plot from the saved rankings using the evidence path from the
+replay commands.
+
+```sh
+uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_instrument_top_k \
+  "$evidence" "$evidence/top-k.png"
+```
 
 ### Acoustic drum kit
 
