@@ -26,9 +26,9 @@ the generation prompt. Audible effect presence remains unverified.
 ## Assumptions, proposed defaults, and open questions
 
 Reuse the RM-005 generator, ten-second settings and pinned retrievers.
-The [draft protocol](../evaluation/instrument-effect-protocol-draft.md) owns
+The [frozen protocol](../evaluation/instrument-effect-protocol-v1.md) owns
 exact prompt suffixes, seed splits, vocabulary sources and scoring design.
-Resource limits and final query wording are TODO for TASK-053.
+The frozen receipt binds the resource limits and literal queries.
 
 ## Milestones
 
@@ -49,7 +49,7 @@ evaluation manifest and give the retrievers only query text and audio.
 Use within-instrument AP as primary and report full-catalog AP and precision@5,
 paired model differences and same-seed effect comparisons with complete-pair
 denominators. Include seeded random and exact prompt-label references and
-instrument-only controls. Apply the audit gates in the draft protocol before
+instrument-only controls. Apply the audit gates in the frozen protocol before
 aggregate scoring.
 
 ## Related memory
