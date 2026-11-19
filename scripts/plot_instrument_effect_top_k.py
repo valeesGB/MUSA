@@ -1,4 +1,4 @@
-"""Plot how precision and recall change with k in the saved RM-006 rankings."""
+"""Plot how hit rate, precision, and recall change with k in the saved RM-006 rankings."""
 
 import argparse
 import gzip
@@ -31,7 +31,12 @@ def top_k(relevance):
     total = np.asarray([sum(row) for row in relevance])[:, None]
     if np.any(total == 0):
         raise ValueError("every crossed query must have a relevant clip")
-    return {"k": k, "precision": (hits / k).mean(axis=0), "recall": (hits / total).mean(axis=0)}
+    return {
+        "k": k,
+        "hit_rate": (hits > 0).mean(axis=0),
+        "precision": (hits / k).mean(axis=0),
+        "recall": (hits / total).mean(axis=0),
+    }
 
 
 def curves(corpus, evidence):
@@ -66,8 +71,9 @@ def plot(results, query_count, output):
     import matplotlib.pyplot as plt
     from matplotlib.ticker import NullLocator, PercentFormatter
 
-    fig, axes = plt.subplots(2, 2, figsize=(11, 7.4), sharex="col", sharey=True)
-    fig.subplots_adjust(left=0.10, right=0.97, bottom=0.18, top=0.82, wspace=0.15, hspace=0.18)
+    metrics = (("hit_rate", "Hit@k"), ("precision", "Precision@k"), ("recall", "Recall@k"))
+    fig, axes = plt.subplots(len(metrics), len(SCOPES), figsize=(11, 9.7), sharex="col", sharey=True)
+    fig.subplots_adjust(left=0.10, right=0.97, bottom=0.14, top=0.86, wspace=0.15, hspace=0.18)
     fig.suptitle("How retrieval changes as you look at more results", fontsize=18, weight="bold", y=0.96)
     fig.text(0.5, 0.90, f"Average across {query_count} instrument-and-effect queries · k shown on a log scale",
              ha="center", fontsize=11, color="#444c59")
@@ -75,7 +81,7 @@ def plot(results, query_count, output):
         max_k = len(results[scope]["clap"]["k"])
         ticks = sorted({k for k in (1, 5, 10, 32, 64, 160, 320) if k < max_k} | {max_k})
         axes[0, column].set_title(title, fontsize=11, weight="bold", pad=11)
-        for row, (metric, label) in enumerate((("precision", "Precision@k"), ("recall", "Recall@k"))):
+        for row, (metric, label) in enumerate(metrics):
             ax = axes[row, column]
             for method, (name, color, style) in STYLES.items():
                 data = results[scope][method]
@@ -93,7 +99,7 @@ def plot(results, query_count, output):
             ax.spines[["top", "right"]].set_visible(False)
             if column == 0:
                 ax.set_ylabel(label, fontsize=11)
-        axes[1, column].set_xlabel("Number of results examined (k)", fontsize=11)
+        axes[-1, column].set_xlabel("Number of results examined (k)", fontsize=11)
     handles, labels = axes[0, 0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 0.045),
                ncol=len(STYLES), frameon=False, fontsize=10)

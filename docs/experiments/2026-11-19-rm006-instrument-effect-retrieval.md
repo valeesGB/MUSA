@@ -78,19 +78,20 @@ per-query AP values. Precision@5 uses the first five results.
 
 ## How retrieval changes with k
 
-![Precision and recall at every depth for five methods on the full catalog and after filtering to the requested instrument](artifacts/instrument-effect-v1-retrieval/top-k.png)
+![Hit rate, precision, and recall at every depth for five methods on the full catalog and after filtering to the requested instrument](artifacts/instrument-effect-v1-retrieval/top-k.png)
 
-For each query, precision@k divides the number of prompt matches in the first
+Hit@k is the share of queries with at least one prompt match in the first
+*k* results. For each query, precision@k divides the number of prompt matches in the first
 *k* results by *k*. Recall@k divides that same match count by all 32 relevant
 clips. The plot averages the rates over the 60 instrument-and-effect queries.
 Recall rises as more matches are found. Precision rises or falls depending on
 how often the added results match. The vertical line marks *k* = 5.
 
-| CLAP on the full catalog | Correct slots across 60 queries | Precision | Recall |
-| --- | ---: | ---: | ---: |
-| Top 5 | 69 / 300 | 23.00% | 3.59% |
-| Top 32 | 423 / 1,920 | 22.03% | 22.03% |
-| Top 64 | 751 / 3,840 | 19.56% | 39.11% |
+| CLAP on the full catalog | Queries with a hit | Correct slots across 60 queries | Precision | Recall |
+| --- | ---: | ---: | ---: | ---: |
+| Top 5 | 30 / 60 (50.00%) | 69 / 300 | 23.00% | 3.59% |
+| Top 32 | 53 / 60 (88.33%) | 423 / 1,920 | 22.03% | 22.03% |
+| Top 64 | 57 / 60 (95.00%) | 751 / 3,840 | 19.56% | 39.11% |
 
 At *k* = 64 CLAP found nearly eleven times as many matches as at *k* = 5,
 even though a smaller share of the displayed results matched. Filtering to
