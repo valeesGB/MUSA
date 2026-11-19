@@ -42,7 +42,7 @@ and use the original development split for smoke tests.
 ## Verification evidence
 
 [Experiment record](../experiments/2026-11-18-rm005-expanded-retrieval.md). The saved rankings also reproduce
-the Hit@k, precision@k, and recall@k plot for all six methods.
+the Hit@k, precision@k, and recall@k plot for all six methods. [PR #124](https://github.com/valeesGB/MUSA/pull/124)
 
 ## Blockers and next action
 
