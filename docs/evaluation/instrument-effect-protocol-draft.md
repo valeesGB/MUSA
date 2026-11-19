@@ -2,7 +2,7 @@
 
 ## State
 
-Proposed, pending TASK-053 freeze. Updated 2026-11-18.
+Superseded by the [frozen v1 protocol](instrument-effect-protocol-v1.md) on 2026-11-19.
 
 ## Related records
 
