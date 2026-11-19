@@ -70,16 +70,25 @@ def inherit_attempts(source, root, plan, configuration_sha256):
 
 
 def run(root, snapshot, protocol=PILOT, inherit=None):
-    digest, settings, plan, _ = load_protocol(REPO, protocol)
+    frozen = load_protocol(REPO, protocol)
+    return run_frozen(
+        root, snapshot, frozen, Attempt, Ledger,
+        lambda: load_ledger(root, REPO, protocol), verify, inherit,
+    )
+
+
+def run_frozen(root, snapshot, frozen, attempt_type, ledger_type, read_ledger, audit, inherit=None):
+    """Run a frozen instrument plan with its ledger and audit contracts."""
+    digest, settings, plan, _ = frozen
     limits = settings["limits"]
     with writer(root):
         ledger_path = root / "ledger.json"
         provenance_path = root / "generator.json"
         if ledger_path.exists():
-            ledger = load_ledger(root, REPO, protocol)
-            audit = verify(root, ledger)
+            ledger = read_ledger()
+            report = audit(root, ledger)
             if all(row.state not in ("scheduled", "running") for row in ledger.attempts):
-                return audit
+                return report
             generator = prepare(root, snapshot)
             if provenance_path.read_text() != generator.model_dump_json():
                 raise ValueError("generator configuration or environment changed")
@@ -90,9 +99,11 @@ def run(root, snapshot, protocol=PILOT, inherit=None):
             inherited = []
             if inherit:
                 inherited = inherit_attempts(inherit, root, plan, generator.configuration_sha256)
-            new_attempts = [Attempt(request=request) for request in plan[len(inherited):]]
-            ledger = Ledger(protocol_sha256=digest, configuration_sha256=generator.configuration_sha256,
-                            attempts=inherited + new_attempts)
+            new_attempts = [attempt_type(request=request) for request in plan[len(inherited):]]
+            ledger = ledger_type(
+                protocol_sha256=digest, configuration_sha256=generator.configuration_sha256,
+                attempts=inherited + new_attempts,
+            )
             durable(provenance_path, generator.model_dump_json().encode())
 
         start = time.monotonic()
@@ -100,16 +111,18 @@ def run(root, snapshot, protocol=PILOT, inherit=None):
         backend = StableAudio(snapshot, root)
 
         def publish():
-            current = Ledger(protocol_sha256=digest,
-                             configuration_sha256=generator.configuration_sha256,
-                             elapsed_seconds=ledger.elapsed_seconds + time.monotonic() - start,
-                             attempts=rows)
+            current = ledger_type(
+                protocol_sha256=digest, configuration_sha256=generator.configuration_sha256,
+                elapsed_seconds=ledger.elapsed_seconds + time.monotonic() - start, attempts=rows,
+            )
             durable(ledger_path, current.model_dump_json(indent=2).encode())
 
         for index, row in enumerate(rows):
             if row.state == "running":
-                rows[index] = Attempt(request=row.request, state="interrupted_uncertain",
-                                      reason="Previous writer stopped during inference")
+                rows[index] = attempt_type(
+                    request=row.request, state="interrupted_uncertain",
+                    reason="Previous writer stopped during inference",
+                )
         publish()
 
         for index, row in enumerate(rows):
@@ -120,16 +133,18 @@ def run(root, snapshot, protocol=PILOT, inherit=None):
             current_bytes = sum(path.stat().st_size for path in root.rglob("*") if path.is_file())
             # Reserve space for the returned waveform and ledger before invoking the generator.
             if remaining_seconds <= 0 or current_bytes + 32 * 1024**2 > limits["storage_gib"] * 1024**3:
-                rows[index] = Attempt(request=request, state="resource_exhausted",
-                                      reason="Generation wall-time or storage budget exhausted")
+                rows[index] = attempt_type(
+                    request=request, state="resource_exhausted",
+                    reason="Generation wall-time or storage budget exhausted",
+                )
                 publish()
                 continue
-            rows[index] = Attempt(request=request, state="running")
+            rows[index] = attempt_type(request=request, state="running")
             publish()
             try:
                 pcm, rate = backend(request)
             except Exception as exc:
-                rows[index] = Attempt(request=request, state="generation_failed",
+                rows[index] = attempt_type(request=request, state="generation_failed",
                                       reason=f"{type(exc).__name__}: {exc}")
                 publish()
                 continue
@@ -144,16 +159,16 @@ def run(root, snapshot, protocol=PILOT, inherit=None):
                 if decoded_rate != rate or not np.array_equal(decoded, pcm):
                     raise ValueError("FLOAT WAV round trip changed PCM")
             except Exception as exc:
-                rows[index] = Attempt(request=request, state="decode_failed",
+                rows[index] = attempt_type(request=request, state="decode_failed",
                                       reason=f"{type(exc).__name__}: {exc}")
             else:
                 ref = object_file(root, data, ".wav")
                 clip = Clip(candidate_id=candidate_id(request, ref.sha256), file=ref,
                             pcm_sha256=pcm_digest(pcm, rate), frames=pcm.shape[0],
                             channels=pcm.shape[1], sample_rate=rate)
-                rows[index] = Attempt(request=request, state="usable", clip=clip)
+                rows[index] = attempt_type(request=request, state="usable", clip=clip)
             publish()
-        return verify(root, load_ledger(root, REPO, protocol))
+        return audit(root, read_ledger())
 
 
 def main():

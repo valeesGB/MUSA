@@ -160,3 +160,12 @@ for the next experiment. The new pilot uses artificially generated audio
 samples and one instrument target per prompt and query. Start from main.
 [Retirement record](archive/2026-11-18-rm-004-retirement.md).
 The roadmap owns proposed resources, reference choices and protocol gates.
+
+## RM-006 instrument and production effect retrieval — 2026-11-19
+
+[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) follows RM-005 on the roadmap development branch.
+The study crosses four solo instruments with five production conditions and
+compares CLAP, MuQ-MuLan Large and CLaMP 3 SAAS. Generation prompts supply
+the requested instrument and effect labels. Audible effect presence remains
+unverified. The [frozen protocol](evaluation/instrument-effect-protocol-v1.md)
+owns the generation and evaluation design.
