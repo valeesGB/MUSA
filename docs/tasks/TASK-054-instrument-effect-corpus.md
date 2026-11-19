@@ -36,7 +36,7 @@ Portable ledger and corpus audit, with usable audio retained locally.
 
 [Corpus audit](../experiments/2026-11-19-rm006-instrument-effect-corpus.md) records 800 terminal attempts and
 800 verified WAV and PCM receipts. Every held-out label has 32 positives, with
-zero collisions and no scoring gate findings. [Issue #119](https://github.com/valeesGB/MUSA/issues/119).
+zero collisions and no scoring gate findings. [Issue #119](https://github.com/valeesGB/MUSA/issues/119) · [PR #122](https://github.com/valeesGB/MUSA/pull/122) (open for review).
 
 ## Blockers and next action
 
