@@ -72,10 +72,14 @@ class Ledger(Record):
     @model_validator(mode="after")
     def check_identities(self):
         ids = [row.request.attempt_id for row in self.attempts]
-        pairs = [(row.request.instrument_id, row.request.seed) for row in self.attempts]
+        pairs = [self.request_key(row.request) for row in self.attempts]
         if len(set(ids)) != len(ids) or len(set(pairs)) != len(pairs):
             raise ValueError("duplicate attempt identity")
         return self
+
+    @staticmethod
+    def request_key(request):
+        return request.instrument_id, request.seed
 
     def check_plan(self, digest, plan):
         if self.protocol_sha256 != digest or [row.request for row in self.attempts] != plan:
