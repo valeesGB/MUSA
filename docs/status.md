@@ -5,8 +5,7 @@
 [TASK-055](tasks/TASK-055-instrument-effect-retrieval.md) scored 640 held-out
 clips for each of 64 queries with three models and two references. CLAP led
 within-instrument AP at 33.46%. The [experiment](experiments/2026-11-19-rm006-instrument-effect-retrieval.md)
-contains the results, checksums and artifact-only replay. The three task
-deliverables are under review.
+contains the results, checksums and artifact-only replay. [PR #123](https://github.com/valeesGB/MUSA/pull/123) is open for review.
 
 ## RM-006 draft registered — 2026-11-18
 

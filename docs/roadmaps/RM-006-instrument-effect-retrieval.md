@@ -3,9 +3,9 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-006 |
-| Status | draft |
+| Status | completed |
 | Created | 2026-11-18 |
-| Updated | 2026-11-18 |
+| Updated | 2026-11-19 |
 | Supersedes | none |
 | Replaced by | none |
 
@@ -60,8 +60,12 @@ aggregate scoring.
 
 ## Progress and next action
 
-Draft registered. The first milestone is TASK-053. The corpus and retrieval
-evidence are pending.
+All three milestone gates have supporting evidence. The task PRs target
+`dev/rm-006-instrument-effect-retrieval` and are open for review in dependency
+order: [protocol #121](https://github.com/valeesGB/MUSA/pull/121),
+[corpus #122](https://github.com/valeesGB/MUSA/pull/122) and
+[retrieval #123](https://github.com/valeesGB/MUSA/pull/123).
+[Tracker #117](https://github.com/valeesGB/MUSA/issues/117).
 
 ## Change history
 
