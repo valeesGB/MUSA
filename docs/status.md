@@ -1,12 +1,8 @@
 # Current project status
 
-## RM-006 draft registered — 2026-11-18
+## RM-006 protocol frozen — 2026-11-19
 
-[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) proposes 800 generation attempts,
-including 640 held out, for instrument and production effect retrieval.
-TASK-053–055 are todo. The next action is [TASK-053](tasks/TASK-053-instrument-effect-protocol.md)
-to freeze queries, resource limits and checksummed inputs. Generation and
-retrieval evidence are pending.
+[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) has verified frozen inputs for 800 attempts and 64 queries. [TASK-053](tasks/TASK-053-instrument-effect-protocol.md) records the receipt. [PR #121](https://github.com/valeesGB/MUSA/pull/121) is open for review.
 
 ## RM-005 expanded rerun verified — 2026-11-18
 
