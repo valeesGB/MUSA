@@ -16,6 +16,7 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Instrument and production effect protocol](instrument-effect-protocol-draft.md) | Crossed prompt labels, corpus gates and retrieval metrics | Proposed 2026-11-18 |
 | [Single-instrument pilot protocol v1](single-instrument-protocol-v1.md) | Pilot inputs, resource preflight, independent reference disposition and retrieval metrics | Frozen 2026-11-18 |
 | [Automatic assessment amendment v1](generated-automatic-assessment-v1.md) | Replaces M5/M6 independent acquisition gates; original freeze preserved | Adopted 2026-11-09 |
 | [Generated-audio protocol v1](generated-audio-protocol-v1.md) | 48-attempt plan, provenance, grouping, independent annotation and reporting gates | Frozen v1; annotation resources deferred and validation pending |

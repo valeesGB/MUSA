@@ -1,5 +1,13 @@
 # Current project status
 
+## RM-006 draft registered — 2026-11-18
+
+[RM-006](roadmaps/RM-006-instrument-effect-retrieval.md) proposes 800 generation attempts,
+including 640 held out, for instrument and production effect retrieval.
+TASK-053–055 are todo. The next action is [TASK-053](tasks/TASK-053-instrument-effect-protocol.md)
+to freeze queries, resource limits and checksummed inputs. Generation and
+retrieval evidence are pending.
+
 ## RM-005 expanded rerun verified — 2026-11-18
 
 [TASK-052](tasks/TASK-052-rm005-expanded-retrieval.md) added 64 clips and
