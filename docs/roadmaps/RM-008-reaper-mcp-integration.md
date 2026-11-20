@@ -70,7 +70,7 @@ Complete the roadmap when all four milestones have verified acceptance evidence:
 
 ## Progress and next action
 
-- Evidence: none yet (planning draft only).
+- Evidence: none yet (planning draft only; [PR #131](https://github.com/valeesGB/MUSA/pull/131) open for review against `main`, unmerged).
 - Blockers: none for planning; execution requires local macOS REAPER availability for `TASK-059`.
 - Next action: Review draft and start [TASK-059](../tasks/TASK-059-reaper-mcp-audit.md) ([Issue #127](https://github.com/valeesGB/MUSA/issues/127)) when execution is requested.
 

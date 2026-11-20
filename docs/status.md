@@ -12,8 +12,9 @@ versus building a custom bridge, decomposed into four todo tasks
 [TASK-062](tasks/TASK-062-reaper-case-study.md) / [#130](https://github.com/valeesGB/MUSA/issues/130)).
 `TASK-056`–`TASK-058` remain reserved for open
 [RM-007 Issue #116](https://github.com/valeesGB/MUSA/issues/116). Documentation-only
-planning change; no implementation, MCP selection, or DAW verification has been
-executed yet. Next for RM-008: [TASK-059](tasks/TASK-059-reaper-mcp-audit.md)
+planning change ([PR #131](https://github.com/valeesGB/MUSA/pull/131), open for
+review against `main`, unmerged); no implementation, MCP selection, or DAW
+verification has been executed yet. Next for RM-008: [TASK-059](tasks/TASK-059-reaper-mcp-audit.md)
 once authorized.
 
 ## RM-006 retrieval verified — 2026-11-19
