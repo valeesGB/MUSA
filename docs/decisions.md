@@ -455,3 +455,16 @@ per instrument before generation. Retain the pinned RM-005 models and set a
 one-GPU, eight-GiB corpus budget using the previous run's throughput and WAV
 sizes. The [protocol](evaluation/instrument-effect-protocol-v1.md) owns the
 limits, scoring and stop rules. Prompt intent supplies the only reference.
+
+## RM-008 draft planning and existing-vs-custom REAPER MCP framing — 2026-11-20
+
+Register draft [RM-008](roadmaps/RM-008-reaper-mcp-integration.md)
+([Tracker #126](https://github.com/valeesGB/MUSA/issues/126)) and
+`TASK-059`–`TASK-062` (Issues #127–#130), reserving `TASK-056`–`TASK-058` for
+open [RM-007 Issue #116](https://github.com/valeesGB/MUSA/issues/116). Record
+the upfront trade-offs of reusing an existing Lua-bridge REAPER MCP server
+versus building a custom bridge: propose reusing an audited upstream Lua-bridge
+server paired with a minimal read-only MUSA retrieval MCP wrapper to keep BSc
+thesis scope focused, while excluding `reapy`-based and OSC-only designs and
+gating final selection on `TASK-059`'s macOS REAPER feasibility audit. Planning
+only; no upstream server or implementation is adopted yet.

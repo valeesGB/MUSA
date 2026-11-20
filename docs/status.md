@@ -1,5 +1,21 @@
 # Current project status
 
+## RM-008 REAPER MCP planning registered — 2026-11-20
+
+Registered draft [RM-008](roadmaps/RM-008-reaper-mcp-integration.md)
+([Tracker #126](https://github.com/valeesGB/MUSA/issues/126)) with an upfront
+trade-off analysis comparing reuse of an existing Lua-bridge REAPER MCP server
+versus building a custom bridge, decomposed into four todo tasks
+([TASK-059](tasks/TASK-059-reaper-mcp-audit.md) / [#127](https://github.com/valeesGB/MUSA/issues/127),
+[TASK-060](tasks/TASK-060-musa-retrieval-mcp.md) / [#128](https://github.com/valeesGB/MUSA/issues/128),
+[TASK-061](tasks/TASK-061-reaper-mcp-integration.md) / [#129](https://github.com/valeesGB/MUSA/issues/129),
+[TASK-062](tasks/TASK-062-reaper-case-study.md) / [#130](https://github.com/valeesGB/MUSA/issues/130)).
+`TASK-056`–`TASK-058` remain reserved for open
+[RM-007 Issue #116](https://github.com/valeesGB/MUSA/issues/116). Documentation-only
+planning change; no implementation, MCP selection, or DAW verification has been
+executed yet. Next for RM-008: [TASK-059](tasks/TASK-059-reaper-mcp-audit.md)
+once authorized.
+
 ## RM-006 retrieval verified — 2026-11-19
 
 [TASK-055](tasks/TASK-055-instrument-effect-retrieval.md) scored 640 held-out

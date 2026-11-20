@@ -169,3 +169,15 @@ compares CLAP, MuQ-MuLan Large and CLaMP 3 SAAS. Generation prompts supply
 the requested instrument and effect labels. Audible effect presence remains
 unverified. The [frozen protocol](evaluation/instrument-effect-protocol-v1.md)
 owns the generation and evaluation design.
+
+## RM-008 REAPER MCP planning — 2026-11-20
+
+Registered draft [RM-008](roadmaps/RM-008-reaper-mcp-integration.md)
+([Tracker #126](https://github.com/valeesGB/MUSA/issues/126)) and four todo tasks
+(`TASK-059`–`TASK-062`, Issues #127–#130; `TASK-056`–`TASK-058` remain reserved by
+open [RM-007 Issue #116](https://github.com/valeesGB/MUSA/issues/116)).
+The draft evaluates reusing an existing Python + Lua-bridge REAPER MCP server
+against building a custom server, proposing upstream reuse plus a thin MUSA
+retrieval MCP wrapper subject to `TASK-059`'s macOS feasibility gate. Planning
+only: no REAPER MCP server, SDK, or implementation is adopted yet, and frozen
+`RM-001`/`RM-005`/`RM-006` scope remains unchanged.
