@@ -120,6 +120,21 @@ def test_hand_ranked_hit_recall_precision_ap_and_effect_only_ap():
     assert pair_dry["wins"] == 2 and pair_dry["ties"] == 0 and pair_dry["losses"] == 0
     assert pair_dry["win_credit"] == pytest.approx(1.0)
 
+    # Partial-attribute diagnostics on the one-shot query:
+    pa1 = measured["partial_attributes"]["1"]
+    assert pa1["instrument"] == {"queries_with_hit": 1, "applicable_queries": 1, "hit_rate": 1.0}
+    assert pa1["form"] == {"queries_with_hit": 1, "applicable_queries": 1, "hit_rate": 1.0}
+    assert pa1["dry_profile"] == {"queries_with_hit": 0, "applicable_queries": 1, "hit_rate": 0.0}
+    assert pa1["effect"] == {"queries_with_hit": 0, "applicable_queries": 1, "hit_rate": 0.0}
+    assert pa1["exact"] == {"queries_with_hit": 0, "applicable_queries": 1, "hit_rate": 0.0}
+    assert pa1["tempo"] == {"queries_with_hit": 0, "applicable_queries": 0, "hit_rate": None}
+    assert pa1["pitch"] == {"queries_with_hit": 0, "applicable_queries": 1, "hit_rate": 0.0}
+    pa5 = measured["partial_attributes"]["5"]
+    assert pa5["dry_profile"]["hit_rate"] == 1.0
+    assert pa5["pitch"]["hit_rate"] == 1.0
+    assert pa5["effect"]["hit_rate"] == 1.0
+    assert pa5["exact"]["hit_rate"] == 1.0
+
 
 def test_artifact_only_replay_and_curves_on_published_corpus(tmp_path):
     receipt, settings, queries, development, held_out, coverage = inputs(PORTABLE_CORPUS)
@@ -205,6 +220,35 @@ def test_published_retrieval_replay_without_inference():
     assert saved["held_out_clips"] == 250
     assert saved["queries"] == 125
     assert (evidence / "top-k.png").is_file()
+    assert (evidence / "partial-attributes.png").is_file()
+
+    # Verify frozen ranking .json.gz files are unchanged from TASK-058.
+    assert saved["rankings_sha256"] == {
+        "clap": "64fe4cfc4c356de4ca8cf23da7cd4acba55e49a86a9e3134098221f2edc6d024",
+        "mulan": "3f24fb5f04b928fbe71e58ce451c056fd1c95692444e3875b888bf8431abb168",
+        "clamp3": "d58e18f492d62cc1f5e4f5e16912923d7d8985d72cda0a2d7c0f74dd2329a346",
+        "random": "eec7e240b16741c80beca00f287dc66786da93e49c0b5eb5567f6c3d8f7c279b",
+        "metadata": "52f6efa05d63078f715b2cb3c0cc2961f6cc4afa1d5120f44cd0ab4fdcf3ca7b",
+    }
+
+    expected_denoms = {
+        "instrument": 125,
+        "form": 125,
+        "instrument_and_form": 125,
+        "tempo": 65,
+        "groove": 65,
+        "key": 40,
+        "pitch": 60,
+        "dry_profile": 125,
+        "effect": 125,
+        "exact": 125,
+    }
+    for method in ("clap", "mulan", "clamp3", "random", "metadata"):
+        res = saved["results"][method]
+        for k in ("1", "5", "10"):
+            pa = res["partial_attributes"][k]
+            assert {attr: pa[attr]["applicable_queries"] for attr in expected_denoms} == expected_denoms
+            assert pa["exact"]["queries_with_hit"] == res["cutoffs"][k]["queries_with_hit"]
 
     depth_curves, query_count = curves(PORTABLE_CORPUS, evidence)
     assert query_count == 125

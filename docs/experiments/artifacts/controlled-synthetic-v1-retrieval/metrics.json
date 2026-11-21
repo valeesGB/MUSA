@@ -1634,6 +1634,164 @@
         "recall_at_10": 0.204,
         "recall_at_5": 0.112
       },
+      "partial_attributes": {
+        "1": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.264,
+            "queries_with_hit": 33
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.256,
+            "queries_with_hit": 32
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.048,
+            "queries_with_hit": 6
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.512,
+            "queries_with_hit": 64
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.6461538461538462,
+            "queries_with_hit": 42
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.616,
+            "queries_with_hit": 77
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.344,
+            "queries_with_hit": 43
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.375,
+            "queries_with_hit": 15
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.05,
+            "queries_with_hit": 3
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.7076923076923077,
+            "queries_with_hit": 46
+          }
+        },
+        "10": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.592,
+            "queries_with_hit": 74
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.752,
+            "queries_with_hit": 94
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.264,
+            "queries_with_hit": 33
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.768,
+            "queries_with_hit": 96
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.9384615384615385,
+            "queries_with_hit": 61
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.848,
+            "queries_with_hit": 106
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.664,
+            "queries_with_hit": 83
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.95,
+            "queries_with_hit": 38
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.23333333333333334,
+            "queries_with_hit": 14
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.9384615384615385,
+            "queries_with_hit": 61
+          }
+        },
+        "5": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.464,
+            "queries_with_hit": 58
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.552,
+            "queries_with_hit": 69
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.16,
+            "queries_with_hit": 20
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.632,
+            "queries_with_hit": 79
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8615384615384616,
+            "queries_with_hit": 56
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.768,
+            "queries_with_hit": 96
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.52,
+            "queries_with_hit": 65
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.75,
+            "queries_with_hit": 30
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.13333333333333333,
+            "queries_with_hit": 8
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8923076923076924,
+            "queries_with_hit": 58
+          }
+        }
+      },
       "per_query": {
         "bass-loop-01:delay": {
           "correct_at_1": 0,
@@ -4374,6 +4532,164 @@
         "recall_at_1": 0.08,
         "recall_at_10": 0.496,
         "recall_at_5": 0.328
+      },
+      "partial_attributes": {
+        "1": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.352,
+            "queries_with_hit": 44
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.448,
+            "queries_with_hit": 56
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.16,
+            "queries_with_hit": 20
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.968,
+            "queries_with_hit": 121
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.36923076923076925,
+            "queries_with_hit": 24
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.952,
+            "queries_with_hit": 119
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.92,
+            "queries_with_hit": 115
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.4,
+            "queries_with_hit": 16
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.38333333333333336,
+            "queries_with_hit": 23
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.35384615384615387,
+            "queries_with_hit": 23
+          }
+        },
+        "10": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.904,
+            "queries_with_hit": 113
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.752,
+            "queries_with_hit": 94
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.568,
+            "queries_with_hit": 71
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8923076923076924,
+            "queries_with_hit": 58
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.95,
+            "queries_with_hit": 38
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.9333333333333333,
+            "queries_with_hit": 56
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.9230769230769231,
+            "queries_with_hit": 60
+          }
+        },
+        "5": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.752,
+            "queries_with_hit": 94
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.656,
+            "queries_with_hit": 82
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.4,
+            "queries_with_hit": 50
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.7384615384615385,
+            "queries_with_hit": 48
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.984,
+            "queries_with_hit": 123
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.984,
+            "queries_with_hit": 123
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.8,
+            "queries_with_hit": 32
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.8,
+            "queries_with_hit": 48
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8,
+            "queries_with_hit": 52
+          }
+        }
       },
       "per_query": {
         "bass-loop-01:delay": {
@@ -7116,6 +7432,164 @@
         "recall_at_10": 1.0,
         "recall_at_5": 1.0
       },
+      "partial_attributes": {
+        "1": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 1.0,
+            "queries_with_hit": 65
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 1.0,
+            "queries_with_hit": 40
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 1.0,
+            "queries_with_hit": 60
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 1.0,
+            "queries_with_hit": 65
+          }
+        },
+        "10": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 1.0,
+            "queries_with_hit": 65
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 1.0,
+            "queries_with_hit": 40
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 1.0,
+            "queries_with_hit": 60
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 1.0,
+            "queries_with_hit": 65
+          }
+        },
+        "5": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 1.0,
+            "queries_with_hit": 65
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 1.0,
+            "queries_with_hit": 40
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 1.0,
+            "queries_with_hit": 60
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 1.0,
+            "queries_with_hit": 65
+          }
+        }
+      },
       "per_query": {
         "bass-loop-01:delay": {
           "correct_at_1": 1,
@@ -9857,6 +10331,164 @@
         "recall_at_10": 0.312,
         "recall_at_5": 0.188
       },
+      "partial_attributes": {
+        "1": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.328,
+            "queries_with_hit": 41
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.216,
+            "queries_with_hit": 27
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.064,
+            "queries_with_hit": 8
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.64,
+            "queries_with_hit": 80
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.676923076923077,
+            "queries_with_hit": 44
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.768,
+            "queries_with_hit": 96
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.464,
+            "queries_with_hit": 58
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.575,
+            "queries_with_hit": 23
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.06666666666666667,
+            "queries_with_hit": 4
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8307692307692308,
+            "queries_with_hit": 54
+          }
+        },
+        "10": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.616,
+            "queries_with_hit": 77
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.712,
+            "queries_with_hit": 89
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.36,
+            "queries_with_hit": 45
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.952,
+            "queries_with_hit": 119
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.9076923076923077,
+            "queries_with_hit": 59
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.96,
+            "queries_with_hit": 120
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.896,
+            "queries_with_hit": 112
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.925,
+            "queries_with_hit": 37
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.31666666666666665,
+            "queries_with_hit": 19
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.9076923076923077,
+            "queries_with_hit": 59
+          }
+        },
+        "5": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.504,
+            "queries_with_hit": 63
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.48,
+            "queries_with_hit": 60
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.248,
+            "queries_with_hit": 31
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.84,
+            "queries_with_hit": 105
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8923076923076924,
+            "queries_with_hit": 58
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.912,
+            "queries_with_hit": 114
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.736,
+            "queries_with_hit": 92
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.875,
+            "queries_with_hit": 35
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.11666666666666667,
+            "queries_with_hit": 7
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.8923076923076924,
+            "queries_with_hit": 58
+          }
+        }
+      },
       "per_query": {
         "bass-loop-01:delay": {
           "correct_at_1": 0,
@@ -12597,6 +13229,164 @@
         "recall_at_1": 0.0,
         "recall_at_10": 0.064,
         "recall_at_5": 0.024
+      },
+      "partial_attributes": {
+        "1": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.016,
+            "queries_with_hit": 2
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.168,
+            "queries_with_hit": 21
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.0,
+            "queries_with_hit": 0
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.504,
+            "queries_with_hit": 63
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.09230769230769231,
+            "queries_with_hit": 6
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.272,
+            "queries_with_hit": 34
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.12,
+            "queries_with_hit": 15
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.05,
+            "queries_with_hit": 2
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.016666666666666666,
+            "queries_with_hit": 1
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.23076923076923078,
+            "queries_with_hit": 15
+          }
+        },
+        "10": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.376,
+            "queries_with_hit": 47
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.896,
+            "queries_with_hit": 112
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.128,
+            "queries_with_hit": 16
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.5384615384615384,
+            "queries_with_hit": 35
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 1.0,
+            "queries_with_hit": 125
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.848,
+            "queries_with_hit": 106
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.4,
+            "queries_with_hit": 16
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.36666666666666664,
+            "queries_with_hit": 22
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.6307692307692307,
+            "queries_with_hit": 41
+          }
+        },
+        "5": {
+          "dry_profile": {
+            "applicable_queries": 125,
+            "hit_rate": 0.176,
+            "queries_with_hit": 22
+          },
+          "effect": {
+            "applicable_queries": 125,
+            "hit_rate": 0.592,
+            "queries_with_hit": 74
+          },
+          "exact": {
+            "applicable_queries": 125,
+            "hit_rate": 0.048,
+            "queries_with_hit": 6
+          },
+          "form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.968,
+            "queries_with_hit": 121
+          },
+          "groove": {
+            "applicable_queries": 65,
+            "hit_rate": 0.3384615384615385,
+            "queries_with_hit": 22
+          },
+          "instrument": {
+            "applicable_queries": 125,
+            "hit_rate": 0.896,
+            "queries_with_hit": 112
+          },
+          "instrument_and_form": {
+            "applicable_queries": 125,
+            "hit_rate": 0.648,
+            "queries_with_hit": 81
+          },
+          "key": {
+            "applicable_queries": 40,
+            "hit_rate": 0.175,
+            "queries_with_hit": 7
+          },
+          "pitch": {
+            "applicable_queries": 60,
+            "hit_rate": 0.16666666666666666,
+            "queries_with_hit": 10
+          },
+          "tempo": {
+            "applicable_queries": 65,
+            "hit_rate": 0.46153846153846156,
+            "queries_with_hit": 30
+          }
+        }
       },
       "per_query": {
         "bass-loop-01:delay": {

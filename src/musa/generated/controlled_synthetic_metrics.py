@@ -11,6 +11,18 @@ from musa.generated.controlled_synthetic import matches_query
 MODELS = ("clap", "mulan", "clamp3")
 METHODS = (*MODELS, "random", "metadata")
 CUTOFFS = (1, 5, 10)
+PARTIAL_ATTRIBUTES = (
+    "instrument",
+    "form",
+    "instrument_and_form",
+    "tempo",
+    "groove",
+    "key",
+    "pitch",
+    "dry_profile",
+    "effect",
+    "exact",
+)
 SUMMARY_METRICS = (
     "hit_at_1",
     "hit_at_5",
@@ -143,6 +155,72 @@ def _grouped(queries, per_query):
     }
 
 
+def _partial_match(attribute, query, candidate):
+    """Return (applicable, matched) for a single attribute predicate."""
+    qa = query.required_attributes
+    ca = candidate.attributes
+    if attribute == "instrument":
+        return True, ca.instrument_id == qa.instrument_id
+    if attribute == "form":
+        return True, ca.form == qa.form
+    if attribute == "instrument_and_form":
+        return True, (ca.instrument_id == qa.instrument_id and ca.form == qa.form)
+    if attribute == "tempo":
+        return qa.tempo_bpm is not None, ca.tempo_bpm == qa.tempo_bpm
+    if attribute == "groove":
+        return qa.groove is not None, ca.groove == qa.groove
+    if attribute == "key":
+        return qa.key is not None, ca.key == qa.key
+    if attribute == "pitch":
+        return qa.pitch is not None, (
+            ca.pitch == qa.pitch and ca.percussion_voice == qa.percussion_voice
+        )
+    if attribute == "dry_profile":
+        return True, candidate.profile_id == query.profile_id
+    if attribute == "effect":
+        return True, ca.effect_id == qa.effect_id
+    if attribute == "exact":
+        return True, matches_query(query, candidate)
+    raise ValueError(f"unknown partial attribute: {attribute}")
+
+
+def partial_attribute_diagnostics(rankings, queries, requests, cutoffs=CUTOFFS):
+    """Compute per-attribute Hit@k with explicit applicable-query denominators."""
+    counts = {
+        k: {attr: {"queries_with_hit": 0, "applicable_queries": 0} for attr in PARTIAL_ATTRIBUTES}
+        for k in cutoffs
+    }
+    for query in queries:
+        ordered = [requests[index] for index in rankings[query.query_id]["order"]]
+        for k in cutoffs:
+            if len(ordered) < k:
+                raise ValueError(f"catalog size {len(ordered)} smaller than cutoff k={k}")
+            top = ordered[:k]
+            for attr in PARTIAL_ATTRIBUTES:
+                applicable, _ = _partial_match(attr, query, top[0])
+                if not applicable:
+                    continue
+                counts[k][attr]["applicable_queries"] += 1
+                if any(_partial_match(attr, query, cand)[1] for cand in top):
+                    counts[k][attr]["queries_with_hit"] += 1
+
+    return {
+        str(k): {
+            attr: {
+                "queries_with_hit": cell["queries_with_hit"],
+                "applicable_queries": cell["applicable_queries"],
+                "hit_rate": (
+                    cell["queries_with_hit"] / cell["applicable_queries"]
+                    if cell["applicable_queries"]
+                    else None
+                ),
+            }
+            for attr, cell in attrs.items()
+        }
+        for k, attrs in counts.items()
+    }
+
+
 def measure(rankings, queries, requests, effects, seeds, cutoffs=CUTOFFS, *, expected_effect_pool=10):
     """Score full held-out rankings and matched-profile effect-only rankings."""
     per_query = {}
@@ -205,9 +283,14 @@ def measure(rankings, queries, requests, effects, seeds, cutoffs=CUTOFFS, *, exp
         }
         for k, stats in cutoff_totals.items()
     }
+    partial = partial_attribute_diagnostics(rankings, queries, requests, cutoffs=cutoffs)
+    for k in cutoffs:
+        if partial[str(k)]["exact"]["queries_with_hit"] != cutoff_totals[k]["queries_with_hit"]:
+            raise ValueError(f"partial exact Hit@{k} disagrees with cutoff summary")
     return {
         **_grouped(queries, per_query),
         "cutoffs": cutoff_summary,
+        "partial_attributes": partial,
         "per_query": per_query,
         "same_seed": {
             "directed_pairs": {

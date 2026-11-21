@@ -1,5 +1,18 @@
 # Current project status
 
+## RM-007 partial-attribute diagnostic replay verified — 2026-11-21
+
+[TASK-063](tasks/TASK-063-controlled-synthetic-partial-diagnostics.md)
+([Issue #139](https://github.com/valeesGB/MUSA/issues/139), [PR #140](https://github.com/valeesGB/MUSA/pull/140))
+added reproducible artifact-only partial-attribute `Hit@1/5/10` diagnostics and
+`partial-attributes.png` to the [RM-007 retrieval report](experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md)
+without rerunning inference (all five `.json.gz` ranking digests unchanged;
+updated `metrics.json` SHA-256 `1ebefcec6a6720fd787bd649c27e922596c3d083db69e39dd3a75adfe682b7ba`).
+At `k = 10`, CLAP reaches `100.00%` on `instrument + form` and `90.40%` on
+exact dry profile vs. `56.80%` exact conjunctive match; at `k = 1`, MuQ-MuLan
+and CLaMP 3 lead loop tempo/groove (`83.08%`/`67.69%` and `70.77%`/`64.62%`)
+but collapse on one-shot pitch/voice (`6.67%`/`5.00%`).
+
 ## RM-007 retrieval verified — 2026-11-21
 
 [TASK-058](tasks/TASK-058-controlled-synthetic-retrieval.md) scored all 250
