@@ -1,0 +1,486 @@
+{
+  "catalog_status": {
+    "schema_version": "1.0.0",
+    "catalog": "proxy",
+    "bundle_dir": "<MUSA_BUNDLE>",
+    "audio_root": "<MUSA_ROOT>",
+    "artifact_references": [
+      "<MUSA_BUNDLE>/audio.manifest.json",
+      "<MUSA_BUNDLE>/samples.manifest.json"
+    ],
+    "candidate_count": 16,
+    "encoder_loaded": false,
+    "encoder_verified": false,
+    "descriptors_loaded": false,
+    "artifact_failure_count": 0
+  },
+  "queries": {
+    "drums": {
+      "role": "drums",
+      "bpm_target": 125.0,
+      "bpm_tolerance": 0.02,
+      "top_k": 3
+    },
+    "bass": {
+      "role": "bass",
+      "bpm_target": 120.0,
+      "bpm_tolerance": 0.04,
+      "key": "C",
+      "top_k": 3
+    },
+    "keys": {
+      "role": "keys",
+      "bpm_target": 120.0,
+      "bpm_tolerance": 0.04,
+      "key": "C",
+      "top_k": 3
+    }
+  },
+  "responses": {
+    "drums": {
+      "schema_version": "1.0.0",
+      "catalog": "proxy",
+      "query": {
+        "schema_version": "1.0.0",
+        "language": "en",
+        "text": null,
+        "role": "drums",
+        "bpm": {
+          "target": 125.0,
+          "tolerance": 0.02,
+          "half_double": false
+        },
+        "key": null,
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null,
+        "top_k": 3
+      },
+      "artifact_references": [
+        "<MUSA_BUNDLE>/audio.manifest.json",
+        "<MUSA_BUNDLE>/samples.manifest.json"
+      ],
+      "configuration_reference": "musa:strict-hybrid-v1",
+      "ranking_score": null,
+      "candidate_count": 16,
+      "results": [
+        {
+          "sample_id": "fsld:5163",
+          "audio_path": "data/raw/fsld/proxy/audio/5163.wav",
+          "resolved_audio_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/5163.wav",
+          "rank": 1,
+          "dense_score": null,
+          "bm25_score": null,
+          "fused_score": null,
+          "effective_bpm": 125.0,
+          "effective_bpm_source": "annotated",
+          "labels": {
+            "sample_id": "fsld:5163",
+            "catalog": "proxy",
+            "row": 100,
+            "legacy_id": "3bd643e6db0015460ed3e3c6d1547865bf789e38f34ddf0a4920d067ec6216e7",
+            "audio_path": "data/raw/fsld/proxy/audio/5163.wav",
+            "role": "drums",
+            "bpm": 125.0,
+            "key": null,
+            "text_tags": "Rhythmmakerloop 125 bpm-17.wav, 125-bpm, drumloop, electro, electronic, drums",
+            "labels": {
+              "role": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 100,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "bpm": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 100,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "key": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 100,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              }
+            }
+          },
+          "descriptors": null,
+          "observations": [
+            {
+              "field": "role",
+              "status": "passed",
+              "value": "drums",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            },
+            {
+              "field": "bpm",
+              "status": "passed",
+              "value": 125.0,
+              "source": "annotated",
+              "tempo_multiplier": 1.0,
+              "reason": null
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "field": "role",
+          "passed": 4,
+          "failed": 12,
+          "missing": 0
+        },
+        {
+          "field": "bpm",
+          "passed": 1,
+          "failed": 15,
+          "missing": 0
+        }
+      ]
+    },
+    "bass": {
+      "schema_version": "1.0.0",
+      "catalog": "proxy",
+      "query": {
+        "schema_version": "1.0.0",
+        "language": "en",
+        "text": null,
+        "role": "bass",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.04,
+          "half_double": false
+        },
+        "key": "C",
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null,
+        "top_k": 3
+      },
+      "artifact_references": [
+        "<MUSA_BUNDLE>/audio.manifest.json",
+        "<MUSA_BUNDLE>/samples.manifest.json"
+      ],
+      "configuration_reference": "musa:strict-hybrid-v1",
+      "ranking_score": null,
+      "candidate_count": 16,
+      "results": [
+        {
+          "sample_id": "fsld:11116",
+          "audio_path": "data/raw/fsld/proxy/audio/11116.wav",
+          "resolved_audio_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/11116.wav",
+          "rank": 1,
+          "dense_score": null,
+          "bm25_score": null,
+          "fused_score": null,
+          "effective_bpm": 120.0,
+          "effective_bpm_source": "annotated",
+          "labels": {
+            "sample_id": "fsld:11116",
+            "catalog": "proxy",
+            "row": 3,
+            "legacy_id": "ea756009ae56e7f638727e1cba5cfa2f0e4416718e70c9949b98e9fa6f47a811",
+            "audio_path": "data/raw/fsld/proxy/audio/11116.wav",
+            "role": "bass",
+            "bpm": 120.0,
+            "key": "C",
+            "text_tags": "NordSyncRandCharge120BPMPhrase.wav, 120bpm, bleep, clavia, dark, distorted, evolving, fx, harsh, loop, modular, nord, slow, synth, electronic, house / techno, bass",
+            "labels": {
+              "role": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 3,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "bpm": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 3,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "key": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 3,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              }
+            }
+          },
+          "descriptors": null,
+          "observations": [
+            {
+              "field": "role",
+              "status": "passed",
+              "value": "bass",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            },
+            {
+              "field": "bpm",
+              "status": "passed",
+              "value": 120.0,
+              "source": "annotated",
+              "tempo_multiplier": 1.0,
+              "reason": null
+            },
+            {
+              "field": "key",
+              "status": "passed",
+              "value": "C",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "sample_id": "fsld:39451",
+          "audio_path": "data/raw/fsld/proxy/audio/39451.wav",
+          "resolved_audio_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/39451.wav",
+          "rank": 2,
+          "dense_score": null,
+          "bm25_score": null,
+          "fused_score": null,
+          "effective_bpm": 120.0,
+          "effective_bpm_source": "annotated",
+          "labels": {
+            "sample_id": "fsld:39451",
+            "catalog": "proxy",
+            "row": 9,
+            "legacy_id": "0282ecd2afa218403256337ef49906a471f3ba3e2682d2ae80677cab792b876c",
+            "audio_path": "data/raw/fsld/proxy/audio/39451.wav",
+            "role": "bass",
+            "bpm": 120.0,
+            "key": "C",
+            "text_tags": "gotcha hi.wav, 120, beat, beats, bpm, effect, gotcha, hip, hop, loop, loops, music, rap, sound, techno, trance, wave, hip hop, house / techno, other dance music, bass",
+            "labels": {
+              "role": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 9,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "bpm": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 9,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "key": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 9,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              }
+            }
+          },
+          "descriptors": null,
+          "observations": [
+            {
+              "field": "role",
+              "status": "passed",
+              "value": "bass",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            },
+            {
+              "field": "bpm",
+              "status": "passed",
+              "value": 120.0,
+              "source": "annotated",
+              "tempo_multiplier": 1.0,
+              "reason": null
+            },
+            {
+              "field": "key",
+              "status": "passed",
+              "value": "C",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "field": "role",
+          "passed": 4,
+          "failed": 12,
+          "missing": 0
+        },
+        {
+          "field": "bpm",
+          "passed": 14,
+          "failed": 2,
+          "missing": 0
+        },
+        {
+          "field": "key",
+          "passed": 3,
+          "failed": 9,
+          "missing": 4
+        }
+      ]
+    },
+    "keys": {
+      "schema_version": "1.0.0",
+      "catalog": "proxy",
+      "query": {
+        "schema_version": "1.0.0",
+        "language": "en",
+        "text": null,
+        "role": "keys",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.04,
+          "half_double": false
+        },
+        "key": "C",
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null,
+        "top_k": 3
+      },
+      "artifact_references": [
+        "<MUSA_BUNDLE>/audio.manifest.json",
+        "<MUSA_BUNDLE>/samples.manifest.json"
+      ],
+      "configuration_reference": "musa:strict-hybrid-v1",
+      "ranking_score": null,
+      "candidate_count": 16,
+      "results": [
+        {
+          "sample_id": "fsld:11526",
+          "audio_path": "data/raw/fsld/proxy/audio/11526.wav",
+          "resolved_audio_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/11526.wav",
+          "rank": 1,
+          "dense_score": null,
+          "bm25_score": null,
+          "fused_score": null,
+          "effective_bpm": 120.0,
+          "effective_bpm_source": "annotated",
+          "labels": {
+            "sample_id": "fsld:11526",
+            "catalog": "proxy",
+            "row": 202,
+            "legacy_id": "d75a67fd5501b4aa539036bba27ec9be18cab1d156a65ff52b24bf535a227636",
+            "audio_path": "data/raw/fsld/proxy/audio/11526.wav",
+            "role": "keys",
+            "bpm": 120.0,
+            "key": "C",
+            "text_tags": "bassloop_1.wav, acoustic, bass, bassloop, instrument, loop, processed, other dance music, keys",
+            "labels": {
+              "role": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 202,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "bpm": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 202,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              },
+              "key": {
+                "source": "fsld_proxy_catalog",
+                "reference": "data/processed/fsld_proxy_catalog.parquet",
+                "row": 202,
+                "transformation": "proxy_subset_for_live_reaper_verification",
+                "evaluation_eligible": null,
+                "exclusion_reasons": [],
+                "policy_version": null
+              }
+            }
+          },
+          "descriptors": null,
+          "observations": [
+            {
+              "field": "role",
+              "status": "passed",
+              "value": "keys",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            },
+            {
+              "field": "bpm",
+              "status": "passed",
+              "value": 120.0,
+              "source": "annotated",
+              "tempo_multiplier": 1.0,
+              "reason": null
+            },
+            {
+              "field": "key",
+              "status": "passed",
+              "value": "C",
+              "source": "fsld_proxy_catalog",
+              "tempo_multiplier": null,
+              "reason": null
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "field": "role",
+          "passed": 4,
+          "failed": 12,
+          "missing": 0
+        },
+        {
+          "field": "bpm",
+          "passed": 14,
+          "failed": 2,
+          "missing": 0
+        },
+        {
+          "field": "key",
+          "passed": 3,
+          "failed": 9,
+          "missing": 4
+        }
+      ]
+    }
+  }
+}

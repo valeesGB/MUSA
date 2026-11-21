@@ -4,9 +4,9 @@
 | --- | --- |
 | ID | TASK-062 |
 | Parent roadmap | [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-20 |
-| Updated | 2026-11-20 |
+| Updated | 2026-11-21 |
 | Dependencies | [TASK-061](TASK-061-reaper-mcp-integration.md) |
 
 ## Objective
@@ -32,26 +32,31 @@ Run 1–2 documented qualitative prompt-to-REAPER case studies (including an ite
 
 ## Acceptance criteria
 
-- [ ] Dated experiment/demonstration record in `docs/experiments/` captures exact commands, pinned versions/commits, saved `musa-retrieve` / MCP responses, and REAPER timeline artifacts for at least one end-to-end multitrack case study including a revision step.
-- [ ] Reproduction instructions allow re-running the retrieval-to-REAPER workflow on a clean local setup with REAPER installed.
-- [ ] Limitations explicitly separate workflow demonstration from perceptual musical quality and note any observed upstream REAPER MCP quirks.
+- [x] Dated experiment/demonstration record in `docs/experiments/` captures exact commands, pinned versions/commits, saved `musa-retrieve` / MCP responses, and REAPER timeline artifacts for at least one end-to-end multitrack case study including a revision step.
+- [x] Reproduction instructions allow re-running the retrieval-to-REAPER workflow on a clean local setup with REAPER installed.
+- [x] Limitations explicitly separate workflow demonstration from perceptual musical quality and note any observed upstream REAPER MCP quirks.
 
 ## Verification evidence
 
-Not started. Record commands, saved artifacts, outcomes, dates, and links to evidence; do not mark acceptance criteria complete without verification.
+Added repeatable case-study runner `scripts/run_reaper_case_study.py`, saved five sanitized text artifacts under `docs/experiments/artifacts/reaper-case-study-v1/` (`retrieval_responses.json`, `session_v1_readback.json`, `session_v2_readback.json`, `session_v1_initial.rpp`, `session_v2_revised.rpp`), and published both:
 
-GitHub issue: [Issue #130](https://github.com/valeesGB/MUSA/issues/130).
+- Case study record: [2026-11-21 Qualitative MUSA + REAPER MCP case study](../experiments/2026-11-21-reaper-case-study.md) (3-track 120 BPM C-major groove using real FSLD proxy WAVs + listen-and-revise swap of `bass` from `fsld:11116` to `fsld:39451` preserving `-3.0 dB` track mix).
+- Clean-machine reproduction guide: [REAPER MCP reproduction guide v1](../design/reaper-mcp-reproduction-v1.md).
+- GitHub issue: [Issue #130](https://github.com/valeesGB/MUSA/issues/130).
 
 ## Blockers and next action
 
-- Blockers: Waiting on [TASK-061](TASK-061-reaper-mcp-integration.md).
-- Next action: Execute the qualitative case study and publish the reproduction guide after `TASK-061` completes.
+- Blockers: None.
+- Next action: RM-008 milestones M1–M4 are complete; review and merge open RM-008 pull requests when ready.
 
 ## Related files and memory
 
 - Parent roadmap: [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) ([Tracker #126](https://github.com/valeesGB/MUSA/issues/126))
+- Case study record: [2026-11-21 Qualitative MUSA + REAPER MCP case study](../experiments/2026-11-21-reaper-case-study.md)
+- Reproduction guide: [REAPER MCP reproduction guide v1](../design/reaper-mcp-reproduction-v1.md)
 - Registry: [Task registry](index.md)
 
 ## Change history
 
 - 2026-11-20: Created draft task ([Issue #130](https://github.com/valeesGB/MUSA/issues/130)).
+- 2026-11-21: Executed live macOS REAPER 7.84 case study (v1 + bass swap revision), saved sanitized JSON/`.rpp` artifacts, and published reproduction guide.

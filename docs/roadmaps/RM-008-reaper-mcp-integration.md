@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-008 |
-| Status | active |
+| Status | completed |
 | Created | 2026-11-20 |
 | Updated | 2026-11-21 |
 | Supersedes | none |
@@ -70,9 +70,13 @@ Complete the roadmap when all four milestones have verified acceptance evidence:
 
 ## Progress and next action
 
-- Evidence: Milestones 1–3 complete — [TASK-059](../tasks/TASK-059-reaper-mcp-audit.md) froze [REAPER MCP integration design v1](../design/reaper-mcp-integration-v1.md); [TASK-060](../tasks/TASK-060-musa-retrieval-mcp.md) verified `src/musa/mcp/` ([MCP verification](../experiments/2026-11-21-musa-retrieval-mcp.md)); [TASK-061](../tasks/TASK-061-reaper-mcp-integration.md) verified portable dual-MCP configs and live macOS REAPER 7.84 multi-track placement, undo, and failure modes ([integration verification](../experiments/2026-11-21-reaper-mcp-integration.md)).
+- Evidence: All four milestones (M1–M4) complete with verified evidence:
+  - M1 ([TASK-059](../tasks/TASK-059-reaper-mcp-audit.md)): [audit record](../experiments/2026-11-21-reaper-mcp-audit.md) & [integration design v1](../design/reaper-mcp-integration-v1.md) ([PR #133](https://github.com/valeesGB/MUSA/pull/133)).
+  - M2 ([TASK-060](../tasks/TASK-060-musa-retrieval-mcp.md)): `src/musa/mcp/` & [MCP verification](../experiments/2026-11-21-musa-retrieval-mcp.md) ([PR #136](https://github.com/valeesGB/MUSA/pull/136)).
+  - M3 ([TASK-061](../tasks/TASK-061-reaper-mcp-integration.md)): `configs/reaper_mcp/` & [integration verification](../experiments/2026-11-21-reaper-mcp-integration.md) ([PR #137](https://github.com/valeesGB/MUSA/pull/137)).
+  - M4 ([TASK-062](../tasks/TASK-062-reaper-case-study.md)): [case study record](../experiments/2026-11-21-reaper-case-study.md) & [reproduction guide v1](../design/reaper-mcp-reproduction-v1.md).
 - Blockers: None.
-- Next action: Execute [TASK-062](../tasks/TASK-062-reaper-case-study.md) ([Issue #130](https://github.com/valeesGB/MUSA/issues/130)).
+- Next action: Review and merge RM-008 pull requests into `main` when ready.
 
 ## Change history
 
@@ -80,3 +84,4 @@ Complete the roadmap when all four milestones have verified acceptance evidence:
 - 2026-11-21: Completed Milestone 1 (`TASK-059`); froze `xDarkzx/Reaper-MCP` (`525b62ca`) + 22-tool `musa-v1` profile and MUSA–REAPER interface contract in `docs/design/reaper-mcp-integration-v1.md`.
 - 2026-11-21: Completed Milestone 2 (`TASK-060`); implemented read-only `musa-mcp` stdio server (`src/musa/mcp/`) with offline unit and MCP protocol tests.
 - 2026-11-21: Completed Milestone 3 (`TASK-061`); added portable dual-MCP configs, arrangement planner, and live macOS REAPER 7.84 multi-track/undo/failure verification.
+- 2026-11-21: Completed Milestone 4 (`TASK-062`) and marked RM-008 completed; executed live 3-track case study with bass revision swap and published reproduction guide.
