@@ -7,8 +7,8 @@ unit-tested the full RM-007 scoring, artifact-only replay, and depth-sweep
 plotting pipeline (`Hit@1/5/10`, `Recall@1/5/10`, `Precision@k`, `Full AP`,
 10-candidate matched-profile `effect_only_ap`, same-seed win/tie/loss, paired
 differences, and k-sweep plots with cutoffs `1, 5, 10` marked), and verified
-`random` and `metadata` references on the audited 250-clip corpus. **TASK-058
-remains `blocked`** pending GPU inference of CLAP, MuQ-MuLan Large, and CLaMP 3
+`random` and `metadata` references on the audited 250-clip corpus ([PR #135](https://github.com/valeesGB/MUSA/pull/135)).
+**TASK-058 remains `blocked`** pending GPU inference of CLAP, MuQ-MuLan Large, and CLaMP 3
 SAAS on the RTX A6000 workstation with local pinned checkpoints.
 
 ## RM-007 corpus rendered and audited — 2026-11-21

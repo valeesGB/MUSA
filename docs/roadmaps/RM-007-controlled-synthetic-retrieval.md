@@ -92,8 +92,9 @@ retrieval evaluation satisfy all three milestone gates.
   [corpus audit](../experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
 - M3 ([TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md)) retrieval
   evaluation, metric replay, and depth-sweep plotting software are implemented
-  and unit-tested (status: `blocked` awaiting RTX A6000 GPU inference for CLAP,
-  MuQ-MuLan Large, and CLaMP 3 SAAS with local pinned checkpoints).
+  and unit-tested in [PR #135](https://github.com/valeesGB/MUSA/pull/135)
+  (status: `blocked` awaiting RTX A6000 GPU inference for CLAP, MuQ-MuLan Large,
+  and CLaMP 3 SAAS with local pinned checkpoints).
 - Next action: run the three pinned models on the GPU workstation using the
   reproduction commands in [TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md),
   then publish rankings, plots, and the dated retrieval report.

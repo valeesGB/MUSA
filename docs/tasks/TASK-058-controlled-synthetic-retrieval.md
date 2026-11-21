@@ -53,6 +53,7 @@ Milestone 3).
   - `uv run --no-sync pytest tests/test_controlled_synthetic_metrics.py -v` — 2/2 passed (hand-ranked Hit@1/5/10, Recall@1/5/10, Precision@k, complete-ranking AP, 10-candidate effect-only AP, same-seed win/tie/loss, paired differences, and full 125-query × 250-clip artifact-only replay + depth-curve verification on the published TASK-057 corpus).
   - Verified real `random` (`Hit@1=0.00%`, `Hit@5=4.80%`, `Hit@10=12.80%`, `Full AP=3.00%`, `Effect-only AP=39.17%`) and `metadata` (`Hit@1/5/10=100.00%`, `Recall@1=50.00%`, `Recall@5/10=100.00%`, `Full AP=100.00%`, `Effect-only AP=100.00%`) reference rankings via `--run-references`.
 - Pending GPU execution evidence: dev smoke tests and held-out rankings for **CLAP**, **MuQ-MuLan Large**, and **CLaMP 3 SAAS**, plus published `docs/experiments/artifacts/controlled-synthetic-v1-retrieval/`, depth plot, and dated experiment report.
+- Tracking: [Issue #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #135](https://github.com/valeesGB/MUSA/pull/135) (open against `dev/rm-007-task-057-corpus`, branch `dev/rm-007-task-058-retrieval`).
 
 ## Blockers and next action
 
