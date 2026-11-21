@@ -1,5 +1,15 @@
 # Current project status
 
+## RM-007 corpus rendered and audited — 2026-11-21
+
+[TASK-057](tasks/TASK-057-controlled-synthetic-corpus.md) rendered and audited
+all 375 controlled synthetic clips (`125` dev, `250` held out; `5.02 s` CPU
+wall time; `227 MiB` local WAVs kept outside Git). All blocking audit gates
+cleared (`eligible_for_scoring: true`, `0` collisions, `dev_rerender_verified: true`,
+`effect_fixtures_verified: true`) in [PR #134](https://github.com/valeesGB/MUSA/pull/134).
+See [corpus audit](experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
+Next: [TASK-058](tasks/TASK-058-controlled-synthetic-retrieval.md).
+
 ## RM-007 protocol frozen — 2026-11-21
 
 [RM-007](roadmaps/RM-007-controlled-synthetic-retrieval.md) ([Issue #116](https://github.com/valeesGB/MUSA/issues/116))
