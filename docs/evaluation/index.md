@@ -10,12 +10,13 @@ TASK-014 supplies a listening interface, not evidence that human ratings exist.
 
 ## Updated
 
-2026-11-09.
+2026-11-21.
 
 ## Notes
 
 | Note | Purpose | State |
 | --- | --- | --- |
+| [Controlled synthetic benchmark protocol v1](controlled-synthetic-protocol-v1.md) | Frozen 25 dry profiles, 125 canonical prompt/recipe conditions, CPU synth pins, audit gates, and metrics (RM-007) | Frozen 2026-11-21 |
 | [Instrument and production effect protocol v1](instrument-effect-protocol-v1.md) | Frozen queries, grid, pins, budget and metrics | Frozen 2026-11-19 |
 | [Instrument and production effect protocol draft](instrument-effect-protocol-draft.md) | Crossed prompt labels, corpus gates and retrieval metrics | Superseded by v1 |
 | [Single-instrument pilot protocol v1](single-instrument-protocol-v1.md) | Pilot inputs, resource preflight, independent reference disposition and retrieval metrics | Frozen 2026-11-18 |

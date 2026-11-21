@@ -1,0 +1,683 @@
+{
+  "attempts": 375,
+  "collisions": [],
+  "configuration_sha256": "3fb92a65d33cb8186d812cc522e955853ab5b4ea3de7b23e15f98963020ff693",
+  "coverage": [
+    {
+      "effect_id": "delay",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 5,
+      "split": "development",
+      "states": {
+        "usable": 5
+      },
+      "usable": 5
+    },
+    {
+      "effect_id": "dry",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 5,
+      "split": "development",
+      "states": {
+        "usable": 5
+      },
+      "usable": 5
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 5,
+      "split": "development",
+      "states": {
+        "usable": 5
+      },
+      "usable": 5
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 5,
+      "split": "development",
+      "states": {
+        "usable": 5
+      },
+      "usable": 5
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 5,
+      "split": "development",
+      "states": {
+        "usable": 5
+      },
+      "usable": 5
+    },
+    {
+      "effect_id": "delay",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "dry",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "delay",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "dry",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "delay",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "dry",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "delay",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "dry",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "delay",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "dry",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 4,
+      "split": "development",
+      "states": {
+        "usable": 4
+      },
+      "usable": 4
+    },
+    {
+      "effect_id": "delay",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 10,
+      "split": "held-out",
+      "states": {
+        "usable": 10
+      },
+      "usable": 10
+    },
+    {
+      "effect_id": "dry",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 10,
+      "split": "held-out",
+      "states": {
+        "usable": 10
+      },
+      "usable": 10
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 10,
+      "split": "held-out",
+      "states": {
+        "usable": 10
+      },
+      "usable": 10
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 10,
+      "split": "held-out",
+      "states": {
+        "usable": 10
+      },
+      "usable": 10
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "loop",
+      "instrument_id": "percussion",
+      "scheduled": 10,
+      "split": "held-out",
+      "states": {
+        "usable": 10
+      },
+      "usable": 10
+    },
+    {
+      "effect_id": "delay",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "one_shot",
+      "instrument_id": "percussion",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "loop",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "one_shot",
+      "instrument_id": "synth_bass",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "loop",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "delay",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "dry",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "hall_reverb",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "low_pass",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    },
+    {
+      "effect_id": "overdrive",
+      "form": "one_shot",
+      "instrument_id": "synth_pluck",
+      "scheduled": 8,
+      "split": "held-out",
+      "states": {
+        "usable": 8
+      },
+      "usable": 8
+    }
+  ],
+  "dev_rerender_verified": true,
+  "effect_fixtures_verified": true,
+  "eligible_for_scoring": true,
+  "gate_findings": {
+    "conflicting_labels": [],
+    "cross_split_duplicates": [],
+    "failed_attempts": [],
+    "frame_count_mismatches": [],
+    "hash_failures": [],
+    "incomplete_held_out_conditions": [],
+    "pending_attempts": []
+  },
+  "ledger_sha256": "91d6dc7d4644707e2a8faad95786657d77075f459a75186fd1953a77277e27e0",
+  "protocol_sha256": "f6ad445d5bc003c6415be323c7251072d9b30e84d330ad29075dd5559d54a4b6",
+  "terminal_attempts": 375,
+  "verified_usable_clips": 375
+}
