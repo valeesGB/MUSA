@@ -456,12 +456,27 @@ one-GPU, eight-GiB corpus budget using the previous run's throughput and WAV
 sizes. The [protocol](evaluation/instrument-effect-protocol-v1.md) owns the
 limits, scoring and stop rules. Prompt intent supplies the only reference.
 
+## RM-007 prospective freeze and CPU DSP stack — 2026-11-21
+
+Adopt deterministic CPU synthesis using pinned `numpy==1.26.4`, `scipy==1.17.1`,
+and `soundfile==0.13.1` ([synth.lock](../requirements/rm007/synth.lock)) at
+`48 kHz` mono `FLOAT` WAV (`channels=1`) for [RM-007](roadmaps/RM-007-controlled-synthetic-retrieval.md).
+Rationale: pure CPU DSP guarantees dry-first stem derivation with exact fixed
+frame counts across all five effect variants, avoids stereo-to-mono phase
+cancellation when CLAP/MuQ-MuLan/CLaMP 3 downmix audio, and keeps every
+synthesis and effect parameter serializable in JSON recipes. Freeze 25 dry
+profiles with exact integer two-bar loop tempos (`96`, `120`, `128`, `144` BPM)
+and `2.5 s` one-shots, 125 bijective canonical English prompts, development
+seed `300`, held-out seeds `301`/`302`, and inherited RM-005/RM-006 model pins
+in [controlled-synthetic-protocol-v1.md](evaluation/controlled-synthetic-protocol-v1.md)
+before rendering (`TASK-057`). Perceived realism remains unmeasured.
+
 ## RM-008 draft planning and existing-vs-custom REAPER MCP framing — 2026-11-20
 
 Register draft [RM-008](roadmaps/RM-008-reaper-mcp-integration.md)
 ([Tracker #126](https://github.com/valeesGB/MUSA/issues/126)) and
-`TASK-059`–`TASK-062` (Issues #127–#130), reserving `TASK-056`–`TASK-058` for
-open [RM-007 Issue #116](https://github.com/valeesGB/MUSA/issues/116). Record
+`TASK-059`–`TASK-062` (Issues #127–#130), keeping `TASK-056`–`TASK-058` on
+[RM-007](roadmaps/RM-007-controlled-synthetic-retrieval.md). Record
 the upfront trade-offs of reusing an existing Lua-bridge REAPER MCP server
 versus building a custom bridge: propose reusing an audited upstream Lua-bridge
 server paired with a minimal read-only MUSA retrieval MCP wrapper to keep BSc

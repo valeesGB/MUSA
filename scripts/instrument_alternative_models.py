@@ -165,13 +165,16 @@ def clamp3(assets, torch, scratch):
 
 
 @contextmanager
-def open_model(method, assets):
+def open_model(method, assets, *, require_gpu_name="NVIDIA RTX A6000"):
     import torch
 
     if any(os.environ.get(key) != "1" for key in ("HF_HUB_OFFLINE", "TRANSFORMERS_OFFLINE")):
         raise ValueError("set HF_HUB_OFFLINE=1 and TRANSFORMERS_OFFLINE=1")
-    if torch.cuda.device_count() != 1 or torch.cuda.get_device_name() != "NVIDIA RTX A6000":
-        raise ValueError("expose one RTX A6000 via CUDA_VISIBLE_DEVICES")
+    if torch.cuda.device_count() != 1 or (
+        require_gpu_name is not None and torch.cuda.get_device_name() != require_gpu_name
+    ):
+        expected = require_gpu_name or "one CUDA GPU"
+        raise ValueError(f"expose one {expected} via CUDA_VISIBLE_DEVICES")
     check_assets(method, assets)
     torch.set_num_threads(1)
     torch.backends.cuda.matmul.allow_tf32 = False
