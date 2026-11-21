@@ -1,5 +1,15 @@
 # Current project status
 
+## TASK-060 MUSA retrieval MCP wrapper complete — 2026-11-21
+
+[TASK-060](tasks/TASK-060-musa-retrieval-mcp.md) ([Issue #128](https://github.com/valeesGB/MUSA/issues/128))
+completed Milestone 2 of [RM-008](roadmaps/RM-008-reaper-mcp-integration.md).
+Implemented read-only `musa-mcp` stdio server (`src/musa/mcp/`), optional
+`mcp>=1.0.0,<2.0.0` extra in `pyproject.toml`, and offline unit + stdio protocol
+tests (`tests/test_mcp_server.py`). Verification (`4/4` MCP tests, `344/344`
+full suite) is recorded in [2026-11-21 MUSA retrieval MCP verification](experiments/2026-11-21-musa-retrieval-mcp.md).
+Next for RM-008: [TASK-061](tasks/TASK-061-reaper-mcp-integration.md) ([Issue #129](https://github.com/valeesGB/MUSA/issues/129)).
+
 ## TASK-059 REAPER MCP audit and design freeze complete — 2026-11-21
 
 [TASK-059](tasks/TASK-059-reaper-mcp-audit.md) ([Issue #127](https://github.com/valeesGB/MUSA/issues/127))
