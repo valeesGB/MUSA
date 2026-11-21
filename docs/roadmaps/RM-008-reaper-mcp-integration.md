@@ -74,7 +74,7 @@ Complete the roadmap when all four milestones have verified acceptance evidence:
   - M1 ([TASK-059](../tasks/TASK-059-reaper-mcp-audit.md)): [audit record](../experiments/2026-11-21-reaper-mcp-audit.md) & [integration design v1](../design/reaper-mcp-integration-v1.md) ([PR #133](https://github.com/valeesGB/MUSA/pull/133)).
   - M2 ([TASK-060](../tasks/TASK-060-musa-retrieval-mcp.md)): `src/musa/mcp/` & [MCP verification](../experiments/2026-11-21-musa-retrieval-mcp.md) ([PR #136](https://github.com/valeesGB/MUSA/pull/136)).
   - M3 ([TASK-061](../tasks/TASK-061-reaper-mcp-integration.md)): `configs/reaper_mcp/` & [integration verification](../experiments/2026-11-21-reaper-mcp-integration.md) ([PR #137](https://github.com/valeesGB/MUSA/pull/137)).
-  - M4 ([TASK-062](../tasks/TASK-062-reaper-case-study.md)): [case study record](../experiments/2026-11-21-reaper-case-study.md) & [reproduction guide v1](../design/reaper-mcp-reproduction-v1.md).
+  - M4 ([TASK-062](../tasks/TASK-062-reaper-case-study.md)): [case study record](../experiments/2026-11-21-reaper-case-study.md) & [reproduction guide v1](../design/reaper-mcp-reproduction-v1.md) ([PR #138](https://github.com/valeesGB/MUSA/pull/138)).
 - Blockers: None.
 - Next action: Review and merge RM-008 pull requests into `main` when ready.
 

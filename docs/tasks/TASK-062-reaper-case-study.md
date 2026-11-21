@@ -42,7 +42,7 @@ Added repeatable case-study runner `scripts/run_reaper_case_study.py`, saved fiv
 
 - Case study record: [2026-11-21 Qualitative MUSA + REAPER MCP case study](../experiments/2026-11-21-reaper-case-study.md) (3-track 120 BPM C-major groove using real FSLD proxy WAVs + listen-and-revise swap of `bass` from `fsld:11116` to `fsld:39451` preserving `-3.0 dB` track mix).
 - Clean-machine reproduction guide: [REAPER MCP reproduction guide v1](../design/reaper-mcp-reproduction-v1.md).
-- GitHub issue: [Issue #130](https://github.com/valeesGB/MUSA/issues/130).
+- GitHub issue: [Issue #130](https://github.com/valeesGB/MUSA/issues/130) · [PR #138](https://github.com/valeesGB/MUSA/pull/138) (open for review against `main`, unmerged; issue #130 stays open until merge).
 
 ## Blockers and next action
 

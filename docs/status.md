@@ -10,8 +10,9 @@ bass swap (`fsld:11116` -> `fsld:39451` preserving `-3.0 dB` track mix), saved
 sanitized retrieval receipts and `.rpp` project snapshots under
 `docs/experiments/artifacts/reaper-case-study-v1/`, and published the
 [case study record](experiments/2026-11-21-reaper-case-study.md) and
-[reproduction guide](design/reaper-mcp-reproduction-v1.md). Workflow
-demonstration only; perceptual musical quality remains unassessed.
+[reproduction guide](design/reaper-mcp-reproduction-v1.md). [PR #138](https://github.com/valeesGB/MUSA/pull/138)
+is open for review against `main`, unmerged; issue #130 stays open until merge.
+Workflow demonstration only; perceptual musical quality remains unassessed.
 
 ## TASK-061 dual-MCP REAPER integration verified — 2026-11-21
 
