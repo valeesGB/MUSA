@@ -1,5 +1,17 @@
 # Current project status
 
+## RM-007 protocol frozen — 2026-11-21
+
+[RM-007](roadmaps/RM-007-controlled-synthetic-retrieval.md) ([Issue #116](https://github.com/valeesGB/MUSA/issues/116))
+has verified frozen inputs for 25 dry profiles, 125 canonical prompt/recipe
+conditions, 375 scheduled CPU render attempts (`125` development seed `300`,
+`250` held-out seeds `301`/`302`), and 125 queries (`2` held-out matches and
+`10` matched-profile effect-only candidates each). [TASK-056](tasks/TASK-056-controlled-synthetic-protocol.md)
+records receipt SHA-256 `f6ad445d5bc003c6415be323c7251072d9b30e84d330ad29075dd5559d54a4b6`
+in [PR #132](https://github.com/valeesGB/MUSA/pull/132) (open against `main`,
+branch `dev/rm-007-task-056-protocol`). Next: [TASK-057](tasks/TASK-057-controlled-synthetic-corpus.md)
+to render and audit the 375-clip corpus.
+
 ## RM-006 retrieval verified — 2026-11-19
 
 [TASK-055](tasks/TASK-055-instrument-effect-retrieval.md) scored 640 held-out

@@ -169,3 +169,16 @@ compares CLAP, MuQ-MuLan Large and CLaMP 3 SAAS. Generation prompts supply
 the requested instrument and effect labels. Audible effect presence remains
 unverified. The [frozen protocol](evaluation/instrument-effect-protocol-v1.md)
 owns the generation and evaluation design.
+
+## RM-007 controlled synthetic music production retrieval — 2026-11-21
+
+[RM-007](roadmaps/RM-007-controlled-synthetic-retrieval.md) ([Issue #116](https://github.com/valeesGB/MUSA/issues/116))
+builds a controlled CPU-synthesized benchmark (NumPy/SciPy/`soundfile`, `48 kHz`
+mono `FLOAT` WAV) crossing 25 dry profiles across percussion, synth bass, and
+synth pluck (loops and one-shots) with five production effects for 125
+conditions and 375 clips (`125` development, `250` held out). Each canonical
+English prompt selects the deterministic render recipe, derives structured
+ground-truth labels, and queries CLAP, MuQ-MuLan Large, and CLaMP 3 SAAS.
+Perceived realism remains unmeasured. The
+[frozen protocol](evaluation/controlled-synthetic-protocol-v1.md) owns the
+recipes, prompts, splits, pins, and scoring rules.
