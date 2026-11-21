@@ -107,7 +107,7 @@ def open_retriever(method, settings, assets, checkpoint):
     else:
         from scripts.instrument_alternative_models import open_model
 
-        with open_model(method, assets) as model:
+        with open_model(method, assets, require_gpu_name=None) as model:
             yield lambda audio, texts: model(audio, [(None, text) for text in texts]), runtime
 
 
