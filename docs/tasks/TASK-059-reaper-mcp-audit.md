@@ -44,7 +44,7 @@ Audited three Lua-bridge candidates (`xDarkzx/Reaper-MCP` @ `525b62ca`, `TwelveT
 
 - Live REAPER 7.84 evidence and exact measurements: [2026-11-21 REAPER MCP audit](../experiments/2026-11-21-reaper-mcp-audit.md).
 - Frozen selection (`xDarkzx/Reaper-MCP` v0.8.3 / `525b62cab7b31f57920bd904f4c4b85627ff0aa2`, Apache-2.0, 22-tool `musa-v1` allowlist profile) and MUSA–REAPER interface contract: [REAPER MCP integration design v1](../design/reaper-mcp-integration-v1.md).
-- GitHub issue: [Issue #127](https://github.com/valeesGB/MUSA/issues/127).
+- GitHub issue: [Issue #127](https://github.com/valeesGB/MUSA/issues/127) · [PR #133](https://github.com/valeesGB/MUSA/pull/133) (open for review against `main`, unmerged; issue #127 stays open until merge).
 
 ## Blockers and next action
 

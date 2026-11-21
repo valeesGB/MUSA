@@ -11,6 +11,8 @@ live macOS Apple Silicon REAPER 7.84 sandbox checks on `xDarkzx/Reaper-MCP`
 Apache-2.0) with a 22-tool `musa-v1` allowlist profile and the MUSA–REAPER
 interface contract in [REAPER MCP integration design v1](design/reaper-mcp-integration-v1.md);
 measured evidence lives in [2026-11-21 REAPER MCP audit](experiments/2026-11-21-reaper-mcp-audit.md).
+[PR #133](https://github.com/valeesGB/MUSA/pull/133) is open for review against `main`, unmerged;
+issue #127 stays open until merge.
 Next for RM-008: [TASK-060](tasks/TASK-060-musa-retrieval-mcp.md) ([Issue #128](https://github.com/valeesGB/MUSA/issues/128)).
 
 ## RM-008 REAPER MCP planning registered — 2026-11-20
