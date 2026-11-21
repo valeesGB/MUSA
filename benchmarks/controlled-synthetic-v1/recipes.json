@@ -1,0 +1,2127 @@
+[
+  {
+    "condition_id": "perc-loop-01:dry",
+    "profile_id": "perc-loop-01",
+    "effect_id": "dry",
+    "prompt": "Percussion loop at 96 BPM with a straight groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": null,
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "perc-loop-01:hall_reverb",
+    "profile_id": "perc-loop-01",
+    "effect_id": "hall_reverb",
+    "prompt": "Percussion loop at 96 BPM with a straight groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": null,
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "perc-loop-01:delay",
+    "profile_id": "perc-loop-01",
+    "effect_id": "delay",
+    "prompt": "Percussion loop at 96 BPM with a straight groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": null,
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "perc-loop-01:low_pass",
+    "profile_id": "perc-loop-01",
+    "effect_id": "low_pass",
+    "prompt": "Percussion loop at 96 BPM with a straight groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": null,
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "perc-loop-01:overdrive",
+    "profile_id": "perc-loop-01",
+    "effect_id": "overdrive",
+    "prompt": "Percussion loop at 96 BPM with a straight groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": null,
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "perc-loop-02:dry",
+    "profile_id": "perc-loop-02",
+    "effect_id": "dry",
+    "prompt": "Percussion loop at 120 BPM with a four-on-the-floor groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "four_on_the_floor",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-02:hall_reverb",
+    "profile_id": "perc-loop-02",
+    "effect_id": "hall_reverb",
+    "prompt": "Percussion loop at 120 BPM with a four-on-the-floor groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "four_on_the_floor",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-02:delay",
+    "profile_id": "perc-loop-02",
+    "effect_id": "delay",
+    "prompt": "Percussion loop at 120 BPM with a four-on-the-floor groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "four_on_the_floor",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-02:low_pass",
+    "profile_id": "perc-loop-02",
+    "effect_id": "low_pass",
+    "prompt": "Percussion loop at 120 BPM with a four-on-the-floor groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "four_on_the_floor",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-02:overdrive",
+    "profile_id": "perc-loop-02",
+    "effect_id": "overdrive",
+    "prompt": "Percussion loop at 120 BPM with a four-on-the-floor groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "four_on_the_floor",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-03:dry",
+    "profile_id": "perc-loop-03",
+    "effect_id": "dry",
+    "prompt": "Percussion loop at 120 BPM with a swung groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-03:hall_reverb",
+    "profile_id": "perc-loop-03",
+    "effect_id": "hall_reverb",
+    "prompt": "Percussion loop at 120 BPM with a swung groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-03:delay",
+    "profile_id": "perc-loop-03",
+    "effect_id": "delay",
+    "prompt": "Percussion loop at 120 BPM with a swung groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-03:low_pass",
+    "profile_id": "perc-loop-03",
+    "effect_id": "low_pass",
+    "prompt": "Percussion loop at 120 BPM with a swung groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-03:overdrive",
+    "profile_id": "perc-loop-03",
+    "effect_id": "overdrive",
+    "prompt": "Percussion loop at 120 BPM with a swung groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": null,
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "perc-loop-04:dry",
+    "profile_id": "perc-loop-04",
+    "effect_id": "dry",
+    "prompt": "Percussion loop at 128 BPM with a syncopated groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": null,
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "perc-loop-04:hall_reverb",
+    "profile_id": "perc-loop-04",
+    "effect_id": "hall_reverb",
+    "prompt": "Percussion loop at 128 BPM with a syncopated groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": null,
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "perc-loop-04:delay",
+    "profile_id": "perc-loop-04",
+    "effect_id": "delay",
+    "prompt": "Percussion loop at 128 BPM with a syncopated groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": null,
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "perc-loop-04:low_pass",
+    "profile_id": "perc-loop-04",
+    "effect_id": "low_pass",
+    "prompt": "Percussion loop at 128 BPM with a syncopated groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": null,
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "perc-loop-04:overdrive",
+    "profile_id": "perc-loop-04",
+    "effect_id": "overdrive",
+    "prompt": "Percussion loop at 128 BPM with a syncopated groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": null,
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "perc-loop-05:dry",
+    "profile_id": "perc-loop-05",
+    "effect_id": "dry",
+    "prompt": "Percussion loop at 144 BPM with a halftime groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": null,
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "perc-loop-05:hall_reverb",
+    "profile_id": "perc-loop-05",
+    "effect_id": "hall_reverb",
+    "prompt": "Percussion loop at 144 BPM with a halftime groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": null,
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "perc-loop-05:delay",
+    "profile_id": "perc-loop-05",
+    "effect_id": "delay",
+    "prompt": "Percussion loop at 144 BPM with a halftime groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": null,
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "perc-loop-05:low_pass",
+    "profile_id": "perc-loop-05",
+    "effect_id": "low_pass",
+    "prompt": "Percussion loop at 144 BPM with a halftime groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": null,
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "perc-loop-05:overdrive",
+    "profile_id": "perc-loop-05",
+    "effect_id": "overdrive",
+    "prompt": "Percussion loop at 144 BPM with a halftime groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": null,
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "perc-shot-01:dry",
+    "profile_id": "perc-shot-01",
+    "effect_id": "dry",
+    "prompt": "Low-pitched kick drum percussion one-shot, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "low",
+      "groove": null,
+      "percussion_voice": "kick_drum",
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-01:hall_reverb",
+    "profile_id": "perc-shot-01",
+    "effect_id": "hall_reverb",
+    "prompt": "Low-pitched kick drum percussion one-shot, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "low",
+      "groove": null,
+      "percussion_voice": "kick_drum",
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-01:delay",
+    "profile_id": "perc-shot-01",
+    "effect_id": "delay",
+    "prompt": "Low-pitched kick drum percussion one-shot, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "low",
+      "groove": null,
+      "percussion_voice": "kick_drum",
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-01:low_pass",
+    "profile_id": "perc-shot-01",
+    "effect_id": "low_pass",
+    "prompt": "Low-pitched kick drum percussion one-shot, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "low",
+      "groove": null,
+      "percussion_voice": "kick_drum",
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-01:overdrive",
+    "profile_id": "perc-shot-01",
+    "effect_id": "overdrive",
+    "prompt": "Low-pitched kick drum percussion one-shot, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "low",
+      "groove": null,
+      "percussion_voice": "kick_drum",
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-02:dry",
+    "profile_id": "perc-shot-02",
+    "effect_id": "dry",
+    "prompt": "Mid-pitched snare drum percussion one-shot, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid",
+      "groove": null,
+      "percussion_voice": "snare_drum",
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-02:hall_reverb",
+    "profile_id": "perc-shot-02",
+    "effect_id": "hall_reverb",
+    "prompt": "Mid-pitched snare drum percussion one-shot, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid",
+      "groove": null,
+      "percussion_voice": "snare_drum",
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-02:delay",
+    "profile_id": "perc-shot-02",
+    "effect_id": "delay",
+    "prompt": "Mid-pitched snare drum percussion one-shot, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid",
+      "groove": null,
+      "percussion_voice": "snare_drum",
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-02:low_pass",
+    "profile_id": "perc-shot-02",
+    "effect_id": "low_pass",
+    "prompt": "Mid-pitched snare drum percussion one-shot, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid",
+      "groove": null,
+      "percussion_voice": "snare_drum",
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-02:overdrive",
+    "profile_id": "perc-shot-02",
+    "effect_id": "overdrive",
+    "prompt": "Mid-pitched snare drum percussion one-shot, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid",
+      "groove": null,
+      "percussion_voice": "snare_drum",
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-03:dry",
+    "profile_id": "perc-shot-03",
+    "effect_id": "dry",
+    "prompt": "Mid-low-pitched tom drum percussion one-shot, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid_low",
+      "groove": null,
+      "percussion_voice": "tom_drum",
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-03:hall_reverb",
+    "profile_id": "perc-shot-03",
+    "effect_id": "hall_reverb",
+    "prompt": "Mid-low-pitched tom drum percussion one-shot, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid_low",
+      "groove": null,
+      "percussion_voice": "tom_drum",
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-03:delay",
+    "profile_id": "perc-shot-03",
+    "effect_id": "delay",
+    "prompt": "Mid-low-pitched tom drum percussion one-shot, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid_low",
+      "groove": null,
+      "percussion_voice": "tom_drum",
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-03:low_pass",
+    "profile_id": "perc-shot-03",
+    "effect_id": "low_pass",
+    "prompt": "Mid-low-pitched tom drum percussion one-shot, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid_low",
+      "groove": null,
+      "percussion_voice": "tom_drum",
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-03:overdrive",
+    "profile_id": "perc-shot-03",
+    "effect_id": "overdrive",
+    "prompt": "Mid-low-pitched tom drum percussion one-shot, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "mid_low",
+      "groove": null,
+      "percussion_voice": "tom_drum",
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-04:dry",
+    "profile_id": "perc-shot-04",
+    "effect_id": "dry",
+    "prompt": "High-pitched closed hi-hat percussion one-shot, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "high",
+      "groove": null,
+      "percussion_voice": "closed_hi_hat",
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-04:hall_reverb",
+    "profile_id": "perc-shot-04",
+    "effect_id": "hall_reverb",
+    "prompt": "High-pitched closed hi-hat percussion one-shot, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "high",
+      "groove": null,
+      "percussion_voice": "closed_hi_hat",
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-04:delay",
+    "profile_id": "perc-shot-04",
+    "effect_id": "delay",
+    "prompt": "High-pitched closed hi-hat percussion one-shot, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "high",
+      "groove": null,
+      "percussion_voice": "closed_hi_hat",
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-04:low_pass",
+    "profile_id": "perc-shot-04",
+    "effect_id": "low_pass",
+    "prompt": "High-pitched closed hi-hat percussion one-shot, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "high",
+      "groove": null,
+      "percussion_voice": "closed_hi_hat",
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "perc-shot-04:overdrive",
+    "profile_id": "perc-shot-04",
+    "effect_id": "overdrive",
+    "prompt": "High-pitched closed hi-hat percussion one-shot, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "percussion",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "high",
+      "groove": null,
+      "percussion_voice": "closed_hi_hat",
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-loop-01:dry",
+    "profile_id": "bass-loop-01",
+    "effect_id": "dry",
+    "prompt": "Synth bass loop in C minor at 96 BPM with a straight groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "C minor",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "bass-loop-01:hall_reverb",
+    "profile_id": "bass-loop-01",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass loop in C minor at 96 BPM with a straight groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "C minor",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "bass-loop-01:delay",
+    "profile_id": "bass-loop-01",
+    "effect_id": "delay",
+    "prompt": "Synth bass loop in C minor at 96 BPM with a straight groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "C minor",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "bass-loop-01:low_pass",
+    "profile_id": "bass-loop-01",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass loop in C minor at 96 BPM with a straight groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "C minor",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "bass-loop-01:overdrive",
+    "profile_id": "bass-loop-01",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass loop in C minor at 96 BPM with a straight groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "C minor",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "bass-loop-02:dry",
+    "profile_id": "bass-loop-02",
+    "effect_id": "dry",
+    "prompt": "Synth bass loop in A minor at 120 BPM with a syncopated groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "bass-loop-02:hall_reverb",
+    "profile_id": "bass-loop-02",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass loop in A minor at 120 BPM with a syncopated groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "bass-loop-02:delay",
+    "profile_id": "bass-loop-02",
+    "effect_id": "delay",
+    "prompt": "Synth bass loop in A minor at 120 BPM with a syncopated groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "bass-loop-02:low_pass",
+    "profile_id": "bass-loop-02",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass loop in A minor at 120 BPM with a syncopated groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "bass-loop-02:overdrive",
+    "profile_id": "bass-loop-02",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass loop in A minor at 120 BPM with a syncopated groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "bass-loop-03:dry",
+    "profile_id": "bass-loop-03",
+    "effect_id": "dry",
+    "prompt": "Synth bass loop in F minor at 128 BPM with a offbeat groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "F minor",
+      "pitch": null,
+      "groove": "offbeat",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "bass-loop-03:hall_reverb",
+    "profile_id": "bass-loop-03",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass loop in F minor at 128 BPM with a offbeat groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "F minor",
+      "pitch": null,
+      "groove": "offbeat",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "bass-loop-03:delay",
+    "profile_id": "bass-loop-03",
+    "effect_id": "delay",
+    "prompt": "Synth bass loop in F minor at 128 BPM with a offbeat groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "F minor",
+      "pitch": null,
+      "groove": "offbeat",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "bass-loop-03:low_pass",
+    "profile_id": "bass-loop-03",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass loop in F minor at 128 BPM with a offbeat groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "F minor",
+      "pitch": null,
+      "groove": "offbeat",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "bass-loop-03:overdrive",
+    "profile_id": "bass-loop-03",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass loop in F minor at 128 BPM with a offbeat groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "F minor",
+      "pitch": null,
+      "groove": "offbeat",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "bass-loop-04:dry",
+    "profile_id": "bass-loop-04",
+    "effect_id": "dry",
+    "prompt": "Synth bass loop in D minor at 144 BPM with a halftime groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "D minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "bass-loop-04:hall_reverb",
+    "profile_id": "bass-loop-04",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass loop in D minor at 144 BPM with a halftime groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "D minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "bass-loop-04:delay",
+    "profile_id": "bass-loop-04",
+    "effect_id": "delay",
+    "prompt": "Synth bass loop in D minor at 144 BPM with a halftime groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "D minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "bass-loop-04:low_pass",
+    "profile_id": "bass-loop-04",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass loop in D minor at 144 BPM with a halftime groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "D minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "bass-loop-04:overdrive",
+    "profile_id": "bass-loop-04",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass loop in D minor at 144 BPM with a halftime groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "D minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "bass-shot-01:dry",
+    "profile_id": "bass-shot-01",
+    "effect_id": "dry",
+    "prompt": "Synth bass one-shot on note C2, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-01:hall_reverb",
+    "profile_id": "bass-shot-01",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass one-shot on note C2, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-01:delay",
+    "profile_id": "bass-shot-01",
+    "effect_id": "delay",
+    "prompt": "Synth bass one-shot on note C2, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-01:low_pass",
+    "profile_id": "bass-shot-01",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass one-shot on note C2, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-01:overdrive",
+    "profile_id": "bass-shot-01",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass one-shot on note C2, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-02:dry",
+    "profile_id": "bass-shot-02",
+    "effect_id": "dry",
+    "prompt": "Synth bass one-shot on note E2, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-02:hall_reverb",
+    "profile_id": "bass-shot-02",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass one-shot on note E2, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-02:delay",
+    "profile_id": "bass-shot-02",
+    "effect_id": "delay",
+    "prompt": "Synth bass one-shot on note E2, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-02:low_pass",
+    "profile_id": "bass-shot-02",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass one-shot on note E2, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-02:overdrive",
+    "profile_id": "bass-shot-02",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass one-shot on note E2, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-03:dry",
+    "profile_id": "bass-shot-03",
+    "effect_id": "dry",
+    "prompt": "Synth bass one-shot on note G2, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-03:hall_reverb",
+    "profile_id": "bass-shot-03",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass one-shot on note G2, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-03:delay",
+    "profile_id": "bass-shot-03",
+    "effect_id": "delay",
+    "prompt": "Synth bass one-shot on note G2, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-03:low_pass",
+    "profile_id": "bass-shot-03",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass one-shot on note G2, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-03:overdrive",
+    "profile_id": "bass-shot-03",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass one-shot on note G2, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-04:dry",
+    "profile_id": "bass-shot-04",
+    "effect_id": "dry",
+    "prompt": "Synth bass one-shot on note A2, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-04:hall_reverb",
+    "profile_id": "bass-shot-04",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth bass one-shot on note A2, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-04:delay",
+    "profile_id": "bass-shot-04",
+    "effect_id": "delay",
+    "prompt": "Synth bass one-shot on note A2, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-04:low_pass",
+    "profile_id": "bass-shot-04",
+    "effect_id": "low_pass",
+    "prompt": "Synth bass one-shot on note A2, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "bass-shot-04:overdrive",
+    "profile_id": "bass-shot-04",
+    "effect_id": "overdrive",
+    "prompt": "Synth bass one-shot on note A2, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_bass",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A2",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-loop-01:dry",
+    "profile_id": "pluck-loop-01",
+    "effect_id": "dry",
+    "prompt": "Synth pluck loop in G major at 96 BPM with a straight groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "G major",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "pluck-loop-01:hall_reverb",
+    "profile_id": "pluck-loop-01",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck loop in G major at 96 BPM with a straight groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "G major",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "pluck-loop-01:delay",
+    "profile_id": "pluck-loop-01",
+    "effect_id": "delay",
+    "prompt": "Synth pluck loop in G major at 96 BPM with a straight groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "G major",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "pluck-loop-01:low_pass",
+    "profile_id": "pluck-loop-01",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck loop in G major at 96 BPM with a straight groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "G major",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "pluck-loop-01:overdrive",
+    "profile_id": "pluck-loop-01",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck loop in G major at 96 BPM with a straight groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 96,
+      "key": "G major",
+      "pitch": null,
+      "groove": "straight",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 240000
+  },
+  {
+    "condition_id": "pluck-loop-02:dry",
+    "profile_id": "pluck-loop-02",
+    "effect_id": "dry",
+    "prompt": "Synth pluck loop in C major at 120 BPM with a syncopated groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "C major",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "pluck-loop-02:hall_reverb",
+    "profile_id": "pluck-loop-02",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck loop in C major at 120 BPM with a syncopated groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "C major",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "pluck-loop-02:delay",
+    "profile_id": "pluck-loop-02",
+    "effect_id": "delay",
+    "prompt": "Synth pluck loop in C major at 120 BPM with a syncopated groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "C major",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "pluck-loop-02:low_pass",
+    "profile_id": "pluck-loop-02",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck loop in C major at 120 BPM with a syncopated groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "C major",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "pluck-loop-02:overdrive",
+    "profile_id": "pluck-loop-02",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck loop in C major at 120 BPM with a syncopated groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 120,
+      "key": "C major",
+      "pitch": null,
+      "groove": "syncopated",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 192000
+  },
+  {
+    "condition_id": "pluck-loop-03:dry",
+    "profile_id": "pluck-loop-03",
+    "effect_id": "dry",
+    "prompt": "Synth pluck loop in A minor at 128 BPM with a swung groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "pluck-loop-03:hall_reverb",
+    "profile_id": "pluck-loop-03",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck loop in A minor at 128 BPM with a swung groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "pluck-loop-03:delay",
+    "profile_id": "pluck-loop-03",
+    "effect_id": "delay",
+    "prompt": "Synth pluck loop in A minor at 128 BPM with a swung groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "pluck-loop-03:low_pass",
+    "profile_id": "pluck-loop-03",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck loop in A minor at 128 BPM with a swung groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "pluck-loop-03:overdrive",
+    "profile_id": "pluck-loop-03",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck loop in A minor at 128 BPM with a swung groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 128,
+      "key": "A minor",
+      "pitch": null,
+      "groove": "swung",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 180000
+  },
+  {
+    "condition_id": "pluck-loop-04:dry",
+    "profile_id": "pluck-loop-04",
+    "effect_id": "dry",
+    "prompt": "Synth pluck loop in E minor at 144 BPM with a halftime groove, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "E minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "pluck-loop-04:hall_reverb",
+    "profile_id": "pluck-loop-04",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck loop in E minor at 144 BPM with a halftime groove, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "E minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "pluck-loop-04:delay",
+    "profile_id": "pluck-loop-04",
+    "effect_id": "delay",
+    "prompt": "Synth pluck loop in E minor at 144 BPM with a halftime groove, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "E minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "pluck-loop-04:low_pass",
+    "profile_id": "pluck-loop-04",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck loop in E minor at 144 BPM with a halftime groove, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "E minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "pluck-loop-04:overdrive",
+    "profile_id": "pluck-loop-04",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck loop in E minor at 144 BPM with a halftime groove, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "loop",
+      "tempo_bpm": 144,
+      "key": "E minor",
+      "pitch": null,
+      "groove": "halftime",
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 160000
+  },
+  {
+    "condition_id": "pluck-shot-01:dry",
+    "profile_id": "pluck-shot-01",
+    "effect_id": "dry",
+    "prompt": "Synth pluck one-shot on note C4, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-01:hall_reverb",
+    "profile_id": "pluck-shot-01",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck one-shot on note C4, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-01:delay",
+    "profile_id": "pluck-shot-01",
+    "effect_id": "delay",
+    "prompt": "Synth pluck one-shot on note C4, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-01:low_pass",
+    "profile_id": "pluck-shot-01",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck one-shot on note C4, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-01:overdrive",
+    "profile_id": "pluck-shot-01",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck one-shot on note C4, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "C4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-02:dry",
+    "profile_id": "pluck-shot-02",
+    "effect_id": "dry",
+    "prompt": "Synth pluck one-shot on note E4, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-02:hall_reverb",
+    "profile_id": "pluck-shot-02",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck one-shot on note E4, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-02:delay",
+    "profile_id": "pluck-shot-02",
+    "effect_id": "delay",
+    "prompt": "Synth pluck one-shot on note E4, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-02:low_pass",
+    "profile_id": "pluck-shot-02",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck one-shot on note E4, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-02:overdrive",
+    "profile_id": "pluck-shot-02",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck one-shot on note E4, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "E4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-03:dry",
+    "profile_id": "pluck-shot-03",
+    "effect_id": "dry",
+    "prompt": "Synth pluck one-shot on note G4, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-03:hall_reverb",
+    "profile_id": "pluck-shot-03",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck one-shot on note G4, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-03:delay",
+    "profile_id": "pluck-shot-03",
+    "effect_id": "delay",
+    "prompt": "Synth pluck one-shot on note G4, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-03:low_pass",
+    "profile_id": "pluck-shot-03",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck one-shot on note G4, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-03:overdrive",
+    "profile_id": "pluck-shot-03",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck one-shot on note G4, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "G4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-04:dry",
+    "profile_id": "pluck-shot-04",
+    "effect_id": "dry",
+    "prompt": "Synth pluck one-shot on note A4, dry with no added effects.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "dry"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-04:hall_reverb",
+    "profile_id": "pluck-shot-04",
+    "effect_id": "hall_reverb",
+    "prompt": "Synth pluck one-shot on note A4, with long hall reverb.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "hall_reverb"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-04:delay",
+    "profile_id": "pluck-shot-04",
+    "effect_id": "delay",
+    "prompt": "Synth pluck one-shot on note A4, with rhythmic delay echo repeats.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "delay"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-04:low_pass",
+    "profile_id": "pluck-shot-04",
+    "effect_id": "low_pass",
+    "prompt": "Synth pluck one-shot on note A4, with a heavy low-pass filter.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "low_pass"
+    },
+    "expected_frames": 120000
+  },
+  {
+    "condition_id": "pluck-shot-04:overdrive",
+    "profile_id": "pluck-shot-04",
+    "effect_id": "overdrive",
+    "prompt": "Synth pluck one-shot on note A4, with gritty overdrive distortion.",
+    "attributes": {
+      "instrument_id": "synth_pluck",
+      "form": "one_shot",
+      "tempo_bpm": null,
+      "key": null,
+      "pitch": "A4",
+      "groove": null,
+      "percussion_voice": null,
+      "effect_id": "overdrive"
+    },
+    "expected_frames": 120000
+  }
+]
