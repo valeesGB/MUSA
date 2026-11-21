@@ -8,6 +8,8 @@ Implemented read-only `musa-mcp` stdio server (`src/musa/mcp/`), optional
 `mcp>=1.0.0,<2.0.0` extra in `pyproject.toml`, and offline unit + stdio protocol
 tests (`tests/test_mcp_server.py`). Verification (`4/4` MCP tests, `344/344`
 full suite) is recorded in [2026-11-21 MUSA retrieval MCP verification](experiments/2026-11-21-musa-retrieval-mcp.md).
+[PR #136](https://github.com/valeesGB/MUSA/pull/136) is open for review against `main`, unmerged;
+issue #128 stays open until merge.
 Next for RM-008: [TASK-061](tasks/TASK-061-reaper-mcp-integration.md) ([Issue #129](https://github.com/valeesGB/MUSA/issues/129)).
 
 ## TASK-059 REAPER MCP audit and design freeze complete — 2026-11-21

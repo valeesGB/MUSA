@@ -43,7 +43,7 @@ Implement a minimal, read-only Python MCP server exposing MUSA's verified `musa.
 Implemented `src/musa/mcp/` (`contracts.py`, `service.py`, `server.py`), optional `mcp>=1.0.0,<2.0.0` extra and `musa-mcp` console entry point in `pyproject.toml`, and `tests/test_mcp_server.py`.
 
 - Offline unit + live `stdio` MCP round-trip verification (`4/4` new MCP tests, `344/344` full suite passing): [2026-11-21 MUSA retrieval MCP verification](../experiments/2026-11-21-musa-retrieval-mcp.md).
-- GitHub issue: [Issue #128](https://github.com/valeesGB/MUSA/issues/128).
+- GitHub issue: [Issue #128](https://github.com/valeesGB/MUSA/issues/128) · [PR #136](https://github.com/valeesGB/MUSA/pull/136) (open for review against `main`, unmerged; issue #128 stays open until merge).
 
 ## Blockers and next action
 
