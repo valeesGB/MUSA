@@ -60,8 +60,8 @@ scoring rules (RM-007 Milestone 1).
   - `shasum -a 256 -c benchmarks/controlled-synthetic-v1/SHA256SUMS` — all 11 entries `OK`.
   - `uv run --no-sync python -m scripts.freeze_controlled_synthetic_protocol` — confirmed `25` profiles, `125` conditions, `125` dev / `250` held-out attempts, `125` queries, `held_out_matches_per_query: [2]`, `effect_only_pool_sizes: [10]`.
   - Receipt SHA-256: `f6ad445d5bc003c6415be323c7251072d9b30e84d330ad29075dd5559d54a4b6`.
-  - `uv run --no-sync pytest tests/test_controlled_synthetic_protocol.py -v` — 4/4 passed.
-- Tracking: [Issue #116](https://github.com/valeesGB/MUSA/issues/116) · Branch `dev/rm-007-task-056-protocol` (PR pending push).
+  - `uv run --no-sync pytest tests/test_controlled_synthetic_protocol.py -v` — 4/4 passed; full suite `uv run --no-sync pytest tests -q` — 344 passed (2 existing warnings).
+- Tracking: [Issue #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #132](https://github.com/valeesGB/MUSA/pull/132) (open against `main`, branch `dev/rm-007-task-056-protocol`).
 
 ## Blockers and next action
 

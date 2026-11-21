@@ -84,7 +84,8 @@ retrieval evaluation satisfy all three milestone gates.
 ## Progress and next action
 
 - M1 ([TASK-056](../tasks/TASK-056-controlled-synthetic-protocol.md)) is
-  verified and frozen on branch `dev/rm-007-task-056-protocol`.
+  verified and frozen in [PR #132](https://github.com/valeesGB/MUSA/pull/132)
+  (open against `main`, branch `dev/rm-007-task-056-protocol`).
 - Next action: proceed to [TASK-057](../tasks/TASK-057-controlled-synthetic-corpus.md)
   to implement the deterministic NumPy/SciPy renderer and audit the 375-clip
   corpus.
