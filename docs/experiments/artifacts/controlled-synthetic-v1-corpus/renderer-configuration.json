@@ -1,0 +1,88 @@
+{
+  "channels": 1,
+  "configuration_sha256": "3fb92a65d33cb8186d812cc522e955853ab5b4ea3de7b23e15f98963020ff693",
+  "dsp_version": "1.0",
+  "effect_params": {
+    "delay": {
+      "dry_mix": 0.85,
+      "feedback": 0.48,
+      "feedback_lpf_hz": 4000.0,
+      "kind": "feedback_delay",
+      "loop_subdivision_beats": 0.75,
+      "loop_wrap": true,
+      "one_shot_delay_ms": 250.0,
+      "one_shot_fade_out_ms": 20.0,
+      "peak_ceiling_dbfs": -1.0,
+      "rms_match_dry": true,
+      "wet_mix": 0.5
+    },
+    "dry": {
+      "kind": "identity",
+      "target_peak_dbfs": -1.0
+    },
+    "hall_reverb": {
+      "damping_hz": 4500.0,
+      "dry_mix": 0.65,
+      "ir_seed_offset": 1001,
+      "kind": "synthetic_hall_ir",
+      "loop_wrap": true,
+      "one_shot_fade_out_ms": 20.0,
+      "peak_ceiling_dbfs": -1.0,
+      "pre_delay_ms": 25.0,
+      "rms_match_dry": true,
+      "rt60_s": 2.8,
+      "wet_mix": 0.55
+    },
+    "low_pass": {
+      "cutoff_hz_by_instrument": {
+        "percussion": 800.0,
+        "synth_bass": 300.0,
+        "synth_pluck": 800.0
+      },
+      "kind": "butterworth_sos",
+      "order": 4,
+      "peak_ceiling_dbfs": -1.0,
+      "rms_match_dry": true
+    },
+    "overdrive": {
+      "dc_block_hz": 20.0,
+      "drive_gain": 6.0,
+      "kind": "tanh_soft_clip",
+      "peak_ceiling_dbfs": -1.0,
+      "rms_match_dry": true,
+      "tone_lpf_hz": 6500.0
+    }
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "soundfile": "0.13.1"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "protocol": "controlled-synthetic-v1",
+  "python": "3.12.12",
+  "renderer_settings": {
+    "backend": "numpy_scipy_cpu",
+    "channels": 1,
+    "dry_first_derivation": true,
+    "dsp_version": "1.0",
+    "fixed_frames_across_effects": true,
+    "internal_dtype": "float64",
+    "loop_bars": 2,
+    "normalization": "peak_-1dbfs_dry_rms_matched_effects",
+    "one_shot_frames": 120000,
+    "one_shot_seconds": 2.5,
+    "output_dtype": "float32",
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "soundfile": "0.13.1"
+    },
+    "prng": "PCG64",
+    "sample_rate": 48000,
+    "time_signature": "4/4",
+    "wav_subtype": "FLOAT"
+  },
+  "sample_rate": 48000,
+  "wav_subtype": "FLOAT"
+}
