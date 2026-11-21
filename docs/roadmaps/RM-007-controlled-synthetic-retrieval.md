@@ -87,8 +87,9 @@ retrieval evaluation satisfy all three milestone gates.
   verified and frozen in [PR #132](https://github.com/valeesGB/MUSA/pull/132)
   (open against `main`, branch `dev/rm-007-task-056-protocol`).
 - M2 ([TASK-057](../tasks/TASK-057-controlled-synthetic-corpus.md)) rendered and
-  audited all 375 clips (`375/375` usable, `0` collisions, `eligible_for_scoring: true`);
-  see [corpus audit](../experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
+  audited all 375 clips (`375/375` usable, `0` collisions, `eligible_for_scoring: true`)
+  in [PR #134](https://github.com/valeesGB/MUSA/pull/134); see
+  [corpus audit](../experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
 - Next action: proceed to [TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md)
   to implement retrieval scoring/replay and run the three pinned models on the
   held-out catalog.

@@ -54,6 +54,7 @@ portable recipe ledger and audit findings (RM-007 Milestone 2).
 - `ledger_sha256`: `91d6dc7d4644707e2a8faad95786657d77075f459a75186fd1953a77277e27e0`.
 - `shasum -a 256 -c docs/experiments/artifacts/controlled-synthetic-v1-corpus/SHA256SUMS` — 3/3 `OK`.
 - `uv run --no-sync pytest tests/test_controlled_synthetic_corpus.py -v` — 10/10 passed.
+- Tracking: [Issue #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #134](https://github.com/valeesGB/MUSA/pull/134) (open against `dev/rm-007-task-056-protocol`, branch `dev/rm-007-task-057-corpus`).
 
 ## Blockers and next action
 
