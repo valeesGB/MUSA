@@ -95,9 +95,14 @@ retrieval evaluation satisfy all three milestone gates.
   checksummed rankings and `top-k.png`, and verified artifact-only replay in
   [PR #135](https://github.com/valeesGB/MUSA/pull/135); see
   [retrieval evidence](../experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md).
-- Next action: review and merge PRs [#132](https://github.com/valeesGB/MUSA/pull/132),
-  [#134](https://github.com/valeesGB/MUSA/pull/134), and [#135](https://github.com/valeesGB/MUSA/pull/135)
-  to integrate RM-007 into `main`.
+- Follow-up ([TASK-063](../tasks/TASK-063-controlled-synthetic-partial-diagnostics.md),
+  [Issue #139](https://github.com/valeesGB/MUSA/issues/139)) added artifact-only
+  partial-attribute `Hit@1/5/10` diagnostics and `partial-attributes.png`
+  without rerunning inference or altering saved rankings.
+- Next action: review and merge PRs [#132](https://github.com/valeesGB/MUSA/pull/132)
+  (merged), [#134](https://github.com/valeesGB/MUSA/pull/134) (merged to
+  TASK-056 branch), [#135](https://github.com/valeesGB/MUSA/pull/135), and the
+  TASK-063 PR to integrate RM-007 into `main`.
 
 ## Change history
 

@@ -44,11 +44,12 @@ shasum -a 256 -c "$corpus/SHA256SUMS"
 shasum -a 256 -c "$results/SHA256SUMS"
 uv run --no-sync python -m scripts.evaluate_controlled_synthetic "$corpus" "$results"
 PYTHONPATH=src:. uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_controlled_synthetic_top_k \
-  "$corpus" "$results" "$results/top-k.png"
+  "$corpus" "$results" "$results/top-k.png" --partial-output "$results/partial-attributes.png"
 ```
 
-Replay reproduced `metrics.json` (`sha256: 8ff44816f6cff6554cb65657f911caa088deba98eb9fe81b39d654cf9a8b8725`)
-and all denominators identically without model inference or WAV access.
+Replay reproduced `metrics.json` (`sha256: 1ebefcec6a6720fd787bd649c27e922596c3d083db69e39dd3a75adfe682b7ba`)
+and all denominators identically without model inference or WAV access (the five
+saved `.json.gz` ranking files are unchanged from TASK-058).
 
 ## Overall results (250-clip held-out catalog, 125 queries, 2 matches/query)
 
@@ -128,6 +129,54 @@ CLAP directed same-seed pairwise win rates (50 complete pairs per cell):
 | `clap − mulan` | +9.60 pp | +15.20 pp | +20.80 pp | +14.00 pp | +18.40 pp | +13.31 pp | +20.57 pp |
 | `clap − clamp3` | +11.20 pp | +24.00 pp | +30.40 pp | +21.60 pp | +29.20 pp | +17.49 pp | +18.22 pp |
 | `mulan − clamp3` | +1.60 pp | +8.80 pp | +9.60 pp | +7.60 pp | +10.80 pp | +4.19 pp | −2.35 pp |
+
+## Partial-attribute decomposition (`TASK-063`, artifact-only replay)
+
+To diagnose where strict conjunctive matching (`exact`) loses matches,
+`partial_attribute_diagnostics` evaluates `Hit@1`, `Hit@5`, and `Hit@10` for
+each individual attribute across all applicable queries (`N = 125` universal;
+`N = 65` loop tempo/groove; `N = 40` melodic loop key; `N = 60` one-shot
+pitch/voice) directly from the unchanged saved rankings.
+
+![Partial-attribute Hit@10 decomposition across universal and applicable-subset attributes](artifacts/controlled-synthetic-v1-retrieval/partial-attributes.png)
+
+### Partial-attribute `Hit@1` (top-1 candidate satisfies attribute)
+
+| Method | Inst (`125`) | Form (`125`) | Inst+Form (`125`) | Dry Profile (`125`) | Effect (`125`) | Exact (`125`) | Tempo (`65`) | Groove (`65`) | Key (`40`) | Pitch/Voice (`60`) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **CLAP** | **95.20%** | **96.80%** | **92.00%** | **35.20%** | **44.80%** | **16.00%** | 35.38% | 36.92% | 40.00% | **38.33%** |
+| **MuQ-MuLan Large** | 76.80% | 64.00% | 46.40% | 32.80% | 21.60% | 6.40% | **83.08%** | **67.69%** | **57.50%** | 6.67% |
+| **CLaMP 3 SAAS** | 61.60% | 51.20% | 34.40% | 26.40% | 25.60% | 4.80% | 70.77% | 64.62% | 37.50% | 5.00% |
+| Exact recipe labels | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| Seeded random | 27.20% | 50.40% | 12.00% | 1.60% | 16.80% | 0.00% | 23.08% | 9.23% | 5.00% | 1.67% |
+
+### Partial-attribute `Hit@10` (at least one top-10 candidate satisfies attribute)
+
+| Method | Inst (`125`) | Form (`125`) | Inst+Form (`125`) | Dry Profile (`125`) | Effect (`125`) | Exact (`125`) | Tempo (`65`) | Groove (`65`) | Key (`40`) | Pitch/Voice (`60`) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **CLAP** | **100.00%** | **100.00%** | **100.00%** | **90.40%** | 75.20% | **56.80%** | 92.31% | 89.23% | **95.00%** | **93.33%** |
+| **MuQ-MuLan Large** | 96.00% | 95.20% | 89.60% | 61.60% | 71.20% | 36.00% | 90.77% | 90.77% | 92.50% | 31.67% |
+| **CLaMP 3 SAAS** | 84.80% | 76.80% | 66.40% | 59.20% | 75.20% | 26.40% | **93.85%** | **93.85%** | **95.00%** | 23.33% |
+| Exact recipe labels | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| Seeded random | 100.00% | 100.00% | 84.80% | 37.60% | 89.60% | 12.80% | 63.08% | 53.85% | 40.00% | 36.67% |
+
+Key diagnostic findings:
+- **Synthetic stems are recognizable:** At `k = 1`, CLAP identifies the right
+  instrument (`95.20%`) and loop/one-shot form (`96.80%`); by `k = 10`, CLAP
+  reaches `100.00%` on `instrument + form` and `90.40%` on the exact dry
+  profile (vs. `37.60%` random).
+- **Complementary loop vs. one-shot profiles:** At `k = 1`, MuQ-MuLan Large and
+  CLaMP 3 SAAS actually outperform CLAP on loop tempo (`83.08%` and `70.77%` vs.
+  `35.38%`) and loop groove (`67.69%` and `64.62%` vs. `36.92%`), but collapse
+  on one-shot pitch/voice (`6.67%` and `5.00%` vs. CLAP's `38.33%` at `k = 1`;
+  `31.67%` and `23.33%` vs. `93.33%` at `k = 10`).
+- **Why random `Effect Hit@10` (`89.60%`) exceeds neural models (`71.2%–75.2%`):**
+  Sampling 10 random clips across 5 balanced effects yields `1 − (4/5)^10 = 89.3%`
+  chance of hitting any clip with that effect regardless of instrument, whereas
+  neural retrievers cluster top-10 results tightly around the queried instrument
+  and dry profile. Evaluating effect recognition at `k = 1` (`44.80%` CLAP vs.
+  `16.80%` random) or via matched-profile `Effect-only AP` (`62.11%` vs.
+  `39.17%`) removes that coarse-attribute inflation.
 
 ## Key observations and cross-study context
 
