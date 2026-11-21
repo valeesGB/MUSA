@@ -43,7 +43,7 @@ Wire MUSA's retrieval MCP server together with the frozen REAPER MCP server in a
 Added `configs/reaper_mcp/` (`musa-reaper-profile.json`, `mcp-client-config.template.json`, `arrangement-prompt-v1.md`), `src/musa/mcp/arrangement.py`, `scripts/verify_reaper_mcp_e2e.py`, and `tests/test_reaper_arrangement.py`.
 
 - Live macOS REAPER 7.84 dual-MCP verification (3 real FSLD WAVs, `125 -> 120 BPM` `playrate=0.96` alignment, single-step & 6-step batch undo reversal, and all three failure cases): [2026-11-21 Dual-MCP REAPER integration verification](../experiments/2026-11-21-reaper-mcp-integration.md).
-- GitHub issue: [Issue #129](https://github.com/valeesGB/MUSA/issues/129).
+- GitHub issue: [Issue #129](https://github.com/valeesGB/MUSA/issues/129) · [PR #137](https://github.com/valeesGB/MUSA/pull/137) (open for review against `main`, unmerged; issue #129 stays open until merge).
 
 ## Blockers and next action
 

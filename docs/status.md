@@ -11,6 +11,8 @@ REAPER 7.84 confirming 3-track real FSLD WAV placement, `125 -> 120 BPM`
 `playrate=0.96` alignment, single-step and 6-step batch undo reversal, and
 explicit zero-result, missing-WAV, and disconnected-bridge failure handling
 ([integration evidence](experiments/2026-11-21-reaper-mcp-integration.md)).
+[PR #137](https://github.com/valeesGB/MUSA/pull/137) is open for review against `main`, unmerged;
+issue #129 stays open until merge.
 Next for RM-008: [TASK-062](tasks/TASK-062-reaper-case-study.md) ([Issue #130](https://github.com/valeesGB/MUSA/issues/130)).
 
 ## TASK-060 MUSA retrieval MCP wrapper complete — 2026-11-21
