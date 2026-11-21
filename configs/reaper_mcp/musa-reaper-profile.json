@@ -1,0 +1,38 @@
+{
+  "name": "musa-v1",
+  "include_modules": [
+    "project_tools",
+    "transport_tools",
+    "track_tools",
+    "item_tools",
+    "chops_tools",
+    "loops_tools"
+  ],
+  "include_tools": [
+    "project_get_info",
+    "project_new",
+    "project_save_as",
+    "project_undo",
+    "project_undo_group",
+    "transport_set_bpm",
+    "transport_play",
+    "transport_stop",
+    "track_get_all",
+    "track_create",
+    "track_set_volume",
+    "track_set_pan",
+    "track_set_mute",
+    "track_set_solo",
+    "item_get_all",
+    "item_insert_media",
+    "item_delete",
+    "item_move",
+    "item_set_length",
+    "take_set_playrate",
+    "item_duplicate",
+    "load_loops"
+  ],
+  "instruction_packs": [
+    "core"
+  ]
+}
