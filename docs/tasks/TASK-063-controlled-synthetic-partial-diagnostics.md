@@ -59,12 +59,12 @@ altering any saved `.json.gz` ranking files.
   - `uv run --no-sync python -m scripts.evaluate_controlled_synthetic docs/experiments/artifacts/controlled-synthetic-v1-corpus docs/experiments/artifacts/controlled-synthetic-v1-retrieval` — `replayed_ok: true`.
   - `PYTHONPATH=src:. uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_controlled_synthetic_top_k ... --partial-output .../partial-attributes.png` — rendered and visually inspected.
   - `uv run --no-sync pytest tests/test_controlled_synthetic_metrics.py -v` — 3/3 passed.
-- Tracking: [Issue #139](https://github.com/valeesGB/MUSA/issues/139) · [Tracker #116](https://github.com/valeesGB/MUSA/issues/116) · Branch `dev/rm-007-task-063-partial-diagnostics` (PR pending push).
+- Tracking: [Issue #139](https://github.com/valeesGB/MUSA/issues/139) · [Tracker #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #140](https://github.com/valeesGB/MUSA/pull/140) (open against `dev/rm-007-task-058-retrieval`, branch `dev/rm-007-task-063-partial-diagnostics`).
 
 ## Blockers and next action
 
 - Blockers: none.
-- Next action: open PR for TASK-063 (`Closes #139`, `Part of #116`).
+- Next action: review and merge [PR #140](https://github.com/valeesGB/MUSA/pull/140) (`Closes #139`, `Part of #116`).
 
 ## Related files and memory
 

@@ -3,8 +3,8 @@
 ## RM-007 partial-attribute diagnostic replay verified — 2026-11-21
 
 [TASK-063](tasks/TASK-063-controlled-synthetic-partial-diagnostics.md)
-([Issue #139](https://github.com/valeesGB/MUSA/issues/139)) added reproducible
-artifact-only partial-attribute `Hit@1/5/10` diagnostics and
+([Issue #139](https://github.com/valeesGB/MUSA/issues/139), [PR #140](https://github.com/valeesGB/MUSA/pull/140))
+added reproducible artifact-only partial-attribute `Hit@1/5/10` diagnostics and
 `partial-attributes.png` to the [RM-007 retrieval report](experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md)
 without rerunning inference (all five `.json.gz` ranking digests unchanged;
 updated `metrics.json` SHA-256 `1ebefcec6a6720fd787bd649c27e922596c3d083db69e39dd3a75adfe682b7ba`).
