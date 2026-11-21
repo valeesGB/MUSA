@@ -1,15 +1,21 @@
 # Current project status
 
-## RM-007 retrieval software verified; GPU inference pending — 2026-11-21
+## RM-007 retrieval verified — 2026-11-21
 
-[TASK-058](tasks/TASK-058-controlled-synthetic-retrieval.md) implemented and
-unit-tested the full RM-007 scoring, artifact-only replay, and depth-sweep
-plotting pipeline (`Hit@1/5/10`, `Recall@1/5/10`, `Precision@k`, `Full AP`,
-10-candidate matched-profile `effect_only_ap`, same-seed win/tie/loss, paired
-differences, and k-sweep plots with cutoffs `1, 5, 10` marked), and verified
-`random` and `metadata` references on the audited 250-clip corpus ([PR #135](https://github.com/valeesGB/MUSA/pull/135)).
-**TASK-058 remains `blocked`** pending GPU inference of CLAP, MuQ-MuLan Large, and CLaMP 3
-SAAS on the RTX A6000 workstation with local pinned checkpoints.
+[TASK-058](tasks/TASK-058-controlled-synthetic-retrieval.md) scored all 250
+held-out clips across all 125 canonical prompts with CLAP, MuQ-MuLan Large, and
+CLaMP 3 SAAS on RTX 4070 (`valerio-ws`) plus seeded random and exact-recipe
+references ([PR #135](https://github.com/valeesGB/MUSA/pull/135)). **CLAP** led
+overall (`Hit@1=16.00%`, `Hit@5=40.00%`, `Hit@10=56.80%`, `Recall@10=49.60%`,
+`Full AP=28.76%`, `Effect-only AP=62.11%`, `48.80%` 5-way same-seed win credit),
+ahead of **MuQ-MuLan Large** (`Hit@10=36.00%`, `Full AP=15.46%`, `Effect-only AP=41.54%`)
+and **CLaMP 3 SAAS** (`Hit@10=26.40%`, `Full AP=11.27%`, `Effect-only AP=43.89%`).
+The [experiment record](experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md)
+and [published rankings](experiments/artifacts/controlled-synthetic-v1-retrieval/)
+pass artifact-only replay and checksum verification without inference or WAVs.
+All RM-007 milestones M1–M3 are verified; PRs [#132](https://github.com/valeesGB/MUSA/pull/132),
+[#134](https://github.com/valeesGB/MUSA/pull/134), and [#135](https://github.com/valeesGB/MUSA/pull/135)
+are open for review.
 
 ## RM-007 corpus rendered and audited — 2026-11-21
 

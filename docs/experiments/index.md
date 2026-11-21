@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [RM-007 controlled synthetic retrieval](2026-11-21-rm007-controlled-synthetic-retrieval.md): CLAP, MuQ-MuLan Large, and CLaMP 3 SAAS on 250 controlled synthetic clips, effect-only AP, same-seed win/tie/loss, and portable replay.
 - [RM-007 controlled synthetic corpus audit](2026-11-21-rm007-controlled-synthetic-corpus.md): 375 CPU-synthesized clips, dev rerender & effect fixtures, WAV/PCM hashes, and cleared scoring gates.
 - [RM-006 instrument/effect retrieval](2026-11-19-rm006-instrument-effect-retrieval.md): model comparison, confusion analysis and portable replay.
 - [Expanded RM-005 retrieval](2026-11-18-rm005-expanded-retrieval.md) records the 128-clip rerun and deeper recall cutoffs.

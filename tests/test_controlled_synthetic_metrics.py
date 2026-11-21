@@ -188,3 +188,25 @@ def test_artifact_only_replay_and_curves_on_published_corpus(tmp_path):
     assert len(depth_curves["effect_only"]["metadata"]["k"]) == 10
     assert depth_curves["full"]["metadata"]["hit_rate"][0] == pytest.approx(1.0)
     assert depth_curves["full"]["metadata"]["recall"][1] == pytest.approx(1.0)
+
+
+def test_published_retrieval_replay_without_inference():
+    from musa.retrieval.contracts.artifacts import file_hash
+
+    evidence = REPO / "docs/experiments/artifacts/controlled-synthetic-v1-retrieval"
+    for line in (evidence / "SHA256SUMS").read_text().splitlines():
+        expected_sha, relative = line.split("  ", 1)
+        assert file_hash(REPO / relative) == expected_sha
+
+    receipt, settings, queries, development, held_out, coverage = inputs(PORTABLE_CORPUS)
+    saved = json.loads((evidence / "metrics.json").read_bytes())
+    replayed = report(evidence, receipt, settings, queries, development, held_out, coverage)
+    assert saved == replayed
+    assert saved["held_out_clips"] == 250
+    assert saved["queries"] == 125
+    assert (evidence / "top-k.png").is_file()
+
+    depth_curves, query_count = curves(PORTABLE_CORPUS, evidence)
+    assert query_count == 125
+    assert len(depth_curves["full"]["clap"]["k"]) == 250
+    assert len(depth_curves["effect_only"]["clap"]["k"]) == 10

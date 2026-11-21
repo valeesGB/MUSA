@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-007 |
-| Status | active |
+| Status | completed |
 | GitHub tracker | [#116](https://github.com/valeesGB/MUSA/issues/116) |
 | Created | 2026-11-21 |
 | Updated | 2026-11-21 |
@@ -90,14 +90,14 @@ retrieval evaluation satisfy all three milestone gates.
   audited all 375 clips (`375/375` usable, `0` collisions, `eligible_for_scoring: true`)
   in [PR #134](https://github.com/valeesGB/MUSA/pull/134); see
   [corpus audit](../experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
-- M3 ([TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md)) retrieval
-  evaluation, metric replay, and depth-sweep plotting software are implemented
-  and unit-tested in [PR #135](https://github.com/valeesGB/MUSA/pull/135)
-  (status: `blocked` awaiting RTX A6000 GPU inference for CLAP, MuQ-MuLan Large,
-  and CLaMP 3 SAAS with local pinned checkpoints).
-- Next action: run the three pinned models on the GPU workstation using the
-  reproduction commands in [TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md),
-  then publish rankings, plots, and the dated retrieval report.
+- M3 ([TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md)) ran CLAP,
+  MuQ-MuLan Large, and CLaMP 3 SAAS on RTX 4070 (`valerio-ws`), published
+  checksummed rankings and `top-k.png`, and verified artifact-only replay in
+  [PR #135](https://github.com/valeesGB/MUSA/pull/135); see
+  [retrieval evidence](../experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md).
+- Next action: review and merge PRs [#132](https://github.com/valeesGB/MUSA/pull/132),
+  [#134](https://github.com/valeesGB/MUSA/pull/134), and [#135](https://github.com/valeesGB/MUSA/pull/135)
+  to integrate RM-007 into `main`.
 
 ## Change history
 
