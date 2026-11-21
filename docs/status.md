@@ -1,5 +1,45 @@
 # Current project status
 
+## RM-007 partial-attribute diagnostic replay verified — 2026-11-21
+
+[TASK-063](tasks/TASK-063-controlled-synthetic-partial-diagnostics.md)
+([Issue #139](https://github.com/valeesGB/MUSA/issues/139), [PR #140](https://github.com/valeesGB/MUSA/pull/140))
+added reproducible artifact-only partial-attribute `Hit@1/5/10` diagnostics and
+`partial-attributes.png` to the [RM-007 retrieval report](experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md)
+without rerunning inference (all five `.json.gz` ranking digests unchanged;
+updated `metrics.json` SHA-256 `1ebefcec6a6720fd787bd649c27e922596c3d083db69e39dd3a75adfe682b7ba`).
+At `k = 10`, CLAP reaches `100.00%` on `instrument + form` and `90.40%` on
+exact dry profile vs. `56.80%` exact conjunctive match; at `k = 1`, MuQ-MuLan
+and CLaMP 3 lead loop tempo/groove (`83.08%`/`67.69%` and `70.77%`/`64.62%`)
+but collapse on one-shot pitch/voice (`6.67%`/`5.00%`).
+
+## RM-007 retrieval verified — 2026-11-21
+
+[TASK-058](tasks/TASK-058-controlled-synthetic-retrieval.md) scored all 250
+held-out clips across all 125 canonical prompts with CLAP, MuQ-MuLan Large, and
+CLaMP 3 SAAS on RTX 4070 (`valerio-ws`) plus seeded random and exact-recipe
+references ([PR #135](https://github.com/valeesGB/MUSA/pull/135)). **CLAP** led
+overall (`Hit@1=16.00%`, `Hit@5=40.00%`, `Hit@10=56.80%`, `Recall@10=49.60%`,
+`Full AP=28.76%`, `Effect-only AP=62.11%`, `48.80%` 5-way same-seed win credit),
+ahead of **MuQ-MuLan Large** (`Hit@10=36.00%`, `Full AP=15.46%`, `Effect-only AP=41.54%`)
+and **CLaMP 3 SAAS** (`Hit@10=26.40%`, `Full AP=11.27%`, `Effect-only AP=43.89%`).
+The [experiment record](experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md)
+and [published rankings](experiments/artifacts/controlled-synthetic-v1-retrieval/)
+pass artifact-only replay and checksum verification without inference or WAVs.
+All RM-007 milestones M1–M3 are verified; PRs [#132](https://github.com/valeesGB/MUSA/pull/132),
+[#134](https://github.com/valeesGB/MUSA/pull/134), and [#135](https://github.com/valeesGB/MUSA/pull/135)
+are open for review.
+
+## RM-007 corpus rendered and audited — 2026-11-21
+
+[TASK-057](tasks/TASK-057-controlled-synthetic-corpus.md) rendered and audited
+all 375 controlled synthetic clips (`125` dev, `250` held out; `5.02 s` CPU
+wall time; `227 MiB` local WAVs kept outside Git). All blocking audit gates
+cleared (`eligible_for_scoring: true`, `0` collisions, `dev_rerender_verified: true`,
+`effect_fixtures_verified: true`) in [PR #134](https://github.com/valeesGB/MUSA/pull/134).
+See [corpus audit](experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
+Next: [TASK-058](tasks/TASK-058-controlled-synthetic-retrieval.md).
+
 ## RM-007 protocol frozen — 2026-11-21
 
 [RM-007](roadmaps/RM-007-controlled-synthetic-retrieval.md) ([Issue #116](https://github.com/valeesGB/MUSA/issues/116))

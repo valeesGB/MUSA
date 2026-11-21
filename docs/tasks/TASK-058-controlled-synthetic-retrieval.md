@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-058 |
 | Parent roadmap | [RM-007](../roadmaps/RM-007-controlled-synthetic-retrieval.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-21 |
 | Updated | 2026-11-21 |
 | Dependencies | TASK-057 |
@@ -42,18 +42,23 @@ Milestone 3).
 
 ## Acceptance criteria
 
-- [ ] Development smoke tests pass for CLAP, MuQ-MuLan Large, and CLaMP 3 SAAS.
-- [ ] Full rankings and scores for all 125 queries over all 250 held-out clips are published with candidate-ID tie breaking.
-- [ ] Saved rankings reproduce every reported metric, denominator, and plot without rerunning model inference, with explicit recipe-defined relevance limits.
+- [x] Development smoke tests pass for CLAP, MuQ-MuLan Large, and CLaMP 3 SAAS.
+- [x] Full rankings and scores for all 125 queries over all 250 held-out clips are published with candidate-ID tie breaking.
+- [x] Saved rankings reproduce every reported metric, denominator, and plot without rerunning model inference, with explicit recipe-defined relevance limits.
 
 ## Verification evidence
 
-Not started.
+- Completed and verified on `2026-11-21`:
+  - Executed CLAP (`34.00 s`), MuQ-MuLan Large (`47.79 s`), and CLaMP 3 SAAS (`33.97 s`) offline on one NVIDIA GeForce RTX 4070 (`valerio-ws` WSL2, CUDA `12.4`, Python `3.12.3`), each passing 125-clip development smoke checks before ranking all 250 held-out clips.
+  - Published [retrieval artifacts](../experiments/artifacts/controlled-synthetic-v1-retrieval/) (`clap.json.gz`, `mulan.json.gz`, `clamp3.json.gz`, `random.json.gz`, `metadata.json.gz`, `metrics.json`, `SHA256SUMS`, `top-k.png`) and [experiment report](../experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md).
+  - Lead results: **CLAP** led overall (`Hit@1=16.00%`, `Hit@5=40.00%`, `Hit@10=56.80%`, `Recall@10=49.60%`, `Full AP=28.76%`, `Effect-only AP=62.11%`, `48.80%` 5-way same-seed win credit), ahead of **MuQ-MuLan Large** (`Hit@10=36.00%`, `Full AP=15.46%`, `Effect-only AP=41.54%`) and **CLaMP 3 SAAS** (`Hit@10=26.40%`, `Full AP=11.27%`, `Effect-only AP=43.89%`).
+  - Verified offline artifact-only replay (`replayed_ok: true`, `metrics_sha256: 8ff44816f6cff6554cb65657f911caa088deba98eb9fe81b39d654cf9a8b8725`), all 6 `SHA256SUMS` entries `OK`, and `top-k.png` regeneration on macOS without models or WAVs.
+  - Tracking: [Issue #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #135](https://github.com/valeesGB/MUSA/pull/135) (open against `dev/rm-007-task-057-corpus`, branch `dev/rm-007-task-058-retrieval`).
 
 ## Blockers and next action
 
-- Blockers: awaits [TASK-057](TASK-057-controlled-synthetic-corpus.md).
-- Next action: wait for audited corpus delivery from TASK-057.
+- Blockers: none.
+- Next action: review and merge PRs [#132](https://github.com/valeesGB/MUSA/pull/132), [#134](https://github.com/valeesGB/MUSA/pull/134), and [#135](https://github.com/valeesGB/MUSA/pull/135) to integrate completed RM-007 into `main` and close [#116](https://github.com/valeesGB/MUSA/issues/116).
 
 ## Related files and memory
 

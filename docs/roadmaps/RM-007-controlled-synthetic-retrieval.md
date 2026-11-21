@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-007 |
-| Status | active |
+| Status | completed |
 | GitHub tracker | [#116](https://github.com/valeesGB/MUSA/issues/116) |
 | Created | 2026-11-21 |
 | Updated | 2026-11-21 |
@@ -86,9 +86,23 @@ retrieval evaluation satisfy all three milestone gates.
 - M1 ([TASK-056](../tasks/TASK-056-controlled-synthetic-protocol.md)) is
   verified and frozen in [PR #132](https://github.com/valeesGB/MUSA/pull/132)
   (open against `main`, branch `dev/rm-007-task-056-protocol`).
-- Next action: proceed to [TASK-057](../tasks/TASK-057-controlled-synthetic-corpus.md)
-  to implement the deterministic NumPy/SciPy renderer and audit the 375-clip
-  corpus.
+- M2 ([TASK-057](../tasks/TASK-057-controlled-synthetic-corpus.md)) rendered and
+  audited all 375 clips (`375/375` usable, `0` collisions, `eligible_for_scoring: true`)
+  in [PR #134](https://github.com/valeesGB/MUSA/pull/134); see
+  [corpus audit](../experiments/2026-11-21-rm007-controlled-synthetic-corpus.md).
+- M3 ([TASK-058](../tasks/TASK-058-controlled-synthetic-retrieval.md)) ran CLAP,
+  MuQ-MuLan Large, and CLaMP 3 SAAS on RTX 4070 (`valerio-ws`), published
+  checksummed rankings and `top-k.png`, and verified artifact-only replay in
+  [PR #135](https://github.com/valeesGB/MUSA/pull/135); see
+  [retrieval evidence](../experiments/2026-11-21-rm007-controlled-synthetic-retrieval.md).
+- Follow-up ([TASK-063](../tasks/TASK-063-controlled-synthetic-partial-diagnostics.md),
+  [Issue #139](https://github.com/valeesGB/MUSA/issues/139), [PR #140](https://github.com/valeesGB/MUSA/pull/140))
+  added artifact-only partial-attribute `Hit@1/5/10` diagnostics and
+  `partial-attributes.png` without rerunning inference or altering saved
+  rankings.
+- Next action: review and merge PRs [#135](https://github.com/valeesGB/MUSA/pull/135)
+  and [#140](https://github.com/valeesGB/MUSA/pull/140) (after merged [#132](https://github.com/valeesGB/MUSA/pull/132)
+  and [#134](https://github.com/valeesGB/MUSA/pull/134)) to integrate RM-007 into `main`.
 
 ## Change history
 
