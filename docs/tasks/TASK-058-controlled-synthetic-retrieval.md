@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-058 |
 | Parent roadmap | [RM-007](../roadmaps/RM-007-controlled-synthetic-retrieval.md) |
-| Status | todo |
+| Status | blocked |
 | Created | 2026-11-21 |
 | Updated | 2026-11-21 |
 | Dependencies | TASK-057 |
@@ -48,12 +48,37 @@ Milestone 3).
 
 ## Verification evidence
 
-Not started.
+- Software verification completed on `2026-11-21`:
+  - Implemented [controlled_synthetic_metrics.py](../../src/musa/generated/controlled_synthetic_metrics.py), [evaluate_controlled_synthetic.py](../../scripts/evaluate_controlled_synthetic.py), [plot_controlled_synthetic_top_k.py](../../scripts/plot_controlled_synthetic_top_k.py), and [test_controlled_synthetic_metrics.py](../../tests/test_controlled_synthetic_metrics.py).
+  - `uv run --no-sync pytest tests/test_controlled_synthetic_metrics.py -v` — 2/2 passed (hand-ranked Hit@1/5/10, Recall@1/5/10, Precision@k, complete-ranking AP, 10-candidate effect-only AP, same-seed win/tie/loss, paired differences, and full 125-query × 250-clip artifact-only replay + depth-curve verification on the published TASK-057 corpus).
+  - Verified real `random` (`Hit@1=0.00%`, `Hit@5=4.80%`, `Hit@10=12.80%`, `Full AP=3.00%`, `Effect-only AP=39.17%`) and `metadata` (`Hit@1/5/10=100.00%`, `Recall@1=50.00%`, `Recall@5/10=100.00%`, `Full AP=100.00%`, `Effect-only AP=100.00%`) reference rankings via `--run-references`.
+- Pending GPU execution evidence: dev smoke tests and held-out rankings for **CLAP**, **MuQ-MuLan Large**, and **CLaMP 3 SAAS**, plus published `docs/experiments/artifacts/controlled-synthetic-v1-retrieval/`, depth plot, and dated experiment report.
 
 ## Blockers and next action
 
-- Blockers: awaits [TASK-057](TASK-057-controlled-synthetic-corpus.md).
-- Next action: wait for audited corpus delivery from TASK-057.
+- **Blockers:** This macOS machine has no CUDA GPU and no local pinned model checkpoints (`data/models/clap/`, `data/models/rm005/`) or model venvs (`.venv-clap`, `.venv-rm005-mulan`, `.venv-rm005-clamp3`).
+- **Unblocking action (on the RTX A6000 workstation):**
+
+```sh
+root=data/generated/controlled-synthetic-v1
+out=docs/experiments/artifacts/controlled-synthetic-v1-retrieval
+uv run --no-sync python -m scripts.render_controlled_synthetic_corpus "$root" --render --write-audit
+
+for model in clap mulan clamp3; do
+  runtime=".venv-rm005-$model"
+  if [ "$model" = clap ]; then runtime=.venv-clap; fi
+  CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
+    CUBLAS_WORKSPACE_CONFIG=:4096:8 UV_PROJECT_ENVIRONMENT="$runtime" \
+    timeout 3600 uv run --no-sync python -m scripts.evaluate_controlled_synthetic \
+      "$root" "$out" --run "$model"
+done
+
+uv run --no-sync python -m scripts.evaluate_controlled_synthetic "$root" "$out" --write-report
+uv run --no-sync python -m scripts.evaluate_controlled_synthetic \
+  docs/experiments/artifacts/controlled-synthetic-v1-corpus "$out"
+uv run --no-sync --with 'matplotlib==3.10.7' python -m scripts.plot_controlled_synthetic_top_k \
+  docs/experiments/artifacts/controlled-synthetic-v1-corpus "$out" "$out/top-k.png"
+```
 
 ## Related files and memory
 
