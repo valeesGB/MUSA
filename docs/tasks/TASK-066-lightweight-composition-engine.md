@@ -44,7 +44,7 @@ Implement the lightweight deterministic **Composition Engine** (`src/musa/compos
 Implemented `src/musa/composition/engine.py`, exported helpers in `src/musa/composition/__init__.py`, added `timeline_to_load_loops_payload` to `src/musa/mcp/arrangement.py`, and added `tests/test_composition_engine.py`.
 
 - Verification record: [2026-11-22 Composition engine verification](../experiments/2026-11-22-composition-engine.md) (`4/4` new engine tests, `14/14` combined with `test_reaper_arrangement.py`, `test_composition_contracts.py`, and `test_query_planner.py`).
-- GitHub issue: [Issue #144](https://github.com/valeesGB/MUSA/issues/144) (open until PR merge).
+- GitHub issue: [Issue #144](https://github.com/valeesGB/MUSA/issues/144) · [PR #150](https://github.com/valeesGB/MUSA/pull/150) (open for review against `main`, unmerged; issue #144 stays open until merge).
 
 ## Blockers and next action
 

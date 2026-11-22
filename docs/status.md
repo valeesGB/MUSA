@@ -10,6 +10,8 @@ selection, multi-section bar-grid tiling/trimming, default role mix with planner
 and strict failure accounting) plus backwards-compatible `timeline_to_load_loops_payload`
 in `src/musa/mcp/arrangement.py`, verified offline (`4/4` new tests, `14/14` combined;
 [verification record](experiments/2026-11-22-composition-engine.md)).
+[PR #150](https://github.com/valeesGB/MUSA/pull/150) is open for review against `main`,
+unmerged; issue #144 stays open until merge.
 Next: [TASK-067](tasks/TASK-067-compose-cli-and-mcp-wiring.md) ([Issue #145](https://github.com/valeesGB/MUSA/issues/145)).
 
 ## TASK-065 provider-agnostic LLM query planner verified — 2026-11-22
