@@ -16,6 +16,8 @@ and verified an impossible-tempo (`99999 BPM`) negative control with zero REAPER
 Saved 12 sanitized artifacts under `docs/experiments/artifacts/composition-case-study-v1/`,
 published the [case study record](experiments/2026-11-22-query-planner-composition-case-study.md)
 and [reproduction guide v1](design/query-planner-composition-reproduction-v1.md).
+[PR #152](https://github.com/valeesGB/MUSA/pull/152) is open for review against `main`,
+unmerged; issue #146 stays open until merge (stacked on PRs #148–#151).
 Workflow demonstration only; perceptual musical quality remains unassessed.
 
 ## TASK-067 `musa-compose` CLI and `musa_compose_plan` MCP wiring verified — 2026-11-22

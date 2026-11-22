@@ -44,7 +44,7 @@ Implemented `scripts/run_composition_case_study.py`, executed live multimodal CL
 
 - Case study record: [2026-11-22 RM-009 E2E composition case study](../experiments/2026-11-22-query-planner-composition-case-study.md).
 - Reproduction guide: [Query planner and lightweight composition engine reproduction guide v1](../design/query-planner-composition-reproduction-v1.md).
-- GitHub issue: [Issue #146](https://github.com/valeesGB/MUSA/issues/146) (open until PR merge).
+- GitHub issue: [Issue #146](https://github.com/valeesGB/MUSA/issues/146) · [PR #152](https://github.com/valeesGB/MUSA/pull/152) (open for review against `main`, unmerged; issue #146 stays open until merge).
 
 ## Blockers and next action
 
