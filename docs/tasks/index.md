@@ -63,11 +63,11 @@ IDs are permanent. Dependencies refer to task IDs; use `none` when absent.
 | TASK-056 | Freeze the controlled synthetic benchmark protocol | [RM-007](../roadmaps/RM-007-controlled-synthetic-retrieval.md) | done | none | 2026-11-21 | [Task](TASK-056-controlled-synthetic-protocol.md) · [Tracker #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #132](https://github.com/valeesGB/MUSA/pull/132) (open) |
 | TASK-057 | Render and audit the controlled synthetic corpus | [RM-007](../roadmaps/RM-007-controlled-synthetic-retrieval.md) | done | TASK-056 | 2026-11-21 | [Task](TASK-057-controlled-synthetic-corpus.md) · [Tracker #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #134](https://github.com/valeesGB/MUSA/pull/134) (open) |
 | TASK-058 | Rank, report, and replay controlled synthetic retrieval | [RM-007](../roadmaps/RM-007-controlled-synthetic-retrieval.md) | done | TASK-057 | 2026-11-21 | [Task](TASK-058-controlled-synthetic-retrieval.md) · [Tracker #116](https://github.com/valeesGB/MUSA/issues/116) · [PR #135](https://github.com/valeesGB/MUSA/pull/135) (open) |
+| TASK-059 | Audit existing REAPER MCP servers and freeze integration design | [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) | todo | none | 2026-11-20 | [Task](TASK-059-reaper-mcp-audit.md) · [Issue #127](https://github.com/valeesGB/MUSA/issues/127) |
+| TASK-060 | Implement MUSA retrieval MCP server wrapper | [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) | todo | TASK-059 | 2026-11-20 | [Task](TASK-060-musa-retrieval-mcp.md) · [Issue #128](https://github.com/valeesGB/MUSA/issues/128) |
+| TASK-061 | Wire MUSA + REAPER MCP workflow and verify end-to-end placement | [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) | todo | TASK-059, TASK-060 | 2026-11-20 | [Task](TASK-061-reaper-mcp-integration.md) · [Issue #129](https://github.com/valeesGB/MUSA/issues/129) |
+| TASK-062 | Run qualitative thesis case study and publish reproduction guide | [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) | todo | TASK-061 | 2026-11-20 | [Task](TASK-062-reaper-case-study.md) · [Issue #130](https://github.com/valeesGB/MUSA/issues/130) |
 | TASK-063 | Add partial-attribute diagnostic replay to RM-007 | [RM-007](../roadmaps/RM-007-controlled-synthetic-retrieval.md) | done | TASK-058 | 2026-11-21 | [Task](TASK-063-controlled-synthetic-partial-diagnostics.md) · [Issue #139](https://github.com/valeesGB/MUSA/issues/139) · [PR #140](https://github.com/valeesGB/MUSA/pull/140) (open) |
-
-TASK-059–062 are allocated to [RM-008 #126](https://github.com/valeesGB/MUSA/issues/126)
-([#127](https://github.com/valeesGB/MUSA/issues/127)–[#130](https://github.com/valeesGB/MUSA/issues/130))
-on separate branches and reserved here to prevent ID reuse.
 
 TASK-023–026 were allocated on existing unmerged implementation branches; their
 linked branch records own current evidence. They are reserved here to prevent ID reuse.
