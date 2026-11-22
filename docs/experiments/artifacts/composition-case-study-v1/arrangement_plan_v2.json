@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "user_prompt": "Create an 8-bar 120 BPM C-major electronic groove: 4-bar intro with punchy rhythmic drums and mellow electric keyboard chords, followed by a 4-bar main groove adding a warm deep bassline.",
+  "project_bpm": 120.0,
+  "beats_per_bar": 4,
+  "key": "C",
+  "total_bars": 8,
+  "sections": [
+    {
+      "name": "intro",
+      "start_bar": 0,
+      "end_bar": 4,
+      "active_roles": [
+        "drums",
+        "keys"
+      ]
+    },
+    {
+      "name": "groove",
+      "start_bar": 4,
+      "end_bar": 8,
+      "active_roles": [
+        "drums",
+        "bass",
+        "keys"
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "role": "drums",
+      "track_name": null,
+      "query": {
+        "schema_version": "1.0.0",
+        "language": "en",
+        "text": "punchy rhythmic drum beat loop",
+        "role": "drums",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.05,
+          "half_double": false
+        },
+        "key": null,
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null,
+        "top_k": 5
+      },
+      "volume_db": null,
+      "pan": null,
+      "frozen": true
+    },
+    {
+      "role": "bass",
+      "track_name": null,
+      "query": {
+        "schema_version": "1.0.0",
+        "language": "en",
+        "text": "electronic synth jam groove 120bpm",
+        "role": "bass",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.04,
+          "half_double": false
+        },
+        "key": "C",
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null,
+        "top_k": 5
+      },
+      "volume_db": null,
+      "pan": null,
+      "frozen": false
+    },
+    {
+      "role": "keys",
+      "track_name": null,
+      "query": {
+        "schema_version": "1.0.0",
+        "language": "en",
+        "text": "mellow electric keyboard chords loop",
+        "role": "keys",
+        "bpm": {
+          "target": 120.0,
+          "tolerance": 0.04,
+          "half_double": false
+        },
+        "key": "C",
+        "lfer": null,
+        "spectral_centroid_hz": null,
+        "rms_mean": null,
+        "top_k": 5
+      },
+      "volume_db": -4.0,
+      "pan": null,
+      "frozen": true
+    }
+  ],
+  "rationale": "Froze drums and keys, swapped bass query to electronic synth jam groove, trimmed keys to -4 dB."
+}

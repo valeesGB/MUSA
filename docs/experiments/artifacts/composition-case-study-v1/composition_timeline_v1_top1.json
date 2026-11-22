@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "selection_mode": "top1",
+  "project_bpm": 120.0,
+  "beats_per_bar": 4,
+  "total_bars": 8,
+  "placements": [
+    {
+      "section_name": "intro",
+      "role": "drums",
+      "track_name": "drums",
+      "sample_id": "fsld:188551",
+      "retrieval_rank": 1,
+      "loop_entry": {
+        "track_name": "drums",
+        "file_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/188551.wav",
+        "position_sec": 0.0,
+        "source_bpm": 120.0,
+        "match_tempo": true
+      },
+      "raw_duration_sec": 8.0,
+      "effective_playrate": 1.0,
+      "stretched_duration_sec": 8.0,
+      "duplicate_count": 0,
+      "trim_length_sec": null
+    },
+    {
+      "section_name": "intro",
+      "role": "keys",
+      "track_name": "keys",
+      "sample_id": "fsld:149283",
+      "retrieval_rank": 1,
+      "loop_entry": {
+        "track_name": "keys",
+        "file_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "position_sec": 0.0,
+        "source_bpm": 120.0,
+        "match_tempo": true
+      },
+      "raw_duration_sec": 2.5,
+      "effective_playrate": 1.0,
+      "stretched_duration_sec": 2.5,
+      "duplicate_count": 2,
+      "trim_length_sec": null
+    },
+    {
+      "section_name": "groove",
+      "role": "drums",
+      "track_name": "drums",
+      "sample_id": "fsld:188551",
+      "retrieval_rank": 1,
+      "loop_entry": {
+        "track_name": "drums",
+        "file_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/188551.wav",
+        "position_sec": 8.0,
+        "source_bpm": 120.0,
+        "match_tempo": true
+      },
+      "raw_duration_sec": 8.0,
+      "effective_playrate": 1.0,
+      "stretched_duration_sec": 8.0,
+      "duplicate_count": 0,
+      "trim_length_sec": null
+    },
+    {
+      "section_name": "groove",
+      "role": "bass",
+      "track_name": "bass",
+      "sample_id": "fsld:45984",
+      "retrieval_rank": 1,
+      "loop_entry": {
+        "track_name": "bass",
+        "file_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/45984.wav",
+        "position_sec": 8.0,
+        "source_bpm": 120.0,
+        "match_tempo": true
+      },
+      "raw_duration_sec": 5.9143764172335604,
+      "effective_playrate": 1.0,
+      "stretched_duration_sec": 5.9143764172335604,
+      "duplicate_count": 0,
+      "trim_length_sec": null
+    },
+    {
+      "section_name": "groove",
+      "role": "keys",
+      "track_name": "keys",
+      "sample_id": "fsld:149283",
+      "retrieval_rank": 1,
+      "loop_entry": {
+        "track_name": "keys",
+        "file_path": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "position_sec": 8.0,
+        "source_bpm": 120.0,
+        "match_tempo": true
+      },
+      "raw_duration_sec": 2.5,
+      "effective_playrate": 1.0,
+      "stretched_duration_sec": 2.5,
+      "duplicate_count": 2,
+      "trim_length_sec": null
+    }
+  ],
+  "mix_ops": [
+    {
+      "track_name": "drums",
+      "role": "drums",
+      "volume_db": 0.0,
+      "pan": 0.0
+    },
+    {
+      "track_name": "bass",
+      "role": "bass",
+      "volume_db": -3.0,
+      "pan": 0.0
+    },
+    {
+      "track_name": "keys",
+      "role": "keys",
+      "volume_db": -2.0,
+      "pan": -0.15
+    }
+  ],
+  "errors": []
+}

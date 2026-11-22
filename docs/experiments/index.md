@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [RM-009 E2E composition case study](2026-11-22-query-planner-composition-case-study.md): TASK-068 live single-prompt -> QueryPlanner (mock fixture) -> 400-loop CLAP+BM25 retrieval -> CompositionEngine -> macOS REAPER 7.84 multi-section session, frozen-track revision, and negative control.
 - [Compose CLI and MCP wiring verification](2026-11-22-compose-cli-mcp.md): TASK-067 offline `musa-compose` CLI dry-run, interactive listen-and-revise loop, and live `stdio` `musa_compose_plan` MCP round-trip verification.
 - [Composition engine verification](2026-11-22-composition-engine.md): TASK-066 offline playrate selection, bar-grid tiling/trimming, default role mix, and strict error preservation tests (`4/4` new tests, `14/14` combined).
 - [LLM query planner verification](2026-11-22-llm-query-planner.md): TASK-065 offline planner, bounded repair retry, revision freeze, catalog guard, and API-key redaction tests (`5/5` passed).

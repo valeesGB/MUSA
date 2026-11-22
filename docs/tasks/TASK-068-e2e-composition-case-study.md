@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-068 |
 | Parent roadmap | [RM-009](../roadmaps/RM-009-query-planner-and-composition-engine.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Dependencies | [TASK-067](TASK-067-compose-cli-and-mcp-wiring.md) |
@@ -34,18 +34,22 @@ Execute and document a repeatable end-to-end thesis demo case study — single n
 
 ## Acceptance criteria
 
-- [ ] Dated experiment record in `docs/experiments/` captures pinned versions/commits, exact commands, saved `ArrangementPlan`, retrieval responses, `CompositionTimeline`, REAPER timeline readbacks, and `.rpp` snapshots for an initial multi-section arrangement and a natural-language revision step.
-- [ ] Negative-control impossible-constraint check confirms explicit diagnostics and zero REAPER project corruption.
-- [ ] Reproduction guide (`docs/design/query-planner-composition-reproduction-v1.md`) enables clean-machine replay and explicitly separates workflow feasibility from perceptual musical quality.
+- [x] Dated experiment record in `docs/experiments/` captures pinned versions/commits, exact commands, saved `ArrangementPlan`, retrieval responses, `CompositionTimeline`, REAPER timeline readbacks, and `.rpp` snapshots for an initial multi-section arrangement and a natural-language revision step.
+- [x] Negative-control impossible-constraint check confirms explicit diagnostics and zero REAPER project corruption.
+- [x] Reproduction guide (`docs/design/query-planner-composition-reproduction-v1.md`) enables clean-machine replay and explicitly separates workflow feasibility from perceptual musical quality.
 
 ## Verification evidence
 
-Not started. Record commands, outcomes, dates, and links to evidence; do not mark acceptance criteria complete without verification.
+Implemented `scripts/run_composition_case_study.py`, executed live multimodal CLAP + BM25 + REAPER 7.84 verification over all 400 audited FSLD proxy loops, saved 12 sanitized artifacts under `docs/experiments/artifacts/composition-case-study-v1/`, and published the experiment record and reproduction guide.
+
+- Case study record: [2026-11-22 RM-009 E2E composition case study](../experiments/2026-11-22-query-planner-composition-case-study.md).
+- Reproduction guide: [Query planner and lightweight composition engine reproduction guide v1](../design/query-planner-composition-reproduction-v1.md).
+- GitHub issue: [Issue #146](https://github.com/valeesGB/MUSA/issues/146) · [PR #152](https://github.com/valeesGB/MUSA/pull/152) (open for review against `main`, unmerged; issue #146 stays open until merge).
 
 ## Blockers and next action
 
-- Blockers: Depends on [TASK-067](TASK-067-compose-cli-and-mcp-wiring.md).
-- Next action: After `TASK-067` merges, run the live case study and publish artifacts on a dedicated branch for [Issue #146](https://github.com/valeesGB/MUSA/issues/146).
+- Blockers: None.
+- Next action: Review and merge the RM-009 stacked PRs (`TASK-064`–`TASK-068`) into `main`.
 
 ## Related files and memory
 

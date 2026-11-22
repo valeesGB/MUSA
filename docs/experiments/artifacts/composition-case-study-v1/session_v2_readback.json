@@ -1,0 +1,573 @@
+{
+  "project": {
+    "sample_rate": 44100,
+    "marker_count": 0,
+    "item_count": 10,
+    "path": "<SESSION_DIR>/Media",
+    "bpm": 120,
+    "time_sig_num": 4,
+    "file_path": "<SESSION_DIR>/session_v2_revised.rpp",
+    "length": 16,
+    "track_count": 3
+  },
+  "tracks": {
+    "tracks": [
+      {
+        "receive_count": 0,
+        "solo": false,
+        "sample_filenames": [
+          "188551.wav"
+        ],
+        "folder_depth": 0,
+        "volume_db": 0,
+        "mute": false,
+        "volume": 1,
+        "phase_invert": false,
+        "color_b": 0,
+        "selected": false,
+        "name": "drums",
+        "index": 0,
+        "color_g": 64,
+        "armed": false,
+        "item_count": 2,
+        "automation_mode": 0,
+        "color_r": 192,
+        "input_index": 0,
+        "channel_count": 2,
+        "pan": 0,
+        "send_count": 0,
+        "fx_count": 0
+      },
+      {
+        "receive_count": 0,
+        "solo": false,
+        "sample_filenames": [
+          "149283.wav"
+        ],
+        "folder_depth": 0,
+        "volume_db": -4,
+        "mute": false,
+        "volume": 0.6309573444801932,
+        "phase_invert": false,
+        "color_b": 0,
+        "selected": false,
+        "name": "keys",
+        "index": 1,
+        "color_g": 64,
+        "armed": false,
+        "item_count": 6,
+        "automation_mode": 0,
+        "color_r": 192,
+        "input_index": 0,
+        "channel_count": 2,
+        "pan": -0.15,
+        "send_count": 0,
+        "fx_count": 0
+      },
+      {
+        "receive_count": 0,
+        "solo": false,
+        "sample_filenames": [
+          "67193.wav"
+        ],
+        "folder_depth": 0,
+        "volume_db": -3,
+        "mute": false,
+        "volume": 0.7079457843841379,
+        "phase_invert": false,
+        "color_b": 0,
+        "selected": false,
+        "name": "bass",
+        "index": 2,
+        "color_g": 64,
+        "armed": false,
+        "item_count": 2,
+        "automation_mode": 0,
+        "color_r": 192,
+        "input_index": 0,
+        "channel_count": 2,
+        "pan": 0,
+        "send_count": 0,
+        "fx_count": 0
+      }
+    ],
+    "track_count": 3
+  },
+  "items": {
+    "returned": 10,
+    "total_items": 10,
+    "truncated": false,
+    "items": [
+      {
+        "fade_in": 0.01,
+        "position": 0,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 0,
+        "index": 0,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/188551.wav",
+        "fade_out": 0.01,
+        "length": 8,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "188551.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 8,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 0,
+        "index": 1,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/188551.wav",
+        "fade_out": 0.01,
+        "length": 8,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "188551.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 0,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 1,
+        "index": 2,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "fade_out": 0.01,
+        "length": 2.5,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "149283.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 2.5,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 1,
+        "index": 3,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "fade_out": 0.01,
+        "length": 2.5,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "149283.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 5,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 1,
+        "index": 4,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "fade_out": 0.01,
+        "length": 2.5,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "149283.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 8,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 1,
+        "index": 5,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "fade_out": 0.01,
+        "length": 2.5,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "149283.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 10.5,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 1,
+        "index": 6,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "fade_out": 0.01,
+        "length": 2.5,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "149283.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 13,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 1,
+        "index": 7,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/149283.wav",
+        "fade_out": 0.01,
+        "length": 2.5,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "149283.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 8,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 2,
+        "index": 8,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/67193.wav",
+        "fade_out": 0.01,
+        "length": 4,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "67193.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      },
+      {
+        "fade_in": 0.01,
+        "position": 12,
+        "mute": false,
+        "volume": 1,
+        "is_midi": false,
+        "track_index": 2,
+        "index": 9,
+        "source_file": "<MUSA_ROOT>/data/raw/fsld/proxy/audio/67193.wav",
+        "fade_out": 0.01,
+        "length": 4,
+        "color": 0,
+        "pitch": 0,
+        "source_filename": "67193.wav",
+        "playrate": 1,
+        "selected": false,
+        "volume_db": 0
+      }
+    ]
+  },
+  "actions": {
+    "load_loops": {
+      "project_bpm_set": true,
+      "project_bpm": 120.0,
+      "tempo_target_bpm": 120.0,
+      "loops_tempo_matched": 0,
+      "tempo_warnings": [],
+      "tracks_created": [],
+      "tracks_reused": [
+        "bass"
+      ],
+      "loops_loaded": 1,
+      "details": [
+        {
+          "track_name": "bass",
+          "track_index": 2,
+          "file": "67193.wav",
+          "position_sec": 8.0,
+          "item_index": 8,
+          "length_sec": 4,
+          "source_bpm": 120.0,
+          "bpm_from": "entry",
+          "playrate": 1,
+          "playrate_requested": null,
+          "tempo_skipped": "already in time"
+        }
+      ],
+      "errors": [],
+      "hint": "Loaded 1 loops across 0 new track(s). Hit transport_play, or run engine_mix(style=...) + engine_master(style=...) to mix and master the arrangement."
+    },
+    "item_trims": [],
+    "item_duplicates": [
+      {
+        "track_name": "bass",
+        "item_index": 8,
+        "count": 1,
+        "result": {
+          "data": {
+            "copies_created": 1,
+            "spacing_sec": 4,
+            "source_item_index": 8,
+            "clones": [
+              {
+                "item_index": 9,
+                "length": 4,
+                "position": 12
+              }
+            ]
+          },
+          "id": "3b66d564cf924468a9a3f617ff3cab18",
+          "success": true
+        }
+      }
+    ],
+    "mix_ops": [
+      {
+        "track_name": "drums",
+        "track_index": 0,
+        "volume_db": 0.0,
+        "pan": 0.0,
+        "volume_result": {
+          "data": {
+            "receive_count": 0,
+            "solo": false,
+            "sample_filenames": [
+              "188551.wav"
+            ],
+            "folder_depth": 0,
+            "volume_db": 0,
+            "mute": false,
+            "volume": 1,
+            "phase_invert": false,
+            "color_b": 0,
+            "selected": false,
+            "name": "drums",
+            "index": 0,
+            "color_g": 64,
+            "armed": false,
+            "item_count": 2,
+            "automation_mode": 0,
+            "color_r": 192,
+            "input_index": 0,
+            "channel_count": 2,
+            "pan": 0,
+            "send_count": 0,
+            "fx_count": 0
+          },
+          "id": "82622af65330458382faca3bea5b9d35",
+          "success": true
+        },
+        "pan_result": {
+          "data": {
+            "receive_count": 0,
+            "solo": false,
+            "sample_filenames": [
+              "188551.wav"
+            ],
+            "folder_depth": 0,
+            "volume_db": 0,
+            "mute": false,
+            "volume": 1,
+            "phase_invert": false,
+            "color_b": 0,
+            "selected": false,
+            "name": "drums",
+            "index": 0,
+            "color_g": 64,
+            "armed": false,
+            "item_count": 2,
+            "automation_mode": 0,
+            "color_r": 192,
+            "input_index": 0,
+            "channel_count": 2,
+            "pan": 0,
+            "send_count": 0,
+            "fx_count": 0
+          },
+          "id": "01e0fbcda17e44b8805077f70bea6c2d",
+          "success": true
+        }
+      },
+      {
+        "track_name": "bass",
+        "track_index": 2,
+        "volume_db": -3.0,
+        "pan": 0.0,
+        "volume_result": {
+          "data": {
+            "receive_count": 0,
+            "solo": false,
+            "sample_filenames": [
+              "67193.wav"
+            ],
+            "folder_depth": 0,
+            "volume_db": -3,
+            "mute": false,
+            "volume": 0.7079457843841379,
+            "phase_invert": false,
+            "color_b": 0,
+            "selected": false,
+            "name": "bass",
+            "index": 2,
+            "color_g": 64,
+            "armed": false,
+            "item_count": 2,
+            "automation_mode": 0,
+            "color_r": 192,
+            "input_index": 0,
+            "channel_count": 2,
+            "pan": 0,
+            "send_count": 0,
+            "fx_count": 0
+          },
+          "id": "75394c3aa56042b6918783f35aaa6fe4",
+          "success": true
+        },
+        "pan_result": {
+          "data": {
+            "receive_count": 0,
+            "solo": false,
+            "sample_filenames": [
+              "67193.wav"
+            ],
+            "folder_depth": 0,
+            "volume_db": -3,
+            "mute": false,
+            "volume": 0.7079457843841379,
+            "phase_invert": false,
+            "color_b": 0,
+            "selected": false,
+            "name": "bass",
+            "index": 2,
+            "color_g": 64,
+            "armed": false,
+            "item_count": 2,
+            "automation_mode": 0,
+            "color_r": 192,
+            "input_index": 0,
+            "channel_count": 2,
+            "pan": 0,
+            "send_count": 0,
+            "fx_count": 0
+          },
+          "id": "cb0621ee65f74ac3949aaaabb18f1f93",
+          "success": true
+        }
+      },
+      {
+        "track_name": "keys",
+        "track_index": 1,
+        "volume_db": -4.0,
+        "pan": -0.15,
+        "volume_result": {
+          "data": {
+            "receive_count": 0,
+            "solo": false,
+            "sample_filenames": [
+              "149283.wav"
+            ],
+            "folder_depth": 0,
+            "volume_db": -4,
+            "mute": false,
+            "volume": 0.6309573444801932,
+            "phase_invert": false,
+            "color_b": 0,
+            "selected": false,
+            "name": "keys",
+            "index": 1,
+            "color_g": 64,
+            "armed": false,
+            "item_count": 6,
+            "automation_mode": 0,
+            "color_r": 192,
+            "input_index": 0,
+            "channel_count": 2,
+            "pan": -0.15,
+            "send_count": 0,
+            "fx_count": 0
+          },
+          "id": "86bd600aeeb04200a64979214ab0b4ee",
+          "success": true
+        },
+        "pan_result": {
+          "data": {
+            "receive_count": 0,
+            "solo": false,
+            "sample_filenames": [
+              "149283.wav"
+            ],
+            "folder_depth": 0,
+            "volume_db": -4,
+            "mute": false,
+            "volume": 0.6309573444801932,
+            "phase_invert": false,
+            "color_b": 0,
+            "selected": false,
+            "name": "keys",
+            "index": 1,
+            "color_g": 64,
+            "armed": false,
+            "item_count": 6,
+            "automation_mode": 0,
+            "color_r": 192,
+            "input_index": 0,
+            "channel_count": 2,
+            "pan": -0.15,
+            "send_count": 0,
+            "fx_count": 0
+          },
+          "id": "14cd45e74a6c4746a674808f472b39df",
+          "success": true
+        }
+      }
+    ],
+    "project_save_as": {
+      "data": {
+        "saved": true,
+        "path": "<SESSION_DIR>/session_v2_revised.rpp"
+      },
+      "id": "20dab0e84c4f43b89e436e3576d73b74",
+      "success": true
+    },
+    "deleted_items": [
+      {
+        "item_index": 8,
+        "track_index": 2,
+        "result": {
+          "data": {
+            "deleted": {
+              "track_index": 2,
+              "length": 5.9143764172335604,
+              "track_name": "bass",
+              "position": 8
+            },
+            "deleted_index": 8,
+            "remaining_items": 8
+          },
+          "id": "0cbde9f8bb0841c8b2b06bfc7f3eb4d5",
+          "success": true
+        }
+      }
+    ],
+    "frozen_tracks": [
+      "drums",
+      "keys"
+    ],
+    "revised_tracks": [
+      "bass"
+    ]
+  }
+}
