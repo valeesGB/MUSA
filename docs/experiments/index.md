@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [Composition engine verification](2026-11-22-composition-engine.md): TASK-066 offline playrate selection, bar-grid tiling/trimming, default role mix, and strict error preservation tests (`4/4` new tests, `14/14` combined).
 - [LLM query planner verification](2026-11-22-llm-query-planner.md): TASK-065 offline planner, bounded repair retry, revision freeze, catalog guard, and API-key redaction tests (`5/5` passed).
 - [Composition contracts verification](2026-11-22-composition-contracts.md): TASK-064 offline Pydantic v2 contract tests and full-suite regression verification.
 - [Qualitative REAPER MCP case study](2026-11-21-reaper-case-study.md): TASK-062 end-to-end 3-track real FSLD arrangement and bass-track revision swap in macOS REAPER 7.84 with saved retrieval receipts and `.rpp` snapshots.
