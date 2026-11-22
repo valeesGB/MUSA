@@ -121,8 +121,17 @@ MUSA operates as **two composable local `stdio` MCP servers** inside the MCP cli
    - **Loop repetition & revision:** Because `xDarkzx/Reaper-MCP`'s internal `item_insert_media` handler does not explicitly set `B_LOOPSRC`, repeating a loop across additional bars uses `item_duplicate(item_index, count, spacing_sec=0.0)` (verified live on REAPER 7.84). Swapping a track loop during listen-and-revise uses `item_get_all(track_index)` -> `item_delete(item_index)` -> `load_loops(...)` (reusing the named track and applying BPM alignment automatically), with `take_set_playrate(...)` available for manual stretch overrides.
    - **Readback & undo verification:** Clients verify session state with `project_get_info`, `track_get_all`, and `item_get_all` (confirming `source_file`, `position`, `length`, and `playrate`). Because REAPER does not coalesce separate `defer()` IPC ticks into a single undo entry, reverting a single command uses `project_undo(steps=1)` while reverting a multi-command batch (`load_loops`) uses `project_undo(steps=N)` matching the emitted command count.
 
-## Known limitations and open items
+## Known limitations and future direction
 
-- **Multi-command undo granularity:** Verified live on REAPER 7.84 that `project_undo(steps=1)` after a 2-loop `load_loops` call undid only the final media insert (`items: 2 -> 1`, `tracks: 2`) rather than the whole batch; `TASK-061` must test and document exact undo behavior for multi-track placements.
-- **No explicit `B_LOOPSRC` toggle in pinned upstream:** Extending a loop beyond one cycle relies on `item_duplicate` rather than dragging a looped edge; acceptable for MUSA's multitrack arrangement workflow.
-- **Dependency separation:** `xDarkzx/Reaper-MCP` requires `mcp[cli]>=1.0.0,<2.0.0`. `TASK-060` must pin a compatible `mcp<2.0.0` optional extra in `pyproject.toml` (or keep isolated `uv` environments) and ensure `musa-retrieve` CLI behavior is unchanged.
+- **Multi-command undo granularity:** Verified live on REAPER 7.84 that `project_undo(steps=1)` after a 2-loop `load_loops` call undid only the final media insert (`items: 2 -> 1`, `tracks: 2`) rather than the whole batch; rolling back a full batch requires `project_undo(steps=N)`.
+- **No non-blocking project reset:** Upstream `project_new` triggers REAPER action `40023` (*File: New project*), which blocks the Lua bridge with a modal save prompt whenever the open project is dirty; it is therefore excluded from the `musa-v1` allowlist.
+- **No explicit `B_LOOPSRC` toggle in pinned upstream:** Extending a loop beyond one cycle relies on `item_duplicate` rather than toggling loop-source playback and resizing the item edge.
+- **Dependency separation & upstream quirks:** `xDarkzx/Reaper-MCP` requires an isolated `mcp[cli]>=1.0.0,<2.0.0` environment, explicit `-m reaper_mcp.main` invocation, `REAPER_MCP_NO_SUPERSEDE=1` for multi-connection hosts, and external allowlist filtering (`REAPER_MCP_PROFILE_FILE`) to strip 156 unneeded tools.
+
+### Planned future work: custom MUSA REAPER MCP server from scratch
+
+While reusing `xDarkzx/Reaper-MCP` with the 18-tool `musa-v1` allowlist is frozen for the BSc thesis scope (`RM-008`), **future post-thesis work plans to build a dedicated MUSA REAPER MCP server and minimal Lua ReaScript bridge from scratch** specifically to remedy the upstream problems documented above:
+1. **Atomic single-block batch undo:** Execute multi-track arrangement placements inside a single Lua handler wrapped in one `Undo_BeginBlock` / `Undo_EndBlock` so `Cmd+Z` / `undo(1)` reverts an entire arrangement pass cleanly.
+2. **Non-blocking fresh project tabs:** Support starting a new arrangement cleanly via REAPER's new-project-tab workflow (action `40859`) without triggering a modal save prompt on an existing dirty session.
+3. **Native `B_LOOPSRC` + pitch-preserving stretch in one domain primitive:** Combine `PCM_Source_CreateFromFile`, `AddMediaItemToTrack`, `D_PLAYRATE`, `B_PPITCH=1`, `B_LOOPSRC=1`, and bar-aligned `D_LENGTH` inside a single Pydantic-validated arrangement tool.
+4. **Minimal native tool surface & offline testability:** Expose only MUSA's domain-level tools natively without third-party profile filtering, client-supersede workarounds, or external dependency pin drift, with full offline unit coverage over bridge payloads and `.rpp` exports.

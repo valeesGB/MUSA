@@ -504,4 +504,8 @@ uses `InsertMedia`, lacks per-item playrate/`B_PPITCH` and tool filtering) and
 and OSC-only (`sandraschi/reaper-mcp`) architectures. Custom Lua-bridge fallback
 is not triggered. [Design](design/reaper-mcp-integration-v1.md) owns the frozen
 contract; [audit record](experiments/2026-11-21-reaper-mcp-audit.md) owns
-measured observations.
+measured observations. As future post-thesis work beyond RM-008, MUSA plans to
+replace the upstream REAPER MCP with a custom REAPER MCP server built from
+scratch to remedy the observed upstream limitations (single-block atomic batch
+undo, non-blocking new project tabs, native `B_LOOPSRC` loop toggling, and a
+compact native tool surface without external allowlist/supersede workarounds).
