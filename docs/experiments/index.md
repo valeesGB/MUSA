@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [Composition contracts verification](2026-11-22-composition-contracts.md): TASK-064 offline Pydantic v2 contract tests and full-suite regression verification.
 - [Qualitative REAPER MCP case study](2026-11-21-reaper-case-study.md): TASK-062 end-to-end 3-track real FSLD arrangement and bass-track revision swap in macOS REAPER 7.84 with saved retrieval receipts and `.rpp` snapshots.
 - [Dual-MCP REAPER integration verification](2026-11-21-reaper-mcp-integration.md): TASK-061 live macOS REAPER 7.84 dual-MCP multi-track FSLD WAV placement, BPM playrate alignment, undo reversal, and failure-mode checks.
 - [MUSA retrieval MCP verification](2026-11-21-musa-retrieval-mcp.md): TASK-060 offline unit and stdio MCP round-trip verification (`4` new MCP tests, `344` full-suite tests passing).
