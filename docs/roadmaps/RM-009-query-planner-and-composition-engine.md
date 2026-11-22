@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-009 |
-| Status | draft |
+| Status | active |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Supersedes | none |
@@ -71,10 +71,13 @@ Complete the roadmap when all five milestones (`TASK-064`–`TASK-068`) have ver
 
 ## Progress and next action
 
-- Evidence: Planning draft registered (`RM-009`, `TASK-064`–`TASK-068`) in [PR #147](https://github.com/valeesGB/MUSA/pull/147) (open for review against `main`, unmerged); no implementation or experiments started yet.
+- Evidence:
+  - Planning: registered in [PR #147](https://github.com/valeesGB/MUSA/pull/147) (merged into `main`).
+  - M1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)): frozen [query-planner-composition-v1.md](../design/query-planner-composition-v1.md), `src/musa/composition/contracts.py`, and [contracts verification](../experiments/2026-11-22-composition-contracts.md) (`3/3` new tests, `365 passed, 1 skipped` full suite).
 - Blockers: None.
-- Next action: Review planning PR, then begin [TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md) ([Issue #142](https://github.com/valeesGB/MUSA/issues/142)) to freeze the `ArrangementPlan` and `CompositionTimeline` contracts and design specification.
+- Next action: Execute [TASK-065](../tasks/TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143)) to implement the provider-agnostic OpenAI-compatible LLM Query Planner.
 
 ## Change history
 
 - 2026-11-22: Created draft roadmap RM-009 and decomposed into `TASK-064`–`TASK-068` ([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)).
+- 2026-11-22: Merged planning [PR #147](https://github.com/valeesGB/MUSA/pull/147) and completed Milestone 1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)) freezing `ArrangementPlan` / `CompositionTimeline` contracts and `docs/design/query-planner-composition-v1.md`.

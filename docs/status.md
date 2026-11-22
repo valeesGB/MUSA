@@ -1,5 +1,17 @@
 # Current project status
 
+## TASK-064 RM-009 contracts and design frozen — 2026-11-22
+
+[TASK-064](tasks/TASK-064-arrangement-contracts-and-design.md) ([Issue #142](https://github.com/valeesGB/MUSA/issues/142))
+completed Milestone 1 of [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md).
+Published [query-planner-composition-v1.md](design/query-planner-composition-v1.md),
+implemented strict Pydantic v2 contracts (`ArrangementPlan`, `SectionSpec`,
+`TrackQuerySpec`, `CompositionTimeline`, `ClipPlacementOp`, `TrackMixOp`,
+`CompositionError`) in `src/musa/composition/contracts.py`, and verified offline
+(`3/3` contract tests, `365 passed, 1 skipped` full suite;
+[verification record](experiments/2026-11-22-composition-contracts.md)).
+Next: [TASK-065](tasks/TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143)).
+
 ## RM-009 draft planning registered — 2026-11-22
 
 Registered draft [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md)

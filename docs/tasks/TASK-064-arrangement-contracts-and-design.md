@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-064 |
 | Parent roadmap | [RM-009](../roadmaps/RM-009-query-planner-and-composition-engine.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Dependencies | none |
@@ -33,18 +33,21 @@ Freeze the versioned Pydantic v2 contracts (`ArrangementPlan`, `SectionSpec`, `T
 
 ## Acceptance criteria
 
-- [ ] `docs/design/query-planner-composition-v1.md` freezes schemas, planner prompt/repair rules, playrate-aware selection formula, bar-grid tiling rules, default role mix table, and `TASK-061` handoff linkage, registered in `docs/design/index.md`.
-- [ ] `src/musa/composition/contracts.py` implements strict Pydantic v2 models (`extra='forbid'`, `strict=True`, `allow_inf_nan=False`) reusing `musa.retrieval.contracts.models.Query` and `musa.mcp.contracts.ReaperLoopEntry`.
-- [ ] Offline `pytest` suite (`tests/test_composition_contracts.py`) passes and existing repository tests remain green.
+- [x] `docs/design/query-planner-composition-v1.md` freezes schemas, planner prompt/repair rules, playrate-aware selection formula, bar-grid tiling rules, default role mix table, and `TASK-061` handoff linkage, registered in `docs/design/index.md`.
+- [x] `src/musa/composition/contracts.py` implements strict Pydantic v2 models (`extra='forbid'`, `strict=True`, `allow_inf_nan=False`) reusing `musa.retrieval.contracts.models.Query` and `musa.mcp.contracts.ReaperLoopEntry`.
+- [x] Offline `pytest` suite (`tests/test_composition_contracts.py`) passes and existing repository tests remain green.
 
 ## Verification evidence
 
-Not started. Record commands, outcomes, dates, and links to evidence; do not mark acceptance criteria complete without verification.
+Implemented `docs/design/query-planner-composition-v1.md` (registered in `docs/design/index.md`), `src/musa/composition/__init__.py`, `src/musa/composition/contracts.py`, and `tests/test_composition_contracts.py`.
+
+- Verification record: [2026-11-22 Composition contracts verification](../experiments/2026-11-22-composition-contracts.md).
+- GitHub issue: [Issue #142](https://github.com/valeesGB/MUSA/issues/142) (open until PR merge).
 
 ## Blockers and next action
 
 - Blockers: None.
-- Next action: Create branch for [Issue #142](https://github.com/valeesGB/MUSA/issues/142), draft `docs/design/query-planner-composition-v1.md`, and implement `src/musa/composition/contracts.py` + tests.
+- Next action: Proceed to [TASK-065](TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143)) and [TASK-066](TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144)).
 
 ## Related files and memory
 

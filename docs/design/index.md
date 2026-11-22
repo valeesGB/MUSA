@@ -43,3 +43,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [REAPER MCP integration design v1](reaper-mcp-integration-v1.md): macOS REAPER 7.84 candidate audit, excluded non-Lua approaches, frozen `xDarkzx/Reaper-MCP` (`525b62ca`) 18-tool profile and MUSA–REAPER interface contract (confirmed under `TASK-059`).
 
 - [REAPER MCP reproduction guide v1](reaper-mcp-reproduction-v1.md): clean-machine dual-MCP setup, pinned commits, client config rendering, verification commands, upstream quirks and future custom-MCP plan (`TASK-062`).
+
+- [Query planner and lightweight composition engine design v1](query-planner-composition-v1.md): frozen Pydantic v2 `ArrangementPlan` and `CompositionTimeline` contracts, provider-agnostic OpenAI-compatible HTTP planner protocol, playrate-aware selection formula, bar-grid tiling/trimming rules, default role mix table, and `TASK-061` REAPER handoff linkage (`TASK-064`).
