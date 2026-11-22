@@ -1,5 +1,24 @@
 # Current project status
 
+## TASK-061 dual-MCP REAPER integration verified — 2026-11-21
+
+[TASK-061](tasks/TASK-061-reaper-mcp-integration.md) ([Issue #129](https://github.com/valeesGB/MUSA/issues/129))
+completed Milestone 3 of [RM-008](roadmaps/RM-008-reaper-mcp-integration.md).
+Added portable dual-MCP configuration (`configs/reaper_mcp/`), arrangement
+planner (`src/musa/mcp/arrangement.py`), offline tests (`tests/test_reaper_arrangement.py`),
+and live end-to-end verification (`scripts/verify_reaper_mcp_e2e.py`) on macOS
+REAPER 7.84 confirming 3-track real FSLD WAV placement, `125 -> 120 BPM`
+`playrate=0.96` alignment, single-step and 6-step batch undo reversal, and
+explicit zero-result, missing-WAV, and disconnected-bridge failure handling
+([integration evidence](experiments/2026-11-21-reaper-mcp-integration.md)).
+[PR #137](https://github.com/valeesGB/MUSA/pull/137) is open for review against `main`, unmerged;
+issue #129 stays open until merge. Follow-up memo recorded in
+[REAPER MCP integration design v1](design/reaper-mcp-integration-v1.md) and
+[TASK-061](tasks/TASK-061-reaper-mcp-integration.md) so the upcoming LLM
+prompt-decomposition component links directly into `TASK-061`'s
+`musa_retrieve` -> `build_load_loops_plan` arrangement handoff.
+Next for RM-008: [TASK-062](tasks/TASK-062-reaper-case-study.md) ([Issue #130](https://github.com/valeesGB/MUSA/issues/130)).
+
 ## TASK-060 MUSA retrieval MCP wrapper complete — 2026-11-21
 
 [TASK-060](tasks/TASK-060-musa-retrieval-mcp.md) ([Issue #128](https://github.com/valeesGB/MUSA/issues/128))

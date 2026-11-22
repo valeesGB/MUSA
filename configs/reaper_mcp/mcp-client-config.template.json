@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "musa-retrieval": {
+      "command": "${MUSA_MCP_PYTHON}",
+      "args": [
+        "-m",
+        "musa.mcp.server",
+        "--bundle",
+        "${MUSA_BUNDLE}",
+        "--audio-root",
+        "${MUSA_AUDIO_ROOT}",
+        "--catalog",
+        "${MUSA_CATALOG}"
+      ],
+      "env": {
+        "PYTHONPATH": "${MUSA_ROOT}/src"
+      }
+    },
+    "reaper": {
+      "command": "${REAPER_MCP_PYTHON}",
+      "args": [
+        "-m",
+        "reaper_mcp.main"
+      ],
+      "env": {
+        "REAPER_MCP_PROFILE_FILE": "${MUSA_ROOT}/configs/reaper_mcp/musa-reaper-profile.json",
+        "REAPER_MCP_NO_SUPERSEDE": "1"
+      }
+    }
+  }
+}
