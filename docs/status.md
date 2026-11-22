@@ -10,6 +10,8 @@ implemented strict Pydantic v2 contracts (`ArrangementPlan`, `SectionSpec`,
 `CompositionError`) in `src/musa/composition/contracts.py`, and verified offline
 (`3/3` contract tests, `365 passed, 1 skipped` full suite;
 [verification record](experiments/2026-11-22-composition-contracts.md)).
+[PR #148](https://github.com/valeesGB/MUSA/pull/148) is open for review against `main`,
+unmerged; issue #142 stays open until merge.
 Next: [TASK-065](tasks/TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143)).
 
 ## RM-009 draft planning registered — 2026-11-22

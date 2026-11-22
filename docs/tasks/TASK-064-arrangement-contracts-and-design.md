@@ -42,7 +42,7 @@ Freeze the versioned Pydantic v2 contracts (`ArrangementPlan`, `SectionSpec`, `T
 Implemented `docs/design/query-planner-composition-v1.md` (registered in `docs/design/index.md`), `src/musa/composition/__init__.py`, `src/musa/composition/contracts.py`, and `tests/test_composition_contracts.py`.
 
 - Verification record: [2026-11-22 Composition contracts verification](../experiments/2026-11-22-composition-contracts.md).
-- GitHub issue: [Issue #142](https://github.com/valeesGB/MUSA/issues/142) (open until PR merge).
+- GitHub issue: [Issue #142](https://github.com/valeesGB/MUSA/issues/142) · [PR #148](https://github.com/valeesGB/MUSA/pull/148) (open for review against `main`, unmerged; issue #142 stays open until merge).
 
 ## Blockers and next action
 
