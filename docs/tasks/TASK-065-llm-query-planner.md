@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-065 |
 | Parent roadmap | [RM-009](../roadmaps/RM-009-query-planner-and-composition-engine.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Dependencies | [TASK-064](TASK-064-arrangement-contracts-and-design.md) |
@@ -34,18 +34,21 @@ Implement MUSA's provider-agnostic **LLM Query Planner** (`src/musa/planner/`) t
 
 ## Acceptance criteria
 
-- [ ] `OpenAICompatibleBackend` calls standard OpenAI-compatible `/chat/completions` over `requests` without adding heavyweight LLM SDK dependencies and never logs or serializes API keys.
-- [ ] `QueryPlanner.plan` and `QueryPlanner.revise` enforce `ArrangementPlan` validation with bounded repair retries (max 2), fail explicitly via `PlannerValidationError` on exhaustion, and preserve `frozen=True` untouched tracks during revisions.
-- [ ] Offline `pytest` suite (`tests/test_query_planner.py`) covers valid plans, markdown-fenced JSON, repair retries, retry exhaustion, revision preservation, acoustic-bound guard, and HTTP redaction without network access.
+- [x] `OpenAICompatibleBackend` calls standard OpenAI-compatible `/chat/completions` over `requests` without adding heavyweight LLM SDK dependencies and never logs or serializes API keys.
+- [x] `QueryPlanner.plan` and `QueryPlanner.revise` enforce `ArrangementPlan` validation with bounded repair retries (max 2), fail explicitly via `PlannerValidationError` on exhaustion, and preserve `frozen=True` untouched tracks during revisions.
+- [x] Offline `pytest` suite (`tests/test_query_planner.py`) covers valid plans, markdown-fenced JSON, repair retries, retry exhaustion, revision preservation, acoustic-bound guard, and HTTP redaction without network access.
 
 ## Verification evidence
 
-Not started. Record commands, outcomes, dates, and links to evidence; do not mark acceptance criteria complete without verification.
+Implemented `src/musa/planner/` (`__init__.py`, `backends.py`, `prompts.py`, `service.py`) and `tests/test_query_planner.py`.
+
+- Verification record: [2026-11-22 LLM query planner verification](../experiments/2026-11-22-llm-query-planner.md) (`5/5` planner tests, `8/8` combined with contracts).
+- GitHub issue: [Issue #143](https://github.com/valeesGB/MUSA/issues/143) (open until PR merge).
 
 ## Blockers and next action
 
-- Blockers: Depends on [TASK-064](TASK-064-arrangement-contracts-and-design.md).
-- Next action: After `TASK-064` merges, implement `src/musa/planner/` on a dedicated branch for [Issue #143](https://github.com/valeesGB/MUSA/issues/143).
+- Blockers: None.
+- Next action: Proceed to [TASK-066](TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144)) to implement the lightweight deterministic composition engine.
 
 ## Related files and memory
 
