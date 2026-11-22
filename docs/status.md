@@ -1,5 +1,19 @@
 # Current project status
 
+## TASK-067 `musa-compose` CLI and `musa_compose_plan` MCP wiring verified — 2026-11-22
+
+[TASK-067](tasks/TASK-067-compose-cli-and-mcp-wiring.md) ([Issue #145](https://github.com/valeesGB/MUSA/issues/145))
+completed Milestone 4 of [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md).
+Implemented `src/musa/composition/executor.py` and `src/musa/composition/cli.py`
+(`musa-compose` entry point in `pyproject.toml`, supporting one-shot, `--dry-run`,
+`--planner-backend mock`, and `--interactive` listen-and-revise modes), added read-only
+`musa_compose_plan` to `src/musa/mcp/server.py`, and synchronized
+`configs/reaper_mcp/arrangement-prompt-v1.md`. Verified `7/7` CLI/MCP tests (including
+live `stdio` subprocess round-trips under `mcp 1.30.0`) and `376 passed, 2 skipped`
+across the full repository suite
+([verification record](experiments/2026-11-22-compose-cli-mcp.md)).
+Next: [TASK-068](tasks/TASK-068-e2e-composition-case-study.md) ([Issue #146](https://github.com/valeesGB/MUSA/issues/146)).
+
 ## TASK-066 lightweight deterministic composition engine verified — 2026-11-22
 
 [TASK-066](tasks/TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144))

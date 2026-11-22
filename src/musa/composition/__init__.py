@@ -1,4 +1,4 @@
-"""Lightweight deterministic composition contracts and scheduling engine."""
+"""Lightweight deterministic composition contracts, scheduling engine, and orchestrator."""
 from .contracts import (
     ArrangementPlan,
     ClipPlacementOp,
@@ -16,11 +16,18 @@ from .engine import (
     score_candidate,
     select_candidate,
 )
+from .executor import (
+    CompositionOrchestrator,
+    CompositionSessionState,
+    query_to_mcp_args,
+)
 
 __all__ = [
     'ArrangementPlan',
     'ClipPlacementOp',
     'CompositionError',
+    'CompositionOrchestrator',
+    'CompositionSessionState',
     'CompositionTimeline',
     'DEFAULT_ROLE_MIX',
     'SectionSpec',
@@ -29,6 +36,7 @@ __all__ = [
     'compose_timeline',
     'compute_effective_playrate',
     'probe_wav_duration_sec',
+    'query_to_mcp_args',
     'score_candidate',
     'select_candidate',
 ]

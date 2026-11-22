@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-067 |
 | Parent roadmap | [RM-009](../roadmaps/RM-009-query-planner-and-composition-engine.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Dependencies | [TASK-065](TASK-065-llm-query-planner.md), [TASK-066](TASK-066-lightweight-composition-engine.md) |
@@ -34,18 +34,21 @@ Wire the end-to-end orchestration layer via the `musa-compose` CLI (one-shot, `-
 
 ## Acceptance criteria
 
-- [ ] `musa-compose` runs end-to-end in `--dry-run` and mock-planner modes offline and supports `--interactive` listen-and-revise commands (targeted track revision, undo, quit) over dual-MCP `stdio`.
-- [ ] `musa-mcp` exposes read-only `musa_compose_plan` without altering frozen `musa_catalog_status` or `musa_retrieve` contracts, and `configs/reaper_mcp/arrangement-prompt-v1.md` is synchronized.
-- [ ] Offline `pytest` suite (`tests/test_compose_cli_and_mcp.py`) covers CLI dry-run, revision flow, and live `stdio` `musa_compose_plan` round-trip; full repository test suite remains green.
+- [x] `musa-compose` runs end-to-end in `--dry-run` and mock-planner modes offline and supports `--interactive` listen-and-revise commands (targeted track revision, undo, quit) over dual-MCP `stdio`.
+- [x] `musa-mcp` exposes read-only `musa_compose_plan` without altering frozen `musa_catalog_status` or `musa_retrieve` contracts, and `configs/reaper_mcp/arrangement-prompt-v1.md` is synchronized.
+- [x] Offline `pytest` suite (`tests/test_compose_cli_and_mcp.py`) covers CLI dry-run, revision flow, and live `stdio` `musa_compose_plan` round-trip; full repository test suite remains green.
 
 ## Verification evidence
 
-Not started. Record commands, outcomes, dates, and links to evidence; do not mark acceptance criteria complete without verification.
+Implemented `src/musa/composition/executor.py`, `src/musa/composition/cli.py`, registered `musa-compose` in `pyproject.toml`, added read-only `musa_compose_plan` to `src/musa/mcp/server.py`, synchronized `configs/reaper_mcp/arrangement-prompt-v1.md`, and added `tests/test_compose_cli_and_mcp.py`.
+
+- Verification record: [2026-11-22 Compose CLI and MCP wiring verification](../experiments/2026-11-22-compose-cli-mcp.md).
+- GitHub issue: [Issue #145](https://github.com/valeesGB/MUSA/issues/145) (open until PR merge).
 
 ## Blockers and next action
 
-- Blockers: Depends on [TASK-065](TASK-065-llm-query-planner.md) and [TASK-066](TASK-066-lightweight-composition-engine.md).
-- Next action: After `TASK-065` and `TASK-066` merge, implement CLI/MCP wiring on a dedicated branch for [Issue #145](https://github.com/valeesGB/MUSA/issues/145).
+- Blockers: None.
+- Next action: Proceed to [TASK-068](TASK-068-e2e-composition-case-study.md) ([Issue #146](https://github.com/valeesGB/MUSA/issues/146)) to run the live single-prompt composition case study against the 400-loop FSLD CLAP proxy bundle and macOS REAPER 7.84.
 
 ## Related files and memory
 
