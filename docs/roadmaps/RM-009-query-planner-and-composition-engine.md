@@ -73,11 +73,13 @@ Complete the roadmap when all five milestones (`TASK-064`–`TASK-068`) have ver
 
 - Evidence:
   - Planning: registered in [PR #147](https://github.com/valeesGB/MUSA/pull/147) (merged into `main`).
-  - M1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)): frozen [query-planner-composition-v1.md](../design/query-planner-composition-v1.md), `src/musa/composition/contracts.py`, and [contracts verification](../experiments/2026-11-22-composition-contracts.md) (`3/3` new tests, `365 passed, 1 skipped` full suite).
+  - M1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)): frozen [query-planner-composition-v1.md](../design/query-planner-composition-v1.md), `src/musa/composition/contracts.py`, and [contracts verification](../experiments/2026-11-22-composition-contracts.md) (`3/3` new tests, `365 passed, 1 skipped` full suite; [PR #148](https://github.com/valeesGB/MUSA/pull/148)).
+  - M2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)): `src/musa/planner/` (`OpenAICompatibleBackend`, `MockPlannerBackend`, `QueryPlanner`) and [planner verification](../experiments/2026-11-22-llm-query-planner.md) (`5/5` tests).
 - Blockers: None.
-- Next action: Execute [TASK-065](../tasks/TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143)) to implement the provider-agnostic OpenAI-compatible LLM Query Planner.
+- Next action: Execute [TASK-066](../tasks/TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144)) to implement the lightweight deterministic composition engine.
 
 ## Change history
 
 - 2026-11-22: Created draft roadmap RM-009 and decomposed into `TASK-064`–`TASK-068` ([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)).
 - 2026-11-22: Merged planning [PR #147](https://github.com/valeesGB/MUSA/pull/147) and completed Milestone 1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)) freezing `ArrangementPlan` / `CompositionTimeline` contracts and `docs/design/query-planner-composition-v1.md`.
+- 2026-11-22: Completed Milestone 2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)) implementing the provider-agnostic OpenAI-compatible HTTP LLM Query Planner (`src/musa/planner/`).

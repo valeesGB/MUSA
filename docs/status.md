@@ -1,5 +1,18 @@
 # Current project status
 
+## TASK-065 provider-agnostic LLM query planner verified — 2026-11-22
+
+[TASK-065](tasks/TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143))
+completed Milestone 2 of [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md).
+Implemented `src/musa/planner/` (`OpenAICompatibleBackend` over `requests` with API-key
+redaction, `MockPlannerBackend`, initial/revision prompt builders, and `QueryPlanner`
+with bounded repair retries, catalog capability guards, and frozen-track revision enforcement)
+and verified offline (`5/5` planner tests;
+[verification record](experiments/2026-11-22-llm-query-planner.md)).
+[PR #149](https://github.com/valeesGB/MUSA/pull/149) is open for review against `main`,
+unmerged; issue #143 stays open until merge.
+Next: [TASK-066](tasks/TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144)).
+
 ## TASK-064 RM-009 contracts and design frozen — 2026-11-22
 
 [TASK-064](tasks/TASK-064-arrangement-contracts-and-design.md) ([Issue #142](https://github.com/valeesGB/MUSA/issues/142))
