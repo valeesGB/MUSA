@@ -9,7 +9,7 @@ verified two-server `stdio` MCP setup (`musa-mcp` + `xDarkzx/Reaper-MCP`
 
 ## Updated
 
-2026-11-21.
+2026-11-22.
 
 ## Related records
 
@@ -119,6 +119,8 @@ PYTHONPATH="$MUSA_ROOT/src" .venv-mcp/bin/python scripts/run_reaper_case_study.p
   --bundle "$MUSA_BUNDLE" \
   --audio-root "$MUSA_ROOT" \
   --catalog proxy \
+  --checkpoint "$MUSA_ROOT/data/models/clap/music_audioset_epoch_15_esc_90.14.pt" \
+  --device cpu \
   --musa-python "$MUSA_ROOT/.venv-mcp/bin/python" \
   --reaper-python "$HOME/tools/Reaper-MCP/.venv/bin/python" \
   --project-bpm 120.0 \
@@ -126,6 +128,8 @@ PYTHONPATH="$MUSA_ROOT/src" .venv-mcp/bin/python scripts/run_reaper_case_study.p
   --lua-bridge "$HOME/tools/Reaper-MCP/reaper_scripts/reaper_mcp_server.lua" \
   --output-dir /tmp/musa-reaper-case-study-repro
 ```
+
+*(Omit `--checkpoint` when running constraint-only retrieval without CLAP weights.)*
 
 ## Observed upstream quirks, limits, and future direction
 

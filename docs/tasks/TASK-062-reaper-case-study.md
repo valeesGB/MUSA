@@ -6,7 +6,7 @@
 | Parent roadmap | [RM-008](../roadmaps/RM-008-reaper-mcp-integration.md) |
 | Status | done |
 | Created | 2026-11-20 |
-| Updated | 2026-11-21 |
+| Updated | 2026-11-22 |
 | Dependencies | [TASK-061](TASK-061-reaper-mcp-integration.md) |
 
 ## Objective
@@ -40,7 +40,7 @@ Run 1–2 documented qualitative prompt-to-REAPER case studies (including an ite
 
 Added repeatable case-study runner `scripts/run_reaper_case_study.py`, saved five sanitized text artifacts under `docs/experiments/artifacts/reaper-case-study-v1/` (`retrieval_responses.json`, `session_v1_readback.json`, `session_v2_readback.json`, `session_v1_initial.rpp`, `session_v2_revised.rpp`), and published both:
 
-- Case study record: [2026-11-21 Qualitative MUSA + REAPER MCP case study](../experiments/2026-11-21-reaper-case-study.md) (3-track 120 BPM C-major groove using real FSLD proxy WAVs + listen-and-revise swap of `bass` from `fsld:11116` to `fsld:39451` preserving `-3.0 dB` track mix).
+- Case study record: [2026-11-21 Qualitative MUSA + REAPER MCP case study](../experiments/2026-11-21-reaper-case-study.md) (3-track 120 BPM C-major groove using live multimodal CLAP + BM25 hybrid retrieval over all 400 audited FSLD proxy WAVs with verified pinned checkpoint `music_audioset_epoch_15_esc_90.14.pt`, plus listen-and-revise swap of `bass` from `fsld:45984` to `fsld:67193` preserving `-3.0 dB` track mix).
 - Clean-machine reproduction guide: [REAPER MCP reproduction guide v1](../design/reaper-mcp-reproduction-v1.md).
 - GitHub issue: [Issue #130](https://github.com/valeesGB/MUSA/issues/130) · [PR #138](https://github.com/valeesGB/MUSA/pull/138) (open for review against `main`, unmerged; issue #130 stays open until merge).
 
@@ -60,3 +60,4 @@ Added repeatable case-study runner `scripts/run_reaper_case_study.py`, saved fiv
 
 - 2026-11-20: Created draft task ([Issue #130](https://github.com/valeesGB/MUSA/issues/130)).
 - 2026-11-21: Executed live macOS REAPER 7.84 case study (v1 + bass swap revision), saved sanitized JSON/`.rpp` artifacts, and published reproduction guide.
+- 2026-11-22: Extracted the full 400-loop FSLD proxy CLAP dense bundle on `valerio-ws` (RTX 4070), added `--checkpoint`/`--device` multimodal text retrieval to `scripts/run_reaper_case_study.py`, and re-ran the live macOS REAPER 7.84 case study with verified pinned CLAP (`encoder_loaded=true`, `encoder_verified=true`; `fsld:45984 -> fsld:67193` bass swap), refreshing all five artifacts and docs.

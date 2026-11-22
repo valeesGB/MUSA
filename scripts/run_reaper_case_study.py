@@ -53,14 +53,18 @@ async def run_case_study(args: argparse.Namespace) -> dict:
     rpp_tmp = Path(args.sandbox_dir).resolve() / 'rpp_out'
     rpp_tmp.mkdir(parents=True, exist_ok=True)
 
+    musa_args = [
+        '-m', 'musa.mcp.server',
+        '--bundle', str(args.bundle.resolve()),
+        '--audio-root', str(args.audio_root.resolve()),
+        '--catalog', args.catalog,
+    ]
+    if args.checkpoint is not None:
+        musa_args.extend(['--checkpoint', str(args.checkpoint.resolve()), '--device', args.device])
+
     musa_params = StdioServerParameters(
         command=str(args.musa_python),
-        args=[
-            '-m', 'musa.mcp.server',
-            '--bundle', str(args.bundle.resolve()),
-            '--audio-root', str(args.audio_root.resolve()),
-            '--catalog', args.catalog,
-        ],
+        args=musa_args,
         env={**os.environ, 'PYTHONPATH': str(repo_root / 'src')},
     )
     reaper_params = StdioServerParameters(
@@ -98,18 +102,27 @@ async def run_case_study(args: argparse.Namespace) -> dict:
         (str(rpp_tmp.resolve()), '<SESSION_DIR>'),
         (str(Path.home().resolve()), '<HOME>'),
     ]
+    if args.checkpoint is not None:
+        replacements.append((str(args.checkpoint.resolve()), '<CLAP_CHECKPOINT>'))
 
     try:
         async with stdio_client(musa_params) as (m_read, m_write):
             async with ClientSession(m_read, m_write) as musa_session:
                 await musa_session.initialize()
                 status_raw = _parse_tool_json(await musa_session.call_tool('musa_catalog_status', {}))
+                if args.checkpoint is not None:
+                    assert status_raw.get('encoder_loaded') is True, f'Expected CLAP encoder loaded: {status_raw}'
+                    assert status_raw.get('encoder_verified') is True, f'Expected CLAP encoder verified: {status_raw}'
 
                 queries = {
                     'drums': {'role': 'drums', 'bpm_target': 125.0, 'bpm_tolerance': 0.02, 'top_k': 3},
                     'bass': {'role': 'bass', 'bpm_target': 120.0, 'bpm_tolerance': 0.04, 'key': 'C', 'top_k': 3},
                     'keys': {'role': 'keys', 'bpm_target': 120.0, 'bpm_tolerance': 0.04, 'key': 'C', 'top_k': 3},
                 }
+                if args.checkpoint is not None:
+                    queries['drums']['text'] = 'punchy rhythmic drum beat loop'
+                    queries['bass']['text'] = 'warm deep bass groove loop'
+                    queries['keys']['text'] = 'mellow electric keyboard chords loop'
                 role_responses: dict[str, McpRetrieveResponse] = {}
                 raw_responses: dict[str, dict] = {}
                 for role, qargs in queries.items():
@@ -130,14 +143,14 @@ async def run_case_study(args: argparse.Namespace) -> dict:
                         # Wait for REAPER Lua bridge
                         t0 = time.time()
                         ready = False
-                        for _ in range(30):
+                        for _ in range(90):
                             res = await reaper_session.call_tool('project_get_info', {})
                             if not res.isError and _parse_tool_json(res).get('success', False):
                                 ready = True
                                 break
                             await asyncio.sleep(0.5)
                         if not ready:
-                            raise RuntimeError('REAPER Lua bridge did not respond within 15s')
+                            raise RuntimeError('REAPER Lua bridge did not respond within 45s')
                         connect_sec = round(time.time() - t0, 2)
 
                         # Stage 1: Initial 3-track arrangement (rank-1 per role)
@@ -188,7 +201,7 @@ async def run_case_study(args: argparse.Namespace) -> dict:
                             'project_save_as': save_v1,
                         }
 
-                        # Stage 2: Listen-and-revise bass track swap (rank-1 fsld:11116 -> rank-2 fsld:39451)
+                        # Stage 2: Listen-and-revise bass track swap (rank-1 -> rank-2)
                         bass_items = _parse_tool_json(
                             await reaper_session.call_tool('item_get_all', {'track_index': 1})
                         )['data']['items']
@@ -290,6 +303,8 @@ def main() -> int:
     parser.add_argument('--bundle', type=Path, required=True)
     parser.add_argument('--audio-root', type=Path, required=True)
     parser.add_argument('--catalog', choices=['proxy', 'full'], default='proxy')
+    parser.add_argument('--checkpoint', type=Path, help='optional pinned CLAP .pt checkpoint for multimodal text queries')
+    parser.add_argument('--device', choices=['cpu', 'cuda'], default='cpu')
     parser.add_argument('--musa-python', type=Path, default=Path(sys.executable))
     parser.add_argument('--reaper-python', type=Path, required=True)
     parser.add_argument('--project-bpm', type=float, default=120.0)
