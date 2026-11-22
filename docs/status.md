@@ -1,5 +1,22 @@
 # Current project status
 
+## RM-008 completed (TASK-062 case study & reproduction guide) — 2026-11-22
+
+[TASK-062](tasks/TASK-062-reaper-case-study.md) ([Issue #130](https://github.com/valeesGB/MUSA/issues/130))
+completed Milestone 4 and finished [RM-008](roadmaps/RM-008-reaper-mcp-integration.md)
+([Tracker #126](https://github.com/valeesGB/MUSA/issues/126)). Executed a live
+macOS REAPER 7.84 3-track groove case study using **multimodal CLAP + BM25 hybrid
+retrieval over all 400 audited FSLD proxy loops** (dense bundle extracted on
+`valerio-ws` RTX 4070; pinned checkpoint `music_audioset_epoch_15_esc_90.14.pt`
+verified on Apple Silicon CPU with `encoder_loaded=true`, `encoder_verified=true`)
+plus a listen-and-revise bass swap (`fsld:45984` -> `fsld:67193` preserving
+`-3.0 dB` track mix), saved sanitized retrieval receipts and `.rpp` project
+snapshots under `docs/experiments/artifacts/reaper-case-study-v1/`, and published
+the [case study record](experiments/2026-11-21-reaper-case-study.md) and
+[reproduction guide](design/reaper-mcp-reproduction-v1.md). [PR #138](https://github.com/valeesGB/MUSA/pull/138)
+is open for review against `main`, unmerged; issue #130 stays open until merge.
+Workflow demonstration only; perceptual musical quality remains unassessed.
+
 ## TASK-061 dual-MCP REAPER integration verified — 2026-11-21
 
 [TASK-061](tasks/TASK-061-reaper-mcp-integration.md) ([Issue #129](https://github.com/valeesGB/MUSA/issues/129))

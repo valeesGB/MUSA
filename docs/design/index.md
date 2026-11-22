@@ -41,3 +41,5 @@ Implemented contracts and technical proposals; execution plans live in roadmaps/
 - [Expanded local release](generated-release-v1.md): versioned 192-slot collection, portable packaging and inference-free replay.
 
 - [REAPER MCP integration design v1](reaper-mcp-integration-v1.md): macOS REAPER 7.84 candidate audit, excluded non-Lua approaches, frozen `xDarkzx/Reaper-MCP` (`525b62ca`) 18-tool profile and MUSA–REAPER interface contract (confirmed under `TASK-059`).
+
+- [REAPER MCP reproduction guide v1](reaper-mcp-reproduction-v1.md): clean-machine dual-MCP setup, pinned commits, client config rendering, verification commands, upstream quirks and future custom-MCP plan (`TASK-062`).
