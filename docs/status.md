@@ -1,5 +1,20 @@
 # Current project status
 
+## RM-009 draft planning registered — 2026-11-22
+
+Registered draft [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md)
+([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)) and five todo tasks
+([TASK-064](tasks/TASK-064-arrangement-contracts-and-design.md)–[TASK-068](tasks/TASK-068-e2e-composition-case-study.md),
+Issues [#142](https://github.com/valeesGB/MUSA/issues/142)–[#146](https://github.com/valeesGB/MUSA/issues/146))
+on documentation branch `docs/rm-009-query-planner-composition`. Scope covers a
+provider-agnostic OpenAI-compatible HTTP LLM Query Planner (`src/musa/planner/`), a
+lightweight deterministic Composition Engine (`src/musa/composition/` — playrate-aware
+selection, bar-grid scheduling, default role mix), `musa-compose` CLI with interactive
+listen-and-revise mode, read-only `musa_compose_plan` helper in `musa-mcp`, and a live
+single-prompt REAPER 7.84 case study. Planning only; no implementation or experiment
+acceptance is claimed yet. Next: review planning PR, then execute
+[TASK-064](tasks/TASK-064-arrangement-contracts-and-design.md) ([Issue #142](https://github.com/valeesGB/MUSA/issues/142)).
+
 ## RM-008 completed (TASK-062 case study & reproduction guide) — 2026-11-22
 
 [TASK-062](tasks/TASK-062-reaper-case-study.md) ([Issue #130](https://github.com/valeesGB/MUSA/issues/130))

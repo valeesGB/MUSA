@@ -509,3 +509,26 @@ replace the upstream REAPER MCP with a custom REAPER MCP server built from
 scratch to remedy the observed upstream limitations (single-block atomic batch
 undo, non-blocking new project tabs, native `B_LOOPSRC` loop toggling, and a
 compact native tool surface without external allowlist/supersede workarounds).
+
+## RM-009 draft planning: LLM query planner and lightweight composition engine — 2026-11-22
+
+Register draft [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md)
+([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)) and `TASK-064`–`TASK-068`
+(Issues #142–#146) to connect single natural-language user prompts into `RM-008`'s
+verified `musa_retrieve` -> `src/musa/mcp/arrangement.py` -> REAPER `load_loops` handoff.
+User-confirmed architectural boundaries:
+- **Provider-agnostic HTTP planner (`src/musa/planner/`):** Use standard OpenAI-compatible
+  `/chat/completions` over existing `requests` + Pydantic v2 structured JSON (plus an
+  offline `MockPlannerBackend`), avoiding heavyweight provider-specific SDK dependencies
+  and keeping API keys strictly in environment variables.
+- **Lightweight deterministic composition (`src/musa/composition/`):** Limit deterministic
+  arrangement logic to playrate-distortion-aware candidate selection (`playrate_aware` /
+  `top1`), multi-section bar-grid scheduling (`position_sec`, `item_duplicate`,
+  `item_set_length`), and default per-role mix levels with planner overrides; explicitly
+  defer chroma harmonic and LFER/centroid cross-track scoring so the engine stays
+  descriptor-optional.
+- **Dual surface:** Expose both `musa-compose` CLI (one-shot, `--dry-run`, and
+  `--interactive` listen-and-revise) and a read-only `musa_compose_plan` tool in
+  `musa-mcp` while preserving frozen `RM-001` retrieval semantics and `RM-008`'s 18-tool
+  `musa-v1` REAPER profile.
+Planning only; schemas and formulas freeze in `TASK-064` and no implementation is adopted yet.
