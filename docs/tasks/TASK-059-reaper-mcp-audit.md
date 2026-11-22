@@ -43,7 +43,7 @@ Audit candidate open-source Python + Lua-bridge REAPER MCP servers on local macO
 Audited three Lua-bridge candidates (`xDarkzx/Reaper-MCP` @ `525b62ca`, `TwelveTake-Studios/reaper-mcp` @ `3718e015`, `shiehn/total-reaper-mcp` @ `5e87d523`) plus reference `reapy` (`bonfire-systems/reaper-mcp` @ `e3dff9fd`) and OSC (`sandraschi/reaper-mcp` @ `3cb539ed`) servers. Ran isolated `uv` Python 3.12 installs and live macOS Apple Silicon REAPER 7.84 sandbox checks on both `xDarkzx/Reaper-MCP` and `TwelveTake-Studios/reaper-mcp`.
 
 - Live REAPER 7.84 evidence and exact measurements: [2026-11-21 REAPER MCP audit](../experiments/2026-11-21-reaper-mcp-audit.md).
-- Frozen selection (`xDarkzx/Reaper-MCP` v0.8.3 / `525b62cab7b31f57920bd904f4c4b85627ff0aa2`, Apache-2.0, 22-tool `musa-v1` allowlist profile) and MUSA–REAPER interface contract: [REAPER MCP integration design v1](../design/reaper-mcp-integration-v1.md).
+- Frozen selection (`xDarkzx/Reaper-MCP` v0.8.3 / `525b62cab7b31f57920bd904f4c4b85627ff0aa2`, Apache-2.0, 18-tool `musa-v1` allowlist profile) and MUSA–REAPER interface contract: [REAPER MCP integration design v1](../design/reaper-mcp-integration-v1.md).
 - GitHub issue: [Issue #127](https://github.com/valeesGB/MUSA/issues/127) · [PR #133](https://github.com/valeesGB/MUSA/pull/133) (open for review against `main`, unmerged; issue #127 stays open until merge).
 
 ## Blockers and next action
@@ -62,4 +62,5 @@ Audited three Lua-bridge candidates (`xDarkzx/Reaper-MCP` @ `525b62ca`, `TwelveT
 ## Change history
 
 - 2026-11-20: Created draft task ([Issue #127](https://github.com/valeesGB/MUSA/issues/127)).
-- 2026-11-21: Completed macOS REAPER 7.84 audit and froze `xDarkzx/Reaper-MCP` (`525b62ca`) + 22-tool `musa-v1` profile in `docs/design/reaper-mcp-integration-v1.md`.
+- 2026-11-21: Completed macOS REAPER 7.84 audit and froze `xDarkzx/Reaper-MCP` (`525b62ca`) + `musa-v1` profile in `docs/design/reaper-mcp-integration-v1.md`.
+- 2026-11-22: Tightened frozen `musa-v1` allowlist from 22 to 18 tools (dropped `project_new` due to blocking action `40023` save dialog, plus redundant `project_undo_group`, `item_insert_media`, and `track_create`).
