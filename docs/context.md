@@ -194,3 +194,18 @@ against building a custom server, proposing upstream reuse plus a thin MUSA
 retrieval MCP wrapper subject to `TASK-059`'s macOS feasibility gate. Planning
 only: no REAPER MCP server, SDK, or implementation is adopted yet, and frozen
 `RM-001`/`RM-005`/`RM-006` scope remains unchanged.
+
+## RM-009 LLM query planner and lightweight composition engine planning — 2026-11-22
+
+Registered draft [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md)
+([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)) and five todo tasks
+(`TASK-064`–`TASK-068`, Issues #142–#146) following the 2026-11-22 integration memo
+in [REAPER MCP integration design v1](design/reaper-mcp-integration-v1.md).
+The user selected a provider-agnostic OpenAI-compatible HTTP LLM backend over `requests`
+(plus an offline mock backend), a lightweight deterministic composition engine
+(section/bar-grid scheduling, playrate distortion selection, and default role mix without
+chroma/spectral cross-track scoring), exposure via both `musa-compose` CLI (one-shot and
+interactive listen-and-revise) and a read-only `musa_compose_plan` helper tool in `musa-mcp`,
+and task-by-task PR delivery. Planning only: no planner or composition implementation has
+started yet; frozen `RM-001`–`RM-008` artifacts and the 18-tool `musa-v1` REAPER profile
+remain unchanged.
