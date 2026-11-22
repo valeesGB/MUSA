@@ -12,6 +12,8 @@ Implemented `src/musa/composition/executor.py` and `src/musa/composition/cli.py`
 live `stdio` subprocess round-trips under `mcp 1.30.0`) and `376 passed, 2 skipped`
 across the full repository suite
 ([verification record](experiments/2026-11-22-compose-cli-mcp.md)).
+[PR #151](https://github.com/valeesGB/MUSA/pull/151) is open for review against `main`,
+unmerged; issue #145 stays open until merge.
 Next: [TASK-068](tasks/TASK-068-e2e-composition-case-study.md) ([Issue #146](https://github.com/valeesGB/MUSA/issues/146)).
 
 ## TASK-066 lightweight deterministic composition engine verified — 2026-11-22

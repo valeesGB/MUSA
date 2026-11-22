@@ -43,7 +43,7 @@ Wire the end-to-end orchestration layer via the `musa-compose` CLI (one-shot, `-
 Implemented `src/musa/composition/executor.py`, `src/musa/composition/cli.py`, registered `musa-compose` in `pyproject.toml`, added read-only `musa_compose_plan` to `src/musa/mcp/server.py`, synchronized `configs/reaper_mcp/arrangement-prompt-v1.md`, and added `tests/test_compose_cli_and_mcp.py`.
 
 - Verification record: [2026-11-22 Compose CLI and MCP wiring verification](../experiments/2026-11-22-compose-cli-mcp.md).
-- GitHub issue: [Issue #145](https://github.com/valeesGB/MUSA/issues/145) (open until PR merge).
+- GitHub issue: [Issue #145](https://github.com/valeesGB/MUSA/issues/145) · [PR #151](https://github.com/valeesGB/MUSA/pull/151) (open for review against `main`, unmerged; issue #145 stays open until merge).
 
 ## Blockers and next action
 
