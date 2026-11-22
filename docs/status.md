@@ -9,6 +9,8 @@ redaction, `MockPlannerBackend`, initial/revision prompt builders, and `QueryPla
 with bounded repair retries, catalog capability guards, and frozen-track revision enforcement)
 and verified offline (`5/5` planner tests;
 [verification record](experiments/2026-11-22-llm-query-planner.md)).
+[PR #149](https://github.com/valeesGB/MUSA/pull/149) is open for review against `main`,
+unmerged; issue #143 stays open until merge.
 Next: [TASK-066](tasks/TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144)).
 
 ## TASK-064 RM-009 contracts and design frozen — 2026-11-22

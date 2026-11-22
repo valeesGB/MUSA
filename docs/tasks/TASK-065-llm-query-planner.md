@@ -43,7 +43,7 @@ Implement MUSA's provider-agnostic **LLM Query Planner** (`src/musa/planner/`) t
 Implemented `src/musa/planner/` (`__init__.py`, `backends.py`, `prompts.py`, `service.py`) and `tests/test_query_planner.py`.
 
 - Verification record: [2026-11-22 LLM query planner verification](../experiments/2026-11-22-llm-query-planner.md) (`5/5` planner tests, `8/8` combined with contracts).
-- GitHub issue: [Issue #143](https://github.com/valeesGB/MUSA/issues/143) (open until PR merge).
+- GitHub issue: [Issue #143](https://github.com/valeesGB/MUSA/issues/143) · [PR #149](https://github.com/valeesGB/MUSA/pull/149) (open for review against `main`, unmerged; issue #143 stays open until merge).
 
 ## Blockers and next action
 
