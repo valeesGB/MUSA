@@ -3,7 +3,7 @@
 ## State
 
 Confirmed for RM-008 Milestone 1 (`TASK-059`). Upstream server selection, pinned
-commit, 22-tool allowlist profile, and MUSA–REAPER interface contract are frozen
+commit, 18-tool allowlist profile, and MUSA–REAPER interface contract are frozen
 after source inspection and live macOS REAPER 7.84 verification recorded in
 [2026-11-21 REAPER MCP audit](../experiments/2026-11-21-reaper-mcp-audit.md).
 The MUSA retrieval MCP wrapper (`TASK-060`), client wiring (`TASK-061`), and
@@ -11,7 +11,7 @@ qualitative case study (`TASK-062`) remain unimplemented.
 
 ## Updated
 
-2026-11-21.
+2026-11-22.
 
 ## Related records
 
@@ -35,7 +35,7 @@ excluded.
 
 | Candidate | Architecture & License | Pinned SHA Audited | Install (`uv` / Py 3.12) | Track Create & WAV Insert | BPM / Playrate (`D_PLAYRATE` + `B_PPITCH`) | Undo | Tool Count & Filtering | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **`xDarkzx/Reaper-MCP`** (v0.8.3) | Python FastMCP + Lua file IPC (`$TMPDIR/reaper_mcp`), **Apache-2.0** | `525b62cab7b31f57920bd904f4c4b85627ff0aa2` | Pass (`mcp[cli]>=1.0.0,<2.0.0`, no `reapy`) | **Pass (live REAPER 7.84).** Prompt-free `PCM_Source_CreateFromFile` + `AddMediaItemToTrack`; `load_loops` auto-creates named tracks and returns `source_file` | **Pass (live REAPER 7.84).** `load_loops` accepts explicit `source_bpm`, selects half/1x/2x ratio, sets `D_PLAYRATE`, `B_PPITCH=1`, and resizes `D_LENGTH = len / rate` | **Pass (live REAPER 7.84).** `project_undo(steps=N)` + 35 `Undo_BeginBlock` sites; multi-command batch undo requires `steps=N` (see limits) | **174 full / 52 minimal / 22 custom** via native `REAPER_MCP_PROFILE_FILE` or `REAPER_MCP_INCLUDE_TOOLS` | **Selected (Frozen)** |
+| **`xDarkzx/Reaper-MCP`** (v0.8.3) | Python FastMCP + Lua file IPC (`$TMPDIR/reaper_mcp`), **Apache-2.0** | `525b62cab7b31f57920bd904f4c4b85627ff0aa2` | Pass (`mcp[cli]>=1.0.0,<2.0.0`, no `reapy`) | **Pass (live REAPER 7.84).** Prompt-free `PCM_Source_CreateFromFile` + `AddMediaItemToTrack`; `load_loops` auto-creates named tracks and returns `source_file` | **Pass (live REAPER 7.84).** `load_loops` accepts explicit `source_bpm`, selects half/1x/2x ratio, sets `D_PLAYRATE`, `B_PPITCH=1`, and resizes `D_LENGTH = len / rate` | **Pass (live REAPER 7.84).** `project_undo(steps=N)` + 35 `Undo_BeginBlock` sites; multi-command batch undo requires `steps=N` (see limits) | **174 full / 52 minimal / 18 custom** via native `REAPER_MCP_PROFILE_FILE` or `REAPER_MCP_INCLUDE_TOOLS` | **Selected (Frozen)** |
 | **`TwelveTake-Studios/reaper-mcp`** (v1.11.0) | Python FastMCP + Lua file IPC (`<ResourcePath>/Scripts/mcp_bridge_data`), **MIT** | `3718e0158db96ca59aa9b5c982417770368bde0e` | Pass (`mcp<2.0`, no `reapy`) | **Partial (live REAPER 7.84).** `InsertAudioFile` succeeded on plain WAVs, but wraps `reaper.InsertMedia` (selection/cursor save-restore), which can hang on REAPER's modal ACID tempo-import dialog | **Fail.** No per-item/take playrate tool (`set_play_rate` is global transport only); `B_PPITCH` count = 0; 100 BPM WAV remained unstretched (`2.4s` at 120 BPM) | **Pass (source).** `undo` calls `Undo_DoUndo2`; 16 `Undo_BeginBlock` sites | **188 tools**, no built-in profile or allowlist filtering | Rejected (fails BPM stretch & filtering) |
 | **`shiehn/total-reaper-mcp`** | Python MCP + Lua file IPC (`lua/mcp_bridge.lua`), **MIT** | `5e87d523aebda41682242f69fa2ca487289d72e3` | Fail packaging hygiene (unbounded `mcp>=1.1.2` breaks on `mcp 2.0`; `.venv` & `.venv-new` committed in git) | Source-only: mixes `InsertMedia` and empty-item `AddMediaItemToTrack` | **Fail.** 0 occurrences of `D_PLAYRATE` and 0 occurrences of `B_PPITCH` in `lua/mcp_bridge.lua` | Source-only: 2 `Undo_BeginBlock` sites | **~801 async tool defs**; category profiles in `tool_profiles.py` | Rejected (no item playrate; packaging defects) |
 
@@ -55,9 +55,9 @@ Because `xDarkzx/Reaper-MCP` passed every macOS REAPER 7.84 gate (install withou
 - **Python runtime constraint:** Python 3.12 in a separate `uv` environment (`mcp[cli]>=1.0.0,<2.0.0`), leaving MUSA's frozen audio/CLAP environments untouched.
 - **Client compatibility note:** Set `REAPER_MCP_NO_SUPERSEDE=1` when connecting from clients that spawn multiple connections under one parent PID (e.g., Claude Desktop), per upstream `reaper_mcp/main.py`.
 
-### Frozen 22-tool MUSA profile (`musa-v1`)
+### Frozen 18-tool MUSA profile (`musa-v1`)
 
-Configure `xDarkzx/Reaper-MCP` using `REAPER_MCP_PROFILE_FILE` pointing to a JSON/TOML profile restricting registration from 174 tools to **22 tools across 6 modules** (verified `22/22` registered):
+Configure `xDarkzx/Reaper-MCP` using `REAPER_MCP_PROFILE_FILE` pointing to a JSON/TOML profile restricting registration from 174 tools to **18 tools across 6 modules** (verified `18/18` registered):
 
 ```json
 {
@@ -72,21 +72,17 @@ Configure `xDarkzx/Reaper-MCP` using `REAPER_MCP_PROFILE_FILE` pointing to a JSO
   ],
   "include_tools": [
     "project_get_info",
-    "project_new",
     "project_save_as",
     "project_undo",
-    "project_undo_group",
     "transport_set_bpm",
     "transport_play",
     "transport_stop",
     "track_get_all",
-    "track_create",
     "track_set_volume",
     "track_set_pan",
     "track_set_mute",
     "track_set_solo",
     "item_get_all",
-    "item_insert_media",
     "item_delete",
     "item_move",
     "item_set_length",
@@ -97,6 +93,12 @@ Configure `xDarkzx/Reaper-MCP` using `REAPER_MCP_PROFILE_FILE` pointing to a JSO
   "instruction_packs": ["core"]
 }
 ```
+
+**Deliberate exclusions from the allowlist:**
+- `project_new`: calls REAPER action `40023` (*File: New project*), which pops up a modal *"Save project before closing?"* prompt on unsaved projects and blocks the Lua `defer()` bridge; users open blank projects/tabs manually in REAPER.
+- `project_undo_group`: REAPER does not coalesce separate `defer()` IPC ticks into one undo block, so rollbacks use `project_undo(steps=N)` directly.
+- `item_insert_media` and `track_create`: redundant with `load_loops`, which already creates/reuses named tracks and applies pitch-preserving BPM stretching; excluding them prevents agents from inserting unstretched audio accidentally.
+- `scan_audio_folder`, `list_audio_subfolders`, `detect_common_bpm`: excluded so agents cannot bypass `musa_retrieve` to scan local folders by filename.
 
 ## MUSA–REAPER interface contract (inputs for TASK-060 and TASK-061)
 
@@ -116,7 +118,7 @@ MUSA operates as **two composable local `stdio` MCP servers** inside the MCP cli
      - `file_path`: `resolved_audio_path` (absolute path; satisfies `safe_path` requirement in `reaper_mcp_shared/path_safety.py`).
      - `position_sec`: target timeline offset in seconds (`bar_index * beats_per_bar * 60.0 / project_bpm`).
      - `source_bpm`: effective BPM reported by `musa_retrieve` (passed explicitly because FSLD filenames do not reliably embed BPM tokens).
-   - **Loop repetition & revision:** Because `xDarkzx/Reaper-MCP`'s `item_insert_media` does not explicitly set `B_LOOPSRC`, repeating a loop across additional bars uses `item_duplicate(item_index, count, spacing_sec=0.0)` (verified live on REAPER 7.84). Swapping a track loop during listen-and-revise uses `item_get_all(track_index)` -> `item_delete(item_index)` -> `load_loops(...)` or `item_insert_media(...)` + `take_set_playrate(...)`.
+   - **Loop repetition & revision:** Because `xDarkzx/Reaper-MCP`'s internal `item_insert_media` handler does not explicitly set `B_LOOPSRC`, repeating a loop across additional bars uses `item_duplicate(item_index, count, spacing_sec=0.0)` (verified live on REAPER 7.84). Swapping a track loop during listen-and-revise uses `item_get_all(track_index)` -> `item_delete(item_index)` -> `load_loops(...)` (reusing the named track and applying BPM alignment automatically), with `take_set_playrate(...)` available for manual stretch overrides.
    - **Readback & undo verification:** Clients verify session state with `project_get_info`, `track_get_all`, and `item_get_all` (confirming `source_file`, `position`, `length`, and `playrate`). Because REAPER does not coalesce separate `defer()` IPC ticks into a single undo entry, reverting a single command uses `project_undo(steps=1)` while reverting a multi-command batch (`load_loops`) uses `project_undo(steps=N)` matching the emitted command count.
 
 ## Known limitations and open items

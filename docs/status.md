@@ -8,7 +8,7 @@ Audited three Lua-bridge servers plus reference `reapy` and OSC servers, running
 live macOS Apple Silicon REAPER 7.84 sandbox checks on `xDarkzx/Reaper-MCP`
 (`525b62ca`) and `TwelveTake-Studios/reaper-mcp` (`3718e015`). Froze
 `xDarkzx/Reaper-MCP` `v0.8.3` (`525b62cab7b31f57920bd904f4c4b85627ff0aa2`,
-Apache-2.0) with a 22-tool `musa-v1` allowlist profile and the MUSA–REAPER
+Apache-2.0) with an 18-tool `musa-v1` allowlist profile and the MUSA–REAPER
 interface contract in [REAPER MCP integration design v1](design/reaper-mcp-integration-v1.md);
 measured evidence lives in [2026-11-21 REAPER MCP audit](experiments/2026-11-21-reaper-mcp-audit.md).
 [PR #133](https://github.com/valeesGB/MUSA/pull/133) is open for review against `main`, unmerged;
