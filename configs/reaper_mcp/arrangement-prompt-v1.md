@@ -5,9 +5,13 @@
 1. **`musa-retrieval`** (`musa-mcp`, read-only): queries MUSA's audited FSLD
    catalogs and frozen retrieval engine (`musa_catalog_status`, `musa_retrieve`).
 2. **`reaper`** (`xDarkzx/Reaper-MCP` @ `525b62cab7b31f57920bd904f4c4b85627ff0aa2`,
-   profile `configs/reaper_mcp/musa-reaper-profile.json`, 22 tools): executes
-   project tempo setup, track creation, prompt-free WAV insertion, BPM playrate
-   stretching, readback, and undo inside REAPER.
+   profile `configs/reaper_mcp/musa-reaper-profile.json`, 18 tools): executes
+   project tempo setup, track creation/reuse via `load_loops`, prompt-free WAV
+   insertion, BPM playrate stretching, basic track mix, readback, and undo inside
+   REAPER. `project_new` is deliberately excluded because REAPER action `40023`
+   triggers a blocking modal save prompt on unsaved projects; ask the user to
+   open a fresh project/tab manually in REAPER (`Cmd+N` / `Cmd+Opt+N`) before
+   starting a brand-new arrangement.
 
 ## Required execution sequence
 

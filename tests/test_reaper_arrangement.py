@@ -27,10 +27,12 @@ CONFIG_DIR = REPO_ROOT / 'configs' / 'reaper_mcp'
 def test_reaper_profile_and_client_template_are_portable():
     profile = json.loads((CONFIG_DIR / 'musa-reaper-profile.json').read_text(encoding='utf-8'))
     assert profile['name'] == 'musa-v1'
-    assert len(profile['include_tools']) == 22
-    assert len(set(profile['include_tools'])) == 22
+    assert len(profile['include_tools']) == 18
+    assert len(set(profile['include_tools'])) == 18
     assert 'load_loops' in profile['include_tools']
     assert 'project_undo' in profile['include_tools']
+    for excluded in ('project_new', 'project_undo_group', 'item_insert_media', 'track_create', 'scan_audio_folder'):
+        assert excluded not in profile['include_tools']
 
     template_text = (CONFIG_DIR / 'mcp-client-config.template.json').read_text(encoding='utf-8')
     assert '/Users/' not in template_text

@@ -127,10 +127,12 @@ PYTHONPATH="$MUSA_ROOT/src" .venv-mcp/bin/python scripts/run_reaper_case_study.p
   --output-dir /tmp/musa-reaper-case-study-repro
 ```
 
-## Observed upstream quirks and limits
+## Observed upstream quirks, limits, and future direction
 
 - **Module entry point:** `xDarkzx/Reaper-MCP` must be invoked as `python -m reaper_mcp.main` (not `python -m reaper_mcp`, as the package has no `__main__.py`).
 - **Multi-connection clients:** Keep `REAPER_MCP_NO_SUPERSEDE=1` set in the MCP client environment so multi-connection hosts (such as Claude Desktop) do not trigger self-retirement of the first server process.
+- **No non-blocking `project_new`:** `project_new` is deliberately excluded from the frozen 18-tool `musa-v1` allowlist because upstream invokes REAPER action `40023`, which opens a blocking modal save prompt on unsaved projects; open a fresh project/tab manually in REAPER before starting a new arrangement.
 - **Multi-step undo granularity:** `load_loops` executes separate Lua commands per track and item; undoing a full 3-track placement requires `project_undo(steps=6)` rather than `steps=1`.
 - **Loop repetition:** `item_insert_media` does not toggle `B_LOOPSRC`; extend shorter loops across multiple bars via `item_duplicate(item_index, count, spacing_sec=0.0)`.
 - **Scope boundary:** Completing this workflow demonstrates editable multitrack DAW orchestration from retrieved audio loops and does **not** establish perceived musical quality, aesthetic coherence, or human-listening validation.
+- **Future direction (custom MCP from scratch):** To remedy these upstream limitations (atomic single-step batch undo, non-blocking new project tabs, native `B_LOOPSRC` loop extension, and a minimal native toolset without third-party profile/supersede workarounds), future work beyond RM-008 plans to replace the upstream REAPER MCP server with a custom MUSA REAPER MCP server and Lua bridge built from scratch. See [REAPER MCP integration design v1](reaper-mcp-integration-v1.md#planned-future-work-custom-musa-reaper-mcp-server-from-scratch).

@@ -71,17 +71,18 @@ Complete the roadmap when all four milestones have verified acceptance evidence:
 ## Progress and next action
 
 - Evidence: All four milestones (M1–M4) complete with verified evidence:
-  - M1 ([TASK-059](../tasks/TASK-059-reaper-mcp-audit.md)): [audit record](../experiments/2026-11-21-reaper-mcp-audit.md) & [integration design v1](../design/reaper-mcp-integration-v1.md) ([PR #133](https://github.com/valeesGB/MUSA/pull/133)).
+  - M1 ([TASK-059](../tasks/TASK-059-reaper-mcp-audit.md)): [audit record](../experiments/2026-11-21-reaper-mcp-audit.md) & [integration design v1](../design/reaper-mcp-integration-v1.md) (18-tool `musa-v1` allowlist; [PR #133](https://github.com/valeesGB/MUSA/pull/133)).
   - M2 ([TASK-060](../tasks/TASK-060-musa-retrieval-mcp.md)): `src/musa/mcp/` & [MCP verification](../experiments/2026-11-21-musa-retrieval-mcp.md) ([PR #136](https://github.com/valeesGB/MUSA/pull/136)).
   - M3 ([TASK-061](../tasks/TASK-061-reaper-mcp-integration.md)): `configs/reaper_mcp/` & [integration verification](../experiments/2026-11-21-reaper-mcp-integration.md) ([PR #137](https://github.com/valeesGB/MUSA/pull/137)).
   - M4 ([TASK-062](../tasks/TASK-062-reaper-case-study.md)): [case study record](../experiments/2026-11-21-reaper-case-study.md) & [reproduction guide v1](../design/reaper-mcp-reproduction-v1.md) ([PR #138](https://github.com/valeesGB/MUSA/pull/138)).
 - Blockers: None.
-- Next action: Review and merge RM-008 pull requests into `main` when ready.
+- Next action: Review and merge RM-008 pull requests into `main` when ready. Future follow-on work plans a dedicated MUSA REAPER MCP server built from scratch to remedy the upstream quirks documented in [integration design v1](../design/reaper-mcp-integration-v1.md).
 
 ## Change history
 
 - 2026-11-20: Created draft roadmap with upfront existing-vs-custom REAPER MCP trade-off analysis and decomposed into `TASK-059`–`TASK-062` ([Tracker #126](https://github.com/valeesGB/MUSA/issues/126)).
-- 2026-11-21: Completed Milestone 1 (`TASK-059`); froze `xDarkzx/Reaper-MCP` (`525b62ca`) + 22-tool `musa-v1` profile and MUSA–REAPER interface contract in `docs/design/reaper-mcp-integration-v1.md`.
+- 2026-11-21: Completed Milestone 1 (`TASK-059`); froze `xDarkzx/Reaper-MCP` (`525b62ca`) + `musa-v1` profile and MUSA–REAPER interface contract in `docs/design/reaper-mcp-integration-v1.md`.
 - 2026-11-21: Completed Milestone 2 (`TASK-060`); implemented read-only `musa-mcp` stdio server (`src/musa/mcp/`) with offline unit and MCP protocol tests.
 - 2026-11-21: Completed Milestone 3 (`TASK-061`); added portable dual-MCP configs, arrangement planner, and live macOS REAPER 7.84 multi-track/undo/failure verification.
 - 2026-11-21: Completed Milestone 4 (`TASK-062`) and marked RM-008 completed; executed live 3-track case study with bass revision swap and published reproduction guide.
+- 2026-11-22: Tightened `musa-v1` allowlist from 22 to 18 tools (dropped `project_new`, `project_undo_group`, `item_insert_media`, and `track_create`) and recorded planned future work to build a custom MUSA REAPER MCP server from scratch.

@@ -125,7 +125,7 @@ async def run_case_study(args: argparse.Namespace) -> dict:
                     async with ClientSession(r_read, r_write) as reaper_session:
                         await reaper_session.initialize()
                         reaper_tools = sorted(t.name for t in (await reaper_session.list_tools()).tools)
-                        assert len(reaper_tools) == 22
+                        assert len(reaper_tools) == 18
 
                         # Wait for REAPER Lua bridge
                         t0 = time.time()

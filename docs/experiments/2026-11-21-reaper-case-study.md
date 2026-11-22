@@ -19,7 +19,9 @@ about perceived musical quality, stylistic relevance, or human evaluation.
 - **MUSA MCP server:** `musa.mcp.server` (`CPython 3.13.9`, `mcp==1.30.0`, `uv.lock`)
 - **REAPER MCP server:** `xDarkzx/Reaper-MCP` `v0.8.3`
   (`525b62cab7b31f57920bd904f4c4b85627ff0aa2`, Apache-2.0), restricted to the
-  22-tool `musa-v1` profile (`configs/reaper_mcp/musa-reaper-profile.json`)
+  `musa-v1` allowlist profile (`configs/reaper_mcp/musa-reaper-profile.json`;
+  initial run executed with 22 allowlisted tools and subsequently tightened to
+  18 tools on 2026-11-22 without altering any tool used in this case study)
 - **Audio source:** Real FSLD proxy WAV files under `data/raw/fsld/proxy/audio/`
   (16-loop audited constraint-only bundle built locally outside Git)
 
@@ -68,14 +70,16 @@ PYTHONPATH=/tmp/musa-task060-wt/src /tmp/musa-rm008-venv/bin/python \
 - [session_v2_readback.json](artifacts/reaper-case-study-v1/session_v2_readback.json) — REAPER 7.84 readback and revision receipts after swapping `bass` from `fsld:11116` to `fsld:39451`.
 - [session_v1_initial.rpp](artifacts/reaper-case-study-v1/session_v1_initial.rpp) and [session_v2_revised.rpp](artifacts/reaper-case-study-v1/session_v2_revised.rpp) — real REAPER 7.84 project files (`<MUSA_ROOT>` placeholder substituted for portability).
 
-## Limitations and upstream quirks
+## Limitations, upstream quirks, and future direction
 
 - **No perceptual musical-quality claim:** This demonstration verifies editable multitrack retrieval, tempo stretching, and non-destructive track revision in REAPER. Musical compatibility, groove cohesion, and subjective quality remain unassessed and require human listening.
 - **Constraint-only local retrieval:** This workstation has no local CLAP `.pt` checkpoint, so the live run used structured catalog constraints (`role`, `bpm`, `key`) over 16 real FSLD proxy WAVs; semantic hybrid queries use the identical MCP handoff when `--checkpoint` is provided.
 - **Upstream REAPER MCP quirks observed across RM-008:**
   1. `xDarkzx/Reaper-MCP` requires `-m reaper_mcp.main` rather than `-m reaper_mcp`.
-  2. Multi-track `load_loops` batches emit separate REAPER undo steps (`project_undo(steps=N)` needed for full batch rollback).
-  3. `item_insert_media` does not toggle `B_LOOPSRC`, so multi-bar loop repetition uses `item_duplicate`.
-  4. Multi-connection MCP hosts (e.g., Claude Desktop) require `REAPER_MCP_NO_SUPERSEDE=1`.
+  2. `project_new` calls REAPER action `40023`, which blocks the Lua bridge with a modal save dialog on dirty sessions (removed in the tightened 18-tool allowlist).
+  3. Multi-track `load_loops` batches emit separate REAPER undo steps (`project_undo(steps=N)` needed for full batch rollback).
+  4. `item_insert_media` does not toggle `B_LOOPSRC`, so multi-bar loop repetition uses `item_duplicate`.
+  5. Multi-connection MCP hosts (e.g., Claude Desktop) require `REAPER_MCP_NO_SUPERSEDE=1`.
+- **Planned future remedy:** Future post-RM-008 work plans to build a dedicated MUSA REAPER MCP server and minimal Lua bridge from scratch to resolve these upstream limitations directly (atomic single-block batch undo, non-blocking new project tabs, native `B_LOOPSRC` looping, and a minimal native tool surface).
 
 See [REAPER MCP reproduction guide v1](../design/reaper-mcp-reproduction-v1.md) for complete clean-machine setup instructions.

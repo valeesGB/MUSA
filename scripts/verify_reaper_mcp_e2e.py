@@ -112,7 +112,7 @@ async def run_verification(args: argparse.Namespace) -> dict:
                         reaper_tools = sorted(t.name for t in (await reaper_session.list_tools()).tools)
                         report['checks']['reaper_tool_count'] = len(reaper_tools)
                         report['checks']['reaper_tools'] = reaper_tools
-                        assert len(reaper_tools) == 22
+                        assert len(reaper_tools) == 18
 
                         # Wait for REAPER Lua bridge readiness
                         proj_info = None

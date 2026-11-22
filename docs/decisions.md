@@ -487,18 +487,25 @@ only; no upstream server or implementation is adopted yet.
 ## TASK-059 freeze upstream REAPER MCP selection — 2026-11-21
 
 Adopt Option A (upstream reuse) and freeze `xDarkzx/Reaper-MCP` `v0.8.3`
-(Apache-2.0, commit `525b62cab7b31f57920bd904f4c4b85627ff0aa2`) with a 22-tool
+(Apache-2.0, commit `525b62cab7b31f57920bd904f4c4b85627ff0aa2`) with an 18-tool
 `musa-v1` allowlist profile (`REAPER_MCP_PROFILE_FILE`), paired with a read-only
 `musa-mcp` retrieval wrapper (`TASK-060`). Rationale: live macOS Apple Silicon
 REAPER 7.84 sandbox checks verified clean `uv` install without `reapy`,
 prompt-free targeted WAV insertion (`PCM_Source_CreateFromFile` +
 `AddMediaItemToTrack`), pitch-preserving BPM playrate stretching (`D_PLAYRATE`,
 `B_PPITCH=1`, `D_LENGTH = len / rate`), undo reversal, and native exact tool
-filtering (174 -> 22 tools). Rejected `TwelveTake-Studios/reaper-mcp` (`3718e015`:
+filtering (174 -> 18 tools; `project_new` is excluded because REAPER action
+`40023` blocks the Lua bridge with a modal save prompt on unsaved projects,
+along with redundant `project_undo_group`, `item_insert_media`, and
+`track_create`). Rejected `TwelveTake-Studios/reaper-mcp` (`3718e015`:
 uses `InsertMedia`, lacks per-item playrate/`B_PPITCH` and tool filtering) and
 `shiehn/total-reaper-mcp` (`5e87d523`: lacks `D_PLAYRATE`/`B_PPITCH`, unbounded
 `mcp>=1.1.2`, committed `.venv`), and excluded `reapy` (`bonfire-systems/reaper-mcp`)
 and OSC-only (`sandraschi/reaper-mcp`) architectures. Custom Lua-bridge fallback
 is not triggered. [Design](design/reaper-mcp-integration-v1.md) owns the frozen
 contract; [audit record](experiments/2026-11-21-reaper-mcp-audit.md) owns
-measured observations.
+measured observations. As future post-thesis work beyond RM-008, MUSA plans to
+replace the upstream REAPER MCP with a custom REAPER MCP server built from
+scratch to remedy the observed upstream limitations (single-block atomic batch
+undo, non-blocking new project tabs, native `B_LOOPSRC` loop toggling, and a
+compact native tool surface without external allowlist/supersede workarounds).
