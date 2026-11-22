@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [MUSA retrieval MCP verification](2026-11-21-musa-retrieval-mcp.md): TASK-060 offline unit and stdio MCP round-trip verification (`4` new MCP tests, `344` full-suite tests passing).
 - [REAPER MCP candidate audit](2026-11-21-reaper-mcp-audit.md): TASK-059 source and live macOS REAPER 7.84 sandbox checks across Lua-bridge candidates, `reapy`/OSC exclusions, and frozen `xDarkzx/Reaper-MCP` (`525b62ca`) 18-tool selection.
 - [RM-007 controlled synthetic retrieval](2026-11-21-rm007-controlled-synthetic-retrieval.md): CLAP, MuQ-MuLan Large, and CLaMP 3 SAAS on 250 controlled synthetic clips, effect-only AP, same-seed win/tie/loss, and portable replay.
 - [RM-007 controlled synthetic corpus audit](2026-11-21-rm007-controlled-synthetic-corpus.md): 375 CPU-synthesized clips, dev rerender & effect fixtures, WAV/PCM hashes, and cleared scoring gates.

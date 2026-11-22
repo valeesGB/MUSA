@@ -22,11 +22,15 @@ dependencies = [
 
 [project.scripts]
 musa-retrieve = "musa.retrieval.cli:main"
+musa-mcp = "musa.mcp.server:main"
 musa-generated-listening = "musa.generated.listening_cli:main"
 
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0.0",
+]
+mcp = [
+    "mcp>=1.0.0,<2.0.0",
 ]
 web = [
     "fastapi>=0.110.0",
