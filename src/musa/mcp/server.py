@@ -85,6 +85,37 @@ def build_mcp_server(service: MusaRetrievalService):
         )
         return service.retrieve(query, use_bm25=use_bm25).model_dump(mode='json')
 
+    @mcp.tool(annotations=read_only)
+    def musa_compose_plan(
+        plan_json: str,
+        role_responses_json: str,
+        selection_mode: str = 'playrate_aware',
+    ) -> dict[str, Any]:
+        """Deterministically schedule retrieved audio loops for an ArrangementPlan.
+
+        Accepts a JSON ArrangementPlan and a JSON object mapping role -> McpRetrieveResponse,
+        returning a validated CompositionTimeline with playrate-aware selection, bar-grid
+        offsets/tiling/trimming, default role mix levels, and explicit errors without
+        silently relaxing constraints.
+        """
+        from musa.composition import ArrangementPlan, compose_timeline
+        from musa.mcp.contracts import McpRetrieveResponse
+
+        plan = ArrangementPlan.model_validate_json(plan_json)
+        raw_map = json.loads(role_responses_json)
+        if not isinstance(raw_map, dict):
+            raise ValueError('role_responses_json must decode to a JSON object mapping role -> response')
+        role_responses = {
+            str(role): McpRetrieveResponse.model_validate(payload)
+            for role, payload in raw_map.items()
+        }
+        timeline = compose_timeline(
+            plan,
+            role_responses,
+            selection_mode=selection_mode,  # type: ignore[arg-type]
+        )
+        return timeline.model_dump(mode='json')
+
     return mcp
 
 

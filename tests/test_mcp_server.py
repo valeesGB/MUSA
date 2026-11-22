@@ -224,7 +224,7 @@ def test_fastmcp_server_and_stdio_roundtrip(mcp_fixture):
     # In-process FastMCP tool registration check
     mcp_srv = build_mcp_server(mcp_fixture['service'])
     tool_names = sorted(t.name for t in mcp_srv._tool_manager.list_tools())
-    assert tool_names == ['musa_catalog_status', 'musa_retrieve']
+    assert tool_names == ['musa_catalog_status', 'musa_compose_plan', 'musa_retrieve']
 
     # Real subprocess stdio MCP protocol round-trip (constraint-only, no CLAP checkpoint needed)
     repo_src = str(Path(__file__).resolve().parents[1] / 'src')
@@ -253,7 +253,11 @@ def test_fastmcp_server_and_stdio_roundtrip(mcp_fixture):
             async with ClientSession(read, write) as session:
                 await session.initialize()
                 tools = await session.list_tools()
-                assert sorted(t.name for t in tools.tools) == ['musa_catalog_status', 'musa_retrieve']
+                assert sorted(t.name for t in tools.tools) == [
+                    'musa_catalog_status',
+                    'musa_compose_plan',
+                    'musa_retrieve',
+                ]
 
                 status_res = await session.call_tool('musa_catalog_status', {})
                 assert not status_res.isError

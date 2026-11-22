@@ -100,7 +100,7 @@ async def run_verification(args: argparse.Namespace) -> dict:
                 await musa_session.initialize()
                 musa_tools = sorted(t.name for t in (await musa_session.list_tools()).tools)
                 report['checks']['musa_tools'] = musa_tools
-                assert musa_tools == ['musa_catalog_status', 'musa_retrieve']
+                assert {'musa_catalog_status', 'musa_retrieve'}.issubset(set(musa_tools))
 
                 status_res = await musa_session.call_tool('musa_catalog_status', {})
                 assert not status_res.isError

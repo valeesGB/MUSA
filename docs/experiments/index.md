@@ -10,6 +10,7 @@ under RM-001; proposed metrics and comparisons live in evaluation.
 2026-11-05.
 
 ## Notes
+- [Compose CLI and MCP wiring verification](2026-11-22-compose-cli-mcp.md): TASK-067 offline `musa-compose` CLI dry-run, interactive listen-and-revise loop, and live `stdio` `musa_compose_plan` MCP round-trip verification.
 - [Composition engine verification](2026-11-22-composition-engine.md): TASK-066 offline playrate selection, bar-grid tiling/trimming, default role mix, and strict error preservation tests (`4/4` new tests, `14/14` combined).
 - [LLM query planner verification](2026-11-22-llm-query-planner.md): TASK-065 offline planner, bounded repair retry, revision freeze, catalog guard, and API-key redaction tests (`5/5` passed).
 - [Composition contracts verification](2026-11-22-composition-contracts.md): TASK-064 offline Pydantic v2 contract tests and full-suite regression verification.
