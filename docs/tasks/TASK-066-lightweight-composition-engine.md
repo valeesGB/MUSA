@@ -4,7 +4,7 @@
 | --- | --- |
 | ID | TASK-066 |
 | Parent roadmap | [RM-009](../roadmaps/RM-009-query-planner-and-composition-engine.md) |
-| Status | todo |
+| Status | done |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Dependencies | [TASK-064](TASK-064-arrangement-contracts-and-design.md) |
@@ -35,18 +35,21 @@ Implement the lightweight deterministic **Composition Engine** (`src/musa/compos
 
 ## Acceptance criteria
 
-- [ ] `compose_timeline` deterministically produces `CompositionTimeline` with playrate-distortion-aware candidate selection, bar-grid offsets/tiling/trimming, and default role mix levels while preserving `top1` mode and canonical tie-breaks.
-- [ ] Missing role responses, zero eligible loops, and missing WAV files record structured `CompositionError` entries without fabricating loop placements or relaxing retrieval constraints.
-- [ ] `src/musa/mcp/arrangement.py` exposes `timeline_to_load_loops_payload` without breaking `build_load_loops_plan`; offline `pytest` suite (`tests/test_composition_engine.py`) and existing tests pass.
+- [x] `compose_timeline` deterministically produces `CompositionTimeline` with playrate-distortion-aware candidate selection, bar-grid offsets/tiling/trimming, and default role mix levels while preserving `top1` mode and canonical tie-breaks.
+- [x] Missing role responses, zero eligible loops, and missing WAV files record structured `CompositionError` entries without fabricating loop placements or relaxing retrieval constraints.
+- [x] `src/musa/mcp/arrangement.py` exposes `timeline_to_load_loops_payload` without breaking `build_load_loops_plan`; offline `pytest` suite (`tests/test_composition_engine.py`) and existing tests pass.
 
 ## Verification evidence
 
-Not started. Record commands, outcomes, dates, and links to evidence; do not mark acceptance criteria complete without verification.
+Implemented `src/musa/composition/engine.py`, exported helpers in `src/musa/composition/__init__.py`, added `timeline_to_load_loops_payload` to `src/musa/mcp/arrangement.py`, and added `tests/test_composition_engine.py`.
+
+- Verification record: [2026-11-22 Composition engine verification](../experiments/2026-11-22-composition-engine.md) (`4/4` new engine tests, `14/14` combined with `test_reaper_arrangement.py`, `test_composition_contracts.py`, and `test_query_planner.py`).
+- GitHub issue: [Issue #144](https://github.com/valeesGB/MUSA/issues/144) · [PR #150](https://github.com/valeesGB/MUSA/pull/150) (open for review against `main`, unmerged; issue #144 stays open until merge).
 
 ## Blockers and next action
 
-- Blockers: Depends on [TASK-064](TASK-064-arrangement-contracts-and-design.md).
-- Next action: After `TASK-064` merges, implement `src/musa/composition/engine.py` on a dedicated branch for [Issue #144](https://github.com/valeesGB/MUSA/issues/144).
+- Blockers: None.
+- Next action: Proceed to [TASK-067](TASK-067-compose-cli-and-mcp-wiring.md) ([Issue #145](https://github.com/valeesGB/MUSA/issues/145)) to wire `musa-compose` CLI, interactive listen-and-revise loop, and `musa_compose_plan` MCP helper.
 
 ## Related files and memory
 

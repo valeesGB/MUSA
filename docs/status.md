@@ -1,5 +1,19 @@
 # Current project status
 
+## TASK-066 lightweight deterministic composition engine verified — 2026-11-22
+
+[TASK-066](tasks/TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144))
+completed Milestone 3 of [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md).
+Implemented `src/musa/composition/engine.py` (WAV header duration probing, half/1x/2x
+playrate matching `xDarkzx/Reaper-MCP`, deterministic `playrate_aware`/`top1` candidate
+selection, multi-section bar-grid tiling/trimming, default role mix with planner overrides,
+and strict failure accounting) plus backwards-compatible `timeline_to_load_loops_payload`
+in `src/musa/mcp/arrangement.py`, verified offline (`4/4` new tests, `14/14` combined;
+[verification record](experiments/2026-11-22-composition-engine.md)).
+[PR #150](https://github.com/valeesGB/MUSA/pull/150) is open for review against `main`,
+unmerged; issue #144 stays open until merge.
+Next: [TASK-067](tasks/TASK-067-compose-cli-and-mcp-wiring.md) ([Issue #145](https://github.com/valeesGB/MUSA/issues/145)).
+
 ## TASK-065 provider-agnostic LLM query planner verified — 2026-11-22
 
 [TASK-065](tasks/TASK-065-llm-query-planner.md) ([Issue #143](https://github.com/valeesGB/MUSA/issues/143))

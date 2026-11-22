@@ -4,9 +4,12 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import re
-from typing import Mapping
+from typing import TYPE_CHECKING, Any, Mapping
 
 from .contracts import McpRetrieveResponse, ReaperLoopEntry
+
+if TYPE_CHECKING:
+    from musa.composition.contracts import CompositionTimeline
 
 _PLACEHOLDER_RE = re.compile(r'\$\{([A-Z0-9_]+)\}')
 
@@ -79,6 +82,11 @@ def build_load_loops_plan(
             )
         )
     return entries, errors
+
+
+def timeline_to_load_loops_payload(timeline: CompositionTimeline) -> list[dict[str, Any]]:
+    """Serialize a CompositionTimeline's placements into xDarkzx load_loops JSON entries."""
+    return [op.loop_entry.model_dump(mode='json') for op in timeline.placements]
 
 
 def render_client_config(

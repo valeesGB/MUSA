@@ -74,12 +74,14 @@ Complete the roadmap when all five milestones (`TASK-064`–`TASK-068`) have ver
 - Evidence:
   - Planning: registered in [PR #147](https://github.com/valeesGB/MUSA/pull/147) (merged into `main`).
   - M1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)): frozen [query-planner-composition-v1.md](../design/query-planner-composition-v1.md), `src/musa/composition/contracts.py`, and [contracts verification](../experiments/2026-11-22-composition-contracts.md) (`3/3` new tests, `365 passed, 1 skipped` full suite; [PR #148](https://github.com/valeesGB/MUSA/pull/148)).
-  - M2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)): `src/musa/planner/` (`OpenAICompatibleBackend`, `MockPlannerBackend`, `QueryPlanner`) and [planner verification](../experiments/2026-11-22-llm-query-planner.md) (`5/5` tests).
+  - M2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)): `src/musa/planner/` (`OpenAICompatibleBackend`, `MockPlannerBackend`, `QueryPlanner`) and [planner verification](../experiments/2026-11-22-llm-query-planner.md) (`5/5` tests; [PR #149](https://github.com/valeesGB/MUSA/pull/149)).
+  - M3 ([TASK-066](../tasks/TASK-066-lightweight-composition-engine.md)): `src/musa/composition/engine.py`, `timeline_to_load_loops_payload` in `src/musa/mcp/arrangement.py`, and [engine verification](../experiments/2026-11-22-composition-engine.md) (`4/4` new tests, `14/14` combined).
 - Blockers: None.
-- Next action: Execute [TASK-066](../tasks/TASK-066-lightweight-composition-engine.md) ([Issue #144](https://github.com/valeesGB/MUSA/issues/144)) to implement the lightweight deterministic composition engine.
+- Next action: Execute [TASK-067](../tasks/TASK-067-compose-cli-and-mcp-wiring.md) ([Issue #145](https://github.com/valeesGB/MUSA/issues/145)) to wire `musa-compose` CLI, interactive revision loop, and `musa_compose_plan` MCP helper.
 
 ## Change history
 
 - 2026-11-22: Created draft roadmap RM-009 and decomposed into `TASK-064`–`TASK-068` ([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)).
 - 2026-11-22: Merged planning [PR #147](https://github.com/valeesGB/MUSA/pull/147) and completed Milestone 1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)) freezing `ArrangementPlan` / `CompositionTimeline` contracts and `docs/design/query-planner-composition-v1.md`.
 - 2026-11-22: Completed Milestone 2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)) implementing the provider-agnostic OpenAI-compatible HTTP LLM Query Planner (`src/musa/planner/`).
+- 2026-11-22: Completed Milestone 3 ([TASK-066](../tasks/TASK-066-lightweight-composition-engine.md)) implementing the lightweight deterministic Composition Engine (`src/musa/composition/engine.py`) and `timeline_to_load_loops_payload`.
