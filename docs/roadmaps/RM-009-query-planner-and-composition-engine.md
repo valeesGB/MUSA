@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | ID | RM-009 |
-| Status | active |
+| Status | completed |
 | Created | 2026-11-22 |
 | Updated | 2026-11-22 |
 | Supersedes | none |
@@ -76,9 +76,10 @@ Complete the roadmap when all five milestones (`TASK-064`–`TASK-068`) have ver
   - M1 ([TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md)): frozen [query-planner-composition-v1.md](../design/query-planner-composition-v1.md), `src/musa/composition/contracts.py`, and [contracts verification](../experiments/2026-11-22-composition-contracts.md) (`3/3` new tests, `365 passed, 1 skipped` full suite; [PR #148](https://github.com/valeesGB/MUSA/pull/148)).
   - M2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)): `src/musa/planner/` (`OpenAICompatibleBackend`, `MockPlannerBackend`, `QueryPlanner`) and [planner verification](../experiments/2026-11-22-llm-query-planner.md) (`5/5` tests; [PR #149](https://github.com/valeesGB/MUSA/pull/149)).
   - M3 ([TASK-066](../tasks/TASK-066-lightweight-composition-engine.md)): `src/musa/composition/engine.py`, `timeline_to_load_loops_payload` in `src/musa/mcp/arrangement.py`, and [engine verification](../experiments/2026-11-22-composition-engine.md) (`4/4` new tests, `14/14` combined; [PR #150](https://github.com/valeesGB/MUSA/pull/150)).
-  - M4 ([TASK-067](../tasks/TASK-067-compose-cli-and-mcp-wiring.md)): `musa-compose` CLI (`src/musa/composition/cli.py`, `executor.py`), read-only `musa_compose_plan` tool in `src/musa/mcp/server.py`, synchronized `configs/reaper_mcp/arrangement-prompt-v1.md`, and [CLI/MCP verification](../experiments/2026-11-22-compose-cli-mcp.md) (`7/7` MCP/CLI tests including live `stdio` round-trip, `376 passed, 2 skipped` full suite).
+  - M4 ([TASK-067](../tasks/TASK-067-compose-cli-and-mcp-wiring.md)): `musa-compose` CLI (`src/musa/composition/cli.py`, `executor.py`), read-only `musa_compose_plan` tool in `src/musa/mcp/server.py`, synchronized `configs/reaper_mcp/arrangement-prompt-v1.md`, and [CLI/MCP verification](../experiments/2026-11-22-compose-cli-mcp.md) (`7/7` MCP/CLI tests including live `stdio` round-trip, `376 passed, 2 skipped` full suite; [PR #151](https://github.com/valeesGB/MUSA/pull/151)).
+  - M5 ([TASK-068](../tasks/TASK-068-e2e-composition-case-study.md)): `scripts/run_composition_case_study.py`, live 400-loop CLAP+BM25 + REAPER 7.84 multi-section arrangement + frozen-track bass revision (`fsld:45984` -> `fsld:67193`) + impossible-constraint negative control ([case study record](../experiments/2026-11-22-query-planner-composition-case-study.md), 12 sanitized artifacts under `docs/experiments/artifacts/composition-case-study-v1/`, and [reproduction guide v1](../design/query-planner-composition-reproduction-v1.md)).
 - Blockers: None.
-- Next action: Execute [TASK-068](../tasks/TASK-068-e2e-composition-case-study.md) ([Issue #146](https://github.com/valeesGB/MUSA/issues/146)) to run the live single-prompt composition case study against the 400-loop FSLD CLAP proxy bundle and macOS REAPER 7.84.
+- Next action: Review and merge the stacked RM-009 pull requests (`TASK-064`–`TASK-068`) into `main`.
 
 ## Change history
 
@@ -87,3 +88,4 @@ Complete the roadmap when all five milestones (`TASK-064`–`TASK-068`) have ver
 - 2026-11-22: Completed Milestone 2 ([TASK-065](../tasks/TASK-065-llm-query-planner.md)) implementing the provider-agnostic OpenAI-compatible HTTP LLM Query Planner (`src/musa/planner/`).
 - 2026-11-22: Completed Milestone 3 ([TASK-066](../tasks/TASK-066-lightweight-composition-engine.md)) implementing the lightweight deterministic Composition Engine (`src/musa/composition/engine.py`) and `timeline_to_load_loops_payload`.
 - 2026-11-22: Completed Milestone 4 ([TASK-067](../tasks/TASK-067-compose-cli-and-mcp-wiring.md)) wiring `musa-compose` CLI, interactive listen-and-revise loop, read-only `musa_compose_plan` MCP tool, and synchronized `arrangement-prompt-v1.md`.
+- 2026-11-22: Completed Milestone 5 ([TASK-068](../tasks/TASK-068-e2e-composition-case-study.md)) and marked RM-009 completed; executed live 400-loop CLAP+BM25 + REAPER 7.84 multi-section case study with frozen-track revision and negative control, and published reproduction guide v1.

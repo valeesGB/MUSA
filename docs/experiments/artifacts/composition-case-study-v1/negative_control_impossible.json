@@ -1,0 +1,110 @@
+{
+  "prompt": "Create a 4-bar 99999 BPM C-major solo bass groove.",
+  "plan": {
+    "schema_version": "1.0.0",
+    "user_prompt": "Create a 4-bar 99999 BPM C-major solo bass groove.",
+    "project_bpm": 120.0,
+    "beats_per_bar": 4,
+    "key": "C",
+    "total_bars": 4,
+    "sections": [
+      {
+        "name": "main",
+        "start_bar": 0,
+        "end_bar": 4,
+        "active_roles": [
+          "bass"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "role": "bass",
+        "track_name": null,
+        "query": {
+          "schema_version": "1.0.0",
+          "language": "en",
+          "text": "warm deep bass groove loop",
+          "role": "bass",
+          "bpm": {
+            "target": 99999.0,
+            "tolerance": 0.0,
+            "half_double": false
+          },
+          "key": null,
+          "lfer": null,
+          "spectral_centroid_hz": null,
+          "rms_mean": null,
+          "top_k": 5
+        },
+        "volume_db": null,
+        "pan": null,
+        "frozen": false
+      }
+    ],
+    "rationale": "Negative-control query exercising strict impossible BPM diagnostics."
+  },
+  "retrieval_response": {
+    "schema_version": "1.0.0",
+    "catalog": "proxy",
+    "query": {
+      "schema_version": "1.0.0",
+      "language": "en",
+      "text": "warm deep bass groove loop",
+      "role": "bass",
+      "bpm": {
+        "target": 99999.0,
+        "tolerance": 0.0,
+        "half_double": false
+      },
+      "key": null,
+      "lfer": null,
+      "spectral_centroid_hz": null,
+      "rms_mean": null,
+      "top_k": 5
+    },
+    "artifact_references": [
+      "<MUSA_ROOT>/data/processed/clap_proxy_v1/audio.manifest.json",
+      "<MUSA_ROOT>/data/processed/clap_proxy_v1/samples.manifest.json"
+    ],
+    "configuration_reference": "musa:strict-hybrid-v1",
+    "ranking_score": "fused_score",
+    "candidate_count": 400,
+    "results": [],
+    "diagnostics": [
+      {
+        "field": "role",
+        "passed": 100,
+        "failed": 300,
+        "missing": 0
+      },
+      {
+        "field": "bpm",
+        "passed": 0,
+        "failed": 400,
+        "missing": 0
+      }
+    ]
+  },
+  "timeline": {
+    "schema_version": "1.0.0",
+    "selection_mode": "playrate_aware",
+    "project_bpm": 120.0,
+    "beats_per_bar": 4,
+    "total_bars": 4,
+    "placements": [],
+    "mix_ops": [],
+    "errors": [
+      {
+        "role": "bass",
+        "section_name": null,
+        "code": "no_eligible_loops",
+        "message": "0 eligible loops returned for role 'bass' (strict constraints preserved)"
+      }
+    ]
+  },
+  "reaper_tracks_before": 3,
+  "reaper_tracks_after": 3,
+  "reaper_items_before": 10,
+  "reaper_items_after": 10
+}

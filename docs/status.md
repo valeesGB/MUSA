@@ -1,5 +1,23 @@
 # Current project status
 
+## RM-009 completed (TASK-068 live composition case study & reproduction guide) — 2026-11-22
+
+[TASK-068](tasks/TASK-068-e2e-composition-case-study.md) ([Issue #146](https://github.com/valeesGB/MUSA/issues/146))
+completed Milestone 5 and finished [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.md)
+([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)). Executed `scripts/run_composition_case_study.py`
+live against all **400 audited FSLD proxy loops** (`data/processed/clap_proxy_v1`, pinned CLAP checkpoint
+`music_audioset_epoch_15_esc_90.14.pt`, `encoder_loaded=true`, `encoder_verified=true`) and sandboxed
+macOS REAPER 7.84 (`xDarkzx/Reaper-MCP` `525b62ca`, 18-tool `musa-v1` profile) using deterministic
+`MockPlannerBackend`: placed a 2-section 8-bar 120 BPM C-major arrangement (`9` REAPER items across
+`drums`, `keys`, `bass` with bar-grid tiling and default role mix), executed a natural-language
+listen-and-revise swap preserving all 8 frozen `drums`/`keys` items while swapping `bass`
+`fsld:45984` -> `fsld:67193` (auto-tiled `2×` to `10` total items) and lowering `keys` to `-4.0 dB`,
+and verified an impossible-tempo (`99999 BPM`) negative control with zero REAPER corruption.
+Saved 12 sanitized artifacts under `docs/experiments/artifacts/composition-case-study-v1/`,
+published the [case study record](experiments/2026-11-22-query-planner-composition-case-study.md)
+and [reproduction guide v1](design/query-planner-composition-reproduction-v1.md).
+Workflow demonstration only; perceptual musical quality remains unassessed.
+
 ## TASK-067 `musa-compose` CLI and `musa_compose_plan` MCP wiring verified — 2026-11-22
 
 [TASK-067](tasks/TASK-067-compose-cli-and-mcp-wiring.md) ([Issue #145](https://github.com/valeesGB/MUSA/issues/145))
