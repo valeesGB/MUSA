@@ -1,5 +1,20 @@
 # Current project status
 
+## TASK-059 REAPER MCP audit and design freeze complete — 2026-11-21
+
+[TASK-059](tasks/TASK-059-reaper-mcp-audit.md) ([Issue #127](https://github.com/valeesGB/MUSA/issues/127))
+completed Milestone 1 of [RM-008](roadmaps/RM-008-reaper-mcp-integration.md).
+Audited three Lua-bridge servers plus reference `reapy` and OSC servers, running
+live macOS Apple Silicon REAPER 7.84 sandbox checks on `xDarkzx/Reaper-MCP`
+(`525b62ca`) and `TwelveTake-Studios/reaper-mcp` (`3718e015`). Froze
+`xDarkzx/Reaper-MCP` `v0.8.3` (`525b62cab7b31f57920bd904f4c4b85627ff0aa2`,
+Apache-2.0) with an 18-tool `musa-v1` allowlist profile and the MUSA–REAPER
+interface contract in [REAPER MCP integration design v1](design/reaper-mcp-integration-v1.md);
+measured evidence lives in [2026-11-21 REAPER MCP audit](experiments/2026-11-21-reaper-mcp-audit.md).
+[PR #133](https://github.com/valeesGB/MUSA/pull/133) is open for review against `main`, unmerged;
+issue #127 stays open until merge.
+Next for RM-008: [TASK-060](tasks/TASK-060-musa-retrieval-mcp.md) ([Issue #128](https://github.com/valeesGB/MUSA/issues/128)).
+
 ## RM-007 partial-attribute diagnostic replay verified — 2026-11-21
 
 [TASK-063](tasks/TASK-063-controlled-synthetic-partial-diagnostics.md)
