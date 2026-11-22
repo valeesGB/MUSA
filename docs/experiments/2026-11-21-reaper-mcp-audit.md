@@ -59,7 +59,7 @@ against REAPER 7.84 launched with:
 
 ### 1. `xDarkzx/Reaper-MCP` (`525b62cab7b31f57920bd904f4c4b85627ff0aa2`)
 
-- **Install & tool filtering:** Installed cleanly with `uv` (`mcp[cli]>=1.0.0,<2.0.0`, no `reapy`). Built-in profiles registered `174` tools (`full`, 26 modules; `analysis_tools` skipped without optional `numpy`) and `52` tools (`minimal`, 4 modules). Passing a custom `ToolProfile` (`musa-v1`) registered exactly **`22 / 22`** allowlisted tools across 6 modules.
+- **Install & tool filtering:** Installed cleanly with `uv` (`mcp[cli]>=1.0.0,<2.0.0`, no `reapy`). Built-in profiles registered `174` tools (`full`, 26 modules; `analysis_tools` skipped without optional `numpy`) and `52` tools (`minimal`, 4 modules). Passing the frozen custom `ToolProfile` (`musa-v1`) registered exactly **`18 / 18`** allowlisted tools across 6 modules (excluding `project_new` because REAPER action `40023` opens a blocking modal save prompt on unsaved sessions, plus redundant `project_undo_group`, `item_insert_media`, and `track_create`).
 - **Live REAPER 7.84 connectivity:** Lua bridge (`reaper_scripts/reaper_mcp_server.lua`, 6,224 lines) responded to `project_get_info` in `10.85 s` (`track_count: 0`, `bpm: 120`, `item_count: 0`).
 - **Live track creation, WAV insertion & BPM playrate stretch:** Calling `load_loops` with `drums_120bpm.wav` (`position_sec=0.0`, `source_bpm=120`) and `bass_100bpm.wav` (`position_sec=2.0`, `source_bpm=100`) at `project_bpm=120.0`, `match_tempo=True` returned `errors: []`, `tracks_created: ["drums", "bass"]`, `loops_loaded: 2`, `loops_tempo_matched: 1`, and `tempo_warnings` flagging the `+20%` stretch on `bass_100bpm.wav`.
 - **Live readback (`track_get_all` + `item_get_all`):**
@@ -86,5 +86,5 @@ against REAPER 7.84 launched with:
 
 ## Outcome and limits
 
-- **Decision:** Freeze `xDarkzx/Reaper-MCP` (`525b62cab7b31f57920bd904f4c4b85627ff0aa2`) with the 22-tool `musa-v1` profile in [REAPER MCP integration design v1](../design/reaper-mcp-integration-v1.md).
+- **Decision:** Freeze `xDarkzx/Reaper-MCP` (`525b62cab7b31f57920bd904f4c4b85627ff0aa2`) with the 18-tool `musa-v1` profile in [REAPER MCP integration design v1](../design/reaper-mcp-integration-v1.md).
 - **Limits:** Live tests used two synthetic mono WAVs without embedded ACID tempo chunks and verified bridge execution directly via Python rather than through a full LLM MCP client loop. Multi-track FSLD WAV tests, LLM prompt wiring, and disconnected-bridge failure tests belong to `TASK-061`.

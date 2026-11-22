@@ -24,7 +24,7 @@ Does not make perceptual musical-quality claims.
 
 ## Artifacts verified
 
-- `configs/reaper_mcp/musa-reaper-profile.json`: frozen 22-tool `musa-v1` allowlist.
+- `configs/reaper_mcp/musa-reaper-profile.json`: frozen 18-tool `musa-v1` allowlist (tightened from 22 tools on 2026-11-22 by dropping `project_new`, `project_undo_group`, `item_insert_media`, and `track_create`).
 - `configs/reaper_mcp/mcp-client-config.template.json`: portable dual-server config template (placeholder variables only; zero hardcoded personal paths or credentials).
 - `configs/reaper_mcp/arrangement-prompt-v1.md`: arrangement workflow and undo/abstention contract.
 - `src/musa/mcp/arrangement.py`: deterministic `bars_to_seconds`, `build_load_loops_plan`, and `render_client_config`.
