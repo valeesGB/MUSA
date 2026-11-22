@@ -6,7 +6,9 @@ Registered draft [RM-009](roadmaps/RM-009-query-planner-and-composition-engine.m
 ([Tracker #141](https://github.com/valeesGB/MUSA/issues/141)) and five todo tasks
 ([TASK-064](tasks/TASK-064-arrangement-contracts-and-design.md)–[TASK-068](tasks/TASK-068-e2e-composition-case-study.md),
 Issues [#142](https://github.com/valeesGB/MUSA/issues/142)–[#146](https://github.com/valeesGB/MUSA/issues/146))
-on documentation branch `docs/rm-009-query-planner-composition`. Scope covers a
+on documentation branch `docs/rm-009-query-planner-composition`
+([PR #147](https://github.com/valeesGB/MUSA/pull/147), open for review against `main`,
+unmerged). Scope covers a
 provider-agnostic OpenAI-compatible HTTP LLM Query Planner (`src/musa/planner/`), a
 lightweight deterministic Composition Engine (`src/musa/composition/` — playrate-aware
 selection, bar-grid scheduling, default role mix), `musa-compose` CLI with interactive

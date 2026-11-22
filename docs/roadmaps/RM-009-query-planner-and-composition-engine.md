@@ -71,7 +71,7 @@ Complete the roadmap when all five milestones (`TASK-064`–`TASK-068`) have ver
 
 ## Progress and next action
 
-- Evidence: Planning draft registered (`RM-009`, `TASK-064`–`TASK-068`); no implementation or experiments started yet.
+- Evidence: Planning draft registered (`RM-009`, `TASK-064`–`TASK-068`) in [PR #147](https://github.com/valeesGB/MUSA/pull/147) (open for review against `main`, unmerged); no implementation or experiments started yet.
 - Blockers: None.
 - Next action: Review planning PR, then begin [TASK-064](../tasks/TASK-064-arrangement-contracts-and-design.md) ([Issue #142](https://github.com/valeesGB/MUSA/issues/142)) to freeze the `ArrangementPlan` and `CompositionTimeline` contracts and design specification.
 
